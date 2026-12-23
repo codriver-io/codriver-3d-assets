@@ -12,6 +12,19 @@ The original 3D models under `public/models/` are released under
 Keep appropriate credit, link the license, and indicate your changes.
 The full terms are in [LICENSE-MODELS.txt](LICENSE-MODELS.txt).
 
+The original stories under `stories/` (narration text, key facts, research
+notes and `places.json`) are released under the same CC BY 4.0 license.
+Suggested credit:
+
+> “[Place] story” by Codriver / 9570-6198 Québec inc., CC BY 4.0.
+> https://github.com/codriver-io/codriver-3d-assets/tree/main/stories [Describe any changes.]
+
+The sources the stories link remain with their authors, and the photos they
+credit are not included. Their narration audio, published as a release asset,
+is CC BY 4.0 too; it is a synthetic voice, disclosed as such. See
+[stories/README.md](stories/README.md#audio) and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md#stories).
+
 Credit the creator(s) listed in each model manifest. For the original Codriver collection, suggested credit is:
 
 > “[Model name]” by Codriver / 9570-6198 Québec inc., CC BY 4.0.

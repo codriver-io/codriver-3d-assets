@@ -89,3 +89,19 @@ Example request:
 > Use the build-3d-landmarks skill to model [landmark, city] from these reference links. Deliver editable source, near/far GLBs, a catalog entry and two inspection screenshots. Document the local base datum and Cityscape/topography placement assumptions. Report anything not verified.
 
 Both native discovery layouts follow the [Codex skill documentation](https://learn.chatgpt.com/docs/build-skills) and [Claude Code skill documentation](https://code.claude.com/docs/en/skills). Git checkouts preserve the Claude directory symlink on supported systems. If your checkout materializes symlinks as text files, copy `.agents/skills/build-3d-landmarks/` into `.claude/skills/build-3d-landmarks/`; keep the contents identical. `pnpm check:contributions` checks either layout.
+
+## Correct or add a story
+
+The [stories](stories/README.md) take corrections, pronunciations and new
+places through their own issue forms:
+[correct a story](https://github.com/codriver-io/codriver-3d-assets/issues/new?template=story-correction.yml),
+[fix a pronunciation](https://github.com/codriver-io/codriver-3d-assets/issues/new?template=pronunciation.yml),
+[suggest a place](https://github.com/codriver-io/codriver-3d-assets/issues/new?template=suggest-place.yml).
+A source link matters more than wording: facts come from primary or
+institutional sources, never from Wikipedia or Wikivoyage.
+
+The story files are generated from codriver's repository, so a pull request
+here proposes text that a maintainer applies at the source. Original text you
+write is a contribution under the [contributor license](CONTRIBUTOR-LICENSE.md)
+and needs the same [explicit acceptance](docs/contribution-acceptance.md);
+an issue reporting a fact or a source does not.
