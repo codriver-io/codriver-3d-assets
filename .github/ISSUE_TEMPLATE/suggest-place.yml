@@ -1,0 +1,32 @@
+name: Suggest a place for a story
+description: A landmark, building, street or neighbourhood worth a story for people driving past.
+title: "Story: "
+body:
+  - type: markdown
+    attributes:
+      value: "Check the [existing stories](https://github.com/codriver-io/codriver-3d-assets/tree/main/stories) and open issues first. A good place can be seen or recognised from a road, and has a story that can be told in about a minute."
+  - type: input
+    id: place
+    attributes:
+      label: Place and city
+      placeholder: Marché Jean-Talon, Montréal
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Map link or latitude, longitude
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it deserves a story
+      description: What a driver sees from the road, and the story or anecdote you would want to hear.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources (optional)
+      description: Links to primary or institutional sources (the owner, the city, a heritage register, an archive, a published paper). We do not use Wikipedia or Wikivoyage as sources.

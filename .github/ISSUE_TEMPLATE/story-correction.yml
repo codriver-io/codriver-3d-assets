@@ -1,0 +1,43 @@
+name: Correct a story
+description: A fact in a place's story is wrong, outdated or unsourced, or something important is missing.
+title: "Story: "
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping. Each place's page under [stories/](https://github.com/codriver-io/codriver-3d-assets/tree/main/stories) lists the sources its facts come from. A link to a better source is the most useful thing you can give us."
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The place's id or name, as on its page (for example pont-jacques-cartier).
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the text you are correcting
+      multiple: true
+      options:
+        - English
+        - French
+        - Spanish
+        - All of them
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong or missing
+      description: Quote the sentence, then say what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Where does the correct fact come from? Primary or institutional sources (the owner, the city, a heritage register, an archive, a published paper) are best. We do not use Wikipedia or Wikivoyage as sources.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "Reporting a fact or a source needs no contributor licence. If you would like to write replacement text yourself, see [stories/README.md](https://github.com/codriver-io/codriver-3d-assets/blob/main/stories/README.md#corrections-and-suggestions)."
