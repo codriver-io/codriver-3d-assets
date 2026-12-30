@@ -37,6 +37,25 @@ and photographic references. Those materials remain with their respective
 authors. They are not bundled or offered for download here. The collection
 contains original procedural models, with no converted Flight Simulator assets.
 
+## Stories
+
+The stories under `stories/` are original text. What they draw on stays with its owners:
+
+- **Sources.** Each place's page links the documents its facts come from.
+  They are not bundled, quoted at length or relicensed.
+- **Photos.** Credited and linked to their Wikimedia Commons pages, each under
+  its own license (CC0, public domain, CC BY or CC BY-SA). No photo file is
+  included.
+- **Wikidata.** Identifiers and some coordinates, CC0 1.0
+  (https://www.wikidata.org/wiki/Wikidata:Licensing).
+- **OpenStreetMap.** Story areas simplified from OSM outlines (Nuns' Island)
+  are © OpenStreetMap contributors, ODbL 1.0, like the alignments above.
+- **Voice.** The narration audio in the `stories-montreal-audio.zip` release
+  asset is generated with Supertonic 3 by Supertone, under the OpenRAIL-M
+  license (https://huggingface.co/Supertone/supertonic-3), which requires its
+  output to be disclosed as machine-generated. The clips are not anyone's
+  recorded voice.
+
 ## polygon-clipping
 
 Some landmark generators (for example `top-cities/bank-of-america-plaza-dallas`) use polygon-clipping, © Mike Fogel, under MIT. It is bundled into the inspector's procedural preview with those generators and is not part of the exported GLBs.

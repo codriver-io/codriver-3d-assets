@@ -123,6 +123,14 @@ documentation. After an individual export, `pnpm build` attaches license
 metadata and recalculates the measured file sizes in its manifest. Full
 regeneration works from an empty `public/models/` directory.
 
+## Stories
+
+[`stories/`](stories/README.md) holds short narrated stories about the places
+the models represent, written for people driving past them, in English, French
+and Spanish, starting with 32 places in Montréal. Every fact links its source,
+and each place has buttons to report a correction, fix a pronunciation or
+suggest a new place.
+
 ## Licenses and credit
 
 Code and builder skill: **MIT**. Models: **CC BY 4.0**, credited to the

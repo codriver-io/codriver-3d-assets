@@ -1,0 +1,40 @@
+name: Fix a pronunciation
+description: The narration says a name, a word or a number wrongly.
+title: "Pronunciation: "
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: The place's id or name, as on its page (for example oratoire-saint-joseph).
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language of the narration
+      options:
+        - English
+        - French
+        - Spanish
+    validations:
+      required: true
+  - type: input
+    id: word
+    attributes:
+      label: The word or name
+      placeholder: Barsalou
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How it should sound
+      description: "Write it the way it sounds (for example: bar-sa-LOO), or in IPA if you know it. Say how locals say it if that differs."
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference (optional)
+      description: A recording or a source for the pronunciation, such as the place's own video, a broadcaster or a pronunciation dictionary.
