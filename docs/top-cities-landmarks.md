@@ -4,7 +4,7 @@ Original procedural models of landmarks and architectural road bridges in the ci
 
 Build the released models: `pnpm build:top-cities-landmarks` (one or more ids, or `--all`). Each landmark has its own documentation page in [docs/assets](assets/), named `top-cities-<id>.md`.
 
-## The collection (561 released)
+## The collection (570 released)
 
 | id | Landmark | City | Kind |
 | --- | --- | --- | --- |
@@ -569,6 +569,15 @@ Build the released models: `pnpm build:top-cities-landmarks` (one or more ids, o
 | `winspear-opera-house` | Margot and Bill Winspear Opera House | Dallas | building |
 | `ziggo-dome` | Ziggo Dome | Amsterdam | building |
 | `ziggurat-west-sacramento` | The Ziggurat | West Sacramento | building |
+| `arc-de-triomphe-montpellier` | Arc de Triomphe (Porte du Peyrou) | Montpellier | building |
+| `aqueduc-de-roquefavour` | Aqueduc de Roquefavour | Aix-en-Provence | building |
+| `aqueduc-saint-clement-montpellier` | Aqueduc Saint-Clément (Les Arceaux) and Château d’eau du Peyrou | Montpellier | building |
+| `arbre-blanc-montpellier` | L’Arbre Blanc | Montpellier | building |
+| `koifhus-colmar` | Koïfhus (Ancienne Douane) | Colmar | building |
+| `maison-pfister-colmar` | Maison Pfister | Colmar | building |
+| `cathedrale-la-major-marseille` | Cathédrale La Major | Marseille | building |
+| `stade-velodrome-marseille` | Stade Vélodrome | Marseille | building |
+| `chateau-du-haut-koenigsbourg` | Château du Haut-Kœnigsbourg | Orschwiller | building |
 
 ## A landmark is a folder
 

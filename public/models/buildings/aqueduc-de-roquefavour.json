@@ -1,0 +1,142 @@
+{
+  "id": "aqueduc-de-roquefavour",
+  "name": "Aqueduc de Roquefavour",
+  "kind": "building",
+  "origin": [
+    5.3128,
+    43.51637
+  ],
+  "height": 82.65,
+  "padM": 12,
+  "nearM": 700,
+  "rangeM": 3200,
+  "frontageBearing": 282.6,
+  "axisDeg": 102.6,
+  "north": [
+    45.1,
+    -189.75
+  ],
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3127703,
+          43.5159604
+        ],
+        [
+          5.312743,
+          43.5158732
+        ],
+        [
+          5.3126229,
+          43.515893
+        ],
+        [
+          5.3126501,
+          43.5159801
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6,
+    "terraces": [
+      {
+        "ring": [
+          [
+            5.3136931,
+            43.5186643
+          ],
+          [
+            5.3135172,
+            43.5180947
+          ],
+          [
+            5.3130093,
+            43.5181774
+          ],
+          [
+            5.3131853,
+            43.5187469
+          ]
+        ],
+        "offsetM": 81.5,
+        "featherM": 40
+      },
+      {
+        "ring": [
+          [
+            5.3128434,
+            43.51455
+          ],
+          [
+            5.3127405,
+            43.5142167
+          ],
+          [
+            5.3121236,
+            43.5143164
+          ],
+          [
+            5.3122265,
+            43.5146497
+          ]
+        ],
+        "offsetM": 80,
+        "featherM": 28
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The largest stone aqueduct in the world, built from 1841 to 1847 to carry the Canal de Marseille over the Arc valley: three tiers of open arches (12, 15 and 53), stepped rusticated buttresses up every pier and a narrow bracketed channel on top. Rustication is suggested by alternating courses. The wooded valley sides are reduced to two narrow rock outcrops under the ends, which follow the LiDAR ground along the deck; the rest of the hills only exists on real terrain. The keeper’s house and the canal beyond the abutments are not modelled. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aqueduc-de-roquefavour-near.glb",
+      "bytes": 262292,
+      "triangles": 19410,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -56.483489990234375,
+          0,
+          -224.8944549560547
+        ],
+        "max": [
+          62.648292541503906,
+          82.55000305175781,
+          214.29100036621094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aqueduc-de-roquefavour-far.glb",
+      "bytes": 58812,
+      "triangles": 3742,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -56.4473991394043,
+          0,
+          -224.8944549560547
+        ],
+        "max": [
+          63.612754821777344,
+          82.55000305175781,
+          214.29100036621094
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aqueduc-de-roquefavour/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -2245,6 +2245,42 @@ import { MANIFEST as lm_ziggurat_west_sacramentoManifest } from './ziggurat-west
 import { OSM_WAYS as lm_ziggurat_west_sacramentoWays } from './ziggurat-west-sacramento/footprint.js';
 import { create as lm_ziggurat_west_sacramentoCreate } from './ziggurat-west-sacramento/geometry.js';
 import { VIEWS as lm_ziggurat_west_sacramentoViews } from './ziggurat-west-sacramento/views.js';
+import { MANIFEST as lm_aqueduc_de_roquefavourManifest } from './aqueduc-de-roquefavour/config.js';
+import { OSM_WAYS as lm_aqueduc_de_roquefavourWays } from './aqueduc-de-roquefavour/footprint.js';
+import { create as lm_aqueduc_de_roquefavourCreate } from './aqueduc-de-roquefavour/geometry.js';
+import { VIEWS as lm_aqueduc_de_roquefavourViews } from './aqueduc-de-roquefavour/views.js';
+import { MANIFEST as lm_aqueduc_saint_clement_montpellierManifest } from './aqueduc-saint-clement-montpellier/config.js';
+import { OSM_WAYS as lm_aqueduc_saint_clement_montpellierWays } from './aqueduc-saint-clement-montpellier/footprint.js';
+import { create as lm_aqueduc_saint_clement_montpellierCreate } from './aqueduc-saint-clement-montpellier/geometry.js';
+import { VIEWS as lm_aqueduc_saint_clement_montpellierViews } from './aqueduc-saint-clement-montpellier/views.js';
+import { MANIFEST as lm_arbre_blanc_montpellierManifest } from './arbre-blanc-montpellier/config.js';
+import { OSM_WAYS as lm_arbre_blanc_montpellierWays } from './arbre-blanc-montpellier/footprint.js';
+import { create as lm_arbre_blanc_montpellierCreate } from './arbre-blanc-montpellier/geometry.js';
+import { VIEWS as lm_arbre_blanc_montpellierViews } from './arbre-blanc-montpellier/views.js';
+import { MANIFEST as lm_arc_de_triomphe_montpellierManifest } from './arc-de-triomphe-montpellier/config.js';
+import { OSM_WAYS as lm_arc_de_triomphe_montpellierWays } from './arc-de-triomphe-montpellier/footprint.js';
+import { create as lm_arc_de_triomphe_montpellierCreate } from './arc-de-triomphe-montpellier/geometry.js';
+import { VIEWS as lm_arc_de_triomphe_montpellierViews } from './arc-de-triomphe-montpellier/views.js';
+import { MANIFEST as lm_cathedrale_la_major_marseilleManifest } from './cathedrale-la-major-marseille/config.js';
+import { OSM_WAYS as lm_cathedrale_la_major_marseilleWays } from './cathedrale-la-major-marseille/footprint.js';
+import { create as lm_cathedrale_la_major_marseilleCreate } from './cathedrale-la-major-marseille/geometry.js';
+import { VIEWS as lm_cathedrale_la_major_marseilleViews } from './cathedrale-la-major-marseille/views.js';
+import { MANIFEST as lm_chateau_du_haut_koenigsbourgManifest } from './chateau-du-haut-koenigsbourg/config.js';
+import { OSM_WAYS as lm_chateau_du_haut_koenigsbourgWays } from './chateau-du-haut-koenigsbourg/footprint.js';
+import { create as lm_chateau_du_haut_koenigsbourgCreate } from './chateau-du-haut-koenigsbourg/geometry.js';
+import { VIEWS as lm_chateau_du_haut_koenigsbourgViews } from './chateau-du-haut-koenigsbourg/views.js';
+import { MANIFEST as lm_koifhus_colmarManifest } from './koifhus-colmar/config.js';
+import { OSM_WAYS as lm_koifhus_colmarWays } from './koifhus-colmar/footprint.js';
+import { create as lm_koifhus_colmarCreate } from './koifhus-colmar/geometry.js';
+import { VIEWS as lm_koifhus_colmarViews } from './koifhus-colmar/views.js';
+import { MANIFEST as lm_maison_pfister_colmarManifest } from './maison-pfister-colmar/config.js';
+import { OSM_WAYS as lm_maison_pfister_colmarWays } from './maison-pfister-colmar/footprint.js';
+import { create as lm_maison_pfister_colmarCreate } from './maison-pfister-colmar/geometry.js';
+import { VIEWS as lm_maison_pfister_colmarViews } from './maison-pfister-colmar/views.js';
+import { MANIFEST as lm_stade_velodrome_marseilleManifest } from './stade-velodrome-marseille/config.js';
+import { OSM_WAYS as lm_stade_velodrome_marseilleWays } from './stade-velodrome-marseille/footprint.js';
+import { create as lm_stade_velodrome_marseilleCreate } from './stade-velodrome-marseille/geometry.js';
+import { VIEWS as lm_stade_velodrome_marseilleViews } from './stade-velodrome-marseille/views.js';
 
 const authoring = {
   'tower-bridge': { manifest: lm_tower_bridgeManifest, osmWays: lm_tower_bridgeWays, create: lm_tower_bridgeCreate, views: lm_tower_bridgeViews },
@@ -2808,6 +2844,15 @@ const authoring = {
   'winspear-opera-house': { manifest: lm_winspear_opera_houseManifest, osmWays: lm_winspear_opera_houseWays, create: lm_winspear_opera_houseCreate, views: lm_winspear_opera_houseViews },
   'ziggo-dome': { manifest: lm_ziggo_domeManifest, osmWays: lm_ziggo_domeWays, create: lm_ziggo_domeCreate, views: lm_ziggo_domeViews },
   'ziggurat-west-sacramento': { manifest: lm_ziggurat_west_sacramentoManifest, osmWays: lm_ziggurat_west_sacramentoWays, create: lm_ziggurat_west_sacramentoCreate, views: lm_ziggurat_west_sacramentoViews },
+  'aqueduc-de-roquefavour': { manifest: lm_aqueduc_de_roquefavourManifest, osmWays: lm_aqueduc_de_roquefavourWays, create: lm_aqueduc_de_roquefavourCreate, views: lm_aqueduc_de_roquefavourViews },
+  'aqueduc-saint-clement-montpellier': { manifest: lm_aqueduc_saint_clement_montpellierManifest, osmWays: lm_aqueduc_saint_clement_montpellierWays, create: lm_aqueduc_saint_clement_montpellierCreate, views: lm_aqueduc_saint_clement_montpellierViews },
+  'arbre-blanc-montpellier': { manifest: lm_arbre_blanc_montpellierManifest, osmWays: lm_arbre_blanc_montpellierWays, create: lm_arbre_blanc_montpellierCreate, views: lm_arbre_blanc_montpellierViews },
+  'arc-de-triomphe-montpellier': { manifest: lm_arc_de_triomphe_montpellierManifest, osmWays: lm_arc_de_triomphe_montpellierWays, create: lm_arc_de_triomphe_montpellierCreate, views: lm_arc_de_triomphe_montpellierViews },
+  'cathedrale-la-major-marseille': { manifest: lm_cathedrale_la_major_marseilleManifest, osmWays: lm_cathedrale_la_major_marseilleWays, create: lm_cathedrale_la_major_marseilleCreate, views: lm_cathedrale_la_major_marseilleViews },
+  'chateau-du-haut-koenigsbourg': { manifest: lm_chateau_du_haut_koenigsbourgManifest, osmWays: lm_chateau_du_haut_koenigsbourgWays, create: lm_chateau_du_haut_koenigsbourgCreate, views: lm_chateau_du_haut_koenigsbourgViews },
+  'koifhus-colmar': { manifest: lm_koifhus_colmarManifest, osmWays: lm_koifhus_colmarWays, create: lm_koifhus_colmarCreate, views: lm_koifhus_colmarViews },
+  'maison-pfister-colmar': { manifest: lm_maison_pfister_colmarManifest, osmWays: lm_maison_pfister_colmarWays, create: lm_maison_pfister_colmarCreate, views: lm_maison_pfister_colmarViews },
+  'stade-velodrome-marseille': { manifest: lm_stade_velodrome_marseilleManifest, osmWays: lm_stade_velodrome_marseilleWays, create: lm_stade_velodrome_marseilleCreate, views: lm_stade_velodrome_marseilleViews },
 };
 
 export const TOP_CITIES_LANDMARKS = Object.freeze(RUNTIME.map((l) => Object.freeze({ ...l, ...authoring[l.id] })));

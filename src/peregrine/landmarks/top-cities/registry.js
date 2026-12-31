@@ -1188,6 +1188,24 @@ import { SPEC as lm_ziggo_domeSpec, PALETTES as lm_ziggo_domePalettes } from './
 import { FOOTPRINTS as lm_ziggo_domeFootprints } from './ziggo-dome/footprint.js';
 import { SPEC as lm_ziggurat_west_sacramentoSpec, PALETTES as lm_ziggurat_west_sacramentoPalettes } from './ziggurat-west-sacramento/config.js';
 import { FOOTPRINTS as lm_ziggurat_west_sacramentoFootprints } from './ziggurat-west-sacramento/footprint.js';
+import { SPEC as lm_aqueduc_de_roquefavourSpec, PALETTES as lm_aqueduc_de_roquefavourPalettes } from './aqueduc-de-roquefavour/config.js';
+import { FOOTPRINTS as lm_aqueduc_de_roquefavourFootprints } from './aqueduc-de-roquefavour/footprint.js';
+import { SPEC as lm_aqueduc_saint_clement_montpellierSpec, PALETTES as lm_aqueduc_saint_clement_montpellierPalettes } from './aqueduc-saint-clement-montpellier/config.js';
+import { FOOTPRINTS as lm_aqueduc_saint_clement_montpellierFootprints } from './aqueduc-saint-clement-montpellier/footprint.js';
+import { SPEC as lm_arbre_blanc_montpellierSpec, PALETTES as lm_arbre_blanc_montpellierPalettes } from './arbre-blanc-montpellier/config.js';
+import { FOOTPRINTS as lm_arbre_blanc_montpellierFootprints } from './arbre-blanc-montpellier/footprint.js';
+import { SPEC as lm_arc_de_triomphe_montpellierSpec, PALETTES as lm_arc_de_triomphe_montpellierPalettes } from './arc-de-triomphe-montpellier/config.js';
+import { FOOTPRINTS as lm_arc_de_triomphe_montpellierFootprints } from './arc-de-triomphe-montpellier/footprint.js';
+import { SPEC as lm_cathedrale_la_major_marseilleSpec, PALETTES as lm_cathedrale_la_major_marseillePalettes } from './cathedrale-la-major-marseille/config.js';
+import { FOOTPRINTS as lm_cathedrale_la_major_marseilleFootprints } from './cathedrale-la-major-marseille/footprint.js';
+import { SPEC as lm_chateau_du_haut_koenigsbourgSpec, PALETTES as lm_chateau_du_haut_koenigsbourgPalettes } from './chateau-du-haut-koenigsbourg/config.js';
+import { FOOTPRINTS as lm_chateau_du_haut_koenigsbourgFootprints } from './chateau-du-haut-koenigsbourg/footprint.js';
+import { SPEC as lm_koifhus_colmarSpec, PALETTES as lm_koifhus_colmarPalettes } from './koifhus-colmar/config.js';
+import { FOOTPRINTS as lm_koifhus_colmarFootprints } from './koifhus-colmar/footprint.js';
+import { SPEC as lm_maison_pfister_colmarSpec, PALETTES as lm_maison_pfister_colmarPalettes } from './maison-pfister-colmar/config.js';
+import { FOOTPRINTS as lm_maison_pfister_colmarFootprints } from './maison-pfister-colmar/footprint.js';
+import { SPEC as lm_stade_velodrome_marseilleSpec, PALETTES as lm_stade_velodrome_marseillePalettes } from './stade-velodrome-marseille/config.js';
+import { FOOTPRINTS as lm_stade_velodrome_marseilleFootprints } from './stade-velodrome-marseille/footprint.js';
 
 const entry = (spec, palettes, footprints, roadLayer = null) => Object.freeze({
   id: spec.id, spec, palettes, footprints, roadLayer,
@@ -1756,6 +1774,15 @@ export const TOP_CITIES_LANDMARKS = Object.freeze([
   entry(lm_winspear_opera_houseSpec, lm_winspear_opera_housePalettes, lm_winspear_opera_houseFootprints),
   entry(lm_ziggo_domeSpec, lm_ziggo_domePalettes, lm_ziggo_domeFootprints),
   entry(lm_ziggurat_west_sacramentoSpec, lm_ziggurat_west_sacramentoPalettes, lm_ziggurat_west_sacramentoFootprints),
+  entry(lm_aqueduc_de_roquefavourSpec, lm_aqueduc_de_roquefavourPalettes, lm_aqueduc_de_roquefavourFootprints),
+  entry(lm_aqueduc_saint_clement_montpellierSpec, lm_aqueduc_saint_clement_montpellierPalettes, lm_aqueduc_saint_clement_montpellierFootprints),
+  entry(lm_arbre_blanc_montpellierSpec, lm_arbre_blanc_montpellierPalettes, lm_arbre_blanc_montpellierFootprints),
+  entry(lm_arc_de_triomphe_montpellierSpec, lm_arc_de_triomphe_montpellierPalettes, lm_arc_de_triomphe_montpellierFootprints),
+  entry(lm_cathedrale_la_major_marseilleSpec, lm_cathedrale_la_major_marseillePalettes, lm_cathedrale_la_major_marseilleFootprints),
+  entry(lm_chateau_du_haut_koenigsbourgSpec, lm_chateau_du_haut_koenigsbourgPalettes, lm_chateau_du_haut_koenigsbourgFootprints),
+  entry(lm_koifhus_colmarSpec, lm_koifhus_colmarPalettes, lm_koifhus_colmarFootprints),
+  entry(lm_maison_pfister_colmarSpec, lm_maison_pfister_colmarPalettes, lm_maison_pfister_colmarFootprints),
+  entry(lm_stade_velodrome_marseilleSpec, lm_stade_velodrome_marseillePalettes, lm_stade_velodrome_marseilleFootprints),
 ]);
 
 export const topCitiesLandmark = (id) => TOP_CITIES_LANDMARKS.find((l) => l.id === id) || null;
