@@ -217,6 +217,10 @@
     "country": "Portugal",
     "continent": "Europe"
   },
+  "Colmar": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Cologne": {
     "country": "Germany",
     "continent": "Europe"
@@ -573,6 +577,10 @@
     "country": "France",
     "continent": "Europe"
   },
+  "Montpellier": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Montréal": {
     "country": "Canada",
     "region": "Québec",
@@ -651,6 +659,10 @@
     "country": "United States",
     "region": "Florida",
     "continent": "North America"
+  },
+  "Orschwiller": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Oslo": {
     "country": "Norway",

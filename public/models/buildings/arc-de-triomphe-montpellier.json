@@ -1,0 +1,66 @@
+{
+  "id": "arc-de-triomphe-montpellier",
+  "name": "Arc de Triomphe (Porte du Peyrou)",
+  "kind": "building",
+  "origin": [
+    3.8724062,
+    43.61112955
+  ],
+  "height": 17.6,
+  "padM": 14,
+  "frontageBearing": 275.7,
+  "axisDeg": 95.7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Royal triumphal gate of 1691 to 1715 at the top of Rue Foch: rusticated piers, one open carriage arch with a radiating surround and the royal arms on its keystone, arched ochre niches with a round medallion and a white marble tablet, trophy reliefs, a deep bracketed cornice and a tall inscription attic under the French flag. Reliefs are simplified original masses, not copies of the sculpture; the Latin inscription is left blank. The street lamps and bollards in front are not part of the model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/arc-de-triomphe-montpellier-near.glb",
+      "bytes": 68580,
+      "triangles": 4030,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -4.291797637939453,
+          0,
+          -10.329056739807129
+        ],
+        "max": [
+          4.291797637939453,
+          22.899999618530273,
+          10.329056739807129
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/arc-de-triomphe-montpellier-far.glb",
+      "bytes": 25200,
+      "triangles": 801,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -4.291797637939453,
+          0,
+          -10.329056739807129
+        ],
+        "max": [
+          4.291797637939453,
+          22.899999618530273,
+          10.329056739807129
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/arc-de-triomphe-montpellier/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

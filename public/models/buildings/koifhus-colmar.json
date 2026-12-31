@@ -1,0 +1,66 @@
+{
+  "id": "koifhus-colmar",
+  "name": "Koïfhus (Ancienne Douane)",
+  "kind": "building",
+  "origin": [
+    7.35908,
+    48.07586
+  ],
+  "height": 29,
+  "padM": 34,
+  "frontageBearing": 305.9,
+  "ridge": 22,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Colmar’s customs house of 1480, the oldest public building in the town: a long hall under a steep hipped roof of green glazed lozenge tiles, with a stone balustrade, a continuous row of mullioned windows, arched portals and a clock turret; behind it a wing on passage arches with a flowered timber gallery, an outside stair, a half-timbered stair turret and a house with stepped gables. The carved arms over the portals, window grilles and the painted interior are left out. Window positions follow the photographed rhythm, not a survey. The passage under the wing is shown as deep dark arches, not as a walk-through. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/koifhus-colmar-near.glb",
+      "bytes": 137460,
+      "triangles": 8975,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -27.245262145996094,
+          0,
+          -24.998645782470703
+        ],
+        "max": [
+          13.354546546936035,
+          29,
+          26.04342269897461
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/koifhus-colmar-far.glb",
+      "bytes": 42892,
+      "triangles": 2570,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -27.245262145996094,
+          0,
+          -24.998645782470703
+        ],
+        "max": [
+          13.354546546936035,
+          29,
+          26.04342269897461
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/koifhus-colmar/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -65550,6 +65550,753 @@
       "copyright": "© 2026 Codriver (original commissioned model)",
       "geographicDataLicense": "ODbL-1.0",
       "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "arc-de-triomphe-montpellier",
+      "name": "Arc de Triomphe (Porte du Peyrou)",
+      "city": "Montpellier",
+      "kind": "building",
+      "location": "Montpellier, France",
+      "status": "ready",
+      "description": "Royal triumphal gate of 1691 to 1715 at the top of Rue Foch: rusticated piers, one open carriage arch with a radiating surround and the royal arms on its keystone, arched ochre niches with a round medallion and a white marble tablet, trophy reliefs, a deep bracketed cornice and a tall inscription attic under the French flag.",
+      "manifest": "/models/buildings/arc-de-triomphe-montpellier.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/arc-de-triomphe-montpellier/geometry.js",
+        "build": "pnpm build:top-cities-landmarks arc-de-triomphe-montpellier",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Dimensions: 15 m to the cornice, 18 m wide, 4.70 m opening",
+            "url": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_Montpellier"
+          },
+          {
+            "label": "OSM mapped outline (way 8656870)",
+            "url": "https://www.openstreetmap.org/way/8656870"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "Gate Montpellier.jpg — Empoor — Public domain; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Gate_Montpellier.jpg"
+          },
+          {
+            "label": "Arch tower-gate at Montpellier West side - panoramio.jpg — Henk Monster — CC BY 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Arch_tower-gate_at_Montpellier_West_side_-_panoramio.jpg"
+          },
+          {
+            "label": "Arc Triomphe - Montpellier (FR34) - 2021-07-12 - 5.jpg — Chabe01 — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Arc_Triomphe_-_Montpellier_(FR34)_-_2021-07-12_-_5.jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/arc-de-triomphe-montpellier/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=arc-de-triomphe-montpellier",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=arc-de-triomphe-montpellier&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=arc-de-triomphe-montpellier&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=arc-de-triomphe-montpellier&view=roof"
+          },
+          {
+            "label": "detail",
+            "url": "/asset-preview.html?asset=arc-de-triomphe-montpellier&view=detail"
+          }
+        ]
+      },
+      "notes": "Reliefs are simplified original masses, not copies of the sculpture; the Latin inscription is left blank. The street lamps and bollards in front are not part of the model.",
+      "documentation": "docs/assets/top-cities-arc-de-triomphe-montpellier.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "aqueduc-de-roquefavour",
+      "name": "Aqueduc de Roquefavour",
+      "city": "Aix-en-Provence",
+      "kind": "building",
+      "location": "Ventabren, near Aix-en-Provence, France",
+      "status": "ready",
+      "description": "The largest stone aqueduct in the world, built from 1841 to 1847 to carry the Canal de Marseille over the Arc valley: three tiers of open arches (12, 15 and 53), stepped rusticated buttresses up every pier and a narrow bracketed channel on top.",
+      "manifest": "/models/buildings/aqueduc-de-roquefavour.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/aqueduc-de-roquefavour/geometry.js",
+        "build": "pnpm build:top-cities-landmarks aqueduc-de-roquefavour",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Aqueduc de Roquefavour: dimensions and tiers",
+            "url": "https://fr.wikipedia.org/wiki/Aqueduc_de_Roquefavour"
+          },
+          {
+            "label": "OSM mapped outline (way 25261390)",
+            "url": "https://www.openstreetmap.org/way/25261390"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "Roquefavour Aqueduct 14.jpg — kallerna — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Roquefavour_Aqueduct_14.jpg"
+          },
+          {
+            "label": "Roquefavour Aqueduct 7.jpg — kallerna — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Roquefavour_Aqueduct_7.jpg"
+          },
+          {
+            "label": "Aqueduc de Roquefavour vu du petit parking au Sud Ouest.JPG — Florent Ruyssen — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Aqueduc_de_Roquefavour_vu_du_petit_parking_au_Sud_Ouest.JPG"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aqueduc-de-roquefavour/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=aqueduc-de-roquefavour",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=aqueduc-de-roquefavour&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=aqueduc-de-roquefavour&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=aqueduc-de-roquefavour&view=roof"
+          },
+          {
+            "label": "detail",
+            "url": "/asset-preview.html?asset=aqueduc-de-roquefavour&view=detail"
+          }
+        ]
+      },
+      "notes": "Rustication is suggested by alternating courses. The wooded valley sides are reduced to two narrow rock outcrops under the ends, which follow the LiDAR ground along the deck; the rest of the hills only exists on real terrain. The keeper’s house and the canal beyond the abutments are not modelled.",
+      "documentation": "docs/assets/top-cities-aqueduc-de-roquefavour.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "aqueduc-saint-clement-montpellier",
+      "name": "Aqueduc Saint-Clément (Les Arceaux) and Château d’eau du Peyrou",
+      "city": "Montpellier",
+      "kind": "building",
+      "location": "Montpellier, France",
+      "status": "ready",
+      "description": "Henri Pitot’s aqueduct of 1754 to 1764 across the Arceaux district: two tiers of open arches, three small ones over each large one, ending in the three-arched bridge of 1765 and the six-sided Corinthian water pavilion of the Promenade du Peyrou with its crescent of stairs.",
+      "manifest": "/models/buildings/aqueduc-saint-clement-montpellier.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/aqueduc-saint-clement-montpellier/geometry.js",
+        "build": "pnpm build:top-cities-landmarks aqueduc-saint-clement-montpellier",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Aqueduc Saint-Clément: arches, spans and length",
+            "url": "https://fr.wikipedia.org/wiki/Aqueduc_Saint-Cl%C3%A9ment"
+          },
+          {
+            "label": "Promenade du Peyrou",
+            "url": "https://fr.wikipedia.org/wiki/Promenade_du_Peyrou"
+          },
+          {
+            "label": "OSM mapped outline (way 25938154)",
+            "url": "https://www.openstreetmap.org/way/25938154"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "Aqueduc de Saint-Clément - panoramio (3).jpg — Björn S. — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Aqueduc_de_Saint-Cl%C3%A9ment_-_panoramio_(3).jpg"
+          },
+          {
+            "label": "Chateau dEau Montpellier.JPG — Iñaki LLM — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Chateau_dEau_Montpellier.JPG"
+          },
+          {
+            "label": "Montpellier (6861904801).jpg — martin_vmorris — CC BY-SA 2.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Montpellier_(6861904801).jpg"
+          },
+          {
+            "label": "Montpellier - aqueduc sur carte postale 1903.jpg — Auteur inconnuUnknown author — Public domain; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Montpellier_-_aqueduc_sur_carte_postale_1903.jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aqueduc-saint-clement-montpellier/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=aqueduc-saint-clement-montpellier",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=aqueduc-saint-clement-montpellier&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=aqueduc-saint-clement-montpellier&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=aqueduc-saint-clement-montpellier&view=roof"
+          },
+          {
+            "label": "detail",
+            "url": "/asset-preview.html?asset=aqueduc-saint-clement-montpellier&view=detail"
+          },
+          {
+            "label": "bend",
+            "url": "/asset-preview.html?asset=aqueduc-saint-clement-montpellier&view=bend"
+          }
+        ]
+      },
+      "notes": "Only the 790 m monument in the Arceaux district and the Peyrou pavilion are modelled, not the 14 km of buried or low conduit. The market, plane trees, basin and terrace of the Peyrou are not modelled. Small doorways through the upper piers are left out, and so is the last 30 m of plain wall in the western hill: the model ends there in a raked abutment. On the flat map the pavilion stands on a tall arcaded drum, because the terrace that carries it does not exist there.",
+      "documentation": "docs/assets/top-cities-aqueduc-saint-clement-montpellier.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "arbre-blanc-montpellier",
+      "name": "L’Arbre Blanc",
+      "city": "Montpellier",
+      "kind": "building",
+      "location": "Montpellier, France",
+      "status": "ready",
+      "description": "Seventeen-storey white residential tower by Sou Fujimoto, Nicolas Laisné, Dimitri Roussel and Oxo (2019) on the Lez: a curved, corner-free plan bristling with 193 cantilevered balconies of up to 7.5 m, slatted pergolas and a pergola-covered roof terrace.",
+      "manifest": "/models/buildings/arbre-blanc-montpellier.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/arbre-blanc-montpellier/geometry.js",
+        "build": "pnpm build:top-cities-landmarks arbre-blanc-montpellier",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "L’Arbre Blanc: height, storeys and programme",
+            "url": "https://fr.wikipedia.org/wiki/L%27Arbre_blanc_(Montpellier)"
+          },
+          {
+            "label": "OSM mapped outline (way 441634682)",
+            "url": "https://www.openstreetmap.org/way/441634682"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "LArbreBlancEtLeLez.jpg — Bruno Barral — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:LArbreBlancEtLeLez.jpg"
+          },
+          {
+            "label": "ArbreBlancDetail.jpg — Bruno Barral — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:ArbreBlancDetail.jpg"
+          },
+          {
+            "label": "ArbreBlanc2.jpg — Bruno Barral — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:ArbreBlanc2.jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/arbre-blanc-montpellier/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=arbre-blanc-montpellier",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=arbre-blanc-montpellier&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=arbre-blanc-montpellier&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=arbre-blanc-montpellier&view=roof"
+          },
+          {
+            "label": "detail",
+            "url": "/asset-preview.html?asset=arbre-blanc-montpellier&view=detail"
+          }
+        ]
+      },
+      "notes": "Balcony positions, widths and lengths are generated from a fixed pattern that matches their number, reach and scatter, not a survey of each one. Planting, furniture and the low forecourt structures are not modelled.",
+      "documentation": "docs/assets/top-cities-arbre-blanc-montpellier.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "koifhus-colmar",
+      "name": "Koïfhus (Ancienne Douane)",
+      "city": "Colmar",
+      "kind": "building",
+      "location": "Colmar, France",
+      "status": "ready",
+      "description": "Colmar’s customs house of 1480, the oldest public building in the town: a long hall under a steep hipped roof of green glazed lozenge tiles, with a stone balustrade, a continuous row of mullioned windows, arched portals and a clock turret; behind it a wing on passage arches with a flowered timber gallery, an outside stair, a half-timbered stair turret and a house with stepped gables.",
+      "manifest": "/models/buildings/koifhus-colmar.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/koifhus-colmar/geometry.js",
+        "build": "pnpm build:top-cities-landmarks koifhus-colmar",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Koïfhus, Colmar",
+            "url": "https://fr.wikipedia.org/wiki/Ko%C3%AFfhus"
+          },
+          {
+            "label": "OSM mapped outline (way 47574025)",
+            "url": "https://www.openstreetmap.org/way/47574025"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "FR Colmar 20080828 018.jpg — HNH — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:FR_Colmar_20080828_018.jpg"
+          },
+          {
+            "label": "Colmar - Koifhus - 2009-05-24 MG 4430.jpg — Poudou99 / aka Kootshisme — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar_-_Koifhus_-_2009-05-24_MG_4430.jpg"
+          },
+          {
+            "label": "Colmar-Koifhus.jpg —  — Public domain; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar-Koifhus.jpg"
+          },
+          {
+            "label": "Colmar Koifhus 3.jpg — Shadowgate from Novara, ITALY — CC BY 2.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar_Koifhus_3.jpg"
+          },
+          {
+            "label": "Colmar-Koifhus01.jpg — it:Utente:Civvi — CC BY 2.5; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar-Koifhus01.jpg"
+          },
+          {
+            "label": "Colmar (Haut-Rhin) - Place de l'Ancienne Douane - Koïfhus (ancienne douane) (façade est).jpg — Morio60 — CC BY-SA 2.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar_(Haut-Rhin)_-_Place_de_l%27Ancienne_Douane_-_Ko%C3%AFfhus_(ancienne_douane)_(fa%C3%A7ade_est).jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/koifhus-colmar/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=koifhus-colmar",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=koifhus-colmar&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=koifhus-colmar&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=koifhus-colmar&view=roof"
+          },
+          {
+            "label": "long",
+            "url": "/asset-preview.html?asset=koifhus-colmar&view=long"
+          },
+          {
+            "label": "gallery",
+            "url": "/asset-preview.html?asset=koifhus-colmar&view=gallery"
+          }
+        ]
+      },
+      "notes": "The carved arms over the portals, window grilles and the painted interior are left out. Window positions follow the photographed rhythm, not a survey. The passage under the wing is shown as deep dark arches, not as a walk-through.",
+      "documentation": "docs/assets/top-cities-koifhus-colmar.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "maison-pfister-colmar",
+      "name": "Maison Pfister",
+      "city": "Colmar",
+      "kind": "building",
+      "location": "Colmar, France",
+      "status": "ready",
+      "description": "Colmar’s most famous house, built in 1537 for the hatter Ludwig Scherer: a two-storey corner oriel under a green tiled spire, a dark timber gallery with turned balusters wrapping both streets, painted first-floor panels, shop arches and an octagonal stair tower with a half-timbered lookout.",
+      "manifest": "/models/buildings/maison-pfister-colmar.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/maison-pfister-colmar/geometry.js",
+        "build": "pnpm build:top-cities-landmarks maison-pfister-colmar",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Maison Pfister",
+            "url": "https://fr.wikipedia.org/wiki/Maison_Pfister"
+          },
+          {
+            "label": "OSM mapped outline (way 47576071)",
+            "url": "https://www.openstreetmap.org/way/47576071"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "Maison Pfister Colmar 2011-04.jpg — Eric Gaba (Sting - fr:Sting) — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Maison_Pfister_Colmar_2011-04.jpg"
+          },
+          {
+            "label": "Bay window Maison Pfister Colmar.jpg — Marie-Lan Nguyen — CC BY 2.5; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Bay_window_Maison_Pfister_Colmar.jpg"
+          },
+          {
+            "label": "Colmar-Maison Pfister.jpg — A1AA1A — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar-Maison_Pfister.jpg"
+          },
+          {
+            "label": "Colmar 40.jpg — FrDr — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Colmar_40.jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/maison-pfister-colmar/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=maison-pfister-colmar",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=maison-pfister-colmar&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=maison-pfister-colmar&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=maison-pfister-colmar&view=roof"
+          },
+          {
+            "label": "side",
+            "url": "/asset-preview.html?asset=maison-pfister-colmar&view=side"
+          },
+          {
+            "label": "detail",
+            "url": "/asset-preview.html?asset=maison-pfister-colmar&view=detail"
+          }
+        ]
+      },
+      "notes": "The biblical and imperial wall paintings are reduced to plain painted colour fields. The signboard, flower tubs and lettering are left out. The party walls to the neighbours are blank.",
+      "documentation": "docs/assets/top-cities-maison-pfister-colmar.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "cathedrale-la-major-marseille",
+      "name": "Cathédrale La Major",
+      "city": "Marseille",
+      "kind": "building",
+      "location": "Marseille, France",
+      "status": "ready",
+      "description": "Marseille’s cathedral of 1852–1893 above the port: courses of pale and dark green-grey stone, a giant porch arch between two domed bell towers, a long nave, and a family of ribbed stone domes round the great central one over the crossing.",
+      "manifest": "/models/buildings/cathedrale-la-major-marseille.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/cathedrale-la-major-marseille/geometry.js",
+        "build": "pnpm build:top-cities-landmarks cathedrale-la-major-marseille",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Cathédrale Sainte-Marie-Majeure de Marseille",
+            "url": "https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille"
+          },
+          {
+            "label": "OSM mapped outline (way 264887600)",
+            "url": "https://www.openstreetmap.org/way/264887600"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "1024 Cathédrale Notre-Dame-de-la-Major in Marseille Photo by Giles Laurent.jpg — Giles Laurent — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:1024_Cath%C3%A9drale_Notre-Dame-de-la-Major_in_Marseille_Photo_by_Giles_Laurent.jpg"
+          },
+          {
+            "label": "Cathédrale Sainte Marie Majeure.jpg — Adrien Guitard — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Sainte_Marie_Majeure.jpg"
+          },
+          {
+            "label": "Cathédrale Sainte-Marie-Majeure de Marseille 01.jpg — Houss 2020 — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille_01.jpg"
+          },
+          {
+            "label": "Cathedralmajormarseille.jpg —  — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Cathedralmajormarseille.jpg"
+          },
+          {
+            "label": "Cathédrale de la Major 6.jpg — ICE-Marseille — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_la_Major_6.jpg"
+          },
+          {
+            "label": "Cathedral Sainte-Marie-Majeure Marseille.jpg — MVorkosigan — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Cathedral_Sainte-Marie-Majeure_Marseille.jpg"
+          },
+          {
+            "label": "10 Marseile 1988 IMG11 263.jpg — Robert Hösle — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:10_Marseile_1988_IMG11_263.jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-la-major-marseille/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=cathedrale-la-major-marseille",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=cathedrale-la-major-marseille&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=cathedrale-la-major-marseille&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=cathedrale-la-major-marseille&view=roof"
+          },
+          {
+            "label": "apse",
+            "url": "/asset-preview.html?asset=cathedrale-la-major-marseille&view=apse"
+          },
+          {
+            "label": "side",
+            "url": "/asset-preview.html?asset=cathedrale-la-major-marseille&view=side"
+          },
+          {
+            "label": "porch",
+            "url": "/asset-preview.html?asset=cathedrale-la-major-marseille&view=porch"
+          }
+        ]
+      },
+      "notes": "The stripes are wider than the real courses so they survive at driving distance. Statues, mosaics and carved capitals are left out. The small sacristy court is a plain tiled block. The steps are shallower than the real flight because the square itself is not level.",
+      "documentation": "docs/assets/top-cities-cathedrale-la-major-marseille.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "stade-velodrome-marseille",
+      "name": "Stade Vélodrome",
+      "city": "Marseille",
+      "kind": "building",
+      "location": "Marseille, France",
+      "status": "ready",
+      "description": "Marseille’s stadium under its 2014 roof: a white pleated membrane that rises in two great crests east and west and dips between them, a white skin folding over the rim and lifting into arches above dark louvred stands, blue and white seats, and the pitch open to the sky.",
+      "manifest": "/models/buildings/stade-velodrome-marseille.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/stade-velodrome-marseille/geometry.js",
+        "build": "pnpm build:top-cities-landmarks stade-velodrome-marseille",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Stade Vélodrome",
+            "url": "https://fr.wikipedia.org/wiki/Stade_V%C3%A9lodrome"
+          },
+          {
+            "label": "OSM mapped outline (way 258497433)",
+            "url": "https://www.openstreetmap.org/way/258497433"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "Stade Vélodrome 2013.JPG — Guiguilacagouille — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_2013.JPG"
+          },
+          {
+            "label": "2016 Marseille - Stade Vélodrome.jpg — Ladislaus Hoffner — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:2016_Marseille_-_Stade_V%C3%A9lodrome.jpg"
+          },
+          {
+            "label": "Stade Vélodrome.jpg — Randy110912 — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome.jpg"
+          },
+          {
+            "label": "Stade Vélodrome 5.jpg — Zakarie Faibis — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_5.jpg"
+          },
+          {
+            "label": "Marseille - Stade Vélodrome (16232049040).jpg — Fred Romero from Paris, France — CC BY 2.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Marseille_-_Stade_V%C3%A9lodrome_(16232049040).jpg"
+          },
+          {
+            "label": "Stade Vélodrome en novembre 2021 (2).jpg — Sophie P. — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_en_novembre_2021_(2).jpg"
+          },
+          {
+            "label": "Stade Vélodrome en novembre 2021 (5).jpg — Sophie P. — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Stade_V%C3%A9lodrome_en_novembre_2021_(5).jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-velodrome-marseille/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=stade-velodrome-marseille",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=stade-velodrome-marseille&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=stade-velodrome-marseille&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=stade-velodrome-marseille&view=roof"
+          },
+          {
+            "label": "low",
+            "url": "/asset-preview.html?asset=stade-velodrome-marseille&view=low"
+          },
+          {
+            "label": "bowl",
+            "url": "/asset-preview.html?asset=stade-velodrome-marseille&view=bowl"
+          }
+        ]
+      },
+      "notes": "The lettering in the seats, screens and the shops in the podium are left out. The roof lattice is one layer of bars. The pitch lies about 2 m below the street in reality and is drawn at street level so that the ground does not cover it. The western forecourt stands about 5 m higher than the eastern one; the podium covers that difference.",
+      "documentation": "docs/assets/top-cities-stade-velodrome-marseille.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "chateau-du-haut-koenigsbourg",
+      "name": "Château du Haut-Kœnigsbourg",
+      "city": "Orschwiller",
+      "kind": "building",
+      "location": "Orschwiller, France",
+      "status": "ready",
+      "description": "The rose sandstone castle on its 757 m ridge above the Alsace plain, rebuilt for Wilhelm II in 1901–1908: the green-capped keep, the steep brown roofs round a tiny court, the great western bastion with its drum towers, the walled upper garden, the windmill, and long covered walls stepping down to the star bastion.",
+      "manifest": "/models/buildings/chateau-du-haut-koenigsbourg.json",
+      "source": {
+        "path": "src/peregrine/landmarks/top-cities/chateau-du-haut-koenigsbourg/geometry.js",
+        "build": "pnpm build:top-cities-landmarks chateau-du-haut-koenigsbourg",
+        "provenance": "Original parameterised procedural model for Codriver, 2026-12-30. OSM geometry © OpenStreetMap contributors, ODbL 1.0; heights and setting-out measured on IGN open data (Licence Ouverte / Etalab 2.0). Reference photos compared visually only, never traced or included. No third-party mesh, texture, trademark or lettering.",
+        "references": [
+          {
+            "label": "Château du Haut-Kœnigsbourg",
+            "url": "https://fr.wikipedia.org/wiki/Ch%C3%A2teau_du_Haut-K%C5%93nigsbourg"
+          },
+          {
+            "label": "OSM mapped outline (way 1467146371)",
+            "url": "https://www.openstreetmap.org/way/1467146371"
+          },
+          {
+            "label": "IGN LiDAR HD surface and ground models, BD ORTHO 20 cm (Licence Ouverte / Etalab 2.0): heights and setting-out",
+            "url": "https://geoservices.ign.fr/lidarhd"
+          },
+          {
+            "label": "Chateau Haut Koenigsbourg.JPG — JUNG Brice — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Chateau_Haut_Koenigsbourg.JPG"
+          },
+          {
+            "label": "Castello di Haut-Kœnigsbourg - panoramio.jpg — Gregorini Demetrio — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Castello_di_Haut-K%C5%93nigsbourg_-_panoramio.jpg"
+          },
+          {
+            "label": "Castle of Haut-Koenigsbourg (6).jpg — Krzysztof Golik — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Castle_of_Haut-Koenigsbourg_(6).jpg"
+          },
+          {
+            "label": "Castle of Haut-Koenigsbourg (10).jpg — Krzysztof Golik — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Castle_of_Haut-Koenigsbourg_(10).jpg"
+          },
+          {
+            "label": "2021-02-04 - HAUT KOENIGSBOURG - 001.jpg — Paul.schrepfer — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:2021-02-04_-_HAUT_KOENIGSBOURG_-_001.jpg"
+          },
+          {
+            "label": "StAmeParcMiniature.JPG — No machine-readable author provided. DudeFromFrance assumed (based on copyright claims). — CC BY-SA 3.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:StAmeParcMiniature.JPG"
+          },
+          {
+            "label": "Model of Haut-Koenigsbourg 2.jpg — Tangopaso — Public domain; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Model_of_Haut-Koenigsbourg_2.jpg"
+          },
+          {
+            "label": "Château du Haut-Koenigsbourg (755 m) - Maquette du château (Orschwiller).jpg — Gzen92 — CC BY-SA 4.0; comparison only",
+            "url": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_du_Haut-Koenigsbourg_(755_m)_-_Maquette_du_ch%C3%A2teau_(Orschwiller).jpg"
+          }
+        ],
+        "url": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-du-haut-koenigsbourg/geometry.js"
+      },
+      "inspection": {
+        "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg",
+        "views": [
+          {
+            "label": "overview",
+            "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg&view=overview"
+          },
+          {
+            "label": "facade",
+            "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg&view=facade"
+          },
+          {
+            "label": "roof",
+            "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg&view=roof"
+          },
+          {
+            "label": "west",
+            "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg&view=west"
+          },
+          {
+            "label": "keep",
+            "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg&view=keep"
+          },
+          {
+            "label": "north",
+            "url": "/asset-preview.html?asset=chateau-du-haut-koenigsbourg&view=north"
+          }
+        ]
+      },
+      "notes": "The rock under the walls is a simplified slope: on the flat map the castle stands on its own hill, and in the 3D world the land hides most of that slope. Trees, galleries inside the court, coats of arms and individual ashlar are left out. The star bastion is shown without its restoration scaffolding.",
+      "documentation": "docs/assets/top-cities-chateau-du-haut-koenigsbourg.md",
+      "license": "CC-BY-4.0",
+      "codeLicense": "MIT",
+      "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+      "copyright": "© 2026 Codriver (original commissioned model)",
+      "geographicDataLicense": "ODbL-1.0",
+      "geographicDataUrl": "https://www.openstreetmap.org/copyright"
     }
   ]
 }
