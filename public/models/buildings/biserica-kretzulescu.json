@@ -1,0 +1,66 @@
+{
+  "id": "biserica-kretzulescu",
+  "name": "Kretzulescu Church",
+  "kind": "building",
+  "origin": [
+    26.0963,
+    44.4384
+  ],
+  "height": 37.5,
+  "padM": 45,
+  "frontageBearing": 259,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The Kretzulescu church of 1722 on Calea Victoriei: a red brick church with a three-sided porch on stone columns, blind arcades under wide tiled eaves, and two tall brick towers under ribbed domes. There is no open height survey here: the plan is the mapped outline, and every height is estimated from photographs scaled on that outline, so the towers may be a metre or two off. The carved window frames, the painted porch and the lattice windows are suggested or left out. The garden, the bust and the crosses in it stay with the map. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/biserica-kretzulescu-near.glb",
+      "bytes": 130664,
+      "triangles": 9524,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          11.27892017364502,
+          -1,
+          21.785785675048828
+        ],
+        "max": [
+          44.334896087646484,
+          37.5,
+          41.004852294921875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/biserica-kretzulescu-far.glb",
+      "bytes": 34308,
+      "triangles": 2007,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          11.377633094787598,
+          -1,
+          21.852746963500977
+        ],
+        "max": [
+          44.2847785949707,
+          37.5,
+          40.90811538696289
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/biserica-kretzulescu/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

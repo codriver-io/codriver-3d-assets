@@ -1,0 +1,69 @@
+{
+  "id": "pont-olivier-charbonneau",
+  "name": "Pont Olivier-Charbonneau",
+  "kind": "bridge",
+  "origin": [
+    -73.61885,
+    45.6364
+  ],
+  "height": 61.5,
+  "padM": 60,
+  "frontageBearing": 54,
+  "footprintless": true,
+  "nearM": 900,
+  "rangeM": 3400,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Toll bridge of autoroute 25 over the Rivière des Prairies, opened in 2011: a 510 m cable-stayed section with four free-standing concrete towers, then a steel plate-girder viaduct to Montréal, 1.2 km in all.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-olivier-charbonneau-near.glb",
+      "bytes": 759588,
+      "triangles": 24348,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -370.43060302734375,
+          0,
+          -488.55499267578125
+        ],
+        "max": [
+          369.1438293457031,
+          61.29999923706055,
+          487.91192626953125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-olivier-charbonneau-far.glb",
+      "bytes": 331524,
+      "triangles": 9870,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -370.43060302734375,
+          0,
+          -488.55499267578125
+        ],
+        "max": [
+          369.1438293457031,
+          61.29999923706055,
+          487.91192626953125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-olivier-charbonneau/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

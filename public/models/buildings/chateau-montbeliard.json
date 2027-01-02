@@ -1,0 +1,138 @@
+{
+  "id": "chateau-montbeliard",
+  "name": "Château des ducs de Wurtemberg",
+  "kind": "building",
+  "origin": [
+    6.80101,
+    47.5094
+  ],
+  "height": 50,
+  "padM": 50,
+  "frontageBearing": 153,
+  "corner": [
+    -4,
+    4
+  ],
+  "turnDeg": 153,
+  "nearM": 700,
+  "belowGradeM": 0,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.8007223,
+          47.5090616
+        ],
+        [
+          6.8013503,
+          47.5092777
+        ],
+        [
+          6.8014679,
+          47.5093988
+        ],
+        [
+          6.8014426,
+          47.5095313
+        ],
+        [
+          6.8012991,
+          47.5096029
+        ],
+        [
+          6.801001,
+          47.5096616
+        ],
+        [
+          6.8008884,
+          47.5096329
+        ],
+        [
+          6.8008656,
+          47.5095444
+        ],
+        [
+          6.8004627,
+          47.5094057
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.80149,
+        47.5095476
+      ],
+      [
+        6.80141,
+        47.5092579
+      ],
+      [
+        6.8010425,
+        47.5091516
+      ],
+      [
+        6.8010364,
+        47.5096939
+      ],
+      [
+        6.8013579,
+        47.5096634
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The castle on its rock: the two round towers, the scrolled gable, the long wing and the terraces that carry them.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-montbeliard-near.glb",
+      "bytes": 155024,
+      "triangles": 10510,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -39.22151565551758,
+          0,
+          -27.12928581237793
+        ],
+        "max": [
+          32.726444244384766,
+          50,
+          35.30534744262695
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-montbeliard-far.glb",
+      "bytes": 53164,
+      "triangles": 3242,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -39.22151565551758,
+          0,
+          -27.061336517333984
+        ],
+        "max": [
+          32.726444244384766,
+          50,
+          35.30534744262695
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-montbeliard/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

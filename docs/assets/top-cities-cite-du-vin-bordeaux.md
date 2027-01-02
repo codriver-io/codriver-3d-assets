@@ -11,7 +11,7 @@ Broad curved golden vessel flowing into a leaning,twisting glass-and-metal neck 
 - [Reference photograph: File:RB 20210821 Bordeaux.jpg — Monster4711 — CC-BY-SA-4.0](https://en.wikipedia.org/wiki/File:RB_20210821_Bordeaux.jpg)
 - [Reference photograph: File:Cite du vin Bordeaux 2017 (37500642606).jpg — Oli Lynch — Public domain photograph/CC0 metadata; protected architecture not cleared; comparison-only](https://en.wikipedia.org/wiki/File:Cite_du_vin_Bordeaux_2017_(37500642606).jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/cite-du-vin-bordeaux/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/cite-du-vin-bordeaux/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

@@ -179,7 +179,7 @@ Grass-clad truncated arena pyramid, four round concrete pylons and blue open ste
 - [Reference photograph: File:Palais Omnisports de Paris-Bercy 01.jpg — Vilacor — CC BY 4.0](https://commons.wikimedia.org/wiki/File:Palais_Omnisports_de_Paris-Bercy_01.jpg)
 - [Reference photograph: Current grass exterior and exposed blue roof trusses — Jean-Baptiste Gurliat / Ville de Paris — All rights reserved; comparison-only](https://www.paris.fr/pages/l-accor-arena-fete-ses-40-ans-cette-annee-28564)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/accor-arena-bercy/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/accor-arena-bercy/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

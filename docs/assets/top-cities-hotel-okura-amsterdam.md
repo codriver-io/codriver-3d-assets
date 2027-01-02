@@ -36,7 +36,7 @@ Origin 4.893873825,52.348805125; +X east/+Y up/+Z south, y=0 local exterior grad
 - [File:Okura Hotel Amsterdam in 2016.jpg — Choinowski — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Okura_Hotel_Amsterdam_in_2016.jpg)
 - [File:Hotel Okura @ De Pijp @ Amsterdam (19604907866).jpg — Guilhem Vellut from Annecy, France — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Hotel_Okura_@_De_Pijp_@_Amsterdam_(19604907866).jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

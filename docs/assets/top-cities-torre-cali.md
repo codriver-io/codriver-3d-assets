@@ -14,7 +14,7 @@ Torre de Cali’s tall grooved silver-and-glass shaft, mapped stepped piers and 
 - [File:Torre de Cali - Feria de Cali 2014.jpg — CalinkaPF; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Torre_de_Cali_-_Feria_de_Cali_2014.jpg)
 - [File:Torre de Cali - Palmeras.jpg — CalinkaPF; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Torre_de_Cali_-_Palmeras.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

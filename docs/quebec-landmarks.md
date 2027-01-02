@@ -1,6 +1,6 @@
 # Québec landmarks
 
-Twenty original procedural models of the province of Québec's most visited landmarks and its road bridges (beyond the Montréal set already in the library), each exported as a high-detail (`near`) and a low-detail (`far`) self-contained GLB. Code and generators are MIT, models are CC BY 4.0, and mapped footprints and alignments come from OpenStreetMap (ODbL 1.0). Browse them in the [library](https://3d-assets.codriver.io/?city=Qu%C3%A9bec#library).
+Twenty original procedural models of the province of Québec's most visited landmarks and its road bridges (beyond the Montréal set already in the library), each exported as a high-detail (`near`) and a low-detail (`far`) self-contained GLB. Models and the scripts that draw them are CC BY 4.0, and mapped footprints and alignments come from OpenStreetMap (ODbL 1.0). Browse them in the [library](https://3d-assets.codriver.io/?city=Qu%C3%A9bec#library).
 
 Build every model: `pnpm build:quebec-landmarks` (one or more ids, or all). Each landmark has its own documentation page in [docs/assets](assets/), named `quebec-<id>.md`.
 

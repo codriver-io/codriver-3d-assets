@@ -1,0 +1,71 @@
+{
+  "id": "hotel-lutetia",
+  "name": "Hôtel Lutetia",
+  "kind": "building",
+  "origin": [
+    2.3273,
+    48.8511
+  ],
+  "height": 36,
+  "padM": 14,
+  "nearM": 700,
+  "frontageBearing": 259.3,
+  "centre": [
+    13,
+    0
+  ],
+  "axisDeg": -10.7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The great hotel of the Left Bank on boulevard Raspail and rue de Sèvres (Louis-Hippolyte Boileau and Henri Tauzin, 1910): waving stone bays with iron balconies, round-headed gables with loggias, and a round prow under a carved arched gable at the crossroads. The sign, vines and other carving are reduced to plain swags; no lettering. The rebuilt glass roof over the inner bar is a flat zinc roof here. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-lutetia-near.glb",
+      "bytes": 229240,
+      "triangles": 17291,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -17.074665069580078,
+          0,
+          -48.82588195800781
+        ],
+        "max": [
+          38.58333969116211,
+          36,
+          49.56751251220703
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-lutetia-far.glb",
+      "bytes": 58532,
+      "triangles": 4853,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -17.0881290435791,
+          0,
+          -48.82588195800781
+        ],
+        "max": [
+          38.58333969116211,
+          36,
+          49.56751251220703
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-lutetia/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

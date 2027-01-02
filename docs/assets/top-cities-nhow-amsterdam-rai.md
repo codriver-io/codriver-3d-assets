@@ -29,7 +29,7 @@ Origin 4.8909418,52.33843153; +X east/+Y up/+Z south, y=0 local exterior grade. 
 - [Bestand:Nhow Amsterdam RAI.jpg — DFK2021 (Dmitry Feichtner-Kozlov) — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Nhow_Amsterdam_RAI.jpg)
 - [Bestand:NHOW Hotel Amsterdam RAI (1).jpg — Ceescamel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:NHOW_Hotel_Amsterdam_RAI_(1).jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

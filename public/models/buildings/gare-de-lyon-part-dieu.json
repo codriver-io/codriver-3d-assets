@@ -1,0 +1,66 @@
+{
+  "id": "gare-de-lyon-part-dieu",
+  "name": "Gare de Lyon-Part-Dieu",
+  "kind": "building",
+  "origin": [
+    4.8596,
+    45.7603
+  ],
+  "height": 19,
+  "padM": 270,
+  "frontageBearing": 270,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lyon's main railway station: the 1983 halls under a track viaduct, rebuilt 2018-2025 with a long glazed west hall on place Béraudier under one white roof with a timber soffit. The model shows that hall with its clock and door canopy, the oval canopy and cycle-ramp opening in the square, the viaduct with its platform roofs, the Galerie Villette and the 1983 Hall 1. Heights of the west hall are estimates. The glazing is opaque: no interior is modelled. The viaduct is a simplified deck with piers: it does not follow every track curve and hides the ground-level halls under it; the base map's streets under it are covered. The sunken place Basse and the ramp below grade are not modelled, only its balustrade. Lettering, signs and furniture are omitted. Hall 1's east front is a plain block. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-lyon-part-dieu-near.glb",
+      "bytes": 143040,
+      "triangles": 11287,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -97,
+          0,
+          -150
+        ],
+        "max": [
+          147.64999389648438,
+          19.899999618530273,
+          260
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-lyon-part-dieu-far.glb",
+      "bytes": 50056,
+      "triangles": 3279,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -97,
+          0,
+          -150
+        ],
+        "max": [
+          147.64999389648438,
+          19.899999618530273,
+          261.3999938964844
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-lyon-part-dieu/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -1,0 +1,154 @@
+{
+  "id": "tour-de-constance-aigues-mortes",
+  "name": "Tour de Constance and ramparts",
+  "kind": "building",
+  "origin": [
+    4.1925,
+    43.5665
+  ],
+  "height": 44.9,
+  "padM": 420,
+  "nearM": 1000,
+  "rangeM": 3500,
+  "frontageBearing": 0,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": 0,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.1898779,
+          43.5684808
+        ],
+        [
+          4.1898646,
+          43.5684326
+        ],
+        [
+          4.189827,
+          43.5683918
+        ],
+        [
+          4.1897707,
+          43.5683646
+        ],
+        [
+          4.1897043,
+          43.568355
+        ],
+        [
+          4.1896379,
+          43.5683646
+        ],
+        [
+          4.1895816,
+          43.5683918
+        ],
+        [
+          4.1895439,
+          43.5684326
+        ],
+        [
+          4.1895307,
+          43.5684808
+        ],
+        [
+          4.1895439,
+          43.5685289
+        ],
+        [
+          4.1895816,
+          43.5685697
+        ],
+        [
+          4.1896379,
+          43.5685969
+        ],
+        [
+          4.1897043,
+          43.5686065
+        ],
+        [
+          4.1897707,
+          43.5685969
+        ],
+        [
+          4.189827,
+          43.5685697
+        ],
+        [
+          4.1898646,
+          43.5685289
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.1898717,
+        43.56862
+      ],
+      [
+        4.1884087,
+        43.5674881
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The round royal keep begun in 1242 with its lantern turret, and the whole crenellated wall of Aigues-Mortes: five twin-towered gates, five posterns and five round towers in golden limestone. All 1.6 km of wall is modelled because the outline is a simple rectangle and the towers repeat. The gates are open so streets pass through. Blind arches, slits and crenels follow a regular rhythm; the stairs behind the wall and the governor's house are left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-de-constance-aigues-mortes-near.glb",
+      "bytes": 209128,
+      "triangles": 16530,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -392.3847961425781,
+          0,
+          -232.8000030517578
+        ],
+        "max": [
+          239.51866149902344,
+          44.900001525878906,
+          326.8196716308594
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-de-constance-aigues-mortes-far.glb",
+      "bytes": 101476,
+      "triangles": 7484,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -391.29998779296875,
+          0,
+          -232.61312866210938
+        ],
+        "max": [
+          238.60000610351562,
+          44.900001525878906,
+          325.4720764160156
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-de-constance-aigues-mortes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

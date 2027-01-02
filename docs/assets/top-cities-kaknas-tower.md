@@ -34,7 +34,7 @@ Kaknäs Tower: the155 m square concrete shaft, four projecting square telecommun
 - [File:The Kaknäs Tower, Rootsi 2016 jaanuar.jpg — Hiiumaamudeliklubi; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:The_Kakn%C3%A4s_Tower,_Rootsi_2016_jaanuar.jpg)
 - [File:Kaknästornet 2008x.jpg — Holger.Ellgaard; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Kakn%C3%A4stornet_2008x.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/kaknas-tower/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=18.1244903,59.3338222,18.1290697,59.3361578.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/kaknas-tower/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=18.1244903,59.3338222,18.1290697,59.3361578.
 
 ## Dimensions and geographic frame
 

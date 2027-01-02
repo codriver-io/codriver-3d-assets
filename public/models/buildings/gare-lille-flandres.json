@@ -1,0 +1,65 @@
+{
+  "id": "gare-lille-flandres",
+  "name": "Gare de Lille-Flandres",
+  "kind": "building",
+  "origin": [
+    3.0712,
+    50.636
+  ],
+  "height": 29.2,
+  "padM": 200,
+  "frontageBearing": 281,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lille-Flandres station: the 1867 stone front brought from the old Paris Gare du Nord, with its clock aedicule, nine arched entrances and pedimented end pavilions, and the glazed iron train hall behind. Tracks, platforms and platform canopies are left out, as are the station name lettering and shop signs (a plain dark frieze stands for the name). Relief (keystones, roundels, capitals) is simplified. The station buildings behind the front and along the sides are plain volumes; the booking hall roof behind the front is simplified. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-lille-flandres-near.glb",
+      "bytes": 261468,
+      "triangles": 20553,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -102.890625,
+          0,
+          -107.83026123046875
+        ],
+        "max": [
+          184.59693908691406,
+          29.200000762939453,
+          48.01549530029297
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-lille-flandres-far.glb",
+      "bytes": 74520,
+      "triangles": 5169,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -102.890625,
+          0,
+          -107.83026123046875
+        ],
+        "max": [
+          184.59693908691406,
+          29.200000762939453,
+          48.01549530029297
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-lille-flandres/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

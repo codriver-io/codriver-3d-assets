@@ -16,7 +16,7 @@ Adopted 58.8 m overall follows the parish and historic street-to-cross account; 
 - [File:Cathédrale de fort de France.jpg — Dunston thomas evans, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_de_fort_de_France.jpg)
 - [Replacement spire installation, March 2016 — Photographer uncredited; Saint-Louis parish publisher, All rights reserved, no reuse licence stated](https://cathedralesaintlouismartinique.fr/wp-content/uploads/2021/03/cathedrale-saint-louis-fleche.jpg)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

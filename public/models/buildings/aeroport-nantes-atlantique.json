@@ -1,0 +1,94 @@
+{
+  "id": "aeroport-nantes-atlantique",
+  "name": "Aéroport Nantes Atlantique",
+  "kind": "building",
+  "origin": [
+    -1.60185,
+    47.1579
+  ],
+  "height": 16,
+  "padM": 170,
+  "frontageBearing": 36,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.6012157,
+          47.1564763
+        ],
+        [
+          -1.6039946,
+          47.1578491
+        ],
+        [
+          -1.6025192,
+          47.1592299
+        ],
+        [
+          -1.5997403,
+          47.1578571
+        ],
+        [
+          -1.6012157,
+          47.1564763
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The passenger terminal of Nantes Atlantique airport at Bouguenais: a long two-storey front of glazed bays between projecting concrete piers under sloping louvred sunshades, with tall dark panels over the entrances, a low vaulted hall running forward beside the forecourt, a glazed boarding gallery on the apron and a flat-roofed coach-station canopy. No lettering, so the rooftop airport name and entrance signs are left out. Entrance positions, bay widths, roof plant and the jet bridges are simplified; the apron and end elevations are plain glazed walls seen only on the aerial photograph; the north-western boarding building is traced from aerial and LiDAR because it is not in the mapped outlines. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-nantes-atlantique-near.glb",
+      "bytes": 178232,
+      "triangles": 12327,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -125.57376861572266,
+          0,
+          -115.55976104736328
+        ],
+        "max": [
+          93.26468658447266,
+          16,
+          149.55694580078125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-nantes-atlantique-far.glb",
+      "bytes": 55152,
+      "triangles": 3340,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -125.57376861572266,
+          0,
+          -115.55976104736328
+        ],
+        "max": [
+          93.26468658447266,
+          16,
+          149.55694580078125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-nantes-atlantique/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

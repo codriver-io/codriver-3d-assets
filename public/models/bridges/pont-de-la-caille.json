@@ -1,0 +1,352 @@
+{
+  "id": "pont-de-la-caille",
+  "name": "Pont de la Caille",
+  "kind": "bridge",
+  "origin": [
+    6.111284,
+    46.011755
+  ],
+  "height": 26,
+  "padM": 170,
+  "frontageBearing": 101,
+  "nearM": 700,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.111545543748283,
+          46.01268619350132
+        ],
+        [
+          6.111590274939321,
+          46.01267240669995
+        ],
+        [
+          6.1116219729528005,
+          46.01264649090867
+        ],
+        [
+          6.111634359608402,
+          46.01261357906778
+        ],
+        [
+          6.111624981577072,
+          46.012580189771015
+        ],
+        [
+          6.1115956962929285,
+          46.012552936178075
+        ],
+        [
+          6.111552304065657,
+          46.0125372161973
+        ],
+        [
+          6.111503399258038,
+          46.01253614336367
+        ],
+        [
+          6.111458668067001,
+          46.01254993016504
+        ],
+        [
+          6.111426970053521,
+          46.01257584595631
+        ],
+        [
+          6.111414583397919,
+          46.0126087577972
+        ],
+        [
+          6.111423961429249,
+          46.01264214709397
+        ],
+        [
+          6.111453246713394,
+          46.01266940068691
+        ],
+        [
+          6.111496638940665,
+          46.01268512066768
+        ],
+        [
+          6.111545543748283,
+          46.01268619350132
+        ]
+      ],
+      [
+        [
+          6.111064600741963,
+          46.01097385663633
+        ],
+        [
+          6.111109331933,
+          46.010960069834965
+        ],
+        [
+          6.11114102994648,
+          46.01093415404369
+        ],
+        [
+          6.111153416602082,
+          46.0109012422028
+        ],
+        [
+          6.111144038570751,
+          46.01086785290603
+        ],
+        [
+          6.111114753286607,
+          46.01084059931309
+        ],
+        [
+          6.111071361059336,
+          46.01082487933232
+        ],
+        [
+          6.1110224562517175,
+          46.010823806498685
+        ],
+        [
+          6.11097772506068,
+          46.01083759330005
+        ],
+        [
+          6.1109460270472,
+          46.01086350909133
+        ],
+        [
+          6.110933640391599,
+          46.01089642093222
+        ],
+        [
+          6.110943018422929,
+          46.01092981022899
+        ],
+        [
+          6.110972303707072,
+          46.01095706382193
+        ],
+        [
+          6.111015695934344,
+          46.0109727838027
+        ],
+        [
+          6.111064600741963,
+          46.01097385663633
+        ]
+      ],
+      [
+        [
+          6.111565060120022,
+          46.01299967019669
+        ],
+        [
+          6.111600001426726,
+          46.012986175865855
+        ],
+        [
+          6.111616861705754,
+          46.01296097883646
+        ],
+        [
+          6.111609200903574,
+          46.01293370351731
+        ],
+        [
+          6.11157994518624,
+          46.01291476815329
+        ],
+        [
+          6.111540269243409,
+          46.01291140540984
+        ],
+        [
+          6.111505327936705,
+          46.012924899740675
+        ],
+        [
+          6.1114884676576775,
+          46.01295009677007
+        ],
+        [
+          6.111496128459857,
+          46.01297737208921
+        ],
+        [
+          6.111525384177191,
+          46.01299630745324
+        ],
+        [
+          6.111565060120022,
+          46.01299967019669
+        ]
+      ],
+      [
+        [
+          6.111689467638347,
+          46.0129827780484
+        ],
+        [
+          6.111724408945051,
+          46.01296928371757
+        ],
+        [
+          6.111741269224078,
+          46.01294408668817
+        ],
+        [
+          6.111733608421899,
+          46.01291681136903
+        ],
+        [
+          6.111704352704565,
+          46.012897876005
+        ],
+        [
+          6.111664676761732,
+          46.01289451326155
+        ],
+        [
+          6.111629735455028,
+          46.01290800759239
+        ],
+        [
+          6.111612875176002,
+          46.01293320462179
+        ],
+        [
+          6.111620535978181,
+          46.01296047994093
+        ],
+        [
+          6.111649791695515,
+          46.01297941530496
+        ],
+        [
+          6.111689467638347,
+          46.0129827780484
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.111534387853807,
+        46.012646474347235
+      ],
+      [
+        6.111033612146194,
+        46.010863525652766
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4,
+    "terraces": [
+      {
+        "ring": [
+          [
+            6.110936115544442,
+            46.01103253636503
+          ],
+          [
+            6.1109782600346865,
+            46.01118258650268
+          ],
+          [
+            6.11125754221868,
+            46.01114466535347
+          ],
+          [
+            6.111215397728436,
+            46.010994615215814
+          ],
+          [
+            6.110936115544442,
+            46.01103253636503
+          ]
+        ],
+        "offsetM": -7,
+        "featherM": 5
+      },
+      {
+        "ring": [
+          [
+            6.110980739122348,
+            46.01119141298136
+          ],
+          [
+            6.111040237226223,
+            46.01140324846982
+          ],
+          [
+            6.111319519410216,
+            46.011365327320604
+          ],
+          [
+            6.111260021306341,
+            46.011153491832154
+          ],
+          [
+            6.110980739122348,
+            46.01119141298136
+          ]
+        ],
+        "offsetM": -17,
+        "featherM": 6
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The suspension bridge opened on 11 July 1839 over the gorge of the Usses, named after King Charles-Albert of Sardinia: two gates of paired round towers with battlements, cables slung over 193 m and a light timber deck about 147 m above the stream. The model includes both gates, the iron stairs round two of the towers, the white lattice parapets, every hanger bundle, and the two stone blocks that hold the cables on the north side. On the south side the back stays run into the rock across the road; a small piece of rock face, simplified, holds them on the flat map. The road bridge beside it (Pont Caquot, 1928) is left to the base map. The footings of the towers below the ground of the gates are not modelled. The bridge is closed for works until June 2027 according to OpenStreetMap; it is shown in its usual state. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-la-caille-near.glb",
+      "bytes": 273704,
+      "triangles": 19601,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -34.908912658691406,
+          -0.6000000238418579,
+          -138.31056213378906
+        ],
+        "max": [
+          33.784690856933594,
+          25.625,
+          133.3939971923828
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-la-caille-far.glb",
+      "bytes": 62568,
+      "triangles": 3673,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -34.908912658691406,
+          -0.6000000238418579,
+          -138.31056213378906
+        ],
+        "max": [
+          33.784690856933594,
+          25.625,
+          133.3939971923828
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-la-caille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

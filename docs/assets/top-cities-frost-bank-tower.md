@@ -15,7 +15,7 @@ Sources checked 2026-10-15:
 - [Frostbanktoweraustintx.jpg](https://commons.wikimedia.org/wiki/File:Frostbanktoweraustintx.jpg) and [Frostbanktower 5th-guadalupe.jpg](https://commons.wikimedia.org/wiki/File:Frostbanktower_5th-guadalupe.jpg), CMBJ, CC BY-SA 2.5: curtain-wall rhythm and street silhouette.
 - [FrostBankTowerLobbYAustinTX.JPG](https://commons.wikimedia.org/wiki/File:FrostBankTowerLobbYAustinTX.JPG), WhisperToMe, public domain: glazed lobby and round columns.
 
-All photos are reference-only in ignored `tmp/top-cities/frost-bank-tower/refs/`; no photo, texture, scan or traced third-party mesh ships. Original source/docs use the library MIT terms, original meshes CC BY 4.0, and mapped data retains ODbL/OpenStreetMap contributor attribution.
+All photos are reference-only in ignored `tmp/top-cities/frost-bank-tower/refs/`; no photo, texture, scan or traced third-party mesh ships. Original source and meshes use CC BY 4.0, docs MIT, and mapped data retains ODbL/OpenStreetMap contributor attribution.
 
 ## Frame and dimensions
 

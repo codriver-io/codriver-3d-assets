@@ -12,7 +12,7 @@ French-inspired winery chateau, with three steep truncated pyramid roofs, small 
 
 Bruce Tuten vineyard exterior (CC BY 2.0) and Chateau Elan PR aerial published in December 2024 Orlando Magazine (all rights reserved, comparison-only) were inspected; both show the same three-roof winery mass. The resort hotel and spa photographs were excluded. Current operator site reserves all rights; no media license was accepted. Pat’s 2004 exterior page was contextual only because its image download failed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/chateau-elan-winery/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/chateau-elan-winery/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

@@ -1,0 +1,86 @@
+{
+  "id": "princes-gates",
+  "name": "Princes' Gates",
+  "kind": "building",
+  "origin": [
+    -79.40944,
+    43.63472
+  ],
+  "height": 25.5,
+  "padM": 58,
+  "frontageBearing": 70,
+  "centre": [
+    -4.98,
+    -6.04
+  ],
+  "turn": 70,
+  "half": 3.45,
+  "spring": 9,
+  "capital": 12.5,
+  "cornice": 15.2,
+  "attic": 17.9,
+  "statue": 19.9,
+  "colonnade": [
+    11.3,
+    2.8,
+    9
+  ],
+  "beam": [
+    7.85,
+    10.6
+  ],
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the plaza; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The monumental entrance of Exhibition Place in Toronto, opened in 1927: a great arch between detached columns with the Winged Victory above it, two colonnades of nine columns under a row of flags, and curved end pylons with fountains. The top of the statue is scaled from a photograph, within about half a metre. The published 20 metres seems to leave the statue out. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/princes-gates-near.glb",
+      "bytes": 296348,
+      "triangles": 21310,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -20.435956954956055,
+          0,
+          -52.35608673095703
+        ],
+        "max": [
+          16.416608810424805,
+          25.55910301208496,
+          37.467987060546875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/princes-gates-far.glb",
+      "bytes": 116616,
+      "triangles": 7815,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -20.456241607666016,
+          0,
+          -52.36856460571289
+        ],
+        "max": [
+          16.412324905395508,
+          25.51641082763672,
+          37.488189697265625
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/princes-gates/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -1,0 +1,396 @@
+{
+  "id": "aeroport-lyon-saint-exupery",
+  "name": "Aéroport Lyon-Saint-Exupéry",
+  "kind": "building",
+  "origin": [
+    5.0785,
+    45.719
+  ],
+  "height": 25.7,
+  "padM": 330,
+  "frontageBearing": 348,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.0779412,
+          45.7177229
+        ],
+        [
+          5.0782656,
+          45.7176244
+        ],
+        [
+          5.0785346,
+          45.717464
+        ],
+        [
+          5.0787246,
+          45.7172557
+        ],
+        [
+          5.0788192,
+          45.7170177
+        ],
+        [
+          5.0788099,
+          45.7167708
+        ],
+        [
+          5.0786977,
+          45.7165366
+        ],
+        [
+          5.0784923,
+          45.7163355
+        ],
+        [
+          5.0782116,
+          45.7161852
+        ],
+        [
+          5.0778803,
+          45.7160987
+        ],
+        [
+          5.0775272,
+          45.7160836
+        ],
+        [
+          5.0771833,
+          45.7161412
+        ],
+        [
+          5.0768785,
+          45.7162666
+        ],
+        [
+          5.0766395,
+          45.7164487
+        ],
+        [
+          5.0764872,
+          45.7166716
+        ],
+        [
+          5.0764349,
+          45.7169159
+        ],
+        [
+          5.0764872,
+          45.7171601
+        ],
+        [
+          5.0766395,
+          45.7173831
+        ],
+        [
+          5.0768785,
+          45.7175651
+        ],
+        [
+          5.0764799,
+          45.7180478
+        ],
+        [
+          5.0765816,
+          45.7180795
+        ],
+        [
+          5.0769028,
+          45.7181841
+        ],
+        [
+          5.077245,
+          45.7182481
+        ],
+        [
+          5.0775981,
+          45.7182697
+        ],
+        [
+          5.0779511,
+          45.7182481
+        ]
+      ],
+      [
+        [
+          5.0799202,
+          45.719753
+        ],
+        [
+          5.0800872,
+          45.7195392
+        ],
+        [
+          5.0801938,
+          45.7193074
+        ],
+        [
+          5.0802363,
+          45.7190658
+        ],
+        [
+          5.0802132,
+          45.7188228
+        ],
+        [
+          5.0801252,
+          45.7185872
+        ],
+        [
+          5.0799757,
+          45.7183673
+        ],
+        [
+          5.0797697,
+          45.7181708
+        ],
+        [
+          5.0795147,
+          45.7180048
+        ],
+        [
+          5.0792196,
+          45.717875
+        ],
+        [
+          5.0788949,
+          45.7177862
+        ],
+        [
+          5.078754,
+          45.7182351
+        ],
+        [
+          5.0790005,
+          45.7183135
+        ],
+        [
+          5.0792154,
+          45.7184287
+        ],
+        [
+          5.0793877,
+          45.7185746
+        ],
+        [
+          5.0795086,
+          45.7187439
+        ],
+        [
+          5.0795719,
+          45.7189278
+        ],
+        [
+          5.0795742,
+          45.719117
+        ],
+        [
+          5.0795156,
+          45.7193016
+        ],
+        [
+          5.079399,
+          45.7194724
+        ],
+        [
+          5.0790404,
+          45.7199253
+        ]
+      ],
+      [
+        [
+          5.0788088,
+          45.7204553
+        ],
+        [
+          5.0797095,
+          45.7208236
+        ],
+        [
+          5.0802113,
+          45.7202037
+        ],
+        [
+          5.0793363,
+          45.7198354
+        ]
+      ],
+      [
+        [
+          5.0812977,
+          45.7225708
+        ],
+        [
+          5.0814473,
+          45.7223362
+        ],
+        [
+          5.0815363,
+          45.722087
+        ],
+        [
+          5.0815619,
+          45.7218309
+        ],
+        [
+          5.0815235,
+          45.7215755
+        ],
+        [
+          5.0814221,
+          45.7213286
+        ],
+        [
+          5.0812608,
+          45.7210978
+        ],
+        [
+          5.0810447,
+          45.7208901
+        ],
+        [
+          5.0807801,
+          45.7207117
+        ],
+        [
+          5.0804751,
+          45.7205681
+        ],
+        [
+          5.0797995,
+          45.7206529
+        ],
+        [
+          5.0795808,
+          45.7209583
+        ],
+        [
+          5.0800862,
+          45.7211481
+        ],
+        [
+          5.0802644,
+          45.7212431
+        ],
+        [
+          5.080414,
+          45.7213597
+        ],
+        [
+          5.0805299,
+          45.7214936
+        ],
+        [
+          5.0806079,
+          45.7216404
+        ],
+        [
+          5.0806454,
+          45.7217947
+        ],
+        [
+          5.080641,
+          45.7219511
+        ],
+        [
+          5.0805949,
+          45.7221043
+        ],
+        [
+          5.0805087,
+          45.7222488
+        ]
+      ],
+      [
+        [
+          5.0801855,
+          45.7224045
+        ],
+        [
+          5.0799668,
+          45.7226201
+        ],
+        [
+          5.0806487,
+          45.7230153
+        ],
+        [
+          5.081202,
+          45.7225123
+        ],
+        [
+          5.0805329,
+          45.7222428
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.077342,
+        45.7183532
+      ],
+      [
+        5.077342,
+        45.7183532
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lyon's airport as a driver meets it: the great dark disc of Terminal 1 with its four sunk gardens and leaning glass, and the two white crescents of 1975, roofed like a quilt of small pyramids. The model joins them with the low links and the square block between the crescents, and leaves out aircraft, names and the rest of the airfield. The façades are estimated: strut count and seat, mullions, storey bands, the windows of the square block and of the north arm's apron side. The two piers behind the north block lie outside the LiDAR tile, so their 8.2 m height is carried on from the measured first 40 m. The raised departures road along the inside of the crescents (about 4.3 m up) and the separate curved canopy before Terminal 2 are left to the base map. Fixed walkways are plain boxes; moving bridges, aircraft, signs and the hotel towers are left out. The control tower is not modelled: it does not appear in the map data within reach of the terminals. The apron south of the disc is 1.5 to 2 m higher than the forecourt. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-lyon-saint-exupery-near.glb",
+      "bytes": 427376,
+      "triangles": 32130,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -169.0068817138672,
+          -0.11298848688602448,
+          -609.9000244140625
+        ],
+        "max": [
+          362.5,
+          25.700000762939453,
+          361.9727478027344
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-lyon-saint-exupery-far.glb",
+      "bytes": 157596,
+      "triangles": 10890,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -169.0068817138672,
+          -0.1694827377796173,
+          -609.9000244140625
+        ],
+        "max": [
+          362.5,
+          25.700000762939453,
+          361.9727478027344
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-lyon-saint-exupery/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

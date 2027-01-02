@@ -1,0 +1,137 @@
+{
+  "id": "vieille-charite-marseille",
+  "name": "Vieille Charité",
+  "kind": "building",
+  "origin": [
+    5.36797,
+    43.30062
+  ],
+  "height": 27,
+  "padM": 75,
+  "nearM": 650,
+  "frontageBearing": 189,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": 9,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3675638,
+          43.3011307
+        ],
+        [
+          5.3682697,
+          43.3010493
+        ],
+        [
+          5.3683939,
+          43.3009713
+        ],
+        [
+          5.368446,
+          43.300889
+        ],
+        [
+          5.3682656,
+          43.3000603
+        ],
+        [
+          5.3678462,
+          43.3001086
+        ],
+        [
+          5.3678783,
+          43.3002558
+        ],
+        [
+          5.3677686,
+          43.3002685
+        ],
+        [
+          5.3677405,
+          43.3001398
+        ],
+        [
+          5.3675528,
+          43.3001615
+        ],
+        [
+          5.3675514,
+          43.3001553
+        ],
+        [
+          5.3673564,
+          43.3001778
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.36797,
+        43.30062
+      ],
+      [
+        5.3680339,
+        43.3003398
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The old almshouse of the Panier quarter: three storeys of open arcades in pink and cream stone round a long courtyard, closed to the streets by plain walls, with Pierre Puget’s oval domed chapel behind a columned porch in the middle. The galleries are recesses 1.6 m deep, not walkable vaults. The ground is the level of the courtyard; the streets outside fall by up to 6 m on the west side and are not modelled. The pelicans of the pediment are plain relief. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/vieille-charite-marseille-near.glb",
+      "bytes": 192348,
+      "triangles": 14645,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -50.05643844604492,
+          0,
+          -57.19173049926758
+        ],
+        "max": [
+          38.869808197021484,
+          27.100000381469727,
+          62.75530242919922
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/vieille-charite-marseille-far.glb",
+      "bytes": 64352,
+      "triangles": 5219,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -50.05643844604492,
+          0,
+          -57.19173049926758
+        ],
+        "max": [
+          38.869808197021484,
+          27.100000381469727,
+          62.75530242919922
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/vieille-charite-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

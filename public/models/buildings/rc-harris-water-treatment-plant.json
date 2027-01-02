@@ -1,0 +1,168 @@
+{
+  "id": "rc-harris-water-treatment-plant",
+  "name": "R.C. Harris Water Treatment Plant",
+  "kind": "building",
+  "origin": [
+    -79.27882,
+    43.67322
+  ],
+  "height": 33,
+  "padM": 60,
+  "frontageBearing": 155,
+  "centre": [
+    -9.6,
+    -21.8
+  ],
+  "turn": -24.8,
+  "wing": [
+    11.4,
+    119,
+    24
+  ],
+  "parapet": 10.5,
+  "block": 14.6,
+  "tower": [
+    20.4,
+    22.3
+  ],
+  "lowerFromV": 70,
+  "lowerOffset": -12.6,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -79.27887314028091,
+          43.67314104759955
+        ],
+        [
+          -79.2786927489246,
+          43.673201335634204
+        ],
+        [
+          -79.2786198154796,
+          43.673087169780516
+        ],
+        [
+          -79.27880020683591,
+          43.67302688174586
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -79.27878636618755,
+        43.67309088197754
+      ],
+      [
+        -79.27869617050939,
+        43.67312102599486
+      ],
+      [
+        -79.27872043022133,
+        43.673073335170855
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4,
+    "terraces": [
+      {
+        "ring": [
+          [
+            -79.27973995535935,
+            43.672099273865506
+          ],
+          [
+            -79.27869143060082,
+            43.67244969806694
+          ],
+          [
+            -79.27853514464725,
+            43.67220505695189
+          ],
+          [
+            -79.27958366940578,
+            43.67185463275046
+          ]
+        ],
+        "offsetM": -12.6,
+        "featherM": 5
+      },
+      {
+        "ring": [
+          [
+            -79.27975309492071,
+            43.67231258936937
+          ],
+          [
+            -79.27876094246102,
+            43.67264417355997
+          ],
+          [
+            -79.27865675182531,
+            43.672481079483276
+          ],
+          [
+            -79.279648904285,
+            43.67214949529267
+          ]
+        ],
+        "offsetM": -12.6,
+        "featherM": 3
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid y=0 at the forecourt of the filter building; the service building and the pumping station are authored on the same plane and carry terrainOffsets of -12.6 m, their measured level below it, in Full 3D world only. Metres, +X east, +Y up, +Z south. Mapped rotation baked once.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Toronto's Art Deco 'Palace of Purification', opened in 1941 on the shore of Lake Ontario: the long filter building with its two entrance towers and glazed lantern, the service building with its tall tower and chimney, and the pumping station. The planted terrace and fountain below the forecourt are left out: they lie under the plane of the flat map. The north side of the filter building repeats the lake side, no photograph of it was found. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/rc-harris-water-treatment-plant-near.glb",
+      "bytes": 569248,
+      "triangles": 21392,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -128.4104461669922,
+          -0.10000000149011612,
+          -94.7078628540039
+        ],
+        "max": [
+          108.81196594238281,
+          33,
+          149.5111846923828
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/rc-harris-water-treatment-plant-far.glb",
+      "bytes": 150324,
+      "triangles": 5550,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -128.40380859375,
+          -0.10000000149011612,
+          -94.70122528076172
+        ],
+        "max": [
+          108.80533599853516,
+          33,
+          149.5111846923828
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/rc-harris-water-treatment-plant/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

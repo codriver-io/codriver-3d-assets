@@ -1,0 +1,163 @@
+{
+  "id": "commerce-court-north",
+  "name": "Commerce Court North",
+  "kind": "building",
+  "origin": [
+    -79.3788,
+    43.6484
+  ],
+  "height": 144.1,
+  "padM": 45,
+  "frontageBearing": 344,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -79.3797017,
+          43.6487493
+        ],
+        [
+          -79.3796071,
+          43.6489145
+        ],
+        [
+          -79.3793789,
+          43.6489829
+        ],
+        [
+          -79.3791166,
+          43.6490397
+        ],
+        [
+          -79.3788529,
+          43.6490963
+        ],
+        [
+          -79.3786247,
+          43.6490279
+        ],
+        [
+          -79.3785301,
+          43.6488627
+        ],
+        [
+          -79.3783518,
+          43.6484298
+        ],
+        [
+          -79.3784464,
+          43.6482646
+        ],
+        [
+          -79.3786746,
+          43.6481962
+        ],
+        [
+          -79.3789388,
+          43.6481392
+        ],
+        [
+          -79.3792006,
+          43.6480828
+        ],
+        [
+          -79.3794288,
+          43.6481512
+        ],
+        [
+          -79.3795234,
+          43.6483164
+        ],
+        [
+          -79.3795813,
+          43.6484569
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -79.3793702,
+        43.6488301
+      ],
+      [
+        -79.3792948,
+        43.6488458
+      ],
+      [
+        -79.3792194,
+        43.6488614
+      ],
+      [
+        -79.3791441,
+        43.6488771
+      ],
+      [
+        -79.3790687,
+        43.6488927
+      ],
+      [
+        -79.3789933,
+        43.6489083
+      ],
+      [
+        -79.378918,
+        43.648924
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Head office of the Canadian Bank of Commerce, finished in 1931 by York and Sawyer with Darling and Pearson: a limestone banking hall with tall round arches, a shaft that steps back at four levels, and a crown of buttresses round a green copper roof. It was the tallest building in the British Empire for thirty years. Carved heads, reliefs and the corbel tables are reduced to blocks. The King Street front follows the photographed south and east fronts because no open photograph shows it whole. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/commerce-court-north-near.glb",
+      "bytes": 355776,
+      "triangles": 29394,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -47.47874069213867,
+          0,
+          -52.07600784301758
+        ],
+        "max": [
+          11.743416786193848,
+          144.14999389648438,
+          11.411077499389648
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/commerce-court-north-far.glb",
+      "bytes": 47504,
+      "triangles": 4104,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -46.818450927734375,
+          0,
+          -51.41571807861328
+        ],
+        "max": [
+          11.083126068115234,
+          144.14999389648438,
+          10.750785827636719
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/commerce-court-north/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

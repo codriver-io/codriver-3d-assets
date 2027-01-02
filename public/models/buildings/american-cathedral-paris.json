@@ -1,0 +1,71 @@
+{
+  "id": "american-cathedral-paris",
+  "name": "American Cathedral in Paris",
+  "kind": "building",
+  "origin": [
+    2.30063,
+    48.8676
+  ],
+  "height": 85,
+  "padM": 14,
+  "nearM": 700,
+  "frontageBearing": 86.7,
+  "centre": [
+    1,
+    11
+  ],
+  "axisDeg": 86.7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The neo-Gothic Cathedral of the Holy Trinity on avenue George V (George Edmund Street, 1881–1886; tower and spire 1904–1906): a steep-gabled nave front with one great window, and beside it a bell tower with open belfry, corner pinnacles and one of the tallest stone spires in Paris. Tracery and carved ornament are thinned. Photographs of the street front that may be used are scarce, so the lower doors and the parish house follow old press photographs and the roof plan. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/american-cathedral-paris-near.glb",
+      "bytes": 89092,
+      "triangles": 6550,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -21.791284561157227,
+          0,
+          -10.679620742797852
+        ],
+        "max": [
+          24.836835861206055,
+          85,
+          32.59804153442383
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/american-cathedral-paris-far.glb",
+      "bytes": 28704,
+      "triangles": 2126,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -21.791284561157227,
+          0,
+          -10.679620742797852
+        ],
+        "max": [
+          24.836835861206055,
+          85,
+          32.59804153442383
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/american-cathedral-paris/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -9,7 +9,7 @@ Louise-Weiss Parliament complex: hollow oval office tower with a full-height sou
 - [1.jpg | Fichier:Inauguration EYE2014 Parlement européen Strasbourg 9 mai 2014.jpg | Photo Claude TRUONG-NGOC | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Inauguration_EYE2014_Parlement_europ%C3%A9en_Strasbourg_9_mai_2014.jpg)
 - [7.jpg | File:Parlement européen - extérieur (Strasbourg).jpg | Gzen92 | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Parlement_europ%C3%A9en_-_ext%C3%A9rieur_(Strasbourg).jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

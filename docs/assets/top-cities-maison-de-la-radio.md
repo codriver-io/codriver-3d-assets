@@ -87,7 +87,7 @@ A circular silver office ring,lower studio volumes,open courtyards and the tall 
 - [Reference photograph: File:Paris Tour Eiffel Blick von der 3. Ebene auf Radio France 3.jpg — Zairon — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Paris_Tour_Eiffel_Blick_von_der_3._Ebene_auf_Radio_France_3.jpg)
 - [Reference photograph: Maison de Radio France riverfront exterior — GP SNCF — All rights reserved; copyright stated,no reuse licence; comparison only](https://www.transilien.com/sites/transilien/files/styles/manual_crop/public/2020-07/Maison-radio.jpg?itok=EmSD-yNB)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/maison-de-la-radio/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/maison-de-la-radio/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

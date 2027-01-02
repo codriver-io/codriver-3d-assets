@@ -1,4 +1,5 @@
 import { track } from './analytics.js';
+import { VIEW_ONLY_NOTE, isViewOnly } from './view-only.js';
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search), mobile = matchMedia('(max-width: 760px)');
 let assets = [], scenes = [], places = {}, kind = params.get('kind') || 'all', sort = params.get('sort') || 'place';
@@ -52,10 +53,16 @@ function show(entry, open = false) {
     const views = el('nav', null, 'views'); views.setAttribute('aria-label', 'Model views');
     for (const view of entry.inspection?.views || []) { const b = el('button', view.label); b.setAttribute('aria-pressed', String(view.url === inspect)); b.onclick = () => { if (viewUrl === view.url) return; viewUrl = view.url; frame.src = inspectionUrl(entry, view.url); stage.querySelector('.open').href = view.url; for (const button of views.children) button.setAttribute('aria-pressed', String(button === b)); }; views.append(b); } info.append(views);
     const variants = Object.entries(entry.model.assets), primary = variants.find(([key]) => key === 'near') || variants[0];
-    const heading = el('div', null, 'download-heading'); heading.append(el('span', 'Download this model'), link('CC BY 4.0 ↗', '/licenses.html')); info.append(heading);
+    // A view-only landmark (view-only.js) gets the note where the others have their files and source links.
+    const viewOnly = isViewOnly(entry);
+    const heading = el('div', null, 'download-heading'); heading.append(el('span', viewOnly ? 'Viewing only' : 'Download this model'), viewOnly ? link('No licence granted ↗', '/licenses.html#viewing-only') : link('CC BY 4.0 ↗', '/licenses.html')); info.append(heading);
+    if (viewOnly) info.append(el('p', VIEW_ONLY_NOTE, 'view-only'));
     const files = el('div', null, 'files');
-    for (const [variant, file] of variants) { const a = link(null, `${file.url}?v=${file.bytes}-${file.triangles}`); a.download = ''; a.addEventListener('click', () => track('Download', { asset: entry.id, detail: variant, city: cityOf(entry), kind: entry.kind, from: 'library' })); const label = el('span', `${variant === 'near' ? 'High detail' : variant === 'far' ? 'Low detail' : variant} GLB`); label.append(el('small', `${(file.bytes / 1024 / 1024).toFixed(2)} MB · ${file.triangles.toLocaleString()} triangles`)); a.append(label, el('span', '↓')); files.append(a); } info.append(files);
-    const sources = el('div', null, 'source-links'); sources.append(link('Editable source ↗', entry.source.url), link('Manifest / coordinates ↗', entry.manifest)); info.append(sources);
+    if (!viewOnly) for (const [variant, file] of variants) { const a = link(null, `${file.url}?v=${file.bytes}-${file.triangles}`); a.download = ''; a.addEventListener('click', () => track('Download', { asset: entry.id, detail: variant, city: cityOf(entry), kind: entry.kind, from: 'library' })); const label = el('span', `${variant === 'near' ? 'High detail' : variant === 'far' ? 'Low detail' : variant} GLB`); label.append(el('small', `${(file.bytes / 1024 / 1024).toFixed(2)} MB · ${file.triangles.toLocaleString()} triangles`)); a.append(label, el('span', '↓')); files.append(a); }
+    if (!viewOnly) {
+      info.append(files);
+      const sources = el('div', null, 'source-links'); sources.append(link('Editable source ↗', entry.source.url), link('Manifest / coordinates ↗', entry.manifest)); info.append(sources);
+    }
     const scene = scenes.find(s => s.assetId === entry.id);
     if (scene) {
       const heading = el('div', null, 'download-heading'); heading.append(el('span', 'Experimental scene'), link('What’s included ↗', '/scenes.html')); info.append(heading);
@@ -67,7 +74,7 @@ function show(entry, open = false) {
     const metrics = el('div', null, 'metrics'); for (const [value, label] of [[primary[1].triangles.toLocaleString(), `${primary[0]} triangles`], [String(primary[1].drawCalls), 'draw calls'], [String(variants.length), 'detail variants']]) { const metric = el('div', null, 'metric'); metric.append(el('strong', value), el('span', label)); metrics.append(metric); } info.append(metrics);
     const provenance = el('details'); provenance.append(el('summary', 'Provenance & references'), el('p', entry.source.provenance)); const refs = el('ul'); for (const ref of entry.source.references) { const li = el('li'), a = link(ref.label + ' ↗', ref.url); a.target = '_blank'; a.rel = 'noopener'; li.append(a); refs.append(li); } provenance.append(refs); info.append(provenance);
     const notes = el('details'); notes.append(el('summary', 'Placement & model notes'), el('p', entry.notes), link('Read model documentation ↗', `https://github.com/codriver-io/codriver-3d-assets/blob/main/${entry.documentation}`)); info.append(notes);
-    info.append(el('p', `CC BY 4.0 models · MIT code. Credit: ${entry.attribution}.`, 'license')); card.append(info);
+    info.append(el('p', viewOnly ? `No licence granted for this model or its script. Credits: ${entry.attribution}.` : `Model${entry.codeLicense === 'MIT' ? ' CC BY 4.0, script MIT' : ' and script CC BY 4.0'}. Credit: ${entry.attribution}.`, 'license')); card.append(info);
     const destination = open && mobile.matches ? $('mobile-detail') : $('detail');
     destination.replaceChildren(card);
     (destination === $('detail') ? $('mobile-detail') : $('detail')).replaceChildren();
@@ -82,7 +89,7 @@ function render() {
   const visible = assets.filter(e => (kind === 'all' || e.kind === kind) && (!dated || e[dated]) && levels.every(key => geography[key] === 'all' || placeOf(e)[key] === geography[key]) && normalize(`${e.name} ${cityOf(e)} ${e.location} ${e.description}`).includes(query));
   $('count').textContent = `${visible.length} of ${assets.length} models`; $('reset').hidden = kind === 'all' && sort === 'place' && levels.every(key => geography[key] === 'all') && !query; $('empty').hidden = !!visible.length; $('list').replaceChildren();
   const cards = new Map();
-  for (const entry of visible) { const b = el('button', null, 'asset'); b.dataset.id = entry.id; const tag = freshTag(entry); b.setAttribute('aria-label', `Explore ${entry.name}${tag ? ` (${tag})` : ''}`); const thumbnail = el('span', null, 'thumbnail'), img = el('img'); img.src = `/thumbnails/${entry.id}.jpg`; img.alt = ''; img.loading = 'lazy'; img.width = 600; img.height = 375; thumbnail.append(img, el('span', entry.parent ? 'Bridge part' : entry.kind, 'type')); if (tag) thumbnail.append(el('span', tag === 'new' ? 'New' : 'Updated', `fresh fresh-${tag}`)); const copy = el('span', null, 'asset-copy'); copy.append(el('strong', entry.name), el('small', cityOf(entry)), el('span', 'GLB · Editable source · CC BY 4.0', 'card-format')); b.append(thumbnail, copy); b.onclick = () => { track('Model Open', { asset: entry.id, city: cityOf(entry), kind: entry.kind }); show(entry, true); }; cards.set(entry.id, b); }
+  for (const entry of visible) { const b = el('button', null, 'asset'); b.dataset.id = entry.id; const tag = freshTag(entry); b.setAttribute('aria-label', `Explore ${entry.name}${tag ? ` (${tag})` : ''}`); const thumbnail = el('span', null, 'thumbnail'), img = el('img'); img.src = `/thumbnails/${entry.id}.jpg`; img.alt = ''; img.loading = 'lazy'; img.width = 600; img.height = 375; thumbnail.append(img, el('span', entry.parent ? 'Bridge part' : entry.kind, 'type')); if (tag) thumbnail.append(el('span', tag === 'new' ? 'New' : 'Updated', `fresh fresh-${tag}`)); const copy = el('span', null, 'asset-copy'); copy.append(el('strong', entry.name), el('small', cityOf(entry)), el('span', isViewOnly(entry) ? 'Viewing only' : 'GLB · Editable source · CC BY 4.0', 'card-format')); b.append(thumbnail, copy); b.onclick = () => { track('Model Open', { asset: entry.id, city: cityOf(entry), kind: entry.kind }); show(entry, true); }; cards.set(entry.id, b); }
   if (dated) renderDates(visible, cards, $('list'), dated); else renderGroups(visible, cards, $('list'));
   // By place, the featured model leads; a date order leads with its first card.
   const first = dated ? visible.find(e => e.id === $('list').querySelector('.asset')?.dataset.id) : visible[0];

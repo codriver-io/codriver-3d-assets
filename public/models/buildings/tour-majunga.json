@@ -1,0 +1,152 @@
+{
+  "id": "tour-majunga",
+  "name": "Tour Majunga",
+  "kind": "building",
+  "origin": [
+    2.2432,
+    48.8887
+  ],
+  "height": 198.7,
+  "padM": 55,
+  "frontageBearing": 216,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.2439595,
+          48.8885088
+        ],
+        [
+          2.2440005,
+          48.8885223
+        ],
+        [
+          2.2441951,
+          48.8888004
+        ],
+        [
+          2.2439287,
+          48.8889157
+        ],
+        [
+          2.2439082,
+          48.8889361
+        ],
+        [
+          2.2437955,
+          48.8889768
+        ],
+        [
+          2.243775,
+          48.8889971
+        ],
+        [
+          2.2436623,
+          48.8890378
+        ],
+        [
+          2.2436418,
+          48.8890582
+        ],
+        [
+          2.2434984,
+          48.8891124
+        ],
+        [
+          2.2434471,
+          48.8891463
+        ],
+        [
+          2.2434062,
+          48.8891463
+        ],
+        [
+          2.2433857,
+          48.8891192
+        ],
+        [
+          2.2433139,
+          48.8890989
+        ],
+        [
+          2.243232,
+          48.8890039
+        ],
+        [
+          2.2432012,
+          48.8889903
+        ],
+        [
+          2.2431602,
+          48.8888954
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.243519,
+        48.888651
+      ],
+      [
+        2.243298,
+        48.888757
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 195 m office tower of three folded glass leaves standing side by side at La Défense: their edges lean out and in as they climb, their tops slope to different heights, and sixteen two-storey planted loggias zigzag up the garden face. Tenant names and lettering on the crown are left out, as are the walkway and the garden terraces around the foot. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-majunga-near.glb",
+      "bytes": 73360,
+      "triangles": 5386,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -3.484090805053711,
+          -0.02998049557209015,
+          -44.74015426635742
+        ],
+        "max": [
+          64.06776428222656,
+          198.6999969482422,
+          8.185185432434082
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-majunga-far.glb",
+      "bytes": 15532,
+      "triangles": 402,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -3.5656423568725586,
+          -0.05353660136461258,
+          -44.869468688964844
+        ],
+        "max": [
+          64.48680877685547,
+          198.6999969482422,
+          8.396041870117188
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-majunga/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

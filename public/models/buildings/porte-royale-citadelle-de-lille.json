@@ -1,0 +1,155 @@
+{
+  "id": "porte-royale-citadelle-de-lille",
+  "name": "Porte Royale de la citadelle de Lille",
+  "kind": "building",
+  "origin": [
+    3.0465,
+    50.6406
+  ],
+  "height": 17.3,
+  "padM": 40,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.0462709,
+          50.6403785
+        ],
+        [
+          3.0463241,
+          50.6403785
+        ],
+        [
+          3.0463559,
+          50.6404192
+        ],
+        [
+          3.0464197,
+          50.6404599
+        ],
+        [
+          3.0465259,
+          50.640487
+        ],
+        [
+          3.0466109,
+          50.640487
+        ],
+        [
+          3.046664,
+          50.640582
+        ],
+        [
+          3.046664,
+          50.6406227
+        ],
+        [
+          3.0466109,
+          50.6406362
+        ],
+        [
+          3.0465472,
+          50.6406769
+        ],
+        [
+          3.0465047,
+          50.6407448
+        ],
+        [
+          3.0465047,
+          50.640799
+        ],
+        [
+          3.0464622,
+          50.6408126
+        ],
+        [
+          3.0462922,
+          50.6408397
+        ],
+        [
+          3.0462603,
+          50.640799
+        ],
+        [
+          3.0462497,
+          50.6407448
+        ],
+        [
+          3.0461116,
+          50.6404531
+        ],
+        [
+          3.0461116,
+          50.6404124
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.046757,
+        50.640628
+      ],
+      [
+        3.046684,
+        50.640454
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "frontageBearing": 105,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The main gate of Vauban’s “queen of citadels”: a pale stone front of 1670 set into the brick rampart, with a low arched door, a great inscription panel, a carved royal coat of arms between two scrolls and a curved pediment. The Latin inscription, the unit’s name, flags, the bridge, the moat, railings and planting are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-royale-citadelle-de-lille-near.glb",
+      "bytes": 55188,
+      "triangles": 2948,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -26.582538604736328,
+          0,
+          -33.017574310302734
+        ],
+        "max": [
+          17.270645141601562,
+          17.299999237060547,
+          39.28550720214844
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-royale-citadelle-de-lille-far.glb",
+      "bytes": 26420,
+      "triangles": 1018,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -26.582538604736328,
+          0,
+          -33.017574310302734
+        ],
+        "max": [
+          17.270645141601562,
+          17.299999237060547,
+          39.28550720214844
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-royale-citadelle-de-lille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

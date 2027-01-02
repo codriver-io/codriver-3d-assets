@@ -38,7 +38,7 @@ Reference-only files remain in ignored `tmp/top-cities/westin-peachtree-plaza/re
 - [Worm-eye Westin Peachtree Plaza Hotel.jpg](https://commons.wikimedia.org/wiki/File:Worm-eye_Westin_Peachtree_Plaza_Hotel.jpg), AAK, public domain: glass hue, crown and window scale.
 - [2008 Tornado Damage to Westin Peachtree Plaza Hotel.jpg](https://commons.wikimedia.org/wiki/File:2008_Tornado_Damage_to_Westin_Peachtree_Plaza_Hotel.jpg), Brianga, CC BY-SA 3.0: elevator/crown structure only.
 
-Models: original Codriver procedural work, CC BY 4.0; source and documentation: MIT. Geographic data © OpenStreetMap contributors, ODbL 1.0. Photo licences govern references only; no image pixels or third-party mesh is redistributed.
+Models: original Codriver procedural work, CC BY 4.0; source: CC BY 4.0, docs MIT. Geographic data © OpenStreetMap contributors, ODbL 1.0. Photo licences govern references only; no image pixels or third-party mesh is redistributed.
 
 ## Verification and handoff
 

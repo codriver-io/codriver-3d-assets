@@ -1,0 +1,164 @@
+{
+  "id": "roy-thomson-hall",
+  "name": "Roy Thomson Hall",
+  "kind": "building",
+  "origin": [
+    -79.3864,
+    43.6466
+  ],
+  "height": 26.8,
+  "padM": 75,
+  "frontageBearing": 73,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -79.3872702,
+          43.6468457
+        ],
+        [
+          -79.3871756,
+          43.6470109
+        ],
+        [
+          -79.3869474,
+          43.6470793
+        ],
+        [
+          -79.3868785,
+          43.6470948
+        ],
+        [
+          -79.386082,
+          43.6472732
+        ],
+        [
+          -79.3858331,
+          43.6472094
+        ],
+        [
+          -79.3857385,
+          43.6470442
+        ],
+        [
+          -79.3855935,
+          43.6467055
+        ],
+        [
+          -79.3854678,
+          43.6464116
+        ],
+        [
+          -79.3855624,
+          43.6462464
+        ],
+        [
+          -79.3857906,
+          43.646178
+        ],
+        [
+          -79.3862486,
+          43.6460754
+        ],
+        [
+          -79.3866767,
+          43.6459795
+        ],
+        [
+          -79.3869049,
+          43.6460479
+        ],
+        [
+          -79.3869995,
+          43.6462131
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -79.3859441,
+        43.6470207
+      ],
+      [
+        -79.3859059,
+        43.6469302
+      ],
+      [
+        -79.3858676,
+        43.6468397
+      ],
+      [
+        -79.3858294,
+        43.6467493
+      ],
+      [
+        -79.3857912,
+        43.6466588
+      ],
+      [
+        -79.385753,
+        43.6465683
+      ],
+      [
+        -79.3857147,
+        43.6464778
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Concert hall by Arthur Erickson, opened in 1982: a round drum under a flaring net of mirror-glass triangles, on a square concrete deck beside David Pecaut Square. The net has 11 rows of 60 panels, fewer than the real one, and the reflections are two flat tones. The sunken garden on the north side is at pavement level because the ground is not cut. Signs and the screen on the corner are left out. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/roy-thomson-hall-near.glb",
+      "bytes": 111484,
+      "triangles": 6238,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -44.28953552246094,
+          0,
+          -48.720314025878906
+        ],
+        "max": [
+          50.64889907836914,
+          26.799999237060547,
+          44.23940658569336
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/roy-thomson-hall-far.glb",
+      "bytes": 23036,
+      "triangles": 792,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -44.28953552246094,
+          0,
+          -48.720314025878906
+        ],
+        "max": [
+          50.64889907836914,
+          26.799999237060547,
+          44.23940658569336
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/roy-thomson-hall/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

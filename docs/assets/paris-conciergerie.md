@@ -1,6 +1,6 @@
 # Conciergerie · Paris
 
-Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code/docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Approximate alignment uses OpenStreetMap geographic data, © contributors, ODbL 1.0.
+Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code CC BY 4.0, docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Approximate alignment uses OpenStreetMap geographic data, © contributors, ODbL 1.0.
 
 The [Centre des monuments nationaux history](https://www.paris-conciergerie.fr/decouvrir/histoire-de-la-conciergerie) identifies the César and Argent towers, medieval halls, later Seine facade and clock tower; its [tower guide](https://www.paris-conciergerie.fr/enseignants/ressources-pedagogiques/documents/livret-facile-a-lire-et-a-comprendre-falc-conciergerie) names the four river towers. The generated silhouette was compared with [this actual Seine frontage photograph](https://commons.wikimedia.org/wiki/File:Paris_Conciergerie_265.jpg). River range length (~166 m), depth (~39 m), tower positions and roof heights are visual/map estimates. The model excludes the Palais de Justice, Sainte-Chapelle and river wall beyond the Conciergerie.
 

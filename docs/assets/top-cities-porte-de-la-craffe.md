@@ -9,7 +9,7 @@ Fourteenth-century city gate with twin round stone towers, steep slate cones and
 - [1.jpg | Fichier:Porte de la Craffe front view Night View.jpg | Pedro J Pacheco | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Porte_de_la_Craffe_front_view_Night_View.jpg)
 - [2.jpg | Fichier:Porte de la Craffe front view.jpg | Pedro J Pacheco | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Porte_de_la_Craffe_front_view.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

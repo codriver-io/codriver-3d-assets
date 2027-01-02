@@ -4,16 +4,16 @@ Public source: [codriver-io/codriver-3d-assets](https://github.com/codriver-io/c
 
 **Open models. Endless worlds.** We’re building the world’s largest open-source 3D model
 library for applications, maps and games. The collection starts with real landmarks
-from Montréal and the rest of Québec, Paris, Toronto, San Francisco, Calgary and 215 more cities: 684 landmarks and four
-reusable bridge components, 1,384 self-contained GLB variants, and editable Three.js generators. Anyone can explore,
-reuse and help grow it.
+from Montréal and the rest of Québec, Paris, Toronto, San Francisco, Calgary and 297 more cities: 1,081 landmarks and four
+reusable bridge components, 2,178 self-contained GLB variants, and editable Three.js generators. Anyone can explore
+it and help it grow, and reuse every model but the 180 [shown for viewing only](LICENSES.md#landmarks-shown-for-viewing-only).
 
 **[Explore the public library](https://3d-assets.codriver.io/)** ·
 **[How to contribute](CONTRIBUTING.md)** · **[Licensing](LICENSES.md)**
 
 The library is public, without accounts or passwords. Orbit each model, compare
 near/far detail, switch between procedural and exported geometry, and download
-the GLBs. Champlain also has its original pier, tower and driving views.
+the GLBs (all but the landmarks shown for viewing only). Champlain also has its original pier, tower and driving views.
 
 Montréal: Samuel-De Champlain, Victoria, Jacques-Cartier and Honoré-Mercier
 bridges; Biosphère, Farine Five Roses, Orange Julep, Place Ville Marie and
@@ -125,8 +125,11 @@ regeneration works from an empty `public/models/` directory.
 
 ## Licenses and credit
 
-Code and builder skill: **MIT**. Models: **CC BY 4.0**, credited to the
-creator(s) named in each manifest. The original collection credits Codriver /
+Models and the scripts that draw them: **CC BY 4.0**, credited to the
+creator(s) named in each manifest. Viewer, build tools, shared helpers, builder skill and
+documentation: **MIT**. **180 landmarks are shown for viewing only:** their architects are
+living, died less than 70 years ago or are not known, so Codriver offers no download and grants no licence
+to copy or reuse them or their scripts; [LICENSES.md](LICENSES.md#landmarks-shown-for-viewing-only) lists them. The original collection credits Codriver /
 9570-6198 Québec inc. Its OpenStreetMap source data retains **ODbL 1.0** and
 contributor attribution. See [LICENSES.md](LICENSES.md) for a
 ready-to-use attribution and the scope of each license.

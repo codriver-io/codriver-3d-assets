@@ -1,0 +1,65 @@
+{
+  "id": "porte-de-paris-lille",
+  "name": "Porte de Paris",
+  "kind": "building",
+  "origin": [
+    3.0687975,
+    50.6296585
+  ],
+  "height": 26,
+  "padM": 30,
+  "frontageBearing": 160,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The triumphal gate of 1692 on its roundabout: a great niched arch between two column pavilions with trophies and a crowning group towards the south, and a plainer arcaded front with slate roofs towards the town. Sculpture is suggested with simple masses; no lettering; the moat garden, bridge and balustrades round it are left to the map. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-de-paris-lille-near.glb",
+      "bytes": 120716,
+      "triangles": 7377,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -15.95500659942627,
+          0,
+          -10.344609260559082
+        ],
+        "max": [
+          16.0865535736084,
+          25.850000381469727,
+          11.007560729980469
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-de-paris-lille-far.glb",
+      "bytes": 46836,
+      "triangles": 2524,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -15.955244064331055,
+          0,
+          -10.344609260559082
+        ],
+        "max": [
+          15.997188568115234,
+          25.850000381469727,
+          10.956342697143555
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-de-paris-lille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -63,7 +63,7 @@ Independent visual review and both-mode app evidence are still required by the l
 
 Cityscape: **not tested**, integration checked separately by the lead. Full 3D world: **not tested**, integration checked separately by the lead. No app server or runtime bundle was started in the shared tree. A bounded median terrain pad with internal ground references is declared instead of the default minimum-height disc. The +3.2 m terrace is structural geometry, not a DEM hill. The lead must check slope samples, both entrances, rigid footing, pad-edge lattice coverage, duplicate provider parts, shared runtime shading and reversible loading in both modes. Inspector evidence does not certify those cases or device performance. Independent reviewer approval remains pending.
 
-Source MIT; original model CC BY 4.0. Geographic data © OpenStreetMap contributors, ODbL 1.0. Referenced photographs were used only for observation and retain their stated licenses.
+Source CC BY 4.0; original model CC BY 4.0. Geographic data © OpenStreetMap contributors, ODbL 1.0. Referenced photographs were used only for observation and retain their stated licenses.
 
 ## Independent review correction — 2026-10-12
 

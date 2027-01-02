@@ -1,0 +1,161 @@
+{
+  "id": "gare-de-toulon",
+  "name": "Gare de Toulon",
+  "kind": "building",
+  "origin": [
+    5.929631,
+    43.12854
+  ],
+  "height": 15.6,
+  "padM": 80,
+  "nearM": 700,
+  "frontageBearing": 209,
+  "centre": [
+    -8,
+    19
+  ],
+  "axisDeg": 29,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.9285065,
+          43.1288306
+        ],
+        [
+          5.928583,
+          43.1288017
+        ],
+        [
+          5.9285597,
+          43.1287691
+        ],
+        [
+          5.9287688,
+          43.1286886
+        ],
+        [
+          5.9287927,
+          43.12872
+        ],
+        [
+          5.9290714,
+          43.1286072
+        ],
+        [
+          5.929081,
+          43.1286198
+        ],
+        [
+          5.9302711,
+          43.1281465
+        ],
+        [
+          5.9301613,
+          43.128002
+        ],
+        [
+          5.9299998,
+          43.1280673
+        ],
+        [
+          5.9300296,
+          43.1281066
+        ],
+        [
+          5.9299065,
+          43.128102
+        ],
+        [
+          5.9297115,
+          43.128112
+        ],
+        [
+          5.9290871,
+          43.1283646
+        ],
+        [
+          5.9289599,
+          43.1284603
+        ],
+        [
+          5.9287396,
+          43.1285463
+        ],
+        [
+          5.9287575,
+          43.1285699
+        ],
+        [
+          5.9284121,
+          43.1287045
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.9289826,
+        43.1283864
+      ],
+      [
+        5.9298438,
+        43.128038
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The station of the arsenal city: a pale pavilion with three tall glazed arches under a carved clock gable, long low wings of red brick between stone piers with tile roofs, and glass shop fronts under flat canopies. Tracks, platforms, trains and the footbridge are not modelled. Shop signs, operator marks and the name over the door are left out. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-toulon-near.glb",
+      "bytes": 184580,
+      "triangles": 13434,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -99.57026672363281,
+          0,
+          -32.88520812988281
+        ],
+        "max": [
+          52.22074890136719,
+          15.6597318649292,
+          59.908287048339844
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-toulon-far.glb",
+      "bytes": 56912,
+      "triangles": 3673,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -99.57026672363281,
+          0,
+          -32.88520812988281
+        ],
+        "max": [
+          52.22074890136719,
+          15.6597318649292,
+          59.908287048339844
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-toulon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

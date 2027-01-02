@@ -1,6 +1,6 @@
 # Panthéon · Paris
 
-Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code/docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap, © contributors, ODbL 1.0.
+Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code CC BY 4.0, docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap, © contributors, ODbL 1.0.
 
 The [Centre des monuments nationaux teaching dossier](https://www.paris-pantheon.fr/enseignants/ressources-pedagogiques/documents/dossier-enseignant-le-pantheon) gives the nearly square 100 m main mass, 42 m portico, 22 Corinthian columns of 2 m diameter and 20 m height, 32 drum columns and 82 m lantern summit. The western facade and dome were compared to [this actual facade photograph](https://commons.wikimedia.org/wiki/File:Facade_of_the_Panth%C3%A9on_de_Paris,_18_July_2009.jpg). OpenStreetMap [way 16407465](https://www.openstreetmap.org/way/16407465) locates the footprint. The 82 m crown is a published dimension; cross-arm width, roof pitches, column spacing and portico projection are visual estimates. No reference pixels are in the model.
 

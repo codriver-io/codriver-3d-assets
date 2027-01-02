@@ -1,0 +1,160 @@
+{
+  "id": "gare-lyon-saint-exupery-tgv",
+  "name": "Gare de Lyon-Saint-Exupéry TGV",
+  "kind": "building",
+  "origin": [
+    5.0759,
+    45.7211
+  ],
+  "height": 38.3,
+  "padM": 245,
+  "frontageBearing": 275.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.0757868,
+          45.7231331
+        ],
+        [
+          5.0765883,
+          45.7229509
+        ],
+        [
+          5.0760311,
+          45.7190536
+        ],
+        [
+          5.0751939,
+          45.7189856
+        ]
+      ],
+      [
+        [
+          5.0750191,
+          45.7212005
+        ],
+        [
+          5.0755644,
+          45.7213973
+        ],
+        [
+          5.0765529,
+          45.7214367
+        ],
+        [
+          5.0767577,
+          45.7212419
+        ],
+        [
+          5.076681,
+          45.7207055
+        ],
+        [
+          5.0764251,
+          45.7205429
+        ],
+        [
+          5.0754673,
+          45.7207179
+        ],
+        [
+          5.0749884,
+          45.720986
+        ]
+      ],
+      [
+        [
+          5.0766463,
+          45.7210641
+        ],
+        [
+          5.0777529,
+          45.7209114
+        ],
+        [
+          5.0790653,
+          45.7205341
+        ],
+        [
+          5.0788594,
+          45.7204083
+        ],
+        [
+          5.0777014,
+          45.7207227
+        ],
+        [
+          5.0766206,
+          45.7208844
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.075128,
+        45.7197525
+      ],
+      [
+        5.0764147,
+        45.7197525
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The airport's high-speed station of 1994, a great steel and glass bird that lands on one concrete point at the west and lifts two wings towards the terminals. The model shows both wings with their black combs, the glazed ridge, the fanned glass, the finned block behind, the 440 m train hall with its glazed lozenges and the whole raised gallery to the terminals. The tracks lie in a cutting about 8.7 m deep that is not modelled: the train hall stands on street level at its true roof height, its low sides shown as a parapet with slots and its two ends as dark mouths. The two access roads pass under the vault through real openings, but the columns there are simplified. The seat of each strut, the pier positions of the gallery (placed clear of the roads), the arch line and the number of fins and mullions are estimated. The small lift and stair shelters beside the hall, balustrades, forecourt furniture, the branch gallery to the car park and all lettering are left out. The interior is not modelled; glass is opaque. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-lyon-saint-exupery-tgv-near.glb",
+      "bytes": 257756,
+      "triangles": 17117,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -63.89249801635742,
+          0,
+          -221.49807739257812
+        ],
+        "max": [
+          243.5,
+          38.07331085205078,
+          231.5367889404297
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-lyon-saint-exupery-tgv-far.glb",
+      "bytes": 70844,
+      "triangles": 4240,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -63.89249801635742,
+          0,
+          -221.49807739257812
+        ],
+        "max": [
+          243.5,
+          38.144813537597656,
+          231.5367889404297
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-lyon-saint-exupery-tgv/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -2,7 +2,7 @@
 
 Original, texture-free procedural exterior of the surviving Pantheon / Basilica di Santa Maria ad Martyres, Piazza della Rotonda, Rome. The model represents the present surviving building, with its granite Corinthian porch, tall brick transitional block, cylindrical brick rotunda, concentric stepped lead roof and genuinely open oculus. Removed bell towers and ancient bronze pediment sculpture are excluded.
 
-Source: `src/peregrine/landmarks/top-cities/pantheon-rome/`. Rebuild with `pnpm build:top-cities-landmarks pantheon-rome --no-check`. Original geometry, without third-party meshes, scans, font dependencies or textures. Code/docs follow the repository MIT terms; original exported models follow the public collection's CC BY 4.0 terms. Geographic data retains separate ODbL credit.
+Source: `src/peregrine/landmarks/top-cities/pantheon-rome/`. Rebuild with `pnpm build:top-cities-landmarks pantheon-rome --no-check`. Original geometry, without third-party meshes, scans, font dependencies or textures. The code is CC BY 4.0, docs MIT; original exported models follow the public collection's CC BY 4.0 terms. Geographic data retains separate ODbL credit.
 
 ## References and dimensions
 

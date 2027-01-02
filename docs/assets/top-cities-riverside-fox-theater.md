@@ -12,7 +12,7 @@ Original Riverside Fox theatre: mapped angled auditorium, two-storey Spanish Col
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:The Fox Theater after its renovations in 2008.jpg | Roujiamo87 | CC0 | https://commons.wikimedia.org/wiki/File:The_Fox_Theater_after_its_renovations_in_2008.jpg; 2.jpg | File:Fox Performing Arts Center, Riverside.jpg | Phoebe | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fox_Performing_Arts_Center,_Riverside.jpg; 3.jpg | File:Fox Theater, Riverside CA.jpg | Bahugala | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Fox_Theater,_Riverside_CA.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

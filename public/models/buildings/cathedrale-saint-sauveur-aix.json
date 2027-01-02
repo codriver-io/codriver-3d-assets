@@ -1,0 +1,95 @@
+{
+  "id": "cathedrale-saint-sauveur-aix",
+  "name": "Cathédrale Saint-Sauveur",
+  "kind": "building",
+  "origin": [
+    5.447222,
+    43.531944
+  ],
+  "height": 54.4,
+  "padM": 52,
+  "nearM": 600,
+  "frontageBearing": 243,
+  "centre": [
+    0,
+    6
+  ],
+  "axisDeg": -27,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.4468562,
+          43.5318961
+        ],
+        [
+          5.4470108,
+          43.5319532
+        ],
+        [
+          5.4471851,
+          43.5317051
+        ],
+        [
+          5.4470306,
+          43.531648
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 5
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The cathedral of Aix: a pale flamboyant west front with a deep portal between yellow stone buttresses, a square tower ending in a tall octagon with a crown of pinnacles, and the older Romanesque church and baptistery on its south side. The ground climbs 4 m from the west front to the apse; on the flat map the apse shows that much more wall. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-sauveur-aix-near.glb",
+      "bytes": 97148,
+      "triangles": 6213,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -30.19332504272461,
+          0,
+          -22.558935165405273
+        ],
+        "max": [
+          42.92572784423828,
+          54.400001525878906,
+          50.4044075012207
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-sauveur-aix-far.glb",
+      "bytes": 36856,
+      "triangles": 1726,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -30.19332504272461,
+          0,
+          -22.558935165405273
+        ],
+        "max": [
+          42.92572784423828,
+          54.400001525878906,
+          50.4044075012207
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-sauveur-aix/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

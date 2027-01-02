@@ -1,0 +1,68 @@
+{
+  "id": "allianz-riviera",
+  "name": "Allianz Riviera",
+  "kind": "building",
+  "origin": [
+    7.1926,
+    43.7051
+  ],
+  "height": 40.6,
+  "padM": 60,
+  "nearM": 800,
+  "rangeM": 3000,
+  "frontageBearing": 262,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The stadium of Nice, opened in 2013: a rounded translucent envelope behind a white steel lattice, waving from 40 metres over the long sides down to 33 metres at the corners, with a ring of dark solar panels and a white membrane roof round the open pitch, on a terrace six metres above the street. The translucent film is drawn as an opaque pale blue surface. The lettering, the separate shops on the terrace, the canopy frame at the north entrance and the lamps are left out. The real lattice has about twice as many bars. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/allianz-riviera-near.glb",
+      "bytes": 135096,
+      "triangles": 8446,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -104.7990493774414,
+          -0.019999999552965164,
+          -120.76805114746094
+        ],
+        "max": [
+          118.63136291503906,
+          40.95000076293945,
+          126.8340072631836
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/allianz-riviera-far.glb",
+      "bytes": 61184,
+      "triangles": 3144,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -105.04351043701172,
+          -0.019999999552965164,
+          -120.72640991210938
+        ],
+        "max": [
+          118.63136291503906,
+          41.36581039428711,
+          126.8340072631836
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/allianz-riviera/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

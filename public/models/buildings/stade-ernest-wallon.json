@@ -1,0 +1,306 @@
+{
+  "id": "stade-ernest-wallon",
+  "name": "Stade Ernest-Wallon",
+  "kind": "building",
+  "origin": [
+    1.415703,
+    43.621459
+  ],
+  "height": 32,
+  "padM": 120,
+  "frontageBearing": 247,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          1.4142287,
+          43.6220625
+        ],
+        [
+          1.4142378,
+          43.6220784
+        ],
+        [
+          1.4143393,
+          43.6221757
+        ],
+        [
+          1.4144408,
+          43.622273
+        ],
+        [
+          1.4145424,
+          43.6223704
+        ],
+        [
+          1.4146141,
+          43.6224361
+        ],
+        [
+          1.4147256,
+          43.6224868
+        ],
+        [
+          1.414861,
+          43.6225293
+        ],
+        [
+          1.4149965,
+          43.6225718
+        ],
+        [
+          1.4151319,
+          43.6226144
+        ],
+        [
+          1.4152674,
+          43.6226569
+        ],
+        [
+          1.4154028,
+          43.6226994
+        ],
+        [
+          1.4155383,
+          43.622742
+        ],
+        [
+          1.4155602,
+          43.6227486
+        ],
+        [
+          1.4156928,
+          43.6227222
+        ],
+        [
+          1.4158255,
+          43.6226958
+        ],
+        [
+          1.4158474,
+          43.6226892
+        ],
+        [
+          1.4160047,
+          43.6225793
+        ],
+        [
+          1.4160974,
+          43.6225132
+        ],
+        [
+          1.4161489,
+          43.6224282
+        ],
+        [
+          1.4162095,
+          43.6223261
+        ],
+        [
+          1.41627,
+          43.622224
+        ],
+        [
+          1.4163306,
+          43.6221219
+        ],
+        [
+          1.4163911,
+          43.6220198
+        ],
+        [
+          1.4164517,
+          43.6219177
+        ],
+        [
+          1.4165122,
+          43.6218156
+        ],
+        [
+          1.4165727,
+          43.6217135
+        ],
+        [
+          1.4166231,
+          43.6216277
+        ],
+        [
+          1.4166322,
+          43.6216118
+        ],
+        [
+          1.4166347,
+          43.6215162
+        ],
+        [
+          1.4166377,
+          43.6213568
+        ],
+        [
+          1.4166286,
+          43.6213409
+        ],
+        [
+          1.4165322,
+          43.6212157
+        ],
+        [
+          1.4164926,
+          43.6211787
+        ],
+        [
+          1.4163581,
+          43.6211363
+        ],
+        [
+          1.4162236,
+          43.621094
+        ],
+        [
+          1.416089,
+          43.6210516
+        ],
+        [
+          1.4159545,
+          43.6210092
+        ],
+        [
+          1.41582,
+          43.6209668
+        ],
+        [
+          1.4156854,
+          43.6209244
+        ],
+        [
+          1.4156635,
+          43.6209178
+        ],
+        [
+          1.4155382,
+          43.6208915
+        ],
+        [
+          1.4154231,
+          43.6208972
+        ],
+        [
+          1.4153282,
+          43.6209223
+        ],
+        [
+          1.4153063,
+          43.6209289
+        ],
+        [
+          1.4151671,
+          43.6209896
+        ],
+        [
+          1.4150279,
+          43.6210503
+        ],
+        [
+          1.4148887,
+          43.6211109
+        ],
+        [
+          1.4148197,
+          43.6212002
+        ],
+        [
+          1.4147507,
+          43.6212894
+        ],
+        [
+          1.4146818,
+          43.6213786
+        ],
+        [
+          1.4146128,
+          43.6214679
+        ],
+        [
+          1.4145438,
+          43.6215571
+        ],
+        [
+          1.4144749,
+          43.6216463
+        ],
+        [
+          1.4144156,
+          43.6217464
+        ],
+        [
+          1.4143563,
+          43.6218465
+        ],
+        [
+          1.414297,
+          43.6219465
+        ],
+        [
+          1.4142378,
+          43.6220466
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The stadium bowl, the halls attached to its west side and the four masts; the covered training hall to the south and the club shop stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stade-ernest-wallon-near.glb",
+      "bytes": 132776,
+      "triangles": 7900,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -116.1711196899414,
+          -0.030434980988502502,
+          -141.11465454101562
+        ],
+        "max": [
+          81.7835922241211,
+          33,
+          63.02394104003906
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stade-ernest-wallon-far.glb",
+      "bytes": 31860,
+      "triangles": 1104,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -116.1711196899414,
+          -0.030434980988502502,
+          -141.11465454101562
+        ],
+        "max": [
+          81.7446060180664,
+          33,
+          63.00664520263672
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-ernest-wallon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

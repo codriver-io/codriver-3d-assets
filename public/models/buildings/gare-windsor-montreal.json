@@ -1,0 +1,157 @@
+{
+  "id": "gare-windsor-montreal",
+  "name": "Windsor Station",
+  "kind": "building",
+  "origin": [
+    -73.56827,
+    45.49707
+  ],
+  "height": 63,
+  "padM": 125,
+  "frontageBearing": 304,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.5675118,
+          45.4965121
+        ],
+        [
+          -73.5677133,
+          45.4966354
+        ],
+        [
+          -73.5678056,
+          45.4966802
+        ],
+        [
+          -73.5678258,
+          45.4966781
+        ],
+        [
+          -73.5679888,
+          45.4967484
+        ],
+        [
+          -73.5688242,
+          45.4971624
+        ],
+        [
+          -73.5691727,
+          45.4967961
+        ],
+        [
+          -73.5694378,
+          45.4969547
+        ],
+        [
+          -73.5693186,
+          45.4970504
+        ],
+        [
+          -73.5692442,
+          45.4971045
+        ],
+        [
+          -73.569207,
+          45.4971585
+        ],
+        [
+          -73.5688841,
+          45.4974354
+        ],
+        [
+          -73.568808,
+          45.4974697
+        ],
+        [
+          -73.5686682,
+          45.4976134
+        ],
+        [
+          -73.5686504,
+          45.4976317
+        ],
+        [
+          -73.5682868,
+          45.4974582
+        ],
+        [
+          -73.5675444,
+          45.4971067
+        ],
+        [
+          -73.5672988,
+          45.4969877
+        ],
+        [
+          -73.5671143,
+          45.4969002
+        ],
+        [
+          -73.567108,
+          45.4968212
+        ],
+        [
+          -73.5675118,
+          45.4965121
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings (median terrain pad: the real site falls about 12 m); metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "The Canadian Pacific's Romanesque Revival terminus and head office in rusticated grey Montreal limestone, with tiers of round-arched windows, a gabled porte-cochère, green copper turrets and a tall tower wing.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-windsor-montreal-near.glb",
+      "bytes": 398236,
+      "triangles": 31309,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -92.54706573486328,
+          0,
+          -63.942203521728516
+        ],
+        "max": [
+          92.62944030761719,
+          63,
+          64.414306640625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-windsor-montreal-far.glb",
+      "bytes": 83960,
+      "triangles": 5677,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -92.58476257324219,
+          0,
+          -63.771018981933594
+        ],
+        "max": [
+          92.62944030761719,
+          63,
+          64.414306640625
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-windsor-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

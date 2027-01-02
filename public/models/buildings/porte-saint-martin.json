@@ -1,0 +1,71 @@
+{
+  "id": "porte-saint-martin",
+  "name": "Porte Saint-Martin",
+  "kind": "building",
+  "origin": [
+    2.35575,
+    48.86917
+  ],
+  "height": 17.4,
+  "padM": 16,
+  "nearM": 600,
+  "frontageBearing": 199.8,
+  "centre": [
+    -7.2,
+    2.7
+  ],
+  "axisDeg": 19.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The triumphal arch of Louis XIV on the Grands Boulevards (Pierre Bullet, 1674): one tall arch between two small ones, wrapped in deeply bossed stone, with four relief panels and an attic. The worm-track carving of the stone is drawn as plain bossed courses. The four reliefs are groups of simple figures, and the inscription is three blank bars. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-saint-martin-near.glb",
+      "bytes": 107512,
+      "triangles": 6842,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -17.064260482788086,
+          0,
+          -3.430974006652832
+        ],
+        "max": [
+          2.664259672164917,
+          17.350000381469727,
+          8.830973625183105
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-saint-martin-far.glb",
+      "bytes": 28068,
+      "triangles": 1462,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -17.064260482788086,
+          0,
+          -3.430974006652832
+        ],
+        "max": [
+          2.664259672164917,
+          17.350000381469727,
+          8.830973625183105
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-saint-martin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

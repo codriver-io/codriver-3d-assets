@@ -1,0 +1,188 @@
+{
+  "id": "gare-aix-en-provence-tgv",
+  "name": "Gare d’Aix-en-Provence TGV",
+  "kind": "building",
+  "origin": [
+    5.3173,
+    43.4551
+  ],
+  "height": 18.5,
+  "padM": 100,
+  "nearM": 900,
+  "frontageBearing": 255,
+  "hall": [
+    -6,
+    -4.5
+  ],
+  "axisDeg": -15.6,
+  "bow": [
+    [
+      -11.12,
+      76.29
+    ],
+    [
+      -12.73,
+      -76.87
+    ],
+    [
+      -19.08,
+      -76.79
+    ],
+    [
+      -21.68,
+      -64.19
+    ],
+    [
+      -22.52,
+      -61.45
+    ],
+    [
+      -22.77,
+      -58.13
+    ],
+    [
+      -24.22,
+      -48.57
+    ],
+    [
+      -25.99,
+      -32.92
+    ],
+    [
+      -26.87,
+      -20.41
+    ],
+    [
+      -27.22,
+      -10.98
+    ],
+    [
+      -27.25,
+      3.02
+    ],
+    [
+      -26.85,
+      13.95
+    ],
+    [
+      -26.23,
+      23.33
+    ],
+    [
+      -25.37,
+      32.69
+    ],
+    [
+      -23.77,
+      45.2
+    ],
+    [
+      -21.63,
+      57.87
+    ],
+    [
+      -20.48,
+      63.79
+    ],
+    [
+      -17.55,
+      76.39
+    ]
+  ],
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3165741,
+          43.4557903
+        ],
+        [
+          5.3171508,
+          43.4543417
+        ],
+        [
+          5.3178628,
+          43.4544923
+        ],
+        [
+          5.3172835,
+          43.4559422
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3167431,
+        43.4551
+      ],
+      [
+        5.3168298,
+        43.4554593
+      ],
+      [
+        5.3169906,
+        43.4548305
+      ],
+      [
+        5.317795,
+        43.4551898
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "A TGV station under one long metal roof that swells over the tracks, with a bowed western hall behind courses of pale louvre panels, glass towards the platforms and timber columns branching into steel struts. The trunk road and the busway run under both ends of the hall, so its foot is open there. The tracks run about 8 m below the forecourt in reality; the model stands on the forecourt level, and the open middle of the hall is left empty for the map’s railway. Platform canopies outside the roof, footbridges, access roads, the forecourt clock and all signs are left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-aix-en-provence-tgv-near.glb",
+      "bytes": 105228,
+      "triangles": 6309,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -58.80128860473633,
+          0,
+          -93.9435806274414
+        ],
+        "max": [
+          45.098876953125,
+          18.719999313354492,
+          84.79595184326172
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-aix-en-provence-tgv-far.glb",
+      "bytes": 39068,
+      "triangles": 1741,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -58.80128860473633,
+          0,
+          -93.9435806274414
+        ],
+        "max": [
+          45.098876953125,
+          18.65999984741211,
+          84.79595184326172
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-aix-en-provence-tgv/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

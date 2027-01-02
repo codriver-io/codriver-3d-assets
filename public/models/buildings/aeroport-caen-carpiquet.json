@@ -1,0 +1,66 @@
+{
+  "id": "aeroport-caen-carpiquet",
+  "name": "Caen-Carpiquet Airport terminal",
+  "kind": "building",
+  "origin": [
+    -0.459,
+    49.183
+  ],
+  "height": 11.5,
+  "padM": 70,
+  "frontageBearing": 35,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The passenger terminal of Caen-Carpiquet airport, opened in 2002: one wide curved metal roof sweeping almost to the ground at both ends over bowed glazed fronts, with a thin canopy on raking struts at the entrance. The lettering, the operator's names and all aircraft are left out. The old control tower and the older buildings, 130 m to the south-east, stay with the map. The front towards the apron is estimated from the car park front: no free photograph shows it. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-caen-carpiquet-near.glb",
+      "bytes": 37012,
+      "triangles": 1476,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -70.30219268798828,
+          -0.6000000238418579,
+          -56.67600631713867
+        ],
+        "max": [
+          13.158185958862305,
+          11.354999542236328,
+          10.490286827087402
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-caen-carpiquet-far.glb",
+      "bytes": 18708,
+      "triangles": 338,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -70.30219268798828,
+          -0.6000000238418579,
+          -56.67600631713867
+        ],
+        "max": [
+          13.158185958862305,
+          11.354999542236328,
+          10.490286827087402
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-caen-carpiquet/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

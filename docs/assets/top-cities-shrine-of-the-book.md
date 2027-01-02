@@ -11,7 +11,7 @@ Shrine of the Book’s white scroll-jar roof with a real open oculus, a shallow 
 - [File:Shrine of the Book 2.jpg | deror_avi | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Shrine_of_the_Book_2.jpg)
 - [Israel Museum: Shrine of the Book](https://www.imj.org.il/en/wings/shrine-book)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/shrine-of-the-book/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/shrine-of-the-book/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

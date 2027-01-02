@@ -14,7 +14,7 @@ Athens Tower’s unequal103m and65m office blocks: six strong pale vertical bays
 - [File:Athina Lykavittos Athens Tower.jpg — Andrzej Otrębski; CC-BY-SA-3.0; comparison only](https://en.wikipedia.org/wiki/File:Athina_Lykavittos_Athens_Tower.jpg)
 - [File:Athens Tower as seen from street level.jpg — Dimitris Kamaras; CC-BY-2.0; comparison only](https://en.wikipedia.org/wiki/File:Athens_Tower_as_seen_from_street_level.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

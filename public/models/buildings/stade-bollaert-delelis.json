@@ -1,0 +1,66 @@
+{
+  "id": "stade-bollaert-delelis",
+  "name": "Stade Bollaert-Delelis",
+  "kind": "building",
+  "origin": [
+    2.815,
+    50.43278
+  ],
+  "height": 73,
+  "padM": 70,
+  "frontageBearing": 172,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Stade Bollaert-Delelis in Lens: four separate stands under pale sloping roofs, hung from four great white lattice trusses that cross at tall corner masts. The roofs, trusses and masts were read from the IGN LiDAR surface; the stands' insides and outer walls follow photographs and the club's display model. Club names, crests, advertising boards and the giant screens are left out, the seats are plain grey rows with yellow aisles, and the pitch is drawn at street level, though the real one lies a little lower. The stands' outer walls are simplified: no open photograph shows the north and east sides close up. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stade-bollaert-delelis-near.glb",
+      "bytes": 133048,
+      "triangles": 8028,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -131.8625030517578,
+          -2,
+          -109.4540786743164
+        ],
+        "max": [
+          125.87271881103516,
+          73,
+          83.00051879882812
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stade-bollaert-delelis-far.glb",
+      "bytes": 38840,
+      "triangles": 1766,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -131.8625030517578,
+          -2,
+          -109.4540786743164
+        ],
+        "max": [
+          125.87271881103516,
+          73,
+          83.00051879882812
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-bollaert-delelis/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

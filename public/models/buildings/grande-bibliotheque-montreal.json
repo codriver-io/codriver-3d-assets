@@ -1,0 +1,176 @@
+{
+  "id": "grande-bibliotheque-montreal",
+  "name": "Grande Bibliothèque",
+  "kind": "building",
+  "origin": [
+    -73.5624,
+    45.5156
+  ],
+  "height": 27.4,
+  "padM": 75,
+  "frontageBearing": 34,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.5636251,
+          45.51564
+        ],
+        [
+          -73.5635794,
+          45.5157589
+        ],
+        [
+          -73.5634818,
+          45.5159241
+        ],
+        [
+          -73.5632548,
+          45.5161614
+        ],
+        [
+          -73.5630191,
+          45.5162298
+        ],
+        [
+          -73.5627834,
+          45.5161614
+        ],
+        [
+          -73.5625757,
+          45.5160867
+        ],
+        [
+          -73.5623719,
+          45.5160134
+        ],
+        [
+          -73.5620499,
+          45.5158618
+        ],
+        [
+          -73.5619871,
+          45.5158303
+        ],
+        [
+          -73.5613948,
+          45.5155094
+        ],
+        [
+          -73.5612465,
+          45.5153165
+        ],
+        [
+          -73.5612603,
+          45.5149368
+        ],
+        [
+          -73.5613579,
+          45.5147716
+        ],
+        [
+          -73.561425,
+          45.514707
+        ],
+        [
+          -73.5616657,
+          45.5146338
+        ],
+        [
+          -73.5619014,
+          45.5147022
+        ],
+        [
+          -73.5635275,
+          45.5154748
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -73.5628278,
+        45.5160396
+      ],
+      [
+        -73.5626223,
+        45.5159424
+      ],
+      [
+        -73.5624167,
+        45.5158452
+      ],
+      [
+        -73.5622111,
+        45.5157481
+      ],
+      [
+        -73.5620056,
+        45.5156509
+      ],
+      [
+        -73.5618,
+        45.5155538
+      ],
+      [
+        -73.5615945,
+        45.5154566
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "The national library on boulevard De Maisonneuve and rue Berri (2005): a long low volume clad in thousands of pale green glass slats between dark vertical joints, cut by bands of windows, with a tall open entrance under the overhanging south-east corner. The slats are drawn as broad courses, not one by one. The lane side is plain because no picture shows it. The library banner, the sculpture and the ground planting are left out. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/grande-bibliotheque-montreal-near.glb",
+      "bytes": 59432,
+      "triangles": 3262,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -69.69918060302734,
+          0,
+          -44.16603469848633
+        ],
+        "max": [
+          64.32781982421875,
+          27.850000381469727,
+          81.66431427001953
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/grande-bibliotheque-montreal-far.glb",
+      "bytes": 18780,
+      "triangles": 530,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -69.5837631225586,
+          0,
+          -44.05918502807617
+        ],
+        "max": [
+          64.32781982421875,
+          27.399999618530273,
+          81.58157348632812
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/grande-bibliotheque-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

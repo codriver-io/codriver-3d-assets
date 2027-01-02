@@ -2,7 +2,7 @@
 
 Green cantilever trusses, four main-span finials, curved Montréal approaches, a raised Seaway span and the occupied Île Sainte-Hélène pavilion with four towers. Revised 30 September 2026.
 
-Original procedural geometry by Codriver / 9570-6198 Québec inc. from public structural and pavilion references. Models: CC BY 4.0; source: MIT. Mapped alignments/footprint © OpenStreetMap contributors, ODbL 1.0. No captured mesh, third-party texture or simulator asset is shipped.
+Original procedural geometry by Codriver / 9570-6198 Québec inc. from public structural and pavilion references. Models: CC BY 4.0; source: CC BY 4.0. Mapped alignments/footprint © OpenStreetMap contributors, ODbL 1.0. No captured mesh, third-party texture or simulator asset is shipped.
 
 ## Geographic frame and assembly
 

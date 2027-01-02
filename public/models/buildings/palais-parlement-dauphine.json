@@ -1,0 +1,65 @@
+{
+  "id": "palais-parlement-dauphine",
+  "name": "Palais du Parlement du Dauphiné",
+  "kind": "building",
+  "origin": [
+    5.7285,
+    45.1931
+  ],
+  "height": 24.6,
+  "padM": 66,
+  "frontageBearing": 180,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The old seat of the Dauphiné parliament on place Saint-André: a cream Gothic wing begun about 1500 with the chapel corbelled out over the square, a blue-grey Renaissance wing beside it, and the wings that tripled the palace on the quay in the 1890s. The model shows the two-coloured front with its cross windows, dormers, gates and spirelet, and the whole block round its two courts. The carving is only suggested: arms, statue, niches, medallions, pinnacles and capitals are simple shapes. Window counts on the quay, on rue du Palais and on the west side are estimated from two photographs, and the walls inside the courts are plausible, not surveyed. The red window frames, roof lights and small vents are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-parlement-dauphine-near.glb",
+      "bytes": 169340,
+      "triangles": 11952,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -44.813323974609375,
+          -0.800000011920929,
+          -64.20895385742188
+        ],
+        "max": [
+          41.23984909057617,
+          24.600000381469727,
+          -3.2683072090148926
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-parlement-dauphine-far.glb",
+      "bytes": 50404,
+      "triangles": 3382,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -44.93598937988281,
+          -0.800000011920929,
+          -64.31074523925781
+        ],
+        "max": [
+          41.34782028198242,
+          24.600000381469727,
+          -3.1419687271118164
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-parlement-dauphine/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

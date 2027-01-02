@@ -13,7 +13,7 @@ Fort Langley Community Hall: yellow two-storey Classic Revival hall, white Doric
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:Fort Langley, Community Hall.jpg | James.bc | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fort_Langley,_Community_Hall.jpg; 2.jpg | File:Fort Langley Community Hall.jpg | Sunray | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Fort_Langley_Community_Hall.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

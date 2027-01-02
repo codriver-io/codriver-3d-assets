@@ -15,7 +15,7 @@ Reliant Stadium, returned to that name in August 2026: broad glazed flanks, four
 
 US Customs and Border Protection aerial exterior and VOA News/B Allen ground exterior inspected, both US federal public-domain images per Commons metadata. The Super Bowl interior is structural context only. The permanent roof and facade geometry matches the current operator/roof-manufacturer description; repair scaffolding, storm damage, event graphics and changed naming signage are excluded. No imagery redistributed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/nrg-stadium/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/nrg-stadium/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

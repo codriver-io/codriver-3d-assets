@@ -1,0 +1,67 @@
+{
+  "id": "groupama-stadium",
+  "name": "Groupama Stadium",
+  "kind": "building",
+  "origin": [
+    4.98187,
+    45.76525
+  ],
+  "height": 45.5,
+  "padM": 182,
+  "frontageBearing": 0,
+  "nearM": 900,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The home of Olympique Lyonnais, opened in January 2016 with about 59,000 seats under a broad white roof of folded panels. The model shows the roof with its rising and falling edge, the translucent strip round the opening, the thin masts and leaning concrete fins, the glass fronts on the raised terrace and the blue, red and white stands. The squares on the north and south, which stand at the terrace's level, are not modelled: the terrace ends in a wall there. Masts, fins and glass fronts are laid out evenly from photographs of the south side. Roof trusses, screens, lettering and sculptures are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/groupama-stadium-near.glb",
+      "bytes": 126440,
+      "triangles": 8208,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -128,
+          -0.6000000238418579,
+          -158.5
+        ],
+        "max": [
+          152,
+          45.900001525878906,
+          167.5
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/groupama-stadium-far.glb",
+      "bytes": 47540,
+      "triangles": 2370,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -128,
+          -0.6000000238418579,
+          -158.0404815673828
+        ],
+        "max": [
+          152,
+          45.400001525878906,
+          167.2640838623047
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/groupama-stadium/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

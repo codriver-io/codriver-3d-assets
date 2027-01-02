@@ -1,0 +1,136 @@
+{
+  "id": "abbaye-de-hautecombe",
+  "name": "Abbaye d'Hautecombe",
+  "kind": "building",
+  "origin": [
+    5.8391,
+    45.7523
+  ],
+  "height": 35,
+  "padM": 125,
+  "frontageBearing": 240,
+  "nearM": 700,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.8389927,
+          45.7527566
+        ],
+        [
+          5.8395746,
+          45.7532209
+        ],
+        [
+          5.8392117,
+          45.7530255
+        ],
+        [
+          5.8393146,
+          45.7530659
+        ],
+        [
+          5.8394861,
+          45.7531285
+        ],
+        [
+          5.839642,
+          45.7531767
+        ],
+        [
+          5.8398382,
+          45.7531558
+        ],
+        [
+          5.8404456,
+          45.7529667
+        ],
+        [
+          5.8405443,
+          45.7525914
+        ],
+        [
+          5.8402781,
+          45.7524767
+        ],
+        [
+          5.8396985,
+          45.752237
+        ],
+        [
+          5.8395252,
+          45.7521673
+        ],
+        [
+          5.8390682,
+          45.7526598
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.839155,
+        45.752479
+      ],
+      [
+        5.839026,
+        45.752634
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The abbey on the lac du Bourget where the counts and dukes of Savoy are buried, rebuilt from 1824 for King Charles-Félix in the troubadour style. The model shows the church with its carved white west front and north porch, the bell tower with its green onion, the ranges round the cloister, the long garden front with its pavilion, the chapel of Saint-André and the octagonal brick and stone phare above the lake. On the flat map the abbey stands at street level, without its rock, retaining walls and terrace garden; the barns beside it are not modelled. The statues, tracery and lace of the west front and porch are reduced to piers, hoods, gablets and pinnacles, and the steps are a simplification. The cloister arcades, the north side of the transept and the apse windows are estimated. The scaffolding and crane of the recent works are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/abbaye-de-hautecombe-near.glb",
+      "bytes": 226356,
+      "triangles": 17682,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -8.44014835357666,
+          0,
+          -90.5670394897461
+        ],
+        "max": [
+          97.45683288574219,
+          35.099998474121094,
+          3.150188684463501
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/abbaye-de-hautecombe-far.glb",
+      "bytes": 68156,
+      "triangles": 5206,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -8.196414947509766,
+          0,
+          -90.56768035888672
+        ],
+        "max": [
+          97.45747375488281,
+          35.07500076293945,
+          3.150829792022705
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/abbaye-de-hautecombe/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

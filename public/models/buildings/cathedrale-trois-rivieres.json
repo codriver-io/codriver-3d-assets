@@ -1,0 +1,65 @@
+{
+  "id": "cathedrale-trois-rivieres",
+  "name": "Cathédrale de l'Assomption de Trois-Rivières",
+  "kind": "building",
+  "origin": [
+    -72.54265,
+    46.34454
+  ],
+  "height": 75,
+  "padM": 56,
+  "frontageBearing": 200,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Gothic Revival cathedral in grey stone with one front tower and a tall copper-clad spire, built 1854-1858 to plans by Victor Bourgeau; tower completed 1904-1905.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-trois-rivieres-near.glb",
+      "bytes": 137692,
+      "triangles": 10371,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -28.65821075439453,
+          0,
+          -52.662845611572266
+        ],
+        "max": [
+          24.695737838745117,
+          75,
+          48.712154388427734
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-trois-rivieres-far.glb",
+      "bytes": 60476,
+      "triangles": 4365,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -28.542438507080078,
+          0,
+          -52.662845611572266
+        ],
+        "max": [
+          24.695737838745117,
+          75,
+          48.712154388427734
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-trois-rivieres/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

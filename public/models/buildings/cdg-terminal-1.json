@@ -1,0 +1,66 @@
+{
+  "id": "cdg-terminal-1",
+  "name": "Paris Charles de Gaulle Airport, Terminal 1",
+  "kind": "building",
+  "origin": [
+    2.541837,
+    49.0144031
+  ],
+  "height": 40.6,
+  "padM": 120,
+  "frontageBearing": 180,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Terminal 1 of Paris-Charles de Gaulle (1974): a drum of raw concrete on forked pillars over its ramps, with sunken patios in the roof ring, a car deck and an open well at the centre. The viaducts, the underground ways to the satellites, the seven satellites and the new junction building are the map's. The lift tubes across the well, the vehicles and all airline signs are left out; the terminal keeps its own name on the south side. Forks, ramp levels and course heights are set from photographs. Cityscape: checked in the app on 2026-12-30 from afar, near and at street level, day and night, with and without lane details; the ring road and the seven tunnels of the satellites meet the drum. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cdg-terminal-1-near.glb",
+      "bytes": 110932,
+      "triangles": 7284,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -93,
+          0,
+          -93
+        ],
+        "max": [
+          93,
+          40.599998474121094,
+          159.33929443359375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cdg-terminal-1-far.glb",
+      "bytes": 52620,
+      "triangles": 2864,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -93,
+          0,
+          -93
+        ],
+        "max": [
+          93,
+          40.400001525878906,
+          159.33929443359375
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cdg-terminal-1/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

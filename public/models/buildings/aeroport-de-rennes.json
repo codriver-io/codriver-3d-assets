@@ -1,0 +1,164 @@
+{
+  "id": "aeroport-de-rennes",
+  "name": "Aéroport de Rennes-Bretagne",
+  "kind": "building",
+  "origin": [
+    -1.72602,
+    48.06833
+  ],
+  "height": 13.1,
+  "padM": 75,
+  "frontageBearing": 191.6,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.7272275,
+          48.068248
+        ],
+        [
+          -1.7271245,
+          48.068613
+        ],
+        [
+          -1.7270221,
+          48.0687793
+        ],
+        [
+          -1.726775,
+          48.0688481
+        ],
+        [
+          -1.7261408,
+          48.0687679
+        ],
+        [
+          -1.725162,
+          48.0686441
+        ],
+        [
+          -1.7249149,
+          48.0685753
+        ],
+        [
+          -1.7248125,
+          48.068409
+        ],
+        [
+          -1.7249145,
+          48.068044
+        ],
+        [
+          -1.7250169,
+          48.0678777
+        ],
+        [
+          -1.725264,
+          48.0678089
+        ],
+        [
+          -1.725323,
+          48.0678029
+        ],
+        [
+          -1.725595,
+          48.0678369
+        ],
+        [
+          -1.726878,
+          48.0680129
+        ],
+        [
+          -1.7271251,
+          48.0680817
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.7254062,
+        48.0679709
+      ],
+      [
+        -1.7256362,
+        48.0680027
+      ],
+      [
+        -1.7258662,
+        48.0680344
+      ],
+      [
+        -1.7260962,
+        48.0680662
+      ],
+      [
+        -1.7263263,
+        48.068098
+      ],
+      [
+        -1.7265563,
+        48.0681297
+      ],
+      [
+        -1.7267863,
+        48.0681615
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The passenger terminal: two square halls under broad metal roofs that bow down towards the outer corners, green glazing below and louvred clerestories above, joined by a lower white link facing the apron. The airport name, airlines, aircraft, vehicles, planting and the control tower, which stands more than 100 m away, are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-de-rennes-near.glb",
+      "bytes": 55860,
+      "triangles": 3070,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -68.1621322631836,
+          0,
+          -34.529964447021484
+        ],
+        "max": [
+          65.82555389404297,
+          12.449999809265137,
+          39.51343536376953
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-de-rennes-far.glb",
+      "bytes": 19024,
+      "triangles": 724,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -68.1621322631836,
+          0,
+          -34.529964447021484
+        ],
+        "max": [
+          65.82555389404297,
+          12.449999809265137,
+          39.51343536376953
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-de-rennes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

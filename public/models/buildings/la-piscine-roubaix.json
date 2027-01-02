@@ -1,0 +1,256 @@
+{
+  "id": "la-piscine-roubaix",
+  "name": "La Piscine",
+  "kind": "building",
+  "origin": [
+    3.1674,
+    50.6922
+  ],
+  "height": 17.5,
+  "padM": 100,
+  "frontageBearing": 4.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.1677714,
+          50.6918651
+        ],
+        [
+          3.1678352,
+          50.6918651
+        ],
+        [
+          3.1678777,
+          50.6918854
+        ],
+        [
+          3.1679735,
+          50.6920143
+        ],
+        [
+          3.1679735,
+          50.6920346
+        ],
+        [
+          3.168016,
+          50.6920753
+        ],
+        [
+          3.168016,
+          50.6920957
+        ],
+        [
+          3.1680585,
+          50.6921364
+        ],
+        [
+          3.1680585,
+          50.6921567
+        ],
+        [
+          3.1681011,
+          50.6921974
+        ],
+        [
+          3.1682287,
+          50.6924077
+        ],
+        [
+          3.1682606,
+          50.6924348
+        ],
+        [
+          3.1683776,
+          50.6927333
+        ],
+        [
+          3.1684201,
+          50.6927807
+        ],
+        [
+          3.1684414,
+          50.6928825
+        ],
+        [
+          3.1684201,
+          50.6929028
+        ],
+        [
+          3.1683032,
+          50.69293
+        ],
+        [
+          3.1682393,
+          50.6929707
+        ],
+        [
+          3.1682181,
+          50.6930114
+        ],
+        [
+          3.1681649,
+          50.6930317
+        ],
+        [
+          3.1677714,
+          50.693086
+        ],
+        [
+          3.1677288,
+          50.6930588
+        ],
+        [
+          3.1676757,
+          50.6929028
+        ],
+        [
+          3.1676438,
+          50.6928621
+        ],
+        [
+          3.1675799,
+          50.6928214
+        ],
+        [
+          3.1674736,
+          50.6928011
+        ],
+        [
+          3.1672183,
+          50.6928214
+        ],
+        [
+          3.1671014,
+          50.6927333
+        ],
+        [
+          3.1670163,
+          50.6927129
+        ],
+        [
+          3.1669206,
+          50.6927129
+        ],
+        [
+          3.1667504,
+          50.6927468
+        ],
+        [
+          3.1666759,
+          50.6927468
+        ],
+        [
+          3.1666334,
+          50.6927197
+        ],
+        [
+          3.1666121,
+          50.692618
+        ],
+        [
+          3.1666759,
+          50.692584
+        ],
+        [
+          3.1668887,
+          50.6925569
+        ],
+        [
+          3.1669631,
+          50.6925366
+        ],
+        [
+          3.1670482,
+          50.6924687
+        ],
+        [
+          3.1670482,
+          50.692367
+        ],
+        [
+          3.1668887,
+          50.6921635
+        ],
+        [
+          3.1668993,
+          50.6921092
+        ],
+        [
+          3.1673991,
+          50.69196
+        ],
+        [
+          3.1675693,
+          50.6919261
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.167408,
+        50.692807
+      ],
+      [
+        3.167691,
+        50.692792
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Art Deco municipal baths of 1932, a museum since 2001: a long metal barrel vault over the pool with half-round sunburst windows at both ends, brick wings round a cloister garden, and a glass entrance under a thin flying roof beside an old brick chimney. The lettering at the entrance, the garden sculptures, planting and paths are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/la-piscine-roubaix-near.glb",
+      "bytes": 210520,
+      "triangles": 15073,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -51.87265396118164,
+          0,
+          -94.03849792480469
+        ],
+        "max": [
+          69.14530944824219,
+          17.600000381469727,
+          33.39665603637695
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/la-piscine-roubaix-far.glb",
+      "bytes": 44476,
+      "triangles": 2693,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -51.87265396118164,
+          0,
+          -93.8565444946289
+        ],
+        "max": [
+          68.96272277832031,
+          17.5,
+          33.39665603637695
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/la-piscine-roubaix/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

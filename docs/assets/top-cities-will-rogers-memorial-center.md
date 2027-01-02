@@ -16,7 +16,7 @@
 
 Michael Barera, Will Rogers Memorial Center June 2016 07, CC BY-SA 4.0: verified exterior showing the tower from the complex. Leaflet, Fort Worth Pioneer Tower 2011, CC BY-SA 3.0: verified tower exterior; shape retained through the documented 2019 relighting. Curt Teich & Company postcard, public domain: historical three-part arrangement only. Interior bust and separate equestrian-building photographs were rejected. Mural imagery, lettering and sculpture likenesses are not copied.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/will-rogers-memorial-center/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/will-rogers-memorial-center/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

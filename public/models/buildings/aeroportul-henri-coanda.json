@@ -1,0 +1,66 @@
+{
+  "id": "aeroportul-henri-coanda",
+  "name": "Henri Coandă Airport terminal",
+  "kind": "building",
+  "origin": [
+    26.077,
+    44.571
+  ],
+  "height": 30,
+  "padM": 400,
+  "frontageBearing": 264,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Bucharest's main airport at Otopeni: the arrivals hall under ten white scallop-like shells, the stepped control tower, the blue departures building with its crossed braces, and the long pier under a waving silver roof. There is no open height survey here: the plan is the mapped outline and the heights are estimated from photographs scaled on it. The upper-level road, the car park, the station and the aircraft stay with the map; the moving boarding bridges, lettering and logos are left out. The rear of the departures building and the annexes are plain because no open photograph shows them well. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroportul-henri-coanda-near.glb",
+      "bytes": 211448,
+      "triangles": 15679,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -30.895957946777344,
+          -1.100000023841858,
+          -170.12100219726562
+        ],
+        "max": [
+          401.7090759277344,
+          33,
+          322.00347900390625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroportul-henri-coanda-far.glb",
+      "bytes": 52388,
+      "triangles": 3675,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -30.895957946777344,
+          -1.100000023841858,
+          -170.12100219726562
+        ],
+        "max": [
+          401.7090759277344,
+          33,
+          322.00347900390625
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroportul-henri-coanda/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

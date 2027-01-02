@@ -1,0 +1,157 @@
+{
+  "id": "halle-aux-grains-toulouse",
+  "name": "Halle aux Grains",
+  "kind": "building",
+  "origin": [
+    1.454478,
+    43.599882
+  ],
+  "height": 20.2,
+  "padM": 40,
+  "frontageBearing": 283,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          1.4540475,
+          43.5998068
+        ],
+        [
+          1.4540759,
+          43.5998961
+        ],
+        [
+          1.4541046,
+          43.5999863
+        ],
+        [
+          1.4541334,
+          43.6000764
+        ],
+        [
+          1.4541644,
+          43.6000989
+        ],
+        [
+          1.4542931,
+          43.6001099
+        ],
+        [
+          1.4544219,
+          43.600121
+        ],
+        [
+          1.4545506,
+          43.6001321
+        ],
+        [
+          1.4545725,
+          43.6001255
+        ],
+        [
+          1.4546903,
+          43.6000458
+        ],
+        [
+          1.4548081,
+          43.5999662
+        ],
+        [
+          1.4548172,
+          43.5999503
+        ],
+        [
+          1.454781,
+          43.5998365
+        ],
+        [
+          1.4547447,
+          43.5997227
+        ],
+        [
+          1.4547137,
+          43.5997002
+        ],
+        [
+          1.4545595,
+          43.5996661
+        ],
+        [
+          1.4544054,
+          43.5996319
+        ],
+        [
+          1.4543835,
+          43.5996385
+        ],
+        [
+          1.4542745,
+          43.5996893
+        ],
+        [
+          1.4541655,
+          43.5997401
+        ],
+        [
+          1.4540566,
+          43.5997909
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The hall with its two wings and four corner pavilions; the square and its trees stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/halle-aux-grains-toulouse-near.glb",
+      "bytes": 174236,
+      "triangles": 12208,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -33.13955307006836,
+          0,
+          -29.201400756835938
+        ],
+        "max": [
+          28.86760711669922,
+          20.345165252685547,
+          29.201400756835938
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/halle-aux-grains-toulouse-far.glb",
+      "bytes": 49112,
+      "triangles": 3044,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -33.13955307006836,
+          0,
+          -29.201400756835938
+        ],
+        "max": [
+          28.86760711669922,
+          20.200000762939453,
+          29.201400756835938
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/halle-aux-grains-toulouse/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -17,7 +17,7 @@ Nottingham Council House: Portland-stone civic block, eight-column west portico 
 - [File:Nottingham Council House.jpg — Necrothesp at English Wikipedia; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Nottingham_Council_House.jpg)
 - [File:Ccl-hse-lightnight2012.JPG — Vasa1628; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Ccl-hse-lightnight2012.JPG)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/nottingham-council-house/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-1.1515366,52.9520525,-1.1470634,52.9547475.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/nottingham-council-house/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-1.1515366,52.9520525,-1.1470634,52.9547475.
 
 ## Dimensions and geographic frame
 

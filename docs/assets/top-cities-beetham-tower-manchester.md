@@ -14,7 +14,7 @@ Beetham Tower: slender glazed Manchester tower, four-metre level23 cantilever, t
 - [File:Beetham Tower seen from Bridgewater Viaduct.jpg — Michaelmazr; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Beetham_Tower_seen_from_Bridgewater_Viaduct.jpg)
 - [File:Granada Studios Building and Beetham Tower in Manchester.jpg — David Brossard; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Granada_Studios_Building_and_Beetham_Tower_in_Manchester.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/beetham-tower-manchester/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-2.2521821,53.4742822,-2.2482579,53.4766178.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/beetham-tower-manchester/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-2.2521821,53.4742822,-2.2482579,53.4766178.
 
 ## Dimensions and geographic frame
 

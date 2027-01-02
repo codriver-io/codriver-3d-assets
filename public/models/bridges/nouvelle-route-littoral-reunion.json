@@ -1,0 +1,69 @@
+{
+  "id": "nouvelle-route-littoral-reunion",
+  "name": "Nouvelle Route du Littoral",
+  "kind": "bridge",
+  "origin": [
+    55.404527,
+    -20.882112
+  ],
+  "height": 31,
+  "padM": 2800,
+  "frontageBearing": 20,
+  "rangeM": 9000,
+  "nearM": 3000,
+  "belowGradeM": 0,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "y = 0 at mean sea level; metres, +X east, +Y up, +Z south. Curve and long vertical profile baked in. Piers run down to -0.4 m; the first and last 460 m come down to the road.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The whole 5.4 km viaduct. Level and plan are measured; the box, piers and barriers follow the engineers’ published sections.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/nouvelle-route-littoral-reunion-near.glb",
+      "bytes": 2163396,
+      "triangles": 94326,
+      "drawCalls": 35,
+      "bounds": {
+        "min": [
+          -2463.789794921875,
+          -0.4000000059604645,
+          -985.6500244140625
+        ],
+        "max": [
+          2461.200439453125,
+          31.151199340820312,
+          995.9329223632812
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/nouvelle-route-littoral-reunion-far.glb",
+      "bytes": 420124,
+      "triangles": 16796,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -2463.789794921875,
+          -0.4000000059604645,
+          -985.6500244140625
+        ],
+        "max": [
+          2461.200439453125,
+          30.899999618530273,
+          995.9329223632812
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/nouvelle-route-littoral-reunion/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

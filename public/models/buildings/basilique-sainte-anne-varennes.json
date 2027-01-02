@@ -1,0 +1,65 @@
+{
+  "id": "basilique-sainte-anne-varennes",
+  "name": "Basilique Sainte-Anne de Varennes",
+  "kind": "building",
+  "origin": [
+    -73.441651,
+    45.683379
+  ],
+  "height": 51,
+  "padM": 30,
+  "frontageBearing": 216,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Grey stone parish church of 1884–1887 above the St Lawrence at Varennes, with two silver-clad spires, a rose window, apsed transepts and a round lantern dome over the crossing.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-sainte-anne-varennes-near.glb",
+      "bytes": 152308,
+      "triangles": 11151,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -25.772785186767578,
+          -0.05000000074505806,
+          -45.028079986572266
+        ],
+        "max": [
+          33.05039596557617,
+          50.900001525878906,
+          25.329669952392578
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-sainte-anne-varennes-far.glb",
+      "bytes": 46236,
+      "triangles": 3042,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -25.772785186767578,
+          0,
+          -45.028079986572266
+        ],
+        "max": [
+          33.0638313293457,
+          50.900001525878906,
+          25.1319637298584
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-sainte-anne-varennes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

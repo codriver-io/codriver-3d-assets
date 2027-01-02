@@ -11,7 +11,7 @@ Munich’s four-cylinder headquarters with four rounded office drums, a dark sep
 - [File:4 Cilindros, Múnich, Alemania, 2013-02-11, DD 04.JPG | Diego Delso | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:4_Cilindros,_M%C3%BAnich,_Alemania,_2013-02-11,_DD_04.JPG)
 - [File:4 cilindros y museo BMW, Múnich, Alemania 2012-04-28, DD 02.JPG | Diego Delso | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:4_cilindros_y_museo_BMW,_M%C3%BAnich,_Alemania_2012-04-28,_DD_02.JPG)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/bmw-headquarters/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/bmw-headquarters/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

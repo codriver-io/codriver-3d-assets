@@ -2,6 +2,7 @@ import {chromium} from 'playwright';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
+import {VIEW_ONLY_NOTE,isViewOnly,modelUrl} from '../src/view-only.js';
 const base=process.argv[2]||'http://localhost:4173',out=process.argv[3]||'tmp/browser';
 await mkdir(out,{recursive:true});
 const catalog=JSON.parse(await readFile('dist/asset-catalog.json'));
@@ -16,7 +17,7 @@ try{
  assert.equal(await page.locator('#contribute').getAttribute('href'),'https://github.com/codriver-io/codriver-3d-assets/blob/main/CONTRIBUTING.md');
  assert.ok(await page.locator('.brand img').evaluate(img=>img.complete&&img.naturalWidth>0),'Helmet logo loaded');
  await page.locator('[data-kind="building"]').click();assert.equal(await page.locator('#list .asset').count(),catalog.assets.filter(a=>a.kind==='building').length);
- await page.locator('#search').fill('Habitat');assert.equal(await page.locator('#list .asset').count(),1);
+ await page.locator('#search').fill('Habitat 67');assert.equal(await page.locator('#list .asset').count(),1);
  await page.locator('#search').fill('');await page.selectOption('#city',{label:'— — Paris'});
  assert.equal(await page.locator('#list .asset').count(),catalog.assets.filter(a=>a.kind==='building'&&a.location.includes('Paris')).length);
  await page.locator('#search').fill('not-a-real-model');assert.ok(await page.locator('#empty').isVisible());
@@ -100,26 +101,45 @@ try{
   await page.locator('#close-detail').click();
  }
  await page.emulateMedia({colorScheme:'light'});await page.setViewportSize({width:1200,height:900});
+ // The library's own card, computer and phone: note and no file for a view-only landmark, files for an ordinary one.
+ const only=catalog.assets.filter(isViewOnly),ordinary=catalog.assets.filter(a=>!isViewOnly(a)),files='a[download],a[href*=".glb"],a[href*="/models/"],a[href*="/src/peregrine/"]';
+ assert.ok(only.length&&ordinary.length);
+ for(const [width,height,card] of [[1440,1100,'#detail'],[390,844,'#mobile-detail']])for(const entry of [only[0],only.at(-1),ordinary.at(-1)]){
+  await page.setViewportSize({width,height});await page.goto(base+'/?asset='+entry.id);
+  const info=page.locator(card+' .info');await info.waitFor();assert.equal(await info.locator('h2').innerText(),entry.name);
+  await page.frameLocator(card+' iframe').locator('#metrics').filter({hasText:'triangles'}).waitFor({state:'attached'});
+  if(isViewOnly(entry)){assert.equal(await page.locator(card).locator(files).count(),0);assert.equal(await info.locator('.view-only').innerText(),VIEW_ONLY_NOTE);assert.doesNotMatch(await info.innerText(),/Model and script CC BY|Download/);}
+  else{assert.equal(await info.locator('.files a[download]').count(),Object.keys(entry.model.assets).length);assert.equal(await info.locator('.view-only').count(),0);}
+  await info.locator('.download-heading').evaluate(h=>h.scrollIntoView({block:'center',behavior:'instant'}));await page.waitForTimeout(600);
+  await page.screenshot({path:`${out}/card-${isViewOnly(entry)?'view-only':'ordinary'}-${entry.id}-${width}.png`});
+ }
+ await page.setViewportSize({width:1200,height:900});
  // Every viewer gets the same checks; several pages share the queue so the run scales with the catalog.
  // Each extra page has its own context, so a theme toggle in one viewer cannot leak into another.
+ // The viewer redraws without pause and CI draws in software, so this pass uses a small window: same checks, fewer pixels.
+ const small={width:720,height:540};await page.setViewportSize(small);
  const queue=[...catalog.assets],viewerWorkers=Math.max(1,Number(process.env.VIEWER_WORKERS)||4);
  const verifyViewers=async page=>{for(let entry;(entry=queue.shift());){try{
   await page.goto(base+'/asset-preview.html?asset='+entry.id);
   await page.waitForFunction(()=>document.querySelector('#metrics')?.textContent.includes('triangles'),null,{timeout:60000});
   assert.equal(await page.locator('#error').textContent(),'');
+  // A view-only landmark shows the note and offers no file; every other one keeps its button.
+  const offered=await page.locator('a[download],a[href*=".glb"],a[href*="/models/"]').count();
+  if(isViewOnly(entry)){assert.equal(offered,0);assert.equal(await page.locator('#view-only').textContent(),VIEW_ONLY_NOTE);assert.equal(await page.locator('#license').textContent(),'No licence granted');}
+  else{assert.equal(offered,1);assert.ok((await page.locator('#download').getAttribute('href')).startsWith(modelUrl(entry,'near')));assert.ok(await page.locator('#view-only').isHidden());assert.equal(await page.locator('#license').textContent(),'CC BY 4.0');}
   const procedural=await page.locator('#source').isEnabled();
   if(procedural)await page.selectOption('#source','procedural');
   await page.selectOption('#variant','far');await page.locator('#theme').click();
   assert.equal(await page.locator('#error').textContent(),'');
-  if(procedural){const response=page.waitForResponse(r=>r.url().includes(entry.model.assets.far.url));await page.selectOption('#source','glb');assert.equal((await response).status(),200);}
+  if(procedural){const response=page.waitForResponse(r=>r.url().includes(modelUrl(entry,'far')));await page.selectOption('#source','glb');assert.equal((await response).status(),200);}
   await page.waitForTimeout(150);assert.equal(await page.locator('#error').textContent(),'');
-  if(['pont-honore-mercier','biosphere-montreal','oratoire-saint-joseph'].includes(entry.id))await page.screenshot({path:`${out}/${entry.id}.png`});
+  if(['pont-honore-mercier','biosphere-montreal','oratoire-saint-joseph'].includes(entry.id)){await page.setViewportSize({width:1200,height:900});await page.waitForTimeout(300);await page.screenshot({path:`${out}/${entry.id}.png`});await page.setViewportSize(small);}
   report.push(entry.id);console.log('PASS viewer',entry.id);
  }catch(error){queue.length=0;error.message=`viewer ${entry.id}: ${error.message}`;throw error;}}};
  const extraPages=[];
- for(let i=1;i<viewerWorkers;i++){const context=await browser.newContext({viewport:{width:1200,height:900},colorScheme:'light'});const extra=await context.newPage();watch(extra);extraPages.push(extra);}
+ for(let i=1;i<viewerWorkers;i++){const context=await browser.newContext({viewport:small,colorScheme:'light'});const extra=await context.newPage();watch(extra);extraPages.push(extra);}
  await Promise.all([page,...extraPages].map(verifyViewers));
- await Promise.all(extraPages.map(extra=>extra.context().close()));
+ await Promise.all(extraPages.map(extra=>extra.context().close()));await page.setViewportSize({width:1200,height:900});
  assert.equal(report.length,catalog.assets.length);
  for(const source of ['glb','procedural'])for(const detail of ['near','far']){
   await page.goto(`${base}/asset-preview.html?asset=pont-jacques-cartier&view=pavilion&source=${source}&detail=${detail}&embed=1`);

@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27. Placement/footprints © OpenSt
 
 Dated March 2026 state, not a live construction feed: old membrane removed; future rigid roof not installed. Tower sections, windows, shell, seats approximate; loose construction cable bundles omitted. Cranes, winter snow and temporary equipment omitted. Grounded on the flat map, not surveyed terrain. Tesla hardware performance unmeasured. QA 2026-10-11: loose temporary cable bundles omitted; dated open-bowl construction state retained.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

@@ -1,0 +1,234 @@
+{
+  "id": "musee-unterlinden-colmar",
+  "name": "Musée Unterlinden",
+  "kind": "building",
+  "origin": [
+    7.355539,
+    48.080005
+  ],
+  "height": 23.8,
+  "padM": 82,
+  "frontageBearing": 14,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.3548508,
+          48.0794795
+        ],
+        [
+          7.3548892,
+          48.0795824
+        ],
+        [
+          7.3549385,
+          48.0796802
+        ],
+        [
+          7.3549878,
+          48.079778
+        ],
+        [
+          7.3550372,
+          48.0798757
+        ],
+        [
+          7.3550865,
+          48.0799735
+        ],
+        [
+          7.3551467,
+          48.0800711
+        ],
+        [
+          7.3552069,
+          48.0801688
+        ],
+        [
+          7.355267,
+          48.0802664
+        ],
+        [
+          7.3553272,
+          48.080364
+        ],
+        [
+          7.3553874,
+          48.0804617
+        ],
+        [
+          7.3554476,
+          48.0805593
+        ],
+        [
+          7.3554574,
+          48.0805752
+        ],
+        [
+          7.3555219,
+          48.0806749
+        ],
+        [
+          7.3555695,
+          48.0806749
+        ],
+        [
+          7.3557133,
+          48.0806331
+        ],
+        [
+          7.3558572,
+          48.0805913
+        ],
+        [
+          7.3560011,
+          48.0805496
+        ],
+        [
+          7.356145,
+          48.0805078
+        ],
+        [
+          7.3561548,
+          48.0804919
+        ],
+        [
+          7.3561284,
+          48.0803821
+        ],
+        [
+          7.356102,
+          48.0802723
+        ],
+        [
+          7.3560757,
+          48.0801625
+        ],
+        [
+          7.3560493,
+          48.0800527
+        ],
+        [
+          7.3560229,
+          48.0799429
+        ],
+        [
+          7.3559965,
+          48.0798331
+        ],
+        [
+          7.355962,
+          48.0797408
+        ],
+        [
+          7.3559107,
+          48.079648
+        ],
+        [
+          7.3558595,
+          48.0795551
+        ],
+        [
+          7.3558082,
+          48.0794622
+        ],
+        [
+          7.3557569,
+          48.0793694
+        ],
+        [
+          7.3557471,
+          48.0793535
+        ],
+        [
+          7.3557008,
+          48.0793297
+        ],
+        [
+          7.355677,
+          48.0793231
+        ],
+        [
+          7.3556098,
+          48.0793251
+        ],
+        [
+          7.3554715,
+          48.0793482
+        ],
+        [
+          7.3553333,
+          48.0793712
+        ],
+        [
+          7.355195,
+          48.0793942
+        ],
+        [
+          7.3550397,
+          48.0794256
+        ],
+        [
+          7.3548844,
+          48.079457
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The convent, the small house and the museum buildings north of the square; the canal, its steps and the theatre stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/musee-unterlinden-colmar-near.glb",
+      "bytes": 202484,
+      "triangles": 14243,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -48.6080207824707,
+          0,
+          -72.74259185791016
+        ],
+        "max": [
+          49.262752532958984,
+          23.799999237060547,
+          73.61956024169922
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/musee-unterlinden-colmar-far.glb",
+      "bytes": 43384,
+      "triangles": 2745,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -48.6080207824707,
+          0,
+          -72.74259185791016
+        ],
+        "max": [
+          49.262752532958984,
+          23.799999237060547,
+          73.61956024169922
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/musee-unterlinden-colmar/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

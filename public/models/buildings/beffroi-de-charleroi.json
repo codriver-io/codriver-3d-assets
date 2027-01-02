@@ -1,0 +1,205 @@
+{
+  "id": "beffroi-de-charleroi",
+  "name": "Charleroi Belfry and Town Hall",
+  "kind": "building",
+  "origin": [
+    4.44363,
+    50.41249
+  ],
+  "height": 70,
+  "padM": 95,
+  "frontageBearing": 123,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.4440473,
+          50.4119349
+        ],
+        [
+          4.4440734,
+          50.4119608
+        ],
+        [
+          4.4441216,
+          50.4120048
+        ],
+        [
+          4.444122,
+          50.4120137
+        ],
+        [
+          4.4440177,
+          50.4121432
+        ],
+        [
+          4.4440135,
+          50.4121426
+        ],
+        [
+          4.4437155,
+          50.4125106
+        ],
+        [
+          4.4437121,
+          50.4125111
+        ],
+        [
+          4.4437128,
+          50.4125224
+        ],
+        [
+          4.4435863,
+          50.4125293
+        ],
+        [
+          4.4435843,
+          50.4125175
+        ],
+        [
+          4.443578,
+          50.4125177
+        ],
+        [
+          4.4434597,
+          50.4123383
+        ],
+        [
+          4.443426,
+          50.4123386
+        ],
+        [
+          4.4431766,
+          50.4119579
+        ],
+        [
+          4.4432062,
+          50.4119488
+        ],
+        [
+          4.4432006,
+          50.4119401
+        ],
+        [
+          4.4431242,
+          50.4118266
+        ],
+        [
+          4.4431668,
+          50.4117823
+        ],
+        [
+          4.4434567,
+          50.4117688
+        ],
+        [
+          4.4436279,
+          50.4117614
+        ],
+        [
+          4.4436279,
+          50.4117579
+        ],
+        [
+          4.4438591,
+          50.4117473
+        ],
+        [
+          4.44391,
+          50.4117987
+        ],
+        [
+          4.4439332,
+          50.4118217
+        ],
+        [
+          4.4439902,
+          50.4118783
+        ]
+      ],
+      [
+        [
+          4.4436889,
+          50.4125234
+        ],
+        [
+          4.4436808,
+          50.4124569
+        ],
+        [
+          4.4435773,
+          50.412462
+        ],
+        [
+          4.4435853,
+          50.4125285
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 15
+  },
+  "belfry": {
+    "x": 0.2,
+    "z": -0.3,
+    "turn": 4.6,
+    "side": 7.42
+  },
+  "floor": 6.6,
+  "cornice": 16.2,
+  "parapet": 17.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at Place Charles II; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The Charleroi belfry of 1936, a brown brick shaft with slit windows, white square clocks, round balconies and tapering stone octagons under a dark pyramid, together with the town hall it belongs to: seven tall windows between columns on Place Charles II, a steep slate mansard with bronze eyes and campanile, and long wings that narrow to the foot of the tower. The ground falls by about a metre round the building. Courtyard walls and the roofs between the wings are laid out from one photograph taken from the belfry and the elevation model. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/beffroi-de-charleroi-near.glb",
+      "bytes": 246864,
+      "triangles": 17692,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -36.739986419677734,
+          0,
+          -5.642735004425049
+        ],
+        "max": [
+          35.758338928222656,
+          75.80000305175781,
+          83.48297119140625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/beffroi-de-charleroi-far.glb",
+      "bytes": 83152,
+      "triangles": 5661,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -36.739986419677734,
+          0,
+          -5.642735004425049
+        ],
+        "max": [
+          35.758338928222656,
+          75.80000305175781,
+          83.48297119140625
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/beffroi-de-charleroi/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

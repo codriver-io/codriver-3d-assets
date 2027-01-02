@@ -21,7 +21,7 @@ Origin 4.37313495,50.826958; +X east/+Y up/+Z south, y=0 local exterior grade. R
 - [File:Ancien Institut national de Radiodiffusion - vue d'ensemble.JPG — Busoni — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Ancien_Institut_national_de_Radiodiffusion_-_vue_d%27ensemble.JPG)
 - [File:Flagey building 2013-09 --19.jpg — Zinneke — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Flagey_building_2013-09_--19.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

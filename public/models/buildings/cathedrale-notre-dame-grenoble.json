@@ -1,0 +1,173 @@
+{
+  "id": "cathedrale-notre-dame-grenoble",
+  "name": "Cathédrale Notre-Dame de Grenoble",
+  "kind": "building",
+  "origin": [
+    5.7322,
+    45.1925
+  ],
+  "height": 34.35,
+  "padM": 60,
+  "frontageBearing": 298.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.7315762,
+          45.1926376
+        ],
+        [
+          5.7315856,
+          45.1926535
+        ],
+        [
+          5.7316634,
+          45.1927234
+        ],
+        [
+          5.7317413,
+          45.1927933
+        ],
+        [
+          5.7318382,
+          45.1928448
+        ],
+        [
+          5.7319351,
+          45.1928964
+        ],
+        [
+          5.7319801,
+          45.1928964
+        ],
+        [
+          5.7320817,
+          45.1928574
+        ],
+        [
+          5.7321943,
+          45.1928041
+        ],
+        [
+          5.7323068,
+          45.1927509
+        ],
+        [
+          5.732438,
+          45.1926883
+        ],
+        [
+          5.7324474,
+          45.1926724
+        ],
+        [
+          5.732454,
+          45.1925885
+        ],
+        [
+          5.7324606,
+          45.1925047
+        ],
+        [
+          5.7324672,
+          45.1924208
+        ],
+        [
+          5.7324519,
+          45.192383
+        ],
+        [
+          5.7324107,
+          45.1923573
+        ],
+        [
+          5.7323159,
+          45.1923329
+        ],
+        [
+          5.7321332,
+          45.1923613
+        ],
+        [
+          5.7320805,
+          45.1923785
+        ],
+        [
+          5.7319827,
+          45.1924198
+        ],
+        [
+          5.731885,
+          45.1924611
+        ],
+        [
+          5.7317852,
+          45.1925147
+        ],
+        [
+          5.7316854,
+          45.1925682
+        ],
+        [
+          5.7315856,
+          45.1926217
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The cathedral of Grenoble on Place Notre-Dame. The model shows the bell tower of the thirteenth century with its great porch, clock and three storeys of brick openings, the pink house with a flamboyant Gothic doorway beside it, the long tiled nave and its aisles, and the church of Saint-Hugues with its brick gable and low porch. No photograph shows the courtyard side, the choir or the north side, so their windows are evenly spaced guesses under roofs measured on LiDAR. The iron cross on the tower is estimated from photographs. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-notre-dame-grenoble-near.glb",
+      "bytes": 130532,
+      "triangles": 8886,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -46.70988845825195,
+          0,
+          -39.70956039428711
+        ],
+        "max": [
+          18.560565948486328,
+          34.349998474121094,
+          18.948631286621094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-notre-dame-grenoble-far.glb",
+      "bytes": 35448,
+      "triangles": 1876,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -46.70988845825195,
+          0,
+          -39.70956039428711
+        ],
+        "max": [
+          18.560565948486328,
+          34.349998474121094,
+          18.948631286621094
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-notre-dame-grenoble/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

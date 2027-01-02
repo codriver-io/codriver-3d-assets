@@ -28,7 +28,7 @@ Origin 4.87204,52.337804; +X east/+Y up/+Z south, y=0 local exterior grade. Rota
 - [Bestand:Kantoortoren Viñoly in Amsterdam-Zuid.jpg — Choinowski — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Kantoortoren_Vi%C3%B1oly_in_Amsterdam-Zuid.jpg)
 - [Bestand:WTCAmsterdam3.jpg — Geen machineleesbare auteur aanwezig. Op basis van auteursrechtclaims wordt auteur Migdejong aangenomen. — Public domain](https://commons.wikimedia.org/wiki/File:WTCAmsterdam3.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

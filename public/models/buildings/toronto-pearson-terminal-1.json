@@ -1,0 +1,71 @@
+{
+  "id": "toronto-pearson-terminal-1",
+  "name": "Toronto Pearson Airport Terminal 1",
+  "kind": "building",
+  "origin": [
+    -79.6122,
+    43.6813
+  ],
+  "height": 70,
+  "padM": 580,
+  "frontageBearing": 358,
+  "centre": [
+    53.2,
+    -199.2
+  ],
+  "front": 193.9,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Toronto Pearson Terminal 1: the great hall as a slice of a ring under one shallow curved metal roof, eleven glazed strips fanned across it, tall glass towards the kerb with tall white props that lean slightly inwards, arched glazed ends, the round apron control tower with its two-storey drum and flared cab behind, and the curving concourse with its long piers. Signs, airline names, aircraft and loading bridges are left out. The raised departures road, its kerb canopies, the two footbridges, the parking garage and the people-mover station stay as mapped. Ground level is taken at the apron; the landside road lies about 5 m lower in reality. The round ends of the south pier are simplified and their height is assumed, because the surface model has a gap there. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/toronto-pearson-terminal-1-near.glb",
+      "bytes": 369812,
+      "triangles": 31756,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -421.77703857421875,
+          -0.08488746732473373,
+          -219.44171142578125
+        ],
+        "max": [
+          432,
+          70,
+          554
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/toronto-pearson-terminal-1-far.glb",
+      "bytes": 70668,
+      "triangles": 5496,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -421.77703857421875,
+          -0.12126781046390533,
+          -219.44171142578125
+        ],
+        "max": [
+          432,
+          70,
+          554
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/toronto-pearson-terminal-1/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

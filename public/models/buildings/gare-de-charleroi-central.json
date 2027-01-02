@@ -1,0 +1,65 @@
+{
+  "id": "gare-de-charleroi-central",
+  "name": "Charleroi-Central station",
+  "kind": "building",
+  "origin": [
+    4.438783,
+    50.404911
+  ],
+  "height": 22.2,
+  "padM": 100,
+  "frontageBearing": 9.3,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Charleroi's 1874 station building facing the Sambre: the tall gabled stone centre with its great glazed arch, fan-shaped glazing and clock, giant pilasters and raking cornice, the two-storey wings under dark roofs, the mansard-roofed end pavilions, low end annexes and the platform canopy behind. The station lettering and railway logo are left out; the clock face is plain. Carved ornament is simplified, rear and side openings are schematic, and the flag poles, signs and bus station are omitted. The footbridge wing to the north-east is left to the map. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-charleroi-central-near.glb",
+      "bytes": 80384,
+      "triangles": 5218,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -78.5218505859375,
+          0,
+          -3.7925570011138916
+        ],
+        "max": [
+          70.67005157470703,
+          22.200000762939453,
+          45.834983825683594
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-charleroi-central-far.glb",
+      "bytes": 31400,
+      "triangles": 1810,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -78.5218505859375,
+          0,
+          -3.7925570011138916
+        ],
+        "max": [
+          70.67005157470703,
+          22.200000762939453,
+          45.834983825683594
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-charleroi-central/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

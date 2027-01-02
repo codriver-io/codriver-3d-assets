@@ -56,7 +56,7 @@ Portzamparc’s elevated boot-shaped office tower: pale green glass shaft, slant
 - [2.jpg | File:Lille Europe (1).jpg | Remi Jouan | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Lille_Europe_(1).jpg)
 - [4.jpg | File:Tour de Lille 2.jpg | kallerna | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tour_de_Lille_2.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

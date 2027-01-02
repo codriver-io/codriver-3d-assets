@@ -1,0 +1,67 @@
+{
+  "id": "aeroport-bordeaux-merignac",
+  "name": "Aéroport de Bordeaux-Mérignac",
+  "kind": "building",
+  "origin": [
+    -0.7016,
+    44.831
+  ],
+  "height": 47.7,
+  "padM": 40,
+  "nearM": 750,
+  "frontageBearing": 45,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Bordeaux’s airport terminal: the wide dark flat-roofed Hall B of 1996 with its glazed front on the raised departures road, Hall A with six glass roof lanterns, the older office slab, and the white control tower with its tilted ring and dark glass cab. Shows the terminal before the building works between the two halls (planned until 2029). The low-cost terminal, the long regional jetty, the hangars, the jet bridges’ moving parts and the raised departures road are left to the map. Facade divisions are estimated: few street-level photographs are free to use. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-bordeaux-merignac-near.glb",
+      "bytes": 169016,
+      "triangles": 12248,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -171.68553161621094,
+          0,
+          -176.49249267578125
+        ],
+        "max": [
+          66.9630126953125,
+          47.70000076293945,
+          170.90771484375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-bordeaux-merignac-far.glb",
+      "bytes": 73884,
+      "triangles": 4806,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -171.8976593017578,
+          0,
+          -175.71603393554688
+        ],
+        "max": [
+          66.9630126953125,
+          47.70000076293945,
+          171.11984252929688
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-bordeaux-merignac/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

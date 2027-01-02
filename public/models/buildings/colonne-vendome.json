@@ -1,0 +1,65 @@
+{
+  "id": "colonne-vendome",
+  "name": "Colonne Vendôme",
+  "kind": "building",
+  "origin": [
+    2.3295,
+    48.8675
+  ],
+  "height": 44.5,
+  "padM": 20,
+  "frontageBearing": 33,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Bronze column raised between 1806 and 1810 in the middle of Place Vendôme with the metal of captured cannons. A spiral of battle scenes climbs 22 turns to a platform and a statue of Napoleon dressed as a Roman emperor. The battle scenes are suggested by small raised shapes along the spiral, and the trophies on the pedestal by low mounds. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/colonne-vendome-near.glb",
+      "bytes": 137100,
+      "triangles": 10454,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -9.956576347351074,
+          0,
+          -1.9565764665603638
+        ],
+        "max": [
+          0.5565764904022217,
+          44.5,
+          8.5565767288208
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/colonne-vendome-far.glb",
+      "bytes": 28516,
+      "triangles": 1401,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -9.956576347351074,
+          0,
+          -1.9565764665603638
+        ],
+        "max": [
+          0.5565764904022217,
+          44.5,
+          8.5565767288208
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/colonne-vendome/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

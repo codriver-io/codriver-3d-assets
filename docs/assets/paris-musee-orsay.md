@@ -2,7 +2,7 @@
 
 ## Provenance and geometry
 
-Original procedural geometry commissioned for Codriver on 2026-09-29, authored as MIT source; exported models are CC BY 4.0, © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap contributors’ data, ODbL 1.0 ([notice](https://www.openstreetmap.org/copyright)). Institutional pages and photographs informed visual interpretation; no third-party mesh, image or texture is in the output.
+Original procedural geometry commissioned for Codriver on 2026-09-29, authored as CC BY 4.0 source; exported models are CC BY 4.0, © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap contributors’ data, ODbL 1.0 ([notice](https://www.openstreetmap.org/copyright)). Institutional pages and photographs informed visual interpretation; no third-party mesh, image or texture is in the output.
 
 - Primary source: [Musée d’Orsay institution](https://www.musee-orsay.fr/en/node/385/architecture).
 - Visual comparison: [exterior / aerial reference](https://www.musee-orsay.fr/fr/oeuvres/projet-de-gare-sur-le-quai-dorsay-elevation-du-pavillon-central-de-la-facade-cote-seine-58010). The image is linked as reference only and is not redistributed.

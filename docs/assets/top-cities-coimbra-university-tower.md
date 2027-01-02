@@ -12,7 +12,7 @@ Original Baroque University of Coimbra clock tower: narrow limestone shaft, open
 - [File:Coimbra December 2011-19a.jpg — Alvesgaspar; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Coimbra_December_2011-19a.jpg)
 - [File:Universidade de Coimbra (53561582378).jpg — xiquinhosilva; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Universidade_de_Coimbra_(53561582378).jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

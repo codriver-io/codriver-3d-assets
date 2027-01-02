@@ -1,0 +1,143 @@
+{
+  "id": "viaduc-de-caronte",
+  "name": "Viaduc de Caronte",
+  "kind": "bridge",
+  "origin": [
+    5.02514,
+    43.40011
+  ],
+  "height": 33.9,
+  "padM": 600,
+  "nearM": 1500,
+  "rangeM": 5000,
+  "frontageBearing": 264,
+  "centre": [
+    -32.56,
+    -284.86
+  ],
+  "axisDeg": 83.75,
+  "footprintless": true,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.0247633,
+          43.4032403
+        ],
+        [
+          5.0247794,
+          43.4031331
+        ],
+        [
+          5.0245582,
+          43.4031155
+        ],
+        [
+          5.024542,
+          43.4032227
+        ]
+      ],
+      [
+        [
+          5.024836,
+          43.4027581
+        ],
+        [
+          5.0248602,
+          43.4025973
+        ],
+        [
+          5.0246389,
+          43.4025797
+        ],
+        [
+          5.0246147,
+          43.4027405
+        ]
+      ],
+      [
+        [
+          5.0249167,
+          43.4022223
+        ],
+        [
+          5.0249329,
+          43.4021151
+        ],
+        [
+          5.0247116,
+          43.4020975
+        ],
+        [
+          5.0246955,
+          43.4022047
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.0247374,
+        43.4026689
+      ],
+      [
+        5.0245899,
+        43.4026571
+      ]
+    ],
+    "datum": "median",
+    "featherM": 3
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Railway viaduct over the canal de Caronte: a 114 m swing span of two steel trusses that rise over a round stone pier, between ten blue-grey lattice deck spans on tapered stone piers and two masonry abutments, 947 m from bank to bank. Rail only: no road surface, no signals, masts or trains. The swing span is shown closed. The model is one rigid level just above sea level; the banks of the abutments are short earth slopes. Cityscape: tested, pass with one weak point: the map's own railway deck shows under the viaduct. Full 3D world: tested, pass with one weak point: the map's own railway deck shows under the viaduct.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/viaduc-de-caronte-near.glb",
+      "bytes": 190240,
+      "triangles": 13662,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -70.36139678955078,
+          0,
+          -477.5695495605469
+        ],
+        "max": [
+          66.74029541015625,
+          33.900001525878906,
+          469.3919677734375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/viaduc-de-caronte-far.glb",
+      "bytes": 67356,
+      "triangles": 4124,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -70.36139678955078,
+          0,
+          -477.5695495605469
+        ],
+        "max": [
+          66.74029541015625,
+          33.900001525878906,
+          469.3919677734375
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/viaduc-de-caronte/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

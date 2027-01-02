@@ -1,0 +1,65 @@
+{
+  "id": "porte-saint-denis",
+  "name": "Porte Saint-Denis",
+  "kind": "building",
+  "origin": [
+    2.35271,
+    48.86978
+  ],
+  "height": 25,
+  "padM": 25,
+  "frontageBearing": 20,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Triumphal arch built in 1672 for Louis XIV on the site of a gate in the old city wall. One great arch stands between two tall obelisks hung with trophies, under a long battle relief and a deep bracketed cornice. Trophies, figures and the battle scenes are simplified mounds, and the Latin inscription is left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-saint-denis-near.glb",
+      "bytes": 112196,
+      "triangles": 7452,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -14.088132858276367,
+          0,
+          -8.470011711120605
+        ],
+        "max": [
+          14.088132858276367,
+          25.049999237060547,
+          8.470011711120605
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-saint-denis-far.glb",
+      "bytes": 30668,
+      "triangles": 1372,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -14.088132858276367,
+          0,
+          -8.470011711120605
+        ],
+        "max": [
+          14.088132858276367,
+          25.049999237060547,
+          8.470011711120605
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-saint-denis/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

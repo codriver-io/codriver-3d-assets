@@ -1,0 +1,140 @@
+{
+  "id": "basilique-sainte-therese-lisieux",
+  "name": "Basilique Sainte-Thérèse de Lisieux",
+  "kind": "building",
+  "origin": [
+    0.2364,
+    49.1396
+  ],
+  "height": 92,
+  "padM": 90,
+  "frontageBearing": 255.3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          0.235486,
+          49.139964
+        ],
+        [
+          0.235858,
+          49.140028
+        ],
+        [
+          0.236276,
+          49.138986
+        ],
+        [
+          0.235904,
+          49.138922
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        0.235688,
+        49.139813
+      ],
+      [
+        0.235758,
+        49.13964
+      ],
+      [
+        0.235898,
+        49.139292
+      ],
+      [
+        0.235967,
+        49.139118
+      ],
+      [
+        0.235816,
+        49.139742
+      ],
+      [
+        0.236025,
+        49.139221
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4,
+    "terraces": [
+      {
+        "ring": [
+          [
+            0.236041,
+            49.139818
+          ],
+          [
+            0.237356,
+            49.140044
+          ],
+          [
+            0.237614,
+            49.139401
+          ],
+          [
+            0.236299,
+            49.139175
+          ]
+        ],
+        "offsetM": 5.5,
+        "featherM": 6
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The pilgrimage basilica on the hill above Lisieux, begun in 1929 and consecrated in 1954: a pale stone Latin cross with a great arched porch between two octagonal towers, a stone dome on an arcaded drum, slate roofs, a glazed copper apse and two cloister galleries ending in small domed pavilions. The figures, reliefs, inscriptions and mosaics are suggested as simple raised shapes, not copied. The separate bell tower of 1975, 95 m to the south-west, stays with the map. The published height of the dome is 97 m; the laser model reaches 90.7 m above the forecourt and may miss the thin cross, so the measured figure is used. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-sainte-therese-lisieux-near.glb",
+      "bytes": 330716,
+      "triangles": 24235,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -40.93840026855469,
+          -0.6000000238418579,
+          -47.058258056640625
+        ],
+        "max": [
+          76.64242553710938,
+          92.0999984741211,
+          67.18292236328125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-sainte-therese-lisieux-far.glb",
+      "bytes": 84796,
+      "triangles": 5528,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -40.93840026855469,
+          -0.6000000238418579,
+          -47.058258056640625
+        ],
+        "max": [
+          76.64242553710938,
+          92.0999984741211,
+          67.18292236328125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-sainte-therese-lisieux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

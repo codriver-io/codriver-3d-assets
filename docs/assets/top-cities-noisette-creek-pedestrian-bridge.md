@@ -11,7 +11,7 @@ Current 2022 Riverfront Park to Battery Park crossing, also called Battery Park 
 - Designer aerials [4.png](https://www.thomasandhutton.com/wp-content/uploads/2023/09/4.png) and [1.png](https://www.thomasandhutton.com/wp-content/uploads/2023/09/1.png), both on the project page: **all rights reserved, reference-only, not redistributed**. Both viewed locally and verified as the completed Noisette structure from its curve, white paired arches, platform and park shoreline. Photos remain in `/tmp/chs2/`; never traced as a texture or plan outline.
 - [City of North Charleston Flickr 52490752215](https://www.flickr.com/photos/northcharleston/52490752215): North Charleston, **CC BY-SA 2.0**, verified on its page and Flickr oEmbed license response. Image CDN returned HTTP 403, so this image is not claimed as viewed or used for geometric comparison.
 
-No usable Commons images were located. Coordinator explicitly approved the two designer photographs as comparison-only references. No photograph is committed; no scan, mesh, texture or lettering is imported. Code/docs MIT and original models CC BY 4.0 with precedent commissioned-model credit. No agent accepts contributor terms or fabricates product permission.
+No usable Commons images were located. Coordinator explicitly approved the two designer photographs as comparison-only references. No photograph is committed; no scan, mesh, texture or lettering is imported. Code CC BY 4.0, docs MIT and original models CC BY 4.0 with precedent commissioned-model credit. No agent accepts contributor terms or fabricates product permission.
 
 ## Dimensions and uncertainty
 

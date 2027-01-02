@@ -1,0 +1,125 @@
+{
+  "id": "viaduc-d-austerlitz",
+  "name": "Viaduc d'Austerlitz",
+  "kind": "bridge",
+  "origin": [
+    2.36785,
+    48.84354
+  ],
+  "height": 22.3,
+  "padM": 30,
+  "frontageBearing": 318,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.366889,
+          48.84312
+        ],
+        [
+          2.367042,
+          48.84321
+        ],
+        [
+          2.367269,
+          48.843042
+        ],
+        [
+          2.367116,
+          48.842952
+        ],
+        [
+          2.366889,
+          48.84312
+        ]
+      ],
+      [
+        [
+          2.368451,
+          48.844034
+        ],
+        [
+          2.368604,
+          48.844123
+        ],
+        [
+          2.368831,
+          48.843955
+        ],
+        [
+          2.368678,
+          48.843865
+        ],
+        [
+          2.368451,
+          48.844034
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.369149,
+        48.844274
+      ],
+      [
+        2.366553,
+        48.842611
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The single 140 m steel arch that has carried metro line 5 over the Seine since 1904, with no pier in the river. The arches pass through the deck to their hinges between four stone pylons, and the line curves away on the right bank. The cast ornaments are plain lattice and small raised shapes, the tablets are blank, and the number of iron columns under the land spans is estimated. Cityscape: verified; the base map still draws the metro tracks flat on the ground and water below. Full 3D world: verified, same remark.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/viaduc-d-austerlitz-near.glb",
+      "bytes": 312072,
+      "triangles": 22398,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -130.6085662841797,
+          -2.5999999046325684,
+          -123.58546447753906
+        ],
+        "max": [
+          81.39968872070312,
+          22.2099609375,
+          113.59466552734375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/viaduc-d-austerlitz-far.glb",
+      "bytes": 87376,
+      "triangles": 5478,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -130.3919219970703,
+          -2.5999999046325684,
+          -123.58546447753906
+        ],
+        "max": [
+          81.05968475341797,
+          22.39970588684082,
+          113.34244537353516
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/viaduc-d-austerlitz/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "pont-jacques-chaban-delmas",
+  "name": "Pont Jacques-Chaban-Delmas",
+  "kind": "bridge",
+  "origin": [
+    -0.5517,
+    44.8585
+  ],
+  "height": 77,
+  "padM": 300,
+  "nearM": 1200,
+  "rangeM": 6000,
+  "frontageBearing": 145,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the flat map and, on terrain, sea level (absolute-deck policy): deck crown 12.6 m on the flat map, 15.6 m on terrain. Metres, +X east, +Y up, +Z south.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The lift bridge of 2013: two pairs of slim concrete towers, 77 m high with a sweeping cut at the top and a glazed stair on the outer nose, carry a 117 m white steel span that rises for cruise ships; the footways run outside the towers across open slots. Shown with the span down, as traffic uses it. The lifting machinery, the counterweights inside the towers, barriers and the tram reservation signs are left out. Tower lighting changes with the tide in reality; here it keeps one colour at night. Cityscape: not tested yet. Full 3D world: not tested yet.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-jacques-chaban-delmas-near.glb",
+      "bytes": 501344,
+      "triangles": 15942,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -164.74156188964844,
+          -0.04570111632347107,
+          -187.1485137939453
+        ],
+        "max": [
+          175.080322265625,
+          76.99976348876953,
+          262.585693359375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-jacques-chaban-delmas-far.glb",
+      "bytes": 178016,
+      "triangles": 4950,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -164.74156188964844,
+          0,
+          -187.1485137939453
+        ],
+        "max": [
+          175.080322265625,
+          76.9978256225586,
+          262.585693359375
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-jacques-chaban-delmas/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

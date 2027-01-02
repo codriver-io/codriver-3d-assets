@@ -1,0 +1,67 @@
+{
+  "id": "basilique-saint-epvre-nancy",
+  "name": "Basilique Saint-Epvre",
+  "kind": "building",
+  "origin": [
+    6.17994,
+    48.69587
+  ],
+  "height": 87,
+  "padM": 40,
+  "frontageBearing": 336,
+  "nearM": 700,
+  "rangeM": 2800,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Statues and tracery are suggested, not copied. The bronze figures on the steps are left out.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-saint-epvre-nancy-near.glb",
+      "bytes": 259968,
+      "triangles": 18735,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -29.084665298461914,
+          -2.9000000953674316,
+          -45.22515106201172
+        ],
+        "max": [
+          27.478689193725586,
+          87,
+          40.37631607055664
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-saint-epvre-nancy-far.glb",
+      "bytes": 68764,
+      "triangles": 4383,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -28.91985321044922,
+          -2.9000000953674316,
+          -44.82160568237305
+        ],
+        "max": [
+          27.249950408935547,
+          87,
+          40.37631607055664
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-saint-epvre-nancy/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

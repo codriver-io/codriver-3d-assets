@@ -1,0 +1,72 @@
+{
+  "id": "galeries-lafayette-haussmann",
+  "name": "Galeries Lafayette Haussmann",
+  "kind": "building",
+  "origin": [
+    2.332,
+    48.8737
+  ],
+  "height": 48.4,
+  "padM": 14,
+  "nearM": 800,
+  "frontageBearing": 191.8,
+  "centre": [
+    15,
+    5
+  ],
+  "axisDeg": 191.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The flagship department store on boulevard Haussmann (Georges Chedanne and Ferdinand Chanut, from 1907): long stone fronts with balconies over a red awning, bright glazed floors stepped back above them, and the great glass dome of 1912 sunk in the roof terrace. Signs, posters and lettering are left out. Roof plant is simplified. The men’s and home stores across the street stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/galeries-lafayette-haussmann-near.glb",
+      "bytes": 230448,
+      "triangles": 16990,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -53.49881362915039,
+          0,
+          -54.1866455078125
+        ],
+        "max": [
+          82.93231964111328,
+          48.400001525878906,
+          67.98712921142578
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/galeries-lafayette-haussmann-far.glb",
+      "bytes": 59296,
+      "triangles": 4448,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -53.49881362915039,
+          0,
+          -54.1866455078125
+        ],
+        "max": [
+          82.93231964111328,
+          48.400001525878906,
+          67.98712921142578
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/galeries-lafayette-haussmann/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

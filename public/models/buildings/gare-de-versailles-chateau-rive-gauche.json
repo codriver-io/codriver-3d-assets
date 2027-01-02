@@ -1,0 +1,167 @@
+{
+  "id": "gare-de-versailles-chateau-rive-gauche",
+  "name": "Gare de Versailles Château Rive Gauche",
+  "kind": "building",
+  "origin": [
+    2.1292,
+    48.8001
+  ],
+  "height": 11,
+  "padM": 30,
+  "frontageBearing": 247,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.1283289,
+          48.8001527
+        ],
+        [
+          2.1284328,
+          48.800319
+        ],
+        [
+          2.1284921,
+          48.8004104
+        ],
+        [
+          2.1286676,
+          48.8006807
+        ],
+        [
+          2.1286933,
+          48.8007202
+        ],
+        [
+          2.128944,
+          48.800789
+        ],
+        [
+          2.1291947,
+          48.8007202
+        ],
+        [
+          2.1292984,
+          48.800691
+        ],
+        [
+          2.12961,
+          48.8006032
+        ],
+        [
+          2.1297139,
+          48.8004369
+        ],
+        [
+          2.1295442,
+          48.8000997
+        ],
+        [
+          2.1294403,
+          48.7999334
+        ],
+        [
+          2.1293905,
+          48.7998576
+        ],
+        [
+          2.1291398,
+          48.7997888
+        ],
+        [
+          2.1288891,
+          48.7998576
+        ],
+        [
+          2.1284328,
+          48.7999864
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.1286188,
+        48.8000686
+      ],
+      [
+        2.1286071,
+        48.8000869
+      ],
+      [
+        2.1285954,
+        48.8001052
+      ],
+      [
+        2.1285836,
+        48.8001236
+      ],
+      [
+        2.1285719,
+        48.8001419
+      ],
+      [
+        2.1285602,
+        48.8001602
+      ],
+      [
+        2.1285484,
+        48.8001786
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The terminus nearest the palace of Versailles: two long yellow-brick ranges ending in iron-and-glass gables between stone piers, joined by a glazed concourse screen of eight flat arches along the avenue. The station name is only a row of blank pale strips; clocks, posters and street furniture are left out, as are the tracks and the long platform canopies. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-versailles-chateau-rive-gauche-near.glb",
+      "bytes": 89208,
+      "triangles": 6080,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -39.082332611083984,
+          0,
+          -51.414756774902344
+        ],
+        "max": [
+          12.009788513183594,
+          11,
+          7.975456237792969
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-versailles-chateau-rive-gauche-far.glb",
+      "bytes": 20320,
+      "triangles": 926,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -39.082332611083984,
+          0,
+          -51.414756774902344
+        ],
+        "max": [
+          12.009788513183594,
+          11,
+          7.975456237792969
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-versailles-chateau-rive-gauche/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

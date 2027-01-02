@@ -12,7 +12,7 @@ The restored one-story 1904 Braselton Brothers retail store: eight white-framed 
 
 Two completed, restored exterior photographs inspected: copyright The 1904 2022 (published by Traditions of Braselton) and copyright Braselton Visitors Bureau Authority 2023 courtyard (operator site). Both all rights reserved, comparison-only. Commons result Braselton Brothers Department Store Warehouse Oct 2012 is a different, two-story building and was rejected. Painted lettering, shop signs, logos and murals omitted; fascia remains blank.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/braselton-brothers-store/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/braselton-brothers-store/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

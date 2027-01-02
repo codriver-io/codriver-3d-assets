@@ -1,0 +1,290 @@
+{
+  "id": "palais-de-tokyo",
+  "name": "Palais de Tokyo",
+  "kind": "building",
+  "origin": [
+    2.2972,
+    48.8643
+  ],
+  "height": 23.2,
+  "padM": 16,
+  "nearM": 800,
+  "frontageBearing": 162.2,
+  "centre": [
+    0,
+    5
+  ],
+  "axisDeg": -17.8,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.29638,
+          48.8635384
+        ],
+        [
+          2.2964517,
+          48.8635384
+        ],
+        [
+          2.2966361,
+          48.8635858
+        ],
+        [
+          2.2967692,
+          48.8636062
+        ],
+        [
+          2.2968511,
+          48.8636333
+        ],
+        [
+          2.296974,
+          48.8637215
+        ],
+        [
+          2.297015,
+          48.8637351
+        ],
+        [
+          2.2971891,
+          48.8637418
+        ],
+        [
+          2.297312,
+          48.8637758
+        ],
+        [
+          2.297353,
+          48.8637758
+        ],
+        [
+          2.2975373,
+          48.8638165
+        ],
+        [
+          2.297609,
+          48.8638572
+        ],
+        [
+          2.2976909,
+          48.8638775
+        ],
+        [
+          2.2977626,
+          48.8638775
+        ],
+        [
+          2.2978036,
+          48.8638639
+        ],
+        [
+          2.2979675,
+          48.8638639
+        ],
+        [
+          2.2983157,
+          48.8639385
+        ],
+        [
+          2.2983874,
+          48.863986
+        ],
+        [
+          2.2984898,
+          48.8640199
+        ],
+        [
+          2.2985,
+          48.8640606
+        ],
+        [
+          2.2985307,
+          48.8640878
+        ],
+        [
+          2.2985,
+          48.8642438
+        ],
+        [
+          2.2984795,
+          48.8642506
+        ],
+        [
+          2.2984488,
+          48.8643048
+        ],
+        [
+          2.2984283,
+          48.8643116
+        ],
+        [
+          2.2983976,
+          48.8643659
+        ],
+        [
+          2.2983771,
+          48.8643726
+        ],
+        [
+          2.2981006,
+          48.8647186
+        ],
+        [
+          2.2980494,
+          48.8647457
+        ],
+        [
+          2.2979265,
+          48.8647457
+        ],
+        [
+          2.2973018,
+          48.8647186
+        ],
+        [
+          2.2972403,
+          48.864705
+        ],
+        [
+          2.2971993,
+          48.8646711
+        ],
+        [
+          2.2971379,
+          48.8646507
+        ],
+        [
+          2.2970969,
+          48.8646507
+        ],
+        [
+          2.2969638,
+          48.8646168
+        ],
+        [
+          2.2967897,
+          48.8646304
+        ],
+        [
+          2.296677,
+          48.8646779
+        ],
+        [
+          2.2960011,
+          48.8646507
+        ],
+        [
+          2.2958884,
+          48.864644
+        ],
+        [
+          2.2958577,
+          48.8646304
+        ],
+        [
+          2.2958475,
+          48.8645693
+        ],
+        [
+          2.2959192,
+          48.8644405
+        ],
+        [
+          2.2959192,
+          48.8644133
+        ],
+        [
+          2.2960421,
+          48.8641895
+        ],
+        [
+          2.2960421,
+          48.8641624
+        ],
+        [
+          2.2961547,
+          48.8639589
+        ],
+        [
+          2.2961547,
+          48.8639318
+        ],
+        [
+          2.2962674,
+          48.8637283
+        ],
+        [
+          2.2963288,
+          48.8635791
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.296984,
+        48.864108
+      ],
+      [
+        2.296724,
+        48.864053
+      ]
+    ],
+    "datum": "median",
+    "featherM": 15
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The twin museum palace built for the 1937 International Exposition (Dondel, Aubert, Viard and Dastugue): a tall portico of plain columns round an open court, steps and carved walls down to an esplanade with a long pool, and two curved wings towards the Seine. The west wing is the Palais de Tokyo, the east wing the Musée d'Art Moderne de Paris. The carved walls are suggested with plain mounds, not copied. The statues are reduced to a few silhouettes. Terrace furniture is left out. The ground falls from avenue du Président Wilson to the river; the model has one level, the esplanade, and in Full 3D world it stands at the middle of the slope. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-de-tokyo-near.glb",
+      "bytes": 73352,
+      "triangles": 4017,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -95.26171112060547,
+          0,
+          -45.82992935180664
+        ],
+        "max": [
+          93.562255859375,
+          23.200000762939453,
+          80.91687774658203
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-de-tokyo-far.glb",
+      "bytes": 36168,
+      "triangles": 1906,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -95.26171112060547,
+          -2.220446049250313e-16,
+          -45.82992935180664
+        ],
+        "max": [
+          93.562255859375,
+          23.200000762939453,
+          80.91687774658203
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-de-tokyo/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

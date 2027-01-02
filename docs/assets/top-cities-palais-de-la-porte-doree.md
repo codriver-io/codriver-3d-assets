@@ -11,7 +11,7 @@ Long1931 Art Deco palace with a genuine deep colonnade, stepped centre canopy, b
 - [Reference photograph: File:Palasi Porte Doree Entree.jpg — AlSepPhoenix — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Palasi_Porte_Doree_Entree.jpg)
 - [Reference photograph: Current full colonnaded facade — Pascal Lemaitre ©Palais de la Porte Dorée ©ADAGP Paris 2018 — All rights reserved; comparison-only](https://monument.palais-portedoree.fr/en/the-decors/janniot-s-bas-relief)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/palais-de-la-porte-doree/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/palais-de-la-porte-doree/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

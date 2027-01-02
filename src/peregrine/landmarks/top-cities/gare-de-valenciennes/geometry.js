@@ -1,0 +1,50 @@
+// © 2026 Codriver. Shown for viewing only: no licence to copy or reuse this script or its model, see LICENSES.md.
+// Map and elevation data in it keep their own licences.
+// SPDX-License-Identifier: LicenseRef-Codriver-View-Only
+import { masonry, classic, rect, circle, outward, offset } from './gare-de-valenciennes-parts.js';
+import { SPEC, PALETTES } from './config.js';
+
+export function create({ detail = 'near' } = {}) {
+  const k = masonry(SPEC, PALETTES.light, detail, { far: { void: 'glass', iron: 'zinc', gold: 'stone' } }), { near } = k, q = classic(k, { wall: 'brickwall', trim: 'stone', roof: 'slate', lead: 'zinc' });
+  // Set out from the forecourt: -Z faces the town, X runs along the front, 0 is the clock.
+  k.within({ x: 40, z: 31, r: 107 * Math.PI / 180 }, () => k.within({ x: 5.65, z: -2.4 }, () => {
+    const X = 19.1, D = 20, H = 13.4, bays = [-14.6, -8.2, 8.2, 14.6];
+    // Central hall: one great arch between coupled columns, two arches either side.
+    const doors = [...bays.map((c) => ({ u: X + c, w: 3.3, y0: 0, y1: 5.3, depth: .7, glass: 'glass', side: 'stone', mull: near ? 2 : 0 })), { u: X, w: 5, y0: 0, y1: 4.9, depth: .9, glass: 'glass', side: 'stone', mull: near ? 3 : 0 }], heads = [...bays.map((c) => ({ u: X + c, w: 3.3, y0: 6.1, y1: 9.4, arch: true, depth: .7, glass: 'glass', side: 'stone', mull: near ? 2 : 0 })), { u: X, w: 5, y0: 5.6, y1: 10.9, arch: true, depth: .9, glass: 'glass', side: 'stone', mull: near ? 3 : 0 }];
+    k.wall('brickwall', [-X, 0], [X, 0], 0, H, [...doors, ...heads]);
+    for (const c of [...bays, 0]) { const w = c ? 1.65 : 2.5, y = c ? 7.75 : 8.4, by = near ? .28 : .5, t = c ? 1.15 : 1.2; k.archivolt('stone', [-X, 0], [X, 0], X + c, y, w, t, by); if (near && c) k.archivolt('stone', [-X, 0], [X, 0], X + c, y, w + 1.2, .3, .4); for (const s of [-1, 1]) k.block('stone', [c + s * (w + t / 2), y / 2, -by / 2], [t, y, by], { skip: 'sb' }); k.block('stone', [c, c ? 5.7 : 5.25, -by / 2], [2 * w, c ? .8 : .7, by], { skip: 's' }); if (near) k.block('stone', [c, y + w + .75, -.35], [.7, 1.5, .5], { skip: 's' }); }
+    k.block('stone', [0, 11.8, -.08], [9, 1.7, .3], { skip: 's' });
+    for (const s of [-1, 1]) { for (const u of [4.75, 6]) for (const [a, b] of [[0, 5.6], [6.2, 12]]) k.column('stone', s * u, -.75, .42, a, b, { keep: near }); k.block('stone', [s * 5.4, 5.95, -.6], [2.6, .6, 1.6], { skip: 's' }); k.block('stone', [s * 5.4, 6, -.12], [2.4, 12, .24], { skip: 'sb' }); k.block('stone', [s * 11.4, 5.2, -.3], [.8, 10.4, .6], { skip: 'sb' }); }
+    k.wall('brickwall', [X, D], [-X, D], 0, H, [-14, -7, 0, 7, 14].map((c) => ({ u: X - c, w: 3.4, y0: 4.6, y1: 10, arch: true, depth: .4, glass: 'glass', side: 'stone' })));
+    for (const s of [-1, 1]) k.wall('brickwall', s > 0 ? [X, 0] : [-X, D], s > 0 ? [X, D] : [-X, 0], 0, H, [5, 10, 15].map((c) => ({ u: c, w: 2.8, y0: 8.6, y1: 11.4, arch: true, depth: .4, glass: 'glass', side: 'stone' })));
+    const R = outward(rect(2 * X, D, 0, D / 2)); k.band('stone', R, 12.5, 13.5, .55, { lid: true, under: true }); if (near) k.band('stone', R, 11.95, 12.25, .2);
+    q.balustrade([[-X, -.2], [-6.4, -.2]], 13.5, 1.15, { mat: 'stone', posts: 4.2, vase: true, pitch: .55 }); q.balustrade([[6.4, -.2], [X, -.2]], 13.5, 1.15, { mat: 'stone', posts: 4.2, vase: true, pitch: .55 }); for (const s of [-1, 1]) q.balustrade([[s * X, 0], [s * X, D]], 13.5, 1.15, { mat: 'stone', posts: 5, pitch: .6 });
+    // Round corner turrets with tall finials, and smaller ones beside the clock.
+    for (const s of [-1, 1]) { k.lathe('stone', s * X, 0, [[.95, 0], [.95, 5], [1.2, 5.6], [1.5, 7], [1.5, 12.4], [1.9, 12.7], [1.9, 13.6], [1.35, 13.7], [1.2, 16], [1.5, 16.2], [.7, 16.8], [.45, 17.4], [.85, 18], [.5, 18.7], [0, 19]], near ? 12 : 6); k.block('stone', [s * 5.6, 14.7, .1], [1.7, 2.6, 1.6], { skip: 'b' }); k.lathe('stone', s * 5.6, .1, [[.95, 16], [.5, 16.6], [.75, 17.2], [.3, 17.8], [0, 18.3]], near ? 8 : 5); }
+    // Great slate roof with a flat zinc top.
+    { const A = outward(rect(2 * X - .6, D - .6, 0, D / 2)), B = outward(rect(2 * X - 13, 2.6, 0, D / 2)); k.loft('slate', A, 13.5, B, 21.6); k.flat('zinc', B, 21.6); k.band('zinc', B, 21.45, 21.8, .18, { lid: false }); if (near) for (const x of [-11.5, 11.5]) k.block('zinc', [x, 22, D / 2], [.25, 1.5, .25], { skip: 'b' }); }
+    // Clock gable.
+    k.block('stone', [0, 14.4, .5], [9.6, 2, 1.8], { skip: 'b' }); k.block('stone', [0, 17.3, .7], [5, 5.6, 1.8], { skip: 'b' }); k.quad('slate', [-2.5, 20, 1.6], [2.5, 20, 1.6], [2.5, 20, 7.4], [-2.5, 20, 7.4], [0, 1, 0]); for (const s of [-1, 1]) { k.poly('slate', [[s * 2.5, 13.5, 1.6], [s * 2.5, 20, 1.6], [s * 2.5, 20, 7.4]], [s, 0, 0]); const C = Array.from({ length: near ? 7 : 4 }, (_, i) => { const t = i / ((near ? 7 : 4) - 1) * Math.PI / 2; return [s * (2.5 + 2 * (1 - Math.cos(t))), 18.6 - 3 * Math.sin(t)]; }); const P = [[s * 2.5, 15.4], ...C]; k.poly('stone', P.map(([a, b]) => [a, b, .2]), [0, 0, -1]); k.poly('stone', P.map(([a, b]) => [a, b, 1.2]), [0, 0, 1]); for (let i = 0; i + 1 < C.length; i++) k.quad('stone', [...C[i], .2], [...C[i + 1], .2], [...C[i + 1], 1.2], [...C[i], 1.2], [s, 1, 0]); }
+    k.within({ z: -.2 }, () => { q.clock(0, 17, 1.15, near ? .2 : .5, { face: 'white', rim: 'stone' }); if (near) { k.block('stone', [0, 14.9, -.1], [3.6, .7, .2], { skip: 's' }); for (const s of [-1, 1]) k.block('stone', [s * 2.1, 17, -.15], [.55, 4.4, .3], { skip: 's' }); } }); k.block('stone', [0, 20.2, .5], [5.8, .45, 2.4], { skip: '' }); k.within({ z: -.3 }, () => q.pediment(0, 20.4, 1.9, 1.6, .3, 1.5)); if (near) k.block('stone', [0, 21, .6], [2.8, 1.4, 1.2], { skip: 'b' });
+    // Open belfry of zinc and lead riding on the roof behind the clock.
+    k.within({ z: 5.4 }, () => { const oct = (r) => circle(r, 8, 0, 0, Math.PI / 8); k.loft('white', outward(rect(4.6, 4.6)), 18.6, outward(rect(3, 3)), 23.6); k.prism('white', oct(1.65), 23.4, 25, { bottom: false }); k.band('white', oct(1.65), 24.8, 25.1, .3, { lid: true }); k.prism('void', oct(.6), 25, 28.6, { top: false }); for (const [x, z] of oct(1.4)) k.block('white', [x, 26.8, z], [near ? .38 : .6, 3.6, near ? .38 : .6], { skip: 'bt' }); k.prism('white', oct(1.85), 28.6, 29.5, { bottom: true }); if (near) { k.band('white', oct(1.85), 29.2, 29.5, .25, { lid: true }); for (const [x, z] of oct(1.8)) k.spire('white', rect(.35, .35, x, z), 29.5, 30.7); } k.lathe('white', 0, 0, [[1.6, 29.5], [1.45, 30.6], [.95, 31.6], [.6, 32.2], [.75, 32.7], [.45, 33.4], [.3, 34.6], [.12, 35.6], [near ? .08 : .2, 38], [0, 38.05]], near ? 10 : 6); if (near) k.block('gold', [0, 37.4, 0], [1.1, .12, .12], { skip: '' }); });
+    // Glazed porch over the doors.
+    k.block('iron', [0, 5.35, -1.9], [6.4, .18, 2.6], { skip: 's' }); 
+    for (const s of [-1, 1]) {
+      // Low waiting rooms, their ironwork canopy, then the square end house.
+      const a = s * X, b = s * 41, xs = [Math.min(a, b), Math.max(a, b)], L = xs[1] - xs[0], m = (a + b) / 2, z0 = 2.4;
+      q.front([xs[0], z0], [xs[1], z0], 0, 7.4, { mat: 'brickwall', n: 5, rows: [{ y0: .3, y1: 3.4, w: 3, depth: .4 }, { y0: 4.7, y1: 6.2, w: 2.1, dress: 'full' }], pil: near ? { n: 6, w: .6, by: .2, y0: .3, y1: 6.8 } : undefined, belts: [[3.7, .4, .2], [6.8, .6, .35, true]] });
+      k.wall('brickwall', [xs[1], D], [xs[0], D], 0, 7.4, Array.from({ length: 5 }, (_, i) => ({ u: (i + .5) * L / 5, w: 2.2, y0: .5, y1: 3.4, depth: .3, glass: 'glass', side: 'stone' }))); q.balustrade([[xs[0], z0], [xs[1], z0]], 7.4, .9, { mat: 'stone', posts: 4.4, pitch: .7 }); if (near) for (const e of [-.33, 0, .33]) k.within({ z: z0 - .1 }, () => q.pediment(m + e * L, 7.4, 1.6, 1.4, .3, .6));
+      k.within({ x: m, z: (z0 + D) / 2 }, () => k.roof('zinc', L, D - z0 + .2, 7.4, 2.8, {})); 
+      { const y = 4.2, e = -.2; k.quad('zinc', [xs[0] + .5, y, z0], [xs[1] - .5, y, z0], [xs[1] - .5, y - .5, e], [xs[0] + .5, y - .5, e], [0, 1, -.2]); k.quad('zinc', [xs[0] + .5, y - .12, z0], [xs[1] - .5, y - .12, z0], [xs[1] - .5, y - .62, e], [xs[0] + .5, y - .62, e], [0, -1, .2]); k.block('iron', [m, y - .55, e], [L - 1, .35, .12], { skip: '' }); k.quad('glass', [xs[0] + .5, .3, .2], [xs[1] - .5, .3, .2], [xs[1] - .5, y - .6, .2], [xs[0] + .5, y - .6, .2], [0, 0, -1]); if (near) for (let i = 0; i <= 9; i++) k.block('iron', [xs[0] + .5 + (L - 1) * i / 9, 1.9, .1], [.12, 3.6, .18], { skip: 'bt' }); }
+      const ex = s * 46.7, W = 11.6, HH = 11;
+      const E = outward(rect(W, D, ex, D / 2)), win = (y0, y1, more) => ({ y0, y1, w: 1.35, dress: 'full', depth: .3, ...more }); E.forEach((p, i) => { const c = E[(i + 1) % 4], l = q.span(p, c); q.front(p, c, 0, HH, { mat: 'brickwall', n: l > 15 ? 5 : 3, rows: [win(1, 3.4), win(5, 7.6), win(8.6, 10, { w: 1.2 })], quoins: near, belts: [[4.1, .4, .18], [8, .3, .14], [10.4, .6, .5, true]] }); });
+      const Y = outward(offset(E, -.2)), Z = outward(rect(W - 4.6, D - 4.6, ex, D / 2)); k.loft('slate', Y, HH, Z, 16.6); k.flat('zinc', Z, 16.6); k.band('zinc', Z, 16.4, 16.8, .15);
+      E.forEach((p, i) => { const c = E[(i + 1) % 4], l = q.span(p, c); q.along(p, c, () => { const n = l > 15 ? 5 : 3; for (let j = 0; j < n; j++) if (near || (i + j) % 2 === 0) q.dormer((j + .5) * l / n, HH, .35, j === (n - 1) / 2 ? 2.1 : 1.8, 2.5, 1.5, { style: 'arc', mat: 'stone', open: .5, finial: near ? .7 : 0 }); }); });
+      for (const z of [4.5, 15.5]) q.chimney(s * 52.1, z, 1, 2, 11, 19.4, 'brickwall');
+      // Plain offices beyond the southern house.
+      if (s > 0) { k.block('brickwall', [56.7, 2.2, 8.4], [8.4, 4.4, 11], { skip: 'bw' }); { const d = near ? .14 : .5; for (const x of [54.6, 57, 59.4]) k.quad('glass', [x - .6, 1.4, 2.9 - d], [x + .6, 1.4, 2.9 - d], [x + .6, 3.2, 2.9 - d], [x - .6, 3.2, 2.9 - d], [0, 0, -1]); for (const z of [5, 8.4, 11.8]) k.quad('glass', [60.9 + d, 1.4, z - .6], [60.9 + d, 1.4, z + .6], [60.9 + d, 3.2, z + .6], [60.9 + d, 3.2, z - .6], [1, 0, 0]); } k.quad('zinc', [52.6, 4.42, 2.7], [61.1, 4.42, 2.7], [61.1, 4.42, 14.1], [52.6, 4.42, 14.1], [0, 1, 0]); }
+    }
+  }));
+  return k.finish();
+}

@@ -1,0 +1,232 @@
+{
+  "id": "musee-de-la-civilisation",
+  "name": "Musée de la civilisation",
+  "kind": "building",
+  "origin": [
+    -71.2024,
+    46.8151
+  ],
+  "height": 36.7,
+  "padM": 75,
+  "frontageBearing": 79,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.2027881,
+          46.8145107
+        ],
+        [
+          -71.202542,
+          46.8145378
+        ],
+        [
+          -71.2024633,
+          46.8145514
+        ],
+        [
+          -71.2024042,
+          46.8145785
+        ],
+        [
+          -71.2022762,
+          46.8145921
+        ],
+        [
+          -71.2021975,
+          46.8146192
+        ],
+        [
+          -71.2020596,
+          46.8146328
+        ],
+        [
+          -71.2019907,
+          46.8146599
+        ],
+        [
+          -71.2018726,
+          46.8146735
+        ],
+        [
+          -71.2018135,
+          46.8147074
+        ],
+        [
+          -71.2018135,
+          46.8147481
+        ],
+        [
+          -71.2018726,
+          46.8149177
+        ],
+        [
+          -71.2019218,
+          46.8149516
+        ],
+        [
+          -71.2019218,
+          46.8149652
+        ],
+        [
+          -71.2020202,
+          46.8150262
+        ],
+        [
+          -71.2020301,
+          46.8150465
+        ],
+        [
+          -71.2020399,
+          46.8151144
+        ],
+        [
+          -71.2019809,
+          46.8151347
+        ],
+        [
+          -71.201971,
+          46.8152093
+        ],
+        [
+          -71.2020006,
+          46.8152636
+        ],
+        [
+          -71.2021187,
+          46.815657
+        ],
+        [
+          -71.2021384,
+          46.8156773
+        ],
+        [
+          -71.2021975,
+          46.8156841
+        ],
+        [
+          -71.2028078,
+          46.8155824
+        ],
+        [
+          -71.2028571,
+          46.8155824
+        ],
+        [
+          -71.2028866,
+          46.8156027
+        ],
+        [
+          -71.2029358,
+          46.8156027
+        ],
+        [
+          -71.2031327,
+          46.8155756
+        ],
+        [
+          -71.2031918,
+          46.815562
+        ],
+        [
+          -71.2032115,
+          46.8155417
+        ],
+        [
+          -71.2032115,
+          46.8154942
+        ],
+        [
+          -71.2030933,
+          46.8151279
+        ],
+        [
+          -71.2030441,
+          46.8149923
+        ],
+        [
+          -71.2030047,
+          46.8149516
+        ],
+        [
+          -71.2028866,
+          46.814565
+        ],
+        [
+          -71.2028571,
+          46.8145378
+        ],
+        [
+          -71.2028177,
+          46.8145311
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -71.201989,
+        46.815101
+      ],
+      [
+        -71.201938,
+        46.814925
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Museum of 1988 in the Lower Town of Québec: two pale stone blocks under folded copper roofs with glazed triangular gables, stairs and sloping glass between them, and a slim tower of stone bands and glass lanterns. The old houses built into the west side are simplified, and the exact place of the stairs and glass slopes between the two blocks is read from one photograph, the aerial picture and the laser heights. Small street openings are estimated. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/musee-de-la-civilisation-near.glb",
+      "bytes": 87116,
+      "triangles": 4739,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -56.81626510620117,
+          -0.6000000238418579,
+          -59.79670715332031
+        ],
+        "max": [
+          40.967185974121094,
+          36.70000076293945,
+          63.95404052734375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/musee-de-la-civilisation-far.glb",
+      "bytes": 34284,
+      "triangles": 1669,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -56.81626510620117,
+          -0.6000000238418579,
+          -59.640750885009766
+        ],
+        "max": [
+          40.81122970581055,
+          36.70000076293945,
+          63.7980842590332
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/musee-de-la-civilisation/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

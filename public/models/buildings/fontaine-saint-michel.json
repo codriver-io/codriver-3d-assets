@@ -1,0 +1,94 @@
+{
+  "id": "fontaine-saint-michel",
+  "name": "Fontaine Saint-Michel",
+  "kind": "building",
+  "origin": [
+    2.34375,
+    48.8532
+  ],
+  "height": 25.9,
+  "padM": 16,
+  "nearM": 600,
+  "frontageBearing": 34.8,
+  "centre": [
+    -3.5,
+    2.6
+  ],
+  "axisDeg": 34.8,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.343659,
+          48.853265
+        ],
+        [
+          2.343843,
+          48.853181
+        ],
+        [
+          2.34375,
+          48.853093
+        ],
+        [
+          2.343566,
+          48.853177
+        ]
+      ]
+    ],
+    "datum": "median"
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The great wall fountain of the Latin Quarter (Gabriel Davioud, 1860): Saint Michael over the demon in a round-headed niche, four red marble columns with bronze figures, an inscription block under a curved pediment, stepped basins and two winged dragons. Statues are simplified figures of our own; the inscription is a plain panel. The house behind stays with the base map; the model only carries its first six metres and its curved roof. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/fontaine-saint-michel-near.glb",
+      "bytes": 70748,
+      "triangles": 3403,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -13.650720596313477,
+          0,
+          -6.454092502593994
+        ],
+        "max": [
+          5.679310321807861,
+          26.399999618530273,
+          12.074544906616211
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/fontaine-saint-michel-far.glb",
+      "bytes": 41832,
+      "triangles": 1836,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -13.650720596313477,
+          0,
+          -6.454092502593994
+        ],
+        "max": [
+          5.679310321807861,
+          26.049999237060547,
+          12.074544906616211
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/fontaine-saint-michel/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

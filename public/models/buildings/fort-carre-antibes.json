@@ -1,0 +1,160 @@
+{
+  "id": "fort-carre-antibes",
+  "name": "Fort Carré",
+  "kind": "building",
+  "origin": [
+    7.127222,
+    43.590278
+  ],
+  "height": 29,
+  "padM": 75,
+  "nearM": 800,
+  "frontageBearing": 180,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.1274874,
+          43.5908439
+        ],
+        [
+          7.1275383,
+          43.5905161
+        ],
+        [
+          7.1274763,
+          43.5904846
+        ],
+        [
+          7.1275569,
+          43.5903633
+        ],
+        [
+          7.1275941,
+          43.5903903
+        ],
+        [
+          7.1279352,
+          43.5901657
+        ],
+        [
+          7.1274949,
+          43.5901522
+        ],
+        [
+          7.1274874,
+          43.590013
+        ],
+        [
+          7.1273646,
+          43.5900759
+        ],
+        [
+          7.127036,
+          43.5898288
+        ],
+        [
+          7.1270087,
+          43.5901747
+        ],
+        [
+          7.1270682,
+          43.5902097
+        ],
+        [
+          7.1269988,
+          43.590296
+        ],
+        [
+          7.1269553,
+          43.5902816
+        ],
+        [
+          7.1265647,
+          43.590534
+        ],
+        [
+          7.1270409,
+          43.5905295
+        ],
+        [
+          7.1270918,
+          43.5904756
+        ],
+        [
+          7.1272344,
+          43.5905295
+        ],
+        [
+          7.1272096,
+          43.5906014
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.127346,
+        43.5898827
+      ],
+      [
+        7.1271228,
+        43.589757
+      ]
+    ],
+    "datum": "median",
+    "featherM": 15
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Star-shaped fort on its wooded hill over the harbour: four sharp bastions with steep leaning walls and a round cordon, joined to a broad round tower with a tiled roof and an open court in the middle. The hill itself is not modelled: the walls show their full height down to the lowest foot on the flat map, and nearly so in the 3D world. Trees, paths, the war memorial and the outer wall by the sea are left out. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/fort-carre-antibes-near.glb",
+      "bytes": 35548,
+      "triangles": 1906,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -53,
+          0,
+          -63
+        ],
+        "max": [
+          57.5,
+          29,
+          50
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/fort-carre-antibes-far.glb",
+      "bytes": 27280,
+      "triangles": 1358,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -53,
+          0,
+          -63
+        ],
+        "max": [
+          57.5,
+          29,
+          50
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/fort-carre-antibes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

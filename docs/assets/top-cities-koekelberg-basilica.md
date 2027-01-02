@@ -22,7 +22,7 @@ Origin 4.3170513,50.8670807; +X east/+Y up/+Z south, y=0 local exterior grade. R
 - [File:Bruxelles - Basilique Nationale du Sacré-Cœur à Koekelberg (5).jpg — Fred Romero from Paris, France — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Bruxelles_-_Basilique_Nationale_du_Sacr%C3%A9-C%C5%93ur_%C3%A0_Koekelberg_(5).jpg)
 - [File:Brüssel 04.JPG — Potro — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Br%C3%BCssel_04.JPG)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

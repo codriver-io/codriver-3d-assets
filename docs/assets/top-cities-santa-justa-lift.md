@@ -15,7 +15,7 @@ Original procedural exterior of the Santa Justa Lift: slender six-tier Neo-Gothi
 - [File:Elevador de Santa Justa from Rua de Santa Justa.jpg — Dicklyon; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Elevador_de_Santa_Justa_from_Rua_de_Santa_Justa.jpg)
 - [File:At Praça de D. Pedro IV P1000848.JPG — deror_avi; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:At_Pra%C3%A7a_de_D._Pedro_IV_P1000848.JPG)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

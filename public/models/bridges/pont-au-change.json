@@ -1,0 +1,66 @@
+{
+  "id": "pont-au-change",
+  "name": "Pont au Change",
+  "kind": "bridge",
+  "origin": [
+    2.3467,
+    48.8567
+  ],
+  "height": 6,
+  "padM": 80,
+  "frontageBearing": 292,
+  "belowGradeM": 7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local flat-map y=0 is the level of the quay streets; the carriageway is 0.1 m proud at both mouths with a 0.5 m hump. River about 8.7 m below; piers run to 9.6 m below. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The three stone arches between the Conciergerie and the Place du Châtelet, rebuilt in 1858 to 1860. Each pier carries a carved wreath above a rounded cutwater, under a long stone balustrade. The wreaths are left without the imperial letter. Arch rise, cutwaters, cornice and lamp posts are estimated from photographs. The bridge still has to be fitted to the roads. Cityscape: not tested yet. Full 3D world: not tested yet.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-au-change-near.glb",
+      "bytes": 591708,
+      "triangles": 19810,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -33.679931640625,
+          -9.600000381469727,
+          -61.253150939941406
+        ],
+        "max": [
+          47.87982177734375,
+          5.938982009887695,
+          61.65944290161133
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-au-change-far.glb",
+      "bytes": 92256,
+      "triangles": 2132,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -33.679931640625,
+          -9.600000381469727,
+          -61.253150939941406
+        ],
+        "max": [
+          47.87982177734375,
+          5.638981819152832,
+          61.65944290161133
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-au-change/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

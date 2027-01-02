@@ -1,0 +1,124 @@
+{
+  "id": "le-silo-marseille",
+  "name": "Le Silo",
+  "kind": "building",
+  "origin": [
+    5.36661,
+    43.31063
+  ],
+  "height": 47.7,
+  "padM": 85,
+  "nearM": 800,
+  "frontageBearing": 192,
+  "centre": [
+    -13,
+    1
+  ],
+  "axisDeg": 11.75,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3665884,
+          43.3105534
+        ],
+        [
+          5.3667335,
+          43.3110484
+        ],
+        [
+          5.3664285,
+          43.3110962
+        ],
+        [
+          5.3662841,
+          43.3105988
+        ]
+      ],
+      [
+        [
+          5.3662841,
+          43.3105988
+        ],
+        [
+          5.3661627,
+          43.3101944
+        ],
+        [
+          5.3664682,
+          43.3101467
+        ],
+        [
+          5.3665884,
+          43.3105534
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3660545,
+        43.3103605
+      ],
+      [
+        5.3666347,
+        43.311187
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "A 1924 grain silo on the port, now a concert hall and offices: two rows of faceted concrete cells on an arcaded base, two elevator towers with cornices, bay windows cut into the southern cells, red steel stairs, footbridges and sheet-metal entrance boxes. Signs and posters are left out. The entrance steelwork is reduced to its main frames and boxes; the concrete ramp beyond the south footbridge follows photograph 4, its length is estimated. Bolted fittings and downpipes are left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/le-silo-marseille-near.glb",
+      "bytes": 183496,
+      "triangles": 13773,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -37.28504180908203,
+          -0.20000000298023224,
+          -83.37891387939453
+        ],
+        "max": [
+          35.78619384765625,
+          47.650001525878906,
+          126.1689682006836
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/le-silo-marseille-far.glb",
+      "bytes": 68244,
+      "triangles": 5267,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -37.28504180908203,
+          -0.20000000298023224,
+          -83.37891387939453
+        ],
+        "max": [
+          35.78619384765625,
+          47.650001525878906,
+          126.1689682006836
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/le-silo-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

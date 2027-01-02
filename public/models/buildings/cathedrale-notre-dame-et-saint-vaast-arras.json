@@ -1,0 +1,100 @@
+{
+  "id": "cathedrale-notre-dame-et-saint-vaast-arras",
+  "name": "Cathédrale Notre-Dame-et-Saint-Vaast d’Arras",
+  "kind": "building",
+  "origin": [
+    2.7741,
+    50.2932
+  ],
+  "height": 45.2,
+  "padM": 80,
+  "frontageBearing": 306.9,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.7739959,
+          50.2931412
+        ],
+        [
+          2.7743503,
+          50.2934451
+        ],
+        [
+          2.7757339,
+          50.2927768
+        ],
+        [
+          2.7753796,
+          50.2924738
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.7744093,
+        50.2931792
+      ],
+      [
+        2.7744656,
+        50.2931973
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The white classical cathedral of Arras: a two-storey temple front with giant columns, concave shoulders and pairs of urns, a very tall nave held by flying buttresses, a plain wide transept, and a domed chapel behind the choir. The great stair down to the square, statues inside niches, railings, planting and the abbey next door are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-notre-dame-et-saint-vaast-arras-near.glb",
+      "bytes": 103388,
+      "triangles": 7003,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -4.447311878204346,
+          0,
+          -23.614513397216797
+        ],
+        "max": [
+          108.05563354492188,
+          45.20000076293945,
+          71.24751281738281
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-notre-dame-et-saint-vaast-arras-far.glb",
+      "bytes": 43088,
+      "triangles": 2435,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -4.447311878204346,
+          0,
+          -23.614513397216797
+        ],
+        "max": [
+          108.05563354492188,
+          45.20000076293945,
+          71.24751281738281
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-notre-dame-et-saint-vaast-arras/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

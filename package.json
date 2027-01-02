@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Open-source 3D models for apps, maps and games, with editable source, portable GLBs and a public library.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSES.md",
   "engines": {
     "node": ">=22"
   },
@@ -12,7 +12,7 @@
   "scripts": {
     "build": "node scripts/build-asset-catalog.mjs",
     "dev": "node scripts/serve.mjs",
-    "check": "node scripts/check.mjs && pnpm check:contributions && node --test scripts/license-models.test.mjs && pnpm test:geometry && pnpm test:compression",
+    "check": "node scripts/check.mjs && pnpm check:contributions && node --test scripts/license-models.test.mjs scripts/licenses.test.mjs && pnpm test:geometry && pnpm test:compression",
     "models:build": "node scripts/build-all.mjs",
     "models:license": "node scripts/license-models.mjs",
     "deploy": "pnpm build && wrangler pages deploy dist --project-name codriver-3d-assets --branch main",

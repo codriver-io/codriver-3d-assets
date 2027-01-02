@@ -14,7 +14,7 @@ Original Málaga Cathedral in its November2026 exterior state: one completed nor
 - [File:254 Jahre dauerte es bis der Bau der Kathedrale von Malaga vollendet war. 07.jpg — Holger Uwe Schmitt; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:254_Jahre_dauerte_es_bis_der_Bau_der_Kathedrale_von_Malaga_vollendet_war._07.jpg)
 - [Cathedral fronton completed October22,2026 — Diocese of Málaga / ODISUR (no individual photographer credited); All rights reserved; no reuse licence stated; comparison only; comparison only](https://odisur.es/malaga/la-catedral-de-malaga-culmina-su-fronton-con-la-colocacion-de-la-ultima-piedra-244-anos-despues-de-la-paralizacion-de-las-obras/)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

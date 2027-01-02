@@ -1,0 +1,180 @@
+{
+  "id": "stade-michel-d-ornano",
+  "name": "Stade Michel-d’Ornano",
+  "kind": "building",
+  "origin": [
+    -0.39687,
+    49.1795
+  ],
+  "height": 22.3,
+  "padM": 130,
+  "frontageBearing": 62,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -0.3985934,
+          49.1795341
+        ],
+        [
+          -0.3985487,
+          49.1796522
+        ],
+        [
+          -0.3984165,
+          49.1798931
+        ],
+        [
+          -0.3983118,
+          49.1800594
+        ],
+        [
+          -0.3967951,
+          49.1805901
+        ],
+        [
+          -0.3965425,
+          49.1806589
+        ],
+        [
+          -0.3962899,
+          49.1805901
+        ],
+        [
+          -0.3959734,
+          49.1803526
+        ],
+        [
+          -0.3955097,
+          49.1797978
+        ],
+        [
+          -0.3953476,
+          49.179578
+        ],
+        [
+          -0.3952429,
+          49.1794117
+        ],
+        [
+          -0.3951085,
+          49.1791105
+        ],
+        [
+          -0.3952132,
+          49.1789442
+        ],
+        [
+          -0.396742,
+          49.1784092
+        ],
+        [
+          -0.3969946,
+          49.1783404
+        ],
+        [
+          -0.3972472,
+          49.1784092
+        ],
+        [
+          -0.3974992,
+          49.1785669
+        ],
+        [
+          -0.3980906,
+          49.1789714
+        ],
+        [
+          -0.3984887,
+          49.1793678
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -0.3962602,
+        49.1804019
+      ],
+      [
+        -0.3961081,
+        49.1802136
+      ],
+      [
+        -0.3959561,
+        49.1800254
+      ],
+      [
+        -0.395804,
+        49.1798372
+      ],
+      [
+        -0.3956519,
+        49.179649
+      ],
+      [
+        -0.3954998,
+        49.1794607
+      ],
+      [
+        -0.3953478,
+        49.1792725
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The football ground of Caen: four covered stands in one closed ring under a dark roof with rows of long pale rooflights, a concrete skin with blue steelwork and square concrete stair towers standing round the outside. Club badges, banners, names, stand letters, floodlights, screens and railings are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stade-michel-d-ornano-near.glb",
+      "bytes": 127300,
+      "triangles": 7386,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -96.78622436523438,
+          -0.30000001192092896,
+          -100.9390640258789
+        ],
+        "max": [
+          100.83140563964844,
+          22.299999237060547,
+          100.3123550415039
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stade-michel-d-ornano-far.glb",
+      "bytes": 41600,
+      "triangles": 2008,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -96.78622436523438,
+          -0.30000001192092896,
+          -100.75176239013672
+        ],
+        "max": [
+          100.64410400390625,
+          22.299999237060547,
+          100.12505340576172
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-michel-d-ornano/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

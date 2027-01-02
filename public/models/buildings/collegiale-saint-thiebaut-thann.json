@@ -1,0 +1,67 @@
+{
+  "id": "collegiale-saint-thiebaut-thann",
+  "name": "Collégiale Saint-Thiébaut",
+  "kind": "building",
+  "origin": [
+    7.10167,
+    47.81104
+  ],
+  "height": 78.1,
+  "padM": 35,
+  "frontageBearing": 292,
+  "nearM": 650,
+  "rangeM": 2600,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Statues, tracery and the carved scenes of the west portal are suggested, not copied.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/collegiale-saint-thiebaut-thann-near.glb",
+      "bytes": 195980,
+      "triangles": 12757,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -27.36716079711914,
+          0,
+          -22.74567413330078
+        ],
+        "max": [
+          27.56613540649414,
+          78.0999984741211,
+          21.642017364501953
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/collegiale-saint-thiebaut-thann-far.glb",
+      "bytes": 50312,
+      "triangles": 2760,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -27.236980438232422,
+          0,
+          -22.615493774414062
+        ],
+        "max": [
+          27.377288818359375,
+          78.0999984741211,
+          21.299705505371094
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/collegiale-saint-thiebaut-thann/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

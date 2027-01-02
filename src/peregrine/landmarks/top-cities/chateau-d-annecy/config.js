@@ -1,0 +1,14 @@
+// Château d'Annecy. Dimensions and their evidence: docs/3d-top-cities-chateau-d-annecy.md
+// The pad holds the rock at the level of the courtyard; its `refs` ring is the courtyard, clear of the slopes.
+export const SPEC = { id: 'chateau-d-annecy', name: "Château d'Annecy", kind: 'building', ready: true, origin: [6.1264, 45.8976], height: 37.5, padM: 85, frontageBearing: 247, nearM: 700,
+  terrainPad: { rings: [[[6.1253803, 45.897609], [6.1254513, 45.897308], [6.1255352, 45.8971733], [6.1257288, 45.8972317], [6.126684, 45.8974742], [6.1269292, 45.897591], [6.1270067, 45.8977123], [6.1268389, 45.8977752], [6.1265678, 45.8978515], [6.1263355, 45.8979279], [6.1261935, 45.8979234], [6.1259482, 45.8978964], [6.1258579, 45.8978246], [6.1255223, 45.8977078]]],
+    refs: [[6.1255481, 45.8974832], [6.1256191, 45.8973619], [6.1256836, 45.897317], [6.1259353, 45.8973799], [6.1264452, 45.8974697], [6.1265872, 45.8975012], [6.1265484, 45.8976135], [6.1265549, 45.8977033], [6.1260128, 45.8976]], datum: 'median', featherM: 10 } };
+export const PALETTES = {
+  light: { stone: '#bcb29c', white: '#d3cec1', tan: '#b9a486', roof: '#865143', tile: '#7f5a4b', glass: '#4b4f50', wood: '#5b4537', court: '#a8a195' },
+  dark: { stone: '#77736a', white: '#8a8881', tan: '#7b6f59', roof: '#573730', tile: '#523f37', glass: '#c0924f', wood: '#2f2723', court: '#54524e' },
+};
+export const MANIFEST = {
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Original procedural geometry for Codriver; mapped footprint © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright; heights and setting-out measured on IGN LiDAR HD and BD ORTHO, Licence Ouverte / Etalab 2.0",
+  "note": "The castle of the counts of Geneva and dukes of Genevois-Nemours, twelfth to sixteenth century, on its rock above the old town. The model shows the Tour de la Reine, the fortified entrance with its gate turrets, the white Logis Nemours, the Logis Vieux with its stair turret, the Logis Neuf, two corner towers on the town side, the Logis Perrière and the machicolated Tour Perrière round the long courtyard. On the flat map the castle stands at street level, without its rock. The tall footings of the east and north walls below the level of the courtyard are not modelled. The openings of the north fronts and of the Tour de la Reine towards the courtyard are partly estimated. Roofs that meet at odd angles are simplified; the trees, the café terrace and the museum signs are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate."
+};

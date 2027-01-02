@@ -13,7 +13,7 @@ San Pedro Claver’s warm-stone church, paired open bell towers with dark domes/
 - [File:Iglesia de San Pedro Claver, Cartagena 05.jpg — Bernard Gagnon; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_Claver,_Cartagena_05.jpg)
 - [File:Iglesia de San Pedro Claver, Cartagena 01.jpg — Bernard Gagnon; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_Claver,_Cartagena_01.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

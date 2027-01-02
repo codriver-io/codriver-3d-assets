@@ -6,7 +6,7 @@ The main bridge and four island access ramps use the same local metric origin `[
 
 The former island profile compressed the roadway to five metres and the pavilion into a low block. The revised model puts the deck at 22 estimated metres above island foundation ground. The mapped pavilion reaches the slab underside at about 20.98 m; four towers reach 33 m. These heights are visual estimates, not dimensions published by the bridge authority. Seven-metre approach trusses preserve the steel silhouette and continuous supports. Four separately exported concrete ramp paths follow mapped island-access alignments.
 
-The [JCCBI pavilion reference](https://jacquescartierchamplain.ca/en/structures/jacques-cartier-bridge/ile-sainte-helene-pavilion-on-the-jacques-cartier-bridge/) establishes that the occupied pavilion roof supports the deck and describes its four turrets. [JCCBI bridge information](https://jacquescartierchamplain.ca/en/structures/jacques-cartier-bridge/about/) supplies structural context and published widths. Original geometry is CC BY 4.0; source is MIT. Alignments and footprints remain © OpenStreetMap contributors, ODbL 1.0.
+The [JCCBI pavilion reference](https://jacquescartierchamplain.ca/en/structures/jacques-cartier-bridge/ile-sainte-helene-pavilion-on-the-jacques-cartier-bridge/) establishes that the occupied pavilion roof supports the deck and describes its four turrets. [JCCBI bridge information](https://jacquescartierchamplain.ca/en/structures/jacques-cartier-bridge/about/) supplies structural context and published widths. Original geometry is CC BY 4.0; source is CC BY 4.0. Alignments and footprints remain © OpenStreetMap contributors, ODbL 1.0.
 
 ## Host contract
 

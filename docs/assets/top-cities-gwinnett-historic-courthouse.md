@@ -13,7 +13,7 @@
 
 DeKalb front photograph CC BY-SA 3.0 and Monastery at Large 2025 front/east photographs were inspected. Monastery at Large states no reuse license for these photographs; treated as all-rights-reserved comparison-only. The Larry Flynt shooting location result was a different building and rejected. No photographs redistributed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/gwinnett-historic-courthouse/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/gwinnett-historic-courthouse/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

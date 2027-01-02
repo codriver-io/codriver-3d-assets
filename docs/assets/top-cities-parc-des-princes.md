@@ -12,7 +12,7 @@ Oval concrete stadium with fifty repeated cantilever fins, a sagging roof ring a
 - [Reference photograph: File:Boulevard Périphérique vu depuis Avenue Parc Princes - Paris XVI (FR75) - 2022-05-28 - 2.jpg — Chabe01 — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Boulevard_P%C3%A9riph%C3%A9rique_vu_depuis_Avenue_Parc_Princes_-_Paris_XVI_(FR75)_-_2022-05-28_-_2.jpg)
 - [Reference photograph: Le Parc des princes aerial exterior — Emmanuel Nguyen Ngoc / Ville de Paris — All rights reserved; no reuse licence stated; comparison only](https://cdn.paris.fr/paris/2021/04/01/huge-972e08739d71bcd7e6f09fc218af16d1.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/parc-des-princes/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/parc-des-princes/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

@@ -12,7 +12,7 @@ Heredia’s small Fortín: curved-cornice square stone base, cylindrical brick l
 - [File:Fortin de Heredia.jpg — Rquesada; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Fortin_de_Heredia.jpg)
 - [File:Fortín de Heredia.jpg — Victor Quirós A; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Fort%C3%ADn_de_Heredia.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

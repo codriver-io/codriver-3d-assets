@@ -24,7 +24,7 @@ Tate Modern: the long Bankside brick shell, 99 m fluted chimney and glass lightb
 - [File:Tate Modern - Bankside Power Station.jpg — Acabashi; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg)
 - [File:Tate Modern Switch House (27633103611).jpg — Jim Linwood from London; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Tate_Modern_Switch_House_(27633103611).jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/tate-modern/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1022866,51.5058034,-0.0965134,51.5093966.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/tate-modern/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1022866,51.5058034,-0.0965134,51.5093966.
 
 ## Dimensions and geographic frame
 

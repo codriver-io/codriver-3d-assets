@@ -1,0 +1,66 @@
+{
+  "id": "pont-lafayette-lyon",
+  "name": "Pont Lafayette",
+  "kind": "bridge",
+  "origin": [
+    4.839842,
+    45.763556
+  ],
+  "height": 11.4,
+  "padM": 115,
+  "frontageBearing": 179,
+  "belowGradeM": 9.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The steel arch bridge of 1888 to 1890 over the Rhône, in line with the cours Lafayette. The model shows its three flat arches of violet-grey steel with their close rows of posts, the pale blue cast railings, and the two stone piers whose rounded heads carry reclining allegories of the Rhône and the Saône in niches, under small balconies with flagpoles. The sculpted groups are reduced to a seated figure and an animal in rounded masses; the coats of arms, the flags and the trolleybus wires are left out. The number of inner ribs is estimated. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-lafayette-lyon-near.glb",
+      "bytes": 586444,
+      "triangles": 19362,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -89.54325866699219,
+          -9.71338939666748,
+          -16.18354034423828
+        ],
+        "max": [
+          100.31605529785156,
+          11.390995025634766,
+          15.260581970214844
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-lafayette-lyon-far.glb",
+      "bytes": 169264,
+      "triangles": 4804,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -89.54325866699219,
+          -9.71338939666748,
+          -16.18354034423828
+        ],
+        "max": [
+          100.31605529785156,
+          11.390359878540039,
+          15.260581970214844
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-lafayette-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

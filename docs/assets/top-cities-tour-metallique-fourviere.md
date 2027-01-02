@@ -13,7 +13,7 @@ Open tapered four-leg iron lattice tower with square observation deck,broadcast 
 - [Reference photograph: File:Tour métallique (Lyon, 2026, 2).jpg — Corentin Eustacchi — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tour_m%C3%A9tallique_(Lyon,_2026,_2).jpg)
 - [Reference photograph: File:Lyon Emetteur TV 02.jpg — GIRAUD Patrick on fr.wikipedia — CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Lyon_Emetteur_TV_02.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-metallique-fourviere/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-metallique-fourviere/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

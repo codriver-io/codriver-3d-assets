@@ -1,0 +1,73 @@
+{
+  "id": "pont-de-tolbiac",
+  "name": "Pont de Tolbiac",
+  "kind": "bridge",
+  "origin": [
+    2.3815,
+    48.8337
+  ],
+  "height": 9.4,
+  "padM": 30,
+  "nearM": 900,
+  "frontageBearing": 320,
+  "centre": [
+    -32,
+    85
+  ],
+  "axisDeg": -40,
+  "footprintless": true,
+  "belowGradeM": 8.9,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The stone bridge between the new library quarter and Bercy (1882): five wide elliptical arches with toothed stone rings on round-ended piers, below a plain stone parapet. The memorial to the Free French aircrew is left out. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-tolbiac-near.glb",
+      "bytes": 370320,
+      "triangles": 12208,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -115.25729370117188,
+          -8.85307788848877,
+          20.50613021850586
+        ],
+        "max": [
+          42.064762115478516,
+          9.41358470916748,
+          157.2073211669922
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-tolbiac-far.glb",
+      "bytes": 57172,
+      "triangles": 1360,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -115.25729370117188,
+          -8.85307788848877,
+          20.50613021850586
+        ],
+        "max": [
+          42.064762115478516,
+          9.363584518432617,
+          157.2073211669922
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-tolbiac/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

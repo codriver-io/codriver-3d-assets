@@ -1,0 +1,139 @@
+{
+  "id": "theatre-graslin",
+  "name": "Théâtre Graslin",
+  "kind": "building",
+  "origin": [
+    -1.56222,
+    47.21365
+  ],
+  "height": 21.6,
+  "padM": 48,
+  "frontageBearing": 180,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.562158,
+          47.2133127
+        ],
+        [
+          -1.5620786,
+          47.2133127
+        ],
+        [
+          -1.5620588,
+          47.2133398
+        ],
+        [
+          -1.5619993,
+          47.2133669
+        ],
+        [
+          -1.5619993,
+          47.2136925
+        ],
+        [
+          -1.5619794,
+          47.2139503
+        ],
+        [
+          -1.5619993,
+          47.2139638
+        ],
+        [
+          -1.562148,
+          47.2139774
+        ],
+        [
+          -1.5622968,
+          47.2139774
+        ],
+        [
+          -1.5624258,
+          47.2139706
+        ],
+        [
+          -1.5624456,
+          47.213957
+        ],
+        [
+          -1.5624654,
+          47.2133737
+        ],
+        [
+          -1.5624258,
+          47.2133602
+        ],
+        [
+          -1.5623861,
+          47.2133195
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.562086,
+        47.213266
+      ],
+      [
+        -1.56235,
+        47.213266
+      ]
+    ],
+    "datum": "median",
+    "featherM": 15
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The city theatre: eight tall Corinthian columns above a flight of steps, a dark glazed porch between two inscribed panels, and a stepped attic lined with eight statues, in front of a long plain block under a low slate roof. The inscriptions, banners, lamps, posters and the fountain of the square are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/theatre-graslin-near.glb",
+      "bytes": 131236,
+      "triangles": 9321,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -17.073183059692383,
+          0,
+          -34.472999572753906
+        ],
+        "max": [
+          16.45829963684082,
+          22.325000762939453,
+          37.09745407104492
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/theatre-graslin-far.glb",
+      "bytes": 26944,
+      "triangles": 1625,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -17.073183059692383,
+          0,
+          -34.472999572753906
+        ],
+        "max": [
+          16.45829963684082,
+          22.200000762939453,
+          37.09745407104492
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/theatre-graslin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "gare-de-nantes",
+  "name": "Gare de Nantes",
+  "kind": "building",
+  "origin": [
+    -1.54222,
+    47.21694
+  ],
+  "height": 35,
+  "padM": 130,
+  "frontageBearing": 344,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Nantes main station: the 1968 north building by Louis Arretche, the mezzanine of 2020 by Rudy Ricciotti bridging the tracks on white branching columns, and the 1989 south building, with the glazed office tower at the north-east corner. The white trees are simplified and those of the concourse are set just outside its glazing so that they read from the street. The foliage roof edge is a coarse lattice. The mosaic is an impression in flat patches and its wall is assumed to be the north end. South building and track side are plain, as no exterior photograph of them was available. No tracks, platforms, trains or lettering. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-nantes-near.glb",
+      "bytes": 154920,
+      "triangles": 10496,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -57.95170593261719,
+          0,
+          -108.91442108154297
+        ],
+        "max": [
+          78.07963562011719,
+          34.5,
+          98.74485778808594
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-nantes-far.glb",
+      "bytes": 47424,
+      "triangles": 2594,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -57.95170593261719,
+          0,
+          -109.58000946044922
+        ],
+        "max": [
+          78.07963562011719,
+          34.5,
+          98.74485778808594
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-nantes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

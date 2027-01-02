@@ -11,7 +11,7 @@ Sources checked 2026-10-12:
 - [Cupola detail, Radomianin](https://commons.wikimedia.org/wiki/File:Freedom_Tower_Miami_(top),_NE_view.jpg), photograph CC BY-SA 4.0: tier proportions, pinnacles, arched niches and dome. The dossier incorrectly called the photograph public domain; that declaration applies to the architectural object only.
 - [Wing and portal, Phillip Pessar](https://commons.wikimedia.org/wiki/File:Freedom_Tower_Downtown_Miami_(38075844515).jpg), CC BY 2.0: entrance silhouette and low wings.
 
-Only original Three.js geometry ships; references stay in ignored scratch. Source/code and model licensing follow the repository's MIT / CC BY 4.0 pipeline, with separate OSM contributor credit and ODbL geographic attribution. The model captures the established exterior, using pre-renovation reference photographs; it is not a measured restoration survey.
+Only original Three.js geometry ships; references stay in ignored scratch. Source/code and model licensing follow the repository's CC BY 4.0 pipeline, with separate OSM contributor credit and ODbL geographic attribution. The model captures the established exterior, using pre-renovation reference photographs; it is not a measured restoration survey.
 
 | Dimension | Model | Basis |
 | --- | --- | --- |

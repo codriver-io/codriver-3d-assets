@@ -15,7 +15,7 @@ Texas Star at Fair Park: open double-rim wheel, 44 hanging multicolour gondolas,
 
 17Shamrocks, Texas Star Fair Park, CC BY-SA 4.0; Terry Shuck, Texas Star Black and White 2007, CC BY 2.0; Andreas Praefcke, Texas State Fair Texas Star, CC BY 3.0. All verified exterior views of this wheel. Older white support paint is treated as historical; muted blue supports follow the contemporary comparison and documented 2016 repaint.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/texas-star-ferris-wheel/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/texas-star-ferris-wheel/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

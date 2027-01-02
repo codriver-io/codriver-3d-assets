@@ -47,7 +47,7 @@ Cityscape: **not tested**. Full 3D world: **not tested**. Human contributor/prod
 
 ## Codriver app port (2026-11-10)
 
-Imported from public-library commit `4241517a4bec3ff9e0954b7c69e20fc09c9c7410`. Approved geometry, palettes, proportions and LOD are unchanged. The app and library `asset-geometry.js` are byte-identical, so no import/call adaptation was needed. The app exporter now preserves the public CC BY 4.0 / MIT / ODbL metadata on rebuild; both GLBs are byte-identical to the approved library exports. No contributor declaration was fabricated or signed.
+Imported from public-library commit `4241517a4bec3ff9e0954b7c69e20fc09c9c7410`. Approved geometry, palettes, proportions and LOD are unchanged. The app and library `asset-geometry.js` are byte-identical, so no import/call adaptation was needed. The app exporter now preserves the public CC BY 4.0 / ODbL metadata on rebuild; both GLBs are byte-identical to the approved library exports. No contributor declaration was fabricated or signed.
 
 | App LOD | Triangles | Draws | Bytes | Library match |
 | --- | ---: | ---: | ---: | --- |

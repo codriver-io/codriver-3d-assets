@@ -45,7 +45,7 @@ for(const spec of PARIS_ICONS){
       {label:'Roof',url:`/asset-preview.html?asset=${spec.id}&view=roof`},
       {label:'Far',url:`/asset-preview.html?asset=${spec.id}&detail=far`}]},
     notes:d.notes,documentation:`docs/assets/${spec.id}.md`,
-    license:'CC-BY-4.0',codeLicense:'MIT',
+    license:'CC-BY-4.0',codeLicense:'CC-BY-4.0',
     attribution:'Codriver; geographic placement © OpenStreetMap contributors',
     copyright:'© 2026 Codriver (original commissioned model)',
     geographicDataLicense:'ODbL-1.0',geographicDataUrl:'https://www.openstreetmap.org/copyright'

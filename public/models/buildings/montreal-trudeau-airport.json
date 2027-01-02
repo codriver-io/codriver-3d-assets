@@ -1,0 +1,140 @@
+{
+  "id": "montreal-trudeau-airport",
+  "name": "Montréal–Trudeau International Airport terminal",
+  "kind": "building",
+  "origin": [
+    -73.751261,
+    45.457441
+  ],
+  "height": 57,
+  "padM": 420,
+  "frontageBearing": 177,
+  "nearM": 750,
+  "rangeM": 2800,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.758049,
+          45.459642
+        ],
+        [
+          -73.747932,
+          45.459282
+        ],
+        [
+          -73.74441,
+          45.458653
+        ],
+        [
+          -73.74441,
+          45.458159
+        ],
+        [
+          -73.746779,
+          45.45789
+        ],
+        [
+          -73.747804,
+          45.457728
+        ],
+        [
+          -73.751261,
+          45.457638
+        ],
+        [
+          -73.75171,
+          45.457531
+        ],
+        [
+          -73.751722,
+          45.455752
+        ],
+        [
+          -73.753823,
+          45.455015
+        ],
+        [
+          -73.756064,
+          45.454701
+        ],
+        [
+          -73.756192,
+          45.455644
+        ],
+        [
+          -73.754335,
+          45.455779
+        ],
+        [
+          -73.753246,
+          45.457261
+        ],
+        [
+          -73.753631,
+          45.458474
+        ],
+        [
+          -73.758049,
+          45.458519
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 25
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Main passenger terminal of Montréal–Trudeau International Airport in Dorval, with its control tower, the hotel block over the transborder hall and the attached jetties.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/montreal-trudeau-airport-near.glb",
+      "bytes": 112204,
+      "triangles": 9291,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -516.8716430664062,
+          -0.05000000074505806,
+          -333.3692626953125
+        ],
+        "max": [
+          521.5750122070312,
+          57,
+          293.29998779296875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/montreal-trudeau-airport-far.glb",
+      "bytes": 53740,
+      "triangles": 3577,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -517.0161743164062,
+          -0.05000000074505806,
+          -333.5128479003906
+        ],
+        "max": [
+          521.7208251953125,
+          57,
+          292.1435546875
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/montreal-trudeau-airport/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

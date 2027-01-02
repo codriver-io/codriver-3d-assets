@@ -1,0 +1,285 @@
+{
+  "id": "grande-galerie-de-l-evolution",
+  "name": "Grande Galerie de l'Évolution",
+  "kind": "building",
+  "origin": [
+    2.3564,
+    48.8422
+  ],
+  "height": 35.7,
+  "padM": 18,
+  "nearM": 700,
+  "frontageBearing": 68.9,
+  "centre": [
+    -6.3,
+    4.6
+  ],
+  "axisDeg": 68.9,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.355704,
+          48.8424522
+        ],
+        [
+          2.3556143,
+          48.8424379
+        ],
+        [
+          2.3559297,
+          48.8416104
+        ],
+        [
+          2.3560746,
+          48.8416362
+        ],
+        [
+          2.3560655,
+          48.8416521
+        ],
+        [
+          2.356175,
+          48.8416799
+        ],
+        [
+          2.3561727,
+          48.8416838
+        ],
+        [
+          2.3564509,
+          48.8417544
+        ],
+        [
+          2.3567484,
+          48.8418299
+        ],
+        [
+          2.3567489,
+          48.841829
+        ],
+        [
+          2.3568694,
+          48.8418596
+        ],
+        [
+          2.3568267,
+          48.8419325
+        ],
+        [
+          2.3568517,
+          48.8419388
+        ],
+        [
+          2.3568506,
+          48.8419407
+        ],
+        [
+          2.3568599,
+          48.841943
+        ],
+        [
+          2.3568461,
+          48.8419665
+        ],
+        [
+          2.3568342,
+          48.8419868
+        ],
+        [
+          2.3568242,
+          48.842004
+        ],
+        [
+          2.3568147,
+          48.8420201
+        ],
+        [
+          2.3568056,
+          48.8420177
+        ],
+        [
+          2.3568033,
+          48.8420216
+        ],
+        [
+          2.3567968,
+          48.84202
+        ],
+        [
+          2.3567823,
+          48.8420448
+        ],
+        [
+          2.3567595,
+          48.8420836
+        ],
+        [
+          2.3567338,
+          48.8421274
+        ],
+        [
+          2.3567113,
+          48.8421659
+        ],
+        [
+          2.3566882,
+          48.8422052
+        ],
+        [
+          2.3566614,
+          48.842251
+        ],
+        [
+          2.3566398,
+          48.8422879
+        ],
+        [
+          2.3566143,
+          48.8423314
+        ],
+        [
+          2.356589,
+          48.8423745
+        ],
+        [
+          2.3565645,
+          48.8424163
+        ],
+        [
+          2.3565434,
+          48.8424524
+        ],
+        [
+          2.3565314,
+          48.8424728
+        ],
+        [
+          2.3565377,
+          48.8424744
+        ],
+        [
+          2.3565351,
+          48.8424787
+        ],
+        [
+          2.356545,
+          48.8424812
+        ],
+        [
+          2.3565323,
+          48.8425028
+        ],
+        [
+          2.3565206,
+          48.8425229
+        ],
+        [
+          2.3565104,
+          48.8425401
+        ],
+        [
+          2.3565009,
+          48.8425564
+        ],
+        [
+          2.3564916,
+          48.8425541
+        ],
+        [
+          2.3564893,
+          48.842558
+        ],
+        [
+          2.3564603,
+          48.8425506
+        ],
+        [
+          2.3564213,
+          48.8426173
+        ],
+        [
+          2.3564163,
+          48.8426258
+        ],
+        [
+          2.3563006,
+          48.8425964
+        ],
+        [
+          2.356299,
+          48.8425991
+        ],
+        [
+          2.3561702,
+          48.8425664
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.356715,
+        48.842339
+      ],
+      [
+        2.356813,
+        48.842171
+      ]
+    ],
+    "datum": "median",
+    "featherM": 15
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The zoology gallery of the Jardin des Plantes (Jules André, 1889): a long stone front with eleven tall windows between columns, two corner pavilions under square slate domes, and the white roof of the great glazed hall behind. The scientists in the medallions and the names in the frieze are plain relief without lettering. The neighbouring museum buildings stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/grande-galerie-de-l-evolution-near.glb",
+      "bytes": 119440,
+      "triangles": 7714,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -58.18140411376953,
+          0,
+          -47.94514465332031
+        ],
+        "max": [
+          36.8210563659668,
+          35.70000076293945,
+          66.0068588256836
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/grande-galerie-de-l-evolution-far.glb",
+      "bytes": 35468,
+      "triangles": 2023,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -58.18140411376953,
+          0,
+          -47.94514465332031
+        ],
+        "max": [
+          36.38905715942383,
+          35.70000076293945,
+          66.0068588256836
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/grande-galerie-de-l-evolution/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

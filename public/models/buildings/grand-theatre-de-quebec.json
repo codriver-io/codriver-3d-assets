@@ -1,0 +1,152 @@
+{
+  "id": "grand-theatre-de-quebec",
+  "name": "Grand Théâtre de Québec",
+  "kind": "building",
+  "origin": [
+    -71.2222,
+    46.806
+  ],
+  "height": 35.6,
+  "padM": 75,
+  "frontageBearing": 231,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.222616,
+          46.8063059
+        ],
+        [
+          -71.2225161,
+          46.8064711
+        ],
+        [
+          -71.2218886,
+          46.8068163
+        ],
+        [
+          -71.2216473,
+          46.8068847
+        ],
+        [
+          -71.221406,
+          46.8068163
+        ],
+        [
+          -71.2209509,
+          46.8064287
+        ],
+        [
+          -71.220851,
+          46.8062635
+        ],
+        [
+          -71.2209509,
+          46.8060983
+        ],
+        [
+          -71.2215784,
+          46.8057531
+        ],
+        [
+          -71.2218197,
+          46.8056847
+        ],
+        [
+          -71.222061,
+          46.8057531
+        ],
+        [
+          -71.2225161,
+          46.8061407
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -71.221934,
+        46.8059007
+      ],
+      [
+        -71.2219993,
+        46.8059559
+      ],
+      [
+        -71.2220646,
+        46.8060111
+      ],
+      [
+        -71.2221299,
+        46.8060663
+      ],
+      [
+        -71.2221952,
+        46.8061215
+      ],
+      [
+        -71.2222605,
+        46.8061767
+      ],
+      [
+        -71.2223258,
+        46.8062319
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Theatre of 1971: a square concrete box with fins between plain panels, dark glazed corners with stairs behind them, a steel and glass screen put round it in 2019, and a tall stage tower over a falling roof. The glass of the 2019 screen is clear, so only its posts, rails and top strip are modelled and the concrete stays visible behind them. The carved relief of the panels, the lettering and the planted terraces are left out. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/grand-theatre-de-quebec-near.glb",
+      "bytes": 78940,
+      "triangles": 4402,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -6.0028181076049805,
+          -0.8500000238418579,
+          -72.93797302246094
+        ],
+        "max": [
+          77.68400573730469,
+          36.599998474121094,
+          9.862991333007812
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/grand-theatre-de-quebec-far.glb",
+      "bytes": 31308,
+      "triangles": 1320,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -6.0028181076049805,
+          -0.8500000238418579,
+          -72.93797302246094
+        ],
+        "max": [
+          77.68400573730469,
+          35.599998474121094,
+          9.862991333007812
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/grand-theatre-de-quebec/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

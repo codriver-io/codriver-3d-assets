@@ -1,0 +1,108 @@
+{
+  "id": "cite-des-sciences-geode",
+  "name": "Cité des sciences et de l’Industrie and La Géode",
+  "kind": "building",
+  "origin": [
+    2.388,
+    48.8955
+  ],
+  "height": 50,
+  "padM": 180,
+  "frontageBearing": 322.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.3889324,
+          48.8969441
+        ],
+        [
+          2.3900636,
+          48.8959749
+        ],
+        [
+          2.3869958,
+          48.8944273
+        ],
+        [
+          2.3858646,
+          48.8953965
+        ]
+      ],
+      [
+        [
+          2.3888563,
+          48.8949582
+        ],
+        [
+          2.3892805,
+          48.8945947
+        ],
+        [
+          2.3884783,
+          48.89419
+        ],
+        [
+          2.3880541,
+          48.8945535
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The science museum of the Parc de la Villette, opened in 1986 by Adrien Fainsilber in the shell of an unfinished cattle hall: a 40 m grey-blue block between granite-clad piers, carried by blue steel trusses, with three glass greenhouses over the moat towards the park and the Géode, a 36 m mirror sphere of steel triangles (1985). The curtain wall is a regular grid and window pattern, the roof plant is reduced to a few boxes, the greenhouses are opaque pale glass with their steel frame, the end ramps and the Argonaute submarine are left out, and no lettering or banners are drawn. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cite-des-sciences-geode-near.glb",
+      "bytes": 324160,
+      "triangles": 20788,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -147.33201599121094,
+          0,
+          -149.5204315185547
+        ],
+        "max": [
+          142.32052612304688,
+          50.13533020019531,
+          140.16041564941406
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cite-des-sciences-geode-far.glb",
+      "bytes": 76072,
+      "triangles": 4262,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -147.33201599121094,
+          0,
+          -149.5204315185547
+        ],
+        "max": [
+          142.32052612304688,
+          50,
+          140.16041564941406
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cite-des-sciences-geode/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

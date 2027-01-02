@@ -1,0 +1,168 @@
+{
+  "id": "chateau-d-annecy",
+  "name": "Château d'Annecy",
+  "kind": "building",
+  "origin": [
+    6.1264,
+    45.8976
+  ],
+  "height": 37.5,
+  "padM": 85,
+  "frontageBearing": 247,
+  "nearM": 700,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.1253803,
+          45.897609
+        ],
+        [
+          6.1254513,
+          45.897308
+        ],
+        [
+          6.1255352,
+          45.8971733
+        ],
+        [
+          6.1257288,
+          45.8972317
+        ],
+        [
+          6.126684,
+          45.8974742
+        ],
+        [
+          6.1269292,
+          45.897591
+        ],
+        [
+          6.1270067,
+          45.8977123
+        ],
+        [
+          6.1268389,
+          45.8977752
+        ],
+        [
+          6.1265678,
+          45.8978515
+        ],
+        [
+          6.1263355,
+          45.8979279
+        ],
+        [
+          6.1261935,
+          45.8979234
+        ],
+        [
+          6.1259482,
+          45.8978964
+        ],
+        [
+          6.1258579,
+          45.8978246
+        ],
+        [
+          6.1255223,
+          45.8977078
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.1255481,
+        45.8974832
+      ],
+      [
+        6.1256191,
+        45.8973619
+      ],
+      [
+        6.1256836,
+        45.897317
+      ],
+      [
+        6.1259353,
+        45.8973799
+      ],
+      [
+        6.1264452,
+        45.8974697
+      ],
+      [
+        6.1265872,
+        45.8975012
+      ],
+      [
+        6.1265484,
+        45.8976135
+      ],
+      [
+        6.1265549,
+        45.8977033
+      ],
+      [
+        6.1260128,
+        45.8976
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The castle of the counts of Geneva and dukes of Genevois-Nemours, twelfth to sixteenth century, on its rock above the old town. The model shows the Tour de la Reine, the fortified entrance with its gate turrets, the white Logis Nemours, the Logis Vieux with its stair turret, the Logis Neuf, two corner towers on the town side, the Logis Perrière and the machicolated Tour Perrière round the long courtyard. On the flat map the castle stands at street level, without its rock. The tall footings of the east and north walls below the level of the courtyard are not modelled. The openings of the north fronts and of the Tour de la Reine towards the courtyard are partly estimated. Roofs that meet at odd angles are simplified; the trees, the café terrace and the museum signs are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-d-annecy-near.glb",
+      "bytes": 112584,
+      "triangles": 7764,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -79.43721008300781,
+          -0.4000000059604645,
+          -36.43342208862305
+        ],
+        "max": [
+          47.4515495300293,
+          37.900001525878906,
+          47.94550704956055
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-d-annecy-far.glb",
+      "bytes": 48908,
+      "triangles": 3140,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -79.43721008300781,
+          -0.4000000059604645,
+          -36.43342208862305
+        ],
+        "max": [
+          47.4515495300293,
+          36.29999923706055,
+          47.94550704956055
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-d-annecy/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

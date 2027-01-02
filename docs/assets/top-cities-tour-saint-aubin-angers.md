@@ -14,7 +14,7 @@ Origin [-0.55365625, 47.468969], real metres +X east/+Y up/+Z south. Local y=0 i
 - [Fichier:P1020199 Angers Tour Saint-Aubin reductwk.JPG — Mbzt, CC BY 3.0](https://commons.wikimedia.org/wiki/File:P1020199_Angers_Tour_Saint-Aubin_reductwk.JPG)
 - [File:Angers - tour Saint-Aubin 05.jpg — Fab5669, CC0](https://commons.wikimedia.org/wiki/File:Angers_-_tour_Saint-Aubin_05.jpg)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

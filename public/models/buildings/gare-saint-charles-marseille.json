@@ -1,0 +1,238 @@
+{
+  "id": "gare-saint-charles-marseille",
+  "name": "Gare Saint-Charles",
+  "kind": "building",
+  "origin": [
+    5.3798246,
+    43.3034761
+  ],
+  "height": 29,
+  "padM": 130,
+  "nearM": 900,
+  "frontageBearing": 235,
+  "hall": [
+    110,
+    60
+  ],
+  "axisDeg": -35.3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3789036,
+          43.3039288
+        ],
+        [
+          5.3788607,
+          43.3039062
+        ],
+        [
+          5.3788767,
+          43.3038893
+        ],
+        [
+          5.3805319,
+          43.3022378
+        ],
+        [
+          5.380685,
+          43.3023191
+        ],
+        [
+          5.3806571,
+          43.3023469
+        ],
+        [
+          5.380683,
+          43.302363
+        ],
+        [
+          5.3811741,
+          43.3026216
+        ],
+        [
+          5.3812081,
+          43.3025876
+        ],
+        [
+          5.3814778,
+          43.3027302
+        ],
+        [
+          5.3815787,
+          43.3027836
+        ],
+        [
+          5.3815424,
+          43.302819
+        ],
+        [
+          5.3820615,
+          43.3030932
+        ],
+        [
+          5.3820897,
+          43.303065
+        ],
+        [
+          5.3822507,
+          43.3031546
+        ],
+        [
+          5.3823483,
+          43.3030577
+        ],
+        [
+          5.3824617,
+          43.3031179
+        ],
+        [
+          5.3822993,
+          43.3032807
+        ],
+        [
+          5.382382,
+          43.3033243
+        ],
+        [
+          5.3823258,
+          43.3033806
+        ],
+        [
+          5.3821132,
+          43.3032676
+        ],
+        [
+          5.3817378,
+          43.3036561
+        ],
+        [
+          5.3804588,
+          43.3029783
+        ],
+        [
+          5.3803738,
+          43.3030618
+        ],
+        [
+          5.3808779,
+          43.303317
+        ],
+        [
+          5.3806142,
+          43.3035834
+        ],
+        [
+          5.3805862,
+          43.3036359
+        ],
+        [
+          5.3805565,
+          43.3036417
+        ],
+        [
+          5.3805214,
+          43.3036772
+        ],
+        [
+          5.3802764,
+          43.3035465
+        ],
+        [
+          5.3802157,
+          43.3035782
+        ],
+        [
+          5.3801123,
+          43.3035848
+        ],
+        [
+          5.3800298,
+          43.3035578
+        ],
+        [
+          5.3799767,
+          43.3035113
+        ],
+        [
+          5.3793368,
+          43.3041577
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3805652,
+        43.3025778
+      ],
+      [
+        5.3813059,
+        43.3029371
+      ],
+      [
+        5.3817996,
+        43.3032066
+      ],
+      [
+        5.3800715,
+        43.3029371
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Marseille’s main station above the city: an iron and glass train hall with a tiled roof, a stone entrance range with eleven arched doors, crowned pylons at the corners, and the long glazed Halle Honnorat added on the north side. The monumental staircase falls about 14 m below the forecourt level the model stands on, so it is left out and its map outline is cleared. The monumental staircase and its statues are left out: they fall about 15 m below the station forecourt, and Cityscape draws one flat ground. Coats of arms are plain bosses, no lettering, clocks or signs. The rounded office and parking block in the angle is simplified. Platform canopies and tracks are left to the map. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-saint-charles-marseille-near.glb",
+      "bytes": 230364,
+      "triangles": 18095,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -77.9974594116211,
+          0,
+          -76.64192199707031
+        ],
+        "max": [
+          213.70703125,
+          29.149999618530273,
+          138.61534118652344
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-saint-charles-marseille-far.glb",
+      "bytes": 58392,
+      "triangles": 4389,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -77.9974594116211,
+          0,
+          -76.64192199707031
+        ],
+        "max": [
+          213.70703125,
+          27.649999618530273,
+          138.61534118652344
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-saint-charles-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

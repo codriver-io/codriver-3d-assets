@@ -12,7 +12,7 @@ Parus’s pointed lens-shaped blue curtain wall rises above its broad five-store
 - [Main contractor Osnova: 136 m building, 156 m including antenna](https://osnova-group.com.ua/en/projects/commercial-property/parus)
 - [Facade contractor EVB: 136 m and curtain-wall specification](https://evb.ua/en/2021/11/04/70/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/parus-business-centre/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/parus-business-centre/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

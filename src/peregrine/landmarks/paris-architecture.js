@@ -1,4 +1,4 @@
-// Original architectural detailing primitives, metres. MIT / Codriver 2026.
+// Original architectural detailing primitives, metres. Shared helper, MIT. © 2026 Codriver.
 // Every part goes through the caller's material batch; no draw per opening.
 import * as THREE from 'three';
 

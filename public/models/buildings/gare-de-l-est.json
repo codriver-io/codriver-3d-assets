@@ -1,0 +1,94 @@
+{
+  "id": "gare-de-l-est",
+  "name": "Gare de l'Est",
+  "kind": "building",
+  "origin": [
+    2.3593,
+    48.87683
+  ],
+  "height": 29,
+  "padM": 130,
+  "frontageBearing": 201.4,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.357912,
+          48.877024
+        ],
+        [
+          2.360442,
+          48.876268
+        ],
+        [
+          2.360931,
+          48.877215
+        ],
+        [
+          2.358401,
+          48.877971
+        ],
+        [
+          2.357912,
+          48.877024
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Paris terminus for the east of France: a long limestone front with two gabled halls, each pierced by a great semicircular fan window behind an arcade, joined by a lower arcaded range between tall pavilions. The west hall (1849, François Duquesney) carries a statue of Strasbourg; its twin to the east (completed 1931) carries Verdun. The broad train shed runs behind. Carving, capitals, lettering and the statues are reduced to simple masses; the fan windows carry plain radial bars. The train shed, platform canopies and rear blocks are schematic at measured heights. Ground differences of a few metres round the station are flattened. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-l-est-near.glb",
+      "bytes": 361540,
+      "triangles": 28308,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -98.0365982055664,
+          0,
+          -82.10564422607422
+        ],
+        "max": [
+          109.07086944580078,
+          28.399999618530273,
+          71.48527526855469
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-l-est-far.glb",
+      "bytes": 80196,
+      "triangles": 6222,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -98.0365982055664,
+          0,
+          -82.10564422607422
+        ],
+        "max": [
+          109.07086944580078,
+          28.399999618530273,
+          71.48527526855469
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-l-est/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

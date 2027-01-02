@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27. Placement and outline © OpenS
 
 60m overall height and 42 cabins are sourced; rim diameter 56.64m and plane are OSM-derived estimates. Member sizes, gondolas, hub and boarding deck are visual approximations. Flat plaza datum, static upright cabins, opaque glazing and restrained lighting. Cafés remain map geometry.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

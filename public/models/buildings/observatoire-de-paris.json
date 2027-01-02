@@ -1,0 +1,71 @@
+{
+  "id": "observatoire-de-paris",
+  "name": "Observatoire de Paris",
+  "kind": "building",
+  "origin": [
+    2.3365,
+    48.8363
+  ],
+  "height": 35.95,
+  "padM": 20,
+  "nearM": 700,
+  "frontageBearing": 0,
+  "centre": [
+    0,
+    -15
+  ],
+  "axisDeg": 0,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The oldest working observatory building (Claude Perrault, 1672), set on the Paris meridian: a tall stone block with octagonal corner towers, the white dome of the Arago telescope on the east tower, small copper domes on the roof and low nineteenth-century wings. The instruments, aerials and roof cabins are reduced to the shapes that can be seen from the avenues. Trees and the garden stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/observatoire-de-paris-near.glb",
+      "bytes": 125108,
+      "triangles": 10046,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -46.40983581542969,
+          0,
+          -41.04499816894531
+        ],
+        "max": [
+          49.400001525878906,
+          36.11811828613281,
+          8.399999618530273
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/observatoire-de-paris-far.glb",
+      "bytes": 40176,
+      "triangles": 2980,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -46.40983581542969,
+          0,
+          -41.27000045776367
+        ],
+        "max": [
+          49.400001525878906,
+          35.95000076293945,
+          8.399999618530273
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/observatoire-de-paris/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

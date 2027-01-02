@@ -1,0 +1,416 @@
+{
+  "id": "aerogare-du-bourget",
+  "name": "Le Bourget historic terminal (1937)",
+  "kind": "building",
+  "origin": [
+    2.4359392,
+    48.9484432
+  ],
+  "height": 20.2,
+  "padM": 125,
+  "frontageBearing": 120,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.436253,
+          48.9484122
+        ],
+        [
+          2.4362444,
+          48.9484494
+        ],
+        [
+          2.4369105,
+          48.9492003
+        ],
+        [
+          2.4368065,
+          48.9492382
+        ],
+        [
+          2.4368157,
+          48.9492491
+        ],
+        [
+          2.4366464,
+          48.9493153
+        ],
+        [
+          2.4366391,
+          48.9493084
+        ],
+        [
+          2.4365729,
+          48.949335
+        ],
+        [
+          2.4365823,
+          48.949346
+        ],
+        [
+          2.4366632,
+          48.9493161
+        ],
+        [
+          2.4367812,
+          48.9494511
+        ],
+        [
+          2.4365829,
+          48.9495284
+        ],
+        [
+          2.4364683,
+          48.9493875
+        ],
+        [
+          2.4365145,
+          48.9493697
+        ],
+        [
+          2.4364206,
+          48.9492603
+        ],
+        [
+          2.4363329,
+          48.949292
+        ],
+        [
+          2.4361192,
+          48.9490508
+        ],
+        [
+          2.4360442,
+          48.9490772
+        ],
+        [
+          2.4362526,
+          48.9493126
+        ],
+        [
+          2.4360925,
+          48.9493739
+        ],
+        [
+          2.4354253,
+          48.9485885
+        ],
+        [
+          2.4354211,
+          48.94857
+        ],
+        [
+          2.4354261,
+          48.9485495
+        ],
+        [
+          2.4354387,
+          48.9485382
+        ],
+        [
+          2.4354821,
+          48.9485206
+        ],
+        [
+          2.4354582,
+          48.9484959
+        ],
+        [
+          2.4354243,
+          48.9485018
+        ],
+        [
+          2.4353858,
+          48.948496
+        ],
+        [
+          2.4353513,
+          48.948478
+        ],
+        [
+          2.4353399,
+          48.9484637
+        ],
+        [
+          2.4353376,
+          48.9484333
+        ],
+        [
+          2.4353465,
+          48.9484178
+        ],
+        [
+          2.4353744,
+          48.9484001
+        ],
+        [
+          2.4353512,
+          48.9483719
+        ],
+        [
+          2.4353019,
+          48.9483909
+        ],
+        [
+          2.4352602,
+          48.9483909
+        ],
+        [
+          2.4352439,
+          48.9483848
+        ],
+        [
+          2.434622,
+          48.9477037
+        ],
+        [
+          2.4347179,
+          48.9476651
+        ],
+        [
+          2.4346593,
+          48.9475985
+        ],
+        [
+          2.4350103,
+          48.9474646
+        ],
+        [
+          2.43503,
+          48.9474874
+        ],
+        [
+          2.4350808,
+          48.9474644
+        ],
+        [
+          2.4349747,
+          48.9473484
+        ],
+        [
+          2.4349214,
+          48.9473675
+        ],
+        [
+          2.4342827,
+          48.9466494
+        ],
+        [
+          2.4344833,
+          48.9465716
+        ],
+        [
+          2.4344933,
+          48.9465831
+        ],
+        [
+          2.4346432,
+          48.9465243
+        ],
+        [
+          2.4346307,
+          48.9465114
+        ],
+        [
+          2.434716,
+          48.9464823
+        ],
+        [
+          2.4347276,
+          48.9464914
+        ],
+        [
+          2.4347502,
+          48.9464836
+        ],
+        [
+          2.4346329,
+          48.9463478
+        ],
+        [
+          2.4344637,
+          48.9464156
+        ],
+        [
+          2.4344744,
+          48.946427
+        ],
+        [
+          2.4344128,
+          48.9464555
+        ],
+        [
+          2.4344217,
+          48.9464664
+        ],
+        [
+          2.4343483,
+          48.9464972
+        ],
+        [
+          2.434325,
+          48.946473
+        ],
+        [
+          2.4343387,
+          48.9464852
+        ],
+        [
+          2.4342707,
+          48.9465157
+        ],
+        [
+          2.4342517,
+          48.9465011
+        ],
+        [
+          2.4341747,
+          48.946533
+        ],
+        [
+          2.4339076,
+          48.9462307
+        ],
+        [
+          2.4338635,
+          48.9462465
+        ],
+        [
+          2.4337888,
+          48.9461661
+        ],
+        [
+          2.4338339,
+          48.9461476
+        ],
+        [
+          2.4335733,
+          48.9458545
+        ],
+        [
+          2.4335346,
+          48.9458691
+        ],
+        [
+          2.4334711,
+          48.945798
+        ],
+        [
+          2.4341136,
+          48.9455473
+        ],
+        [
+          2.4355243,
+          48.9471338
+        ],
+        [
+          2.435315,
+          48.9472115
+        ],
+        [
+          2.4355171,
+          48.9474434
+        ],
+        [
+          2.4353968,
+          48.9474913
+        ],
+        [
+          2.4358451,
+          48.9479873
+        ],
+        [
+          2.4358641,
+          48.9479857
+        ],
+        [
+          2.4358796,
+          48.947992
+        ],
+        [
+          2.4360851,
+          48.9482115
+        ],
+        [
+          2.4361021,
+          48.9482055
+        ],
+        [
+          2.436149,
+          48.9482597
+        ],
+        [
+          2.4361315,
+          48.9482671
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.43572,
+        48.947707
+      ],
+      [
+        2.435597,
+        48.947581
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 1937 terminal of Le Bourget airport, now the Musée de l'Air et de l'Espace: a 233 m bar with louvred glazing between concrete claustra, a bowed centre with a stone pylon of stacked figures, terraces and a small faceted control cab on the apron side, with the museum halls behind it as plain sheds. The map draws the south-west half of the terminal and the two museum halls beyond it as one building, so the halls are part of this model: their heights are measured, their windows and roof lights are simplified. The museum's aircraft and the lettering on the façade are left out. The three figures on the pylon are suggested as faceted relief, not copied. Cityscape: checked in the app on 2026-12-30 from afar, near and at street level, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aerogare-du-bourget-near.glb",
+      "bytes": 131412,
+      "triangles": 9202,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -174.37843322753906,
+          -0.6000000238418579,
+          -106.68212127685547
+        ],
+        "max": [
+          74.75701141357422,
+          24.100000381469727,
+          317.993408203125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aerogare-du-bourget-far.glb",
+      "bytes": 33724,
+      "triangles": 1651,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -174.37843322753906,
+          -0.6000000238418579,
+          -106.68212127685547
+        ],
+        "max": [
+          74.75701141357422,
+          24.100000381469727,
+          317.993408203125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aerogare-du-bourget/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

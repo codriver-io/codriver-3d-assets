@@ -1,0 +1,190 @@
+{
+  "id": "gare-lille-europe",
+  "name": "Gare de Lille-Europe",
+  "kind": "building",
+  "origin": [
+    3.0755,
+    50.6394
+  ],
+  "height": 13.2,
+  "padM": 175,
+  "frontageBearing": 59,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.0746781,
+          50.6405111
+        ],
+        [
+          3.0755283,
+          50.6395985
+        ],
+        [
+          3.0749433,
+          50.6393793
+        ],
+        [
+          3.0740931,
+          50.6402919
+        ]
+      ],
+      [
+        [
+          3.0756941,
+          50.6394207
+        ],
+        [
+          3.076034,
+          50.6390577
+        ],
+        [
+          3.0754476,
+          50.6388377
+        ],
+        [
+          3.0751091,
+          50.6392015
+        ]
+      ],
+      [
+        [
+          3.0763074,
+          50.638764
+        ],
+        [
+          3.0767762,
+          50.6382609
+        ],
+        [
+          3.0761912,
+          50.6380418
+        ],
+        [
+          3.0757224,
+          50.6385439
+        ]
+      ],
+      [
+        [
+          3.076272,
+          50.6396479
+        ],
+        [
+          3.0766473,
+          50.6392455
+        ],
+        [
+          3.0763428,
+          50.6391314
+        ],
+        [
+          3.0759674,
+          50.6395338
+        ]
+      ],
+      [
+        [
+          3.0757377,
+          50.6387127
+        ],
+        [
+          3.0757666,
+          50.6386818
+        ],
+        [
+          3.0757178,
+          50.6386635
+        ],
+        [
+          3.075689,
+          50.6386944
+        ]
+      ],
+      [
+        [
+          3.0768087,
+          50.6380196
+        ],
+        [
+          3.0768375,
+          50.6379886
+        ],
+        [
+          3.0767887,
+          50.6379704
+        ],
+        [
+          3.0767599,
+          50.6380013
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.075486,
+        50.639786
+      ],
+      [
+        3.076562,
+        50.639481
+      ]
+    ],
+    "datum": "median",
+    "featherM": 30
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lille-Europe, the 1994 high-speed station: two long glass halls under overhanging wave-shaped metal roofs on tubular struts, with a flat glass annex on the road side. Tracks, platforms, the road viaduct and the white-arched bridges, and Tour de Lille and Tour Lilleurope (separate) are left out; the roof is notched where Tour de Lille's core comes down. Station name and company signs are left out. Door positions are approximate. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-lille-europe-near.glb",
+      "bytes": 96684,
+      "triangles": 5954,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -86.12052917480469,
+          -0.25990384817123413,
+          -101.29916381835938
+        ],
+        "max": [
+          90.14754486083984,
+          12.619999885559082,
+          151.85415649414062
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-lille-europe-far.glb",
+      "bytes": 42588,
+      "triangles": 2212,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -86.12052917480469,
+          -0.29691779613494873,
+          -101.29916381835938
+        ],
+        "max": [
+          90.091064453125,
+          12.5,
+          151.23146057128906
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-lille-europe/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

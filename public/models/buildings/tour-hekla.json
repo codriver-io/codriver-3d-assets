@@ -1,0 +1,160 @@
+{
+  "id": "tour-hekla",
+  "name": "Tour Hekla",
+  "kind": "building",
+  "origin": [
+    2.2352,
+    48.889
+  ],
+  "height": 220,
+  "padM": 24,
+  "frontageBearing": 135,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.2344624,
+          48.8893068
+        ],
+        [
+          2.2345664,
+          48.8894731
+        ],
+        [
+          2.2348176,
+          48.8895419
+        ],
+        [
+          2.2349577,
+          48.8895798
+        ],
+        [
+          2.2352089,
+          48.889511
+        ],
+        [
+          2.2357362,
+          48.8892165
+        ],
+        [
+          2.2358402,
+          48.8890502
+        ],
+        [
+          2.2357658,
+          48.8888252
+        ],
+        [
+          2.2356618,
+          48.8886589
+        ],
+        [
+          2.2352492,
+          48.8884928
+        ],
+        [
+          2.234998,
+          48.888424
+        ],
+        [
+          2.2347468,
+          48.8884928
+        ],
+        [
+          2.2346428,
+          48.8886591
+        ],
+        [
+          2.2345425,
+          48.8888829
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.2354642,
+        48.8887584
+      ],
+      [
+        2.2354168,
+        48.888727
+      ],
+      [
+        2.2353694,
+        48.8886956
+      ],
+      [
+        2.235322,
+        48.8886642
+      ],
+      [
+        2.2352746,
+        48.8886329
+      ],
+      [
+        2.2352272,
+        48.8886015
+      ],
+      [
+        2.2351798,
+        48.8885701
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Jean Nouvel’s 220 m tower at La Défense, cut like a crystal: seven leaning folds that swell to a shoulder and close on an open steel crown, each facet hatched with level or upright metal fins, with loggias stacked up the western edge. Signs, neighbouring decks, footbridges and the planting inside the loggias are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-hekla-near.glb",
+      "bytes": 63080,
+      "triangles": 3931,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -30.672588348388672,
+          0,
+          -38.827449798583984
+        ],
+        "max": [
+          21.295942306518555,
+          220,
+          38.447998046875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-hekla-far.glb",
+      "bytes": 28748,
+      "triangles": 1151,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -30.945175170898438,
+          0,
+          -38.90259552001953
+        ],
+        "max": [
+          21.328760147094727,
+          220,
+          38.447998046875
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-hekla/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

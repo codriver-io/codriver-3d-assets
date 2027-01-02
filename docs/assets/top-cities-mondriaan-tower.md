@@ -28,7 +28,7 @@ Origin 4.9174,52.344025; +X east/+Y up/+Z south, y=0 local exterior grade. Rotat
 - [OSM mapped footprint](https://www.openstreetmap.org/way/754399961)
 - [File:Rotterdam-Skyline (cropped).jpg — acediscovery — CC BY 4.0](https://commons.wikimedia.org/wiki/File:Rotterdam-Skyline_(cropped).jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

@@ -14,7 +14,7 @@ I. M. Pei’s 1989 Meyerson Symphony Center: limestone shoebox hall rotated with
 
 Andreas Praefcke, Dallas Meyerson Center 02 and Dallas Meyerson Center 03, both CC BY 3.0: two verified exterior angles showing the portal, upper limestone hall and sloping curved glazing. Dallas Meyerson Center plaque was rejected as a plaque and was not a geometric reference.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/meyerson-symphony-center/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/meyerson-symphony-center/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

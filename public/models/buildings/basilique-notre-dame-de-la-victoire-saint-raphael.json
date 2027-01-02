@@ -1,0 +1,181 @@
+{
+  "id": "basilique-notre-dame-de-la-victoire-saint-raphael",
+  "name": "Basilique Notre-Dame-de-la-Victoire",
+  "kind": "building",
+  "origin": [
+    6.76664,
+    43.42255
+  ],
+  "height": 42.4,
+  "padM": 45,
+  "nearM": 700,
+  "frontageBearing": 103,
+  "centre": [
+    0,
+    -17.4
+  ],
+  "axisDeg": 13,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.7664828,
+          43.4227788
+        ],
+        [
+          6.7665549,
+          43.422798
+        ],
+        [
+          6.7666336,
+          43.4228217
+        ],
+        [
+          6.766754,
+          43.4228015
+        ],
+        [
+          6.7667457,
+          43.4227752
+        ],
+        [
+          6.767059,
+          43.4227227
+        ],
+        [
+          6.7670974,
+          43.4226757
+        ],
+        [
+          6.7670696,
+          43.4225882
+        ],
+        [
+          6.7670067,
+          43.4225582
+        ],
+        [
+          6.7666934,
+          43.4226107
+        ],
+        [
+          6.766685,
+          43.4225844
+        ],
+        [
+          6.7665646,
+          43.4226046
+        ],
+        [
+          6.7665484,
+          43.4225778
+        ],
+        [
+          6.766452,
+          43.422594
+        ],
+        [
+          6.7664814,
+          43.4226868
+        ],
+        [
+          6.7664605,
+          43.4227087
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.7671267,
+        43.42268
+      ],
+      [
+        6.76711,
+        43.4226275
+      ],
+      [
+        6.7670933,
+        43.422575
+      ]
+    ],
+    "datum": "median",
+    "featherM": 7,
+    "terraces": [
+      {
+        "ring": [
+          [
+            6.7665033,
+            43.4228436
+          ],
+          [
+            6.7666384,
+            43.4228209
+          ],
+          [
+            6.7665605,
+            43.4225758
+          ],
+          [
+            6.7664254,
+            43.4225984
+          ]
+        ],
+        "offsetM": -2.4,
+        "featherM": 5
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Romano-Byzantine basilica by the old port: a brown sandstone front with pale bands, a rose window and twin turrets with scaled stone caps, a gilded Virgin on the gable, and a dark ogival dome with a golden band over the crossing. Our Lady over the front is a plain gilded silhouette. The painted zigzag of the dome band is one gold ring. The ground falls about 3 m from the front to the apse; the walls run down to it. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-notre-dame-de-la-victoire-saint-raphael-near.glb",
+      "bytes": 130044,
+      "triangles": 8141,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -15.561473846435547,
+          -2.799999952316284,
+          -30.82791519165039
+        ],
+        "max": [
+          37.386234283447266,
+          42.400001525878906,
+          -0.9037887454032898
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-notre-dame-de-la-victoire-saint-raphael-far.glb",
+      "bytes": 58984,
+      "triangles": 3384,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -15.561473846435547,
+          -2.799999952316284,
+          -30.82791519165039
+        ],
+        "max": [
+          37.386234283447266,
+          42.400001525878906,
+          -0.9037887454032898
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-notre-dame-de-la-victoire-saint-raphael/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

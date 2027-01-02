@@ -17,7 +17,7 @@
 
 Two completed exterior exposures by Another Believer (CC BY-SA 3.0) were inspected for present physical massing, windows and clock crown. Owen Johnson/HABS aerial (public domain) supplies unobscured tier geometry; surrounding historical buildings from that photo are excluded. Sculpted civic medallions, relief figures, inscriptions and seals were not copied; small relief locations use original plain geometric recesses.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/houston-city-hall/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/houston-city-hall/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

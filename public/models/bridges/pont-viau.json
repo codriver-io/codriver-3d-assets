@@ -1,0 +1,66 @@
+{
+  "id": "pont-viau",
+  "name": "Pont Viau",
+  "kind": "bridge",
+  "origin": [
+    -73.67553,
+    45.55739
+  ],
+  "height": 22.8,
+  "padM": 60,
+  "frontageBearing": 23,
+  "footprintless": true,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Road bridge of 1930 between Ahuntsic and Laval, rebuilt in 1962 and widened in 1993: a row of flat open-spandrel concrete arches with slender cross-walls over low rounded river piers, and a wide deck carried past them on brackets, with a bus lane between yellow lines in the middle. The piers at both banks are hidden by trees on every picture found, so the two outer half-spans are estimated from the rhythm of the visible piers. Bracket and cross-wall spacing is estimated from photographs. The access ramps on both banks are flat-map ramps, steeper than the real streets, so the quay roads under the end spans have less headroom than in reality. Cityscape: the road lies on the deck, with a ramp down to the flat street at each end. Full 3D world: each end takes the ground of its street, so the deck runs from one bank to the other, and the piers reach the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-viau-near.glb",
+      "bytes": 563404,
+      "triangles": 18418,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -221.92874145507812,
+          -0.41295143961906433,
+          -94.19677734375
+        ],
+        "max": [
+          246.90541076660156,
+          22.91170883178711,
+          121.95353698730469
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-viau-far.glb",
+      "bytes": 197500,
+      "triangles": 5508,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -221.2310333251953,
+          -0.41295143961906433,
+          -91.95321655273438
+        ],
+        "max": [
+          245.55062866210938,
+          22.938140869140625,
+          120.33995819091797
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-viau/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

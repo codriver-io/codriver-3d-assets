@@ -1,0 +1,181 @@
+{
+  "id": "aeroport-montpellier",
+  "name": "Montpellier Méditerranée Airport",
+  "kind": "building",
+  "origin": [
+    3.959285,
+    43.578873
+  ],
+  "height": 34.5,
+  "padM": 200,
+  "nearM": 900,
+  "rangeM": 3000,
+  "frontageBearing": 214,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": 34,
+  "tower": [
+    152.2,
+    106.6
+  ],
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.9579063,
+          43.5798501
+        ],
+        [
+          3.9588932,
+          43.5793679
+        ],
+        [
+          3.9595624,
+          43.5791709
+        ],
+        [
+          3.9600128,
+          43.5786908
+        ],
+        [
+          3.9602009,
+          43.5785555
+        ],
+        [
+          3.9598578,
+          43.578203
+        ],
+        [
+          3.9574625,
+          43.5793735
+        ]
+      ],
+      [
+        [
+          3.9612467,
+          43.5779154
+        ],
+        [
+          3.9612368,
+          43.5778884
+        ],
+        [
+          3.9612095,
+          43.5778687
+        ],
+        [
+          3.9611723,
+          43.5778615
+        ],
+        [
+          3.9611351,
+          43.5778687
+        ],
+        [
+          3.9611079,
+          43.5778884
+        ],
+        [
+          3.9610979,
+          43.5779154
+        ],
+        [
+          3.9611079,
+          43.5779423
+        ],
+        [
+          3.9611351,
+          43.5779621
+        ],
+        [
+          3.9611723,
+          43.5779693
+        ],
+        [
+          3.9612095,
+          43.5779621
+        ],
+        [
+          3.9612368,
+          43.5779423
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.957938,
+        43.5790328
+      ],
+      [
+        3.9586576,
+        43.5786811
+      ],
+      [
+        3.9593634,
+        43.5783146
+      ],
+      [
+        3.959604,
+        43.5792156
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The terminal of 1990 with its roof falling to a round pipe eave above planted terraces, the glass-walled older hall with a remnant of its concrete veil and the painted Occitan cross, the panelled second hall, the boarding fan and the control tower. Seen from the forecourt road as a driver arrives. Shrubs, window strips and roof plant follow a simple rule. No lettering, gate letters, airline or aircraft; the car parks with solar roofs and the offices are left to the base map. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-montpellier-near.glb",
+      "bytes": 79204,
+      "triangles": 4273,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -145.9209747314453,
+          0,
+          -97.22905731201172
+        ],
+        "max": [
+          158.89999389648438,
+          34.5,
+          113.19999694824219
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-montpellier-far.glb",
+      "bytes": 41124,
+      "triangles": 1903,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -145.9209747314453,
+          0,
+          -97.22905731201172
+        ],
+        "max": [
+          158.89999389648438,
+          34.5,
+          113.19999694824219
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-montpellier/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

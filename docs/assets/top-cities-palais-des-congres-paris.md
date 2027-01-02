@@ -16,7 +16,7 @@ Broad angular convention hall with a raked pale front,three triangular recessed 
 - [Reference photograph: File:Avenue Neuilly - Paris XVI (FR75) - 2021-08-11 - 1.jpg — Chabe01 — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Avenue_Neuilly_-_Paris_XVI_(FR75)_-_2021-08-11_-_1.jpg)
 - [Reference photograph: File:Lafayette Complex at night.jpg — Corvax — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Lafayette_Complex_at_night.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/palais-des-congres-paris/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/palais-des-congres-paris/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

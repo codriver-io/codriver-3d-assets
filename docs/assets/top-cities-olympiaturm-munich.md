@@ -10,7 +10,7 @@ Olympiaturm with a long tapered concrete shaft, three substantial lower equipmen
 - [File:Olympiaturm, Múnich, Alemania 2012-04-28, DD 21.JPG | Diego Delso | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Olympiaturm,_M%C3%BAnich,_Alemania_2012-04-28,_DD_21.JPG)
 - [File:Torre Olímpica, Múnich, Alemania, 2015-07-03, DD 28-30 HDR.JPG | Diego Delso | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Torre_Ol%C3%ADmpica,_M%C3%BAnich,_Alemania,_2015-07-03,_DD_28-30_HDR.JPG)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/olympiaturm-munich/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/olympiaturm-munich/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

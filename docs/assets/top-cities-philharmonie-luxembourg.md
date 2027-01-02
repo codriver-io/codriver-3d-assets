@@ -24,7 +24,7 @@ Origin 6.14252515,49.618453349999996; +X east/+Y up/+Z south, y=0 local exterior
 - [File:Luxembourg, Philharmonie - Mudam tram stop (105) (blurred).jpg — GilPe — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Luxembourg,_Philharmonie_-_Mudam_tram_stop_(105)_(blurred).jpg)
 - [Current main-hall exterior aerial, original2005 building — Wade Zimmerman — All rights reserved, comparison only](https://www.2portzamparc.com/wp-content/uploads/2026/02/199706-LUXEMBOURG_cWade_ZIMMERMAN_30.webp)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

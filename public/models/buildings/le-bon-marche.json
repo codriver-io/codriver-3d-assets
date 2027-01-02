@@ -1,0 +1,71 @@
+{
+  "id": "le-bon-marche",
+  "name": "Le Bon Marché Rive Gauche",
+  "kind": "building",
+  "origin": [
+    2.3241,
+    48.8508
+  ],
+  "height": 29,
+  "padM": 14,
+  "nearM": 700,
+  "frontageBearing": 145.5,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": -34.5,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The oldest of the great Paris department stores (Louis-Charles Boileau with Gustave Eiffel’s ironwork, 1869–1887): long stone fronts over a glass and iron awning, steep slate roofs with round dormers, four round corner towers under slate domes with tall needles, and glazed courts behind. Signs and lettering are left out. The food hall in the block across rue du Bac stays with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/le-bon-marche-near.glb",
+      "bytes": 205688,
+      "triangles": 15341,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -33.87113571166992,
+          0,
+          -99.01829528808594
+        ],
+        "max": [
+          77.60662078857422,
+          29,
+          47.469600677490234
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/le-bon-marche-far.glb",
+      "bytes": 61744,
+      "triangles": 4087,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -33.87113571166992,
+          0,
+          -98.69364166259766
+        ],
+        "max": [
+          77.60662078857422,
+          29,
+          47.149024963378906
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/le-bon-marche/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

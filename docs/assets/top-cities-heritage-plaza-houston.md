@@ -19,7 +19,7 @@ Heritage Plaza’s blue-glass slab, terraced glass shoulders, large stepped gran
 
 Taruru’s two distinct public-domain exterior exposures were inspected for the crown, stepped corner frame and full shaft. Commons Heritage Plaza Building Houston Texas image is CC BY-SA 2.5, with no machine-readable author and W0lfie only assumed by its metadata; comparison-only and no image redistributed. Original procedural framing and window grid are estimated, not traced from a photograph. Mapped adjacent 580985637/639/640 and 580986061 are other buildings and not claimed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/heritage-plaza-houston/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/heritage-plaza-houston/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

@@ -1,0 +1,71 @@
+{
+  "id": "printemps-haussmann",
+  "name": "Printemps Haussmann",
+  "kind": "building",
+  "origin": [
+    2.3285,
+    48.874
+  ],
+  "height": 42.6,
+  "padM": 14,
+  "nearM": 800,
+  "frontageBearing": 178.7,
+  "centre": [
+    -5,
+    8
+  ],
+  "axisDeg": 178.7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The two historic stores of Printemps on boulevard Haussmann (Paul Sédille, 1881–1885; René Binet, 1907–1910, rebuilt after the 1921 fire): giant pilasters over iron-framed glazing, eight round corner towers with slate domes and gilt lanterns, and modern floors stepped back behind. Signs, posters and the lettering of the mosaic bands are left out. The third store across the street stays with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/printemps-haussmann-near.glb",
+      "bytes": 425380,
+      "triangles": 34481,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -98.51139068603516,
+          0,
+          -21.364477157592773
+        ],
+        "max": [
+          88.82601928710938,
+          42.599998474121094,
+          48.38446044921875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/printemps-haussmann-far.glb",
+      "bytes": 108344,
+      "triangles": 8943,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -98.37476348876953,
+          0,
+          -21.364477157592773
+        ],
+        "max": [
+          88.82601928710938,
+          42.599998474121094,
+          48.38446044921875
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/printemps-haussmann/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

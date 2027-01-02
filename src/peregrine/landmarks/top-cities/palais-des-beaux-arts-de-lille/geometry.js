@@ -1,0 +1,40 @@
+import { masonry, classic, rect, circle, outward, offset } from './palais-des-beaux-arts-de-lille-parts.js';
+import { SPEC, PALETTES } from './config.js';
+
+export function create({ detail = 'near' } = {}) {
+  const k = masonry(SPEC, PALETTES.light, detail, { near: { step: 'trim' }, far: { step: 'trim', void: 'glass', skylight: 'zinc', lead: 'zinc' } }), { near } = k, q = classic(k, { crest: 'lead' });
+  // -Z is the entrance front on the Place de la République; the wings run back to +Z round a glazed atrium.
+  k.within({ x: -14.5, z: -21.7, r: -48.8 * Math.PI / 180 }, () => {
+    const H = 22, BASE = 8.2, small = { y0: 2.6, y1: 5.6, w: 1.5, arch: true, dress: 'full' }, giant = (w, c, mat = 'glass') => ({ c, w, y0: 10.6, y1: 18.6, arch: true, dress: 'full', depth: .9, mull: 3, glass: mat, side: 'trim', keepDepth: true });
+    const belts = [[1.8, .5, .3, true], [BASE - .7, .9, .5, true], [9.6, .4, .25], [H - 2, 2, .9, true]];
+    const pairs = (us, z = -.65) => { for (const u of us) { k.block('trim', [u, 9.1, z], [2.4, 1.8, 1.5], { skip: 's' }); for (const s of near ? [-.62, .62] : [0]) k.lathe('trim', u + s, z, [[near ? .46 : .8, 10], [near ? .4 : .7, 19.4], [near ? .62 : .95, 19.7], [near ? .62 : .95, 20.2]], near ? 8 : 5); k.block('trim', [u, 21.1, z], [2.6, 1.9, 1.5], { skip: 's' }); } };
+    const crown = (u, w, y, z = -.6) => { const n = near ? 8 : 4, p = Array.from({ length: n + 1 }, (_, i) => [u - w + 2 * w * i / n, y + 1.9 * Math.sin(Math.PI * i / n)]); k.poly('trim', p.map(([a, b]) => [a, b, z]), [0, 0, -1]); for (let i = 0; i < n; i++) k.quad('trim', [...p[i], z], [...p[i + 1], z], [...p[i + 1], z + 2.4], [...p[i], z + 2.4], [p[i][1] - p[i + 1][1], p[i + 1][0] - p[i][0], 0]); };
+
+    // Recessed centre: seven small arches below, three great banner windows between paired columns above.
+    q.front([-17.4, 3], [17.2, 3], 0, H, { n: 7, rows: [small], add: [-9.4, 0, 9.4].map((c) => giant(3.6, c, 'banner')), belts });
+    q.along([-17.4, 3], [17.2, 3], (L) => { pairs([L / 2 - 14.4, L / 2 - 4.7, L / 2 + 4.7, L / 2 + 14.4]); for (const u of [-9.4, 0, 9.4]) crown(L / 2 + u, 3, H); q.dormer(L / 2, H + 2.4, .8, 3.4, 4, 3, { style: 'arc', mat: 'trim', arch: true, glass: 'glass' }); });
+    k.within({ x: -.1, z: 11 }, () => { const R = outward(rect(37, 15.6)); k.loft('slate', R, H, offset(R, -4.6), 29.4); k.flat('lead', offset(R, -4.6), 29.4); q.balustrade(offset(R, -4.6), 29.4, 1, { mat: 'lead', open: true, posts: 0, pitch: .9 }); }); k.wall('stone', [17.4, 18.4], [-17.4, 18.4], 14, H);
+    k.quad('skylight', [-20, 23, 18.6], [20, 23, 18.6], [20, 17, 25.4], [-20, 17, 25.4], [0, 1, 1]);
+    // Two tall front pavilions under steep hipped roofs.
+    for (const s of [-1, 1]) { const x = s * 27.3 - .1; k.within({ x }, () => { const X = 8.6;
+      q.front([-X, -2.3], [X, -2.3], 0, H, { n: 3, rows: [{ ...small, skip: [1] }], add: [{ c: 0, w: 2.2, y0: s < 0 ? 1.6 : 2.6, y1: 6, arch: true, dress: 'full', glass: s < 0 ? 'void' : 'glass' }, giant(4, 0)], belts }); q.along([-X, -2.3], [X, -2.3], () => { pairs([X - 6.9, X - 3.7, X + 3.7, X + 6.9]); crown(X, 4.4, H); });
+      for (const e of [-1, 1]) q.front(e > 0 ? [X, -2.3] : [-X, 24], e > 0 ? [X, 24] : [-X, -2.3], 0, H, { belts, add: e === s ? [] : [{ u: e > 0 ? 2.6 : 23.7, w: 1.6, y0: 11, y1: 16.6, arch: true, dress: 'full' }] }); k.wall('stone', [X, 24], [-X, 24], 0, H);
+      const R = outward(rect(19, 28, 0, 11)), T = outward([[-.8, 7.6], [.8, 7.6], [.8, 17], [-.8, 17]]); k.loft('slate', R, H, T, 36.4); k.flat('lead', T, 36.4); for (const z of [7.6, 17]) k.spire('lead', rect(near ? .34 : .6, near ? .34 : .6, 0, z), 36.4, 39); if (near) { q.balustrade(T, 36.4, .8, { mat: 'lead', open: true, posts: 0, pitch: .7 }); for (const e of [-1, 1]) q.beam('lead', [e * 9.3, 22.3, -2.8], [e * .8, 36.6, 7.6], .4, .4); } });
+      // Domed corner rotunda beside each pavilion.
+      const cx = s * 41.3 - .1; k.block('stone', [s * 36.6 - .1, H / 2 - 1, 11.2], [3.4, H - 2, 12.8], { skip: 'b' }); k.flat('zinc', rect(3.4, 12.8, s * 36.6 - .1, 11.2), H - 1.9); k.within({ x: cx, z: 11.8 }, () => { const n = near ? 16 : 8, O = outward(circle(5.8, 8, 0, 0, Math.PI / 8)); k.walls('stone', O, 0, 21, (i, L) => i % 2 ? [{ u: L / 2, w: 1.4, y0: 2.6, y1: 5.6, arch: true, side: 'trim', depth: .4 }, { u: L / 2, w: 1.7, y0: 10.4, y1: 16.4, arch: true, side: 'trim', depth: .6 }] : [], { side: 'trim' }); for (const [y, h, b] of [[1.8, .5, .3], [7.5, .9, .5], [19.4, 1.6, .8]]) k.band('trim', O, y, y + h, b, { under: true, lid: y > 19 }); if (near) for (const [a, b] of offset(O, .1)) k.lathe('trim', a, b, [[.5, 8.4], [.42, 18.6], [.6, 19.4]], 7); k.band('trim', offset(O, -.6), 21, 22.4, .1, { lid: true });
+        k.lathe('zinc', 0, 0, [[5, 22.4], [4.9, 23.6], [4.2, 25.6], [2.9, 27.2], [1.3, 28]], n); k.lathe('trim', 0, 0, [[1.3, 27.8], [1.3, 28.5], [.9, 28.6], [.9, 30.4], [1.25, 30.6], [1, 31.4], [.4, 32], [.12, 33.4], [0, 34]], near ? 8 : 5); }); }
+
+    // Long side wings: seven buttressed bays, blind above, under slate roofs with a glazed ridge; hipped rear pavilions.
+    for (const s of [-1, 1]) { const xo = s * 35 - .1, xi = s * 22.6 - .1, side = (xx, z0, z1, n, o) => q.front(s > 0 ? [xx, z0] : [xx, z1], s > 0 ? [xx, z1] : [xx, z0], 0, 20.6, { n, rows: [{ ...small, w: 1.8, y1: 6 }, { y0: 11, y1: 17, w: 2, arch: true, dress: 'full', glass: 'niche', depth: .3 }], belts: [belts[0], belts[1], [19, 1.6, .7, true]], ...o });
+      side(xo, 24, 62, 7, {}); q.along(s > 0 ? [xo, 24] : [xo, 62], s > 0 ? [xo, 62] : [xo, 24], (L) => { for (let i = 0; i <= 7; i++) { const u = Math.min(L - .8, Math.max(.8, i * L / 7)); k.block('trim', [u, 13.4, -.35], [1.5, 11.2, .7], { skip: 's' }); k.block('trim', [u, 4, -.5], [1.8, 8, 1], { skip: 'sb' }); if (near) k.block('trim', [u, 21.5, -.1], [1.3, 1.8, 1], { skip: 'b' }); } });
+      k.wall('stone', s > 0 ? [xi, 62] : [xi, 18.4], s > 0 ? [xi, 18.4] : [xi, 62], 12, 20.6); const zm = 43, X = 6.9; k.within({ x: (xo + xi) / 2, z: zm }, () => { const y = 20.6; for (const e of [-1, 1]) { k.quad('slate', [e * X, y, -19.4], [e * X, y, 19.4], [e * 3.3, 27.4, 19.4], [e * 3.3, 27.4, -19.4], [e, .6, 0]); k.quad('skylight', [e * 3.3, 27.4, -19.4], [e * 3.3, 27.4, 19.4], [0, 30.8, 19.4], [0, 30.8, -19.4], [e, 1, 0]); if (near) for (let i = 0; i < 12; i++) q.beam('lead', [e * 3.3, 27.55, -18 + i * 3.3], [0, 30.95, -18 + i * 3.3], .18, .18); } k.block('lead', [0, 30.9, 0], [.5, .5, 38.8], { skip: 'b' }); });
+      // Rear pavilion.
+      k.within({ x: s * 29.6 - .1, z: 73.6 }, () => { const D = 23.6, W = 17.4, P = outward(rect(W, D)); P.forEach((a, i) => { const c = P[(i + 1) % 4]; q.front(a, c, 0, 21.4, { n: q.span(a, c) > 20 ? 4 : 3, rows: [{ ...small, w: 1.8, y1: 6 }, { y0: 11, y1: 17, w: 2.2, arch: true, dress: 'full', glass: 'niche', depth: .3 }], belts: [belts[0], belts[1], [19.6, 1.8, .8, true]], pil: { w: 1.5, by: .5, y0: 1.8, y1: 19.4, far: true } }); }); const R = offset(P, .8); k.roof('slate', W + 1.6, D + 1.6, 21.4, 9, { hip: 9 }); if (near) k.block('lead', [0, 30.45, 0], [.6, .5, 7.4], { skip: 'b' }); void R; }); }
+
+    // Atrium block between the wings: a red-tiled skirt round a great glass roof.
+    { const A = outward(rect(44.6, 57, -.1, 46.2)); k.wall('stone', [22.2, 74.7], [-22.4, 74.7], 0, 16.4, [-15, -9, -3, 3, 9, 15].map((c) => ({ u: 22.3 + c, w: 3.4, y0: 1.6, y1: 11, arch: true, depth: .5, mull: 2 })), { side: 'trim' }); k.flat('zinc', A, 16.4); const B = outward(rect(27, 41, 2, 49)); k.walls('stone', B, 16.4, 18.6); k.loft('tile', offset(B, .4), 18.6, offset(B, -2.8), 20.4); const G = offset(B, -2.8); k.within({ x: 2, z: 49, r: Math.PI / 2 }, () => k.roof('skylight', 35.4, 21.4, 20.4, 2.4, { hip: 6 })); if (near) { k.band('lead', G, 20.3, 20.6, .14); for (let i = 0; i < 12; i++) for (const e of [-1, 1]) q.beam('lead', [2 + e * 10.6, 20.6, 34 + i * 2.75], [2 + e * .1, 22.95, 34 + i * 2.75], .16, .16); } }
+    // Forecourt steps.
+    k.within({ z: 3 }, () => q.steps(-.1, -.5, 9, 1.6, 4.2, near ? 7 : 3, 'step', 1));
+  });
+  return k.finish();
+}

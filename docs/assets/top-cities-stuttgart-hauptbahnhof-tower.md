@@ -10,7 +10,7 @@ The Bonatz station clock tower: square sandstone shaft, five tall upper glazing 
 - [File:Bahnhofsturm Stuttgart 2010.JPG | Felix König | CC BY 3.0](https://commons.wikimedia.org/wiki/File:Bahnhofsturm_Stuttgart_2010.JPG)
 - [City of Stuttgart, updated August 2026: 56 m tower remains](https://www.stuttgart.de/en/leben/stadtentwicklung/bahnprojekt-stuttgart-ulm/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/stuttgart-hauptbahnhof-tower/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/stuttgart-hauptbahnhof-tower/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

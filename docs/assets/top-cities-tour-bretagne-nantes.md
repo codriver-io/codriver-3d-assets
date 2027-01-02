@@ -12,7 +12,7 @@ Dark bronze-grid1976 tower with chamfered corner piers,two technical crown stage
 - [Reference photograph: File:Tour Bretagne (2).jpg — Patricia Ripnel — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Tour_Bretagne_(2).jpg)
 - [Reference photograph: File:Nantes 2008 PD 61.JPG — Kamel15 — CC-BY-SA-3.0](https://en.wikipedia.org/wiki/File:Nantes_2008_PD_61.JPG)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-bretagne-nantes/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-bretagne-nantes/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

@@ -1,0 +1,113 @@
+{
+  "id": "carlton-cannes",
+  "name": "Carlton",
+  "kind": "building",
+  "origin": [
+    7.027291,
+    43.549892
+  ],
+  "height": 44,
+  "padM": 75,
+  "nearM": 700,
+  "frontageBearing": 206.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.0278153,
+          43.5499189
+        ],
+        [
+          7.0276678,
+          43.5493261
+        ],
+        [
+          7.0266663,
+          43.5496548
+        ],
+        [
+          7.0271881,
+          43.5504876
+        ],
+        [
+          7.0273802,
+          43.5504148
+        ],
+        [
+          7.0277025,
+          43.5503582
+        ],
+        [
+          7.0279244,
+          43.550334
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.0271051,
+        43.5493889
+      ],
+      [
+        7.02726,
+        43.549335
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The white palace hotel of the Croisette: a long front of bow windows between two round corner towers with pointed slate domes, a balustraded terrace below a red mansard, and arched gables along the parapet. The hotel name on the parapet and the towers, flags, awnings and garden are left out. The wings added behind in 2023 are plain volumes, because no free photograph shows them; the low block along rue d’Antibes stays as mapped. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/carlton-cannes-near.glb",
+      "bytes": 410512,
+      "triangles": 34544,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -57.90016555786133,
+          0,
+          -66.30000305175781
+        ],
+        "max": [
+          51.099998474121094,
+          44,
+          69.46806335449219
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/carlton-cannes-far.glb",
+      "bytes": 92668,
+      "triangles": 8239,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -57.90016555786133,
+          0,
+          -66.30000305175781
+        ],
+        "max": [
+          51.099998474121094,
+          44,
+          69.46806335449219
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/carlton-cannes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

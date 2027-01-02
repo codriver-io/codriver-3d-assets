@@ -1,0 +1,67 @@
+{
+  "id": "place-des-vosges",
+  "name": "Place des Vosges",
+  "kind": "building",
+  "origin": [
+    2.36555,
+    48.85565
+  ],
+  "height": 26,
+  "padM": 112,
+  "nearM": 600,
+  "frontageBearing": 194.8,
+  "axisDeg": 14.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The oldest planned square of Paris (1605–1612): thirty-six houses of brick and pale stone over a continuous arcade, each with its own steep slate roof, and the taller King’s and Queen’s pavilions facing each other across the garden. Only the front range of each house is modelled (about 10 m deep); the back wings stay with the base map. All houses share one window rhythm, although a few real ones differ. The garden, its trees, fountains and the statue of Louis XIII are not modelled. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/place-des-vosges-near.glb",
+      "bytes": 519776,
+      "triangles": 42176,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -96.8399429321289,
+          0,
+          -92.9396743774414
+        ],
+        "max": [
+          92.90608215332031,
+          26,
+          102.8500747680664
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/place-des-vosges-far.glb",
+      "bytes": 102984,
+      "triangles": 8800,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -96.8399429321289,
+          0,
+          -92.9396743774414
+        ],
+        "max": [
+          92.90608215332031,
+          26,
+          102.8500747680664
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/place-des-vosges/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

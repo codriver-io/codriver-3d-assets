@@ -1,0 +1,105 @@
+{
+  "id": "chateau-borely-marseille",
+  "name": "Château Borély",
+  "kind": "building",
+  "origin": [
+    5.38202,
+    43.25738
+  ],
+  "height": 19,
+  "padM": 45,
+  "nearM": 600,
+  "frontageBearing": 336,
+  "centre": [
+    -3,
+    3.4
+  ],
+  "axisDeg": -24,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3816882,
+          43.2573591
+        ],
+        [
+          5.3821705,
+          43.2575155
+        ],
+        [
+          5.3822778,
+          43.2573398
+        ],
+        [
+          5.3817955,
+          43.2571834
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3819128,
+        43.2574644
+      ],
+      [
+        5.3820532,
+        43.2572346
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The eighteenth-century country house of the Borély family in its park by the sea: a long ochre stone block with a pillared porch, balcony and carved pediment in the middle of both fronts, and a balustrade hiding dark hipped roofs. The carved pediment relief is plain rounded shapes, not a copy. The park, the basin, the chapel and the outbuildings of the forecourt stay as mapped. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-borely-marseille-near.glb",
+      "bytes": 100940,
+      "triangles": 6988,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -27.628110885620117,
+          0,
+          -15.805255889892578
+        ],
+        "max": [
+          21.628110885620117,
+          19.67121696472168,
+          22.605255126953125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-borely-marseille-far.glb",
+      "bytes": 23592,
+      "triangles": 1320,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -27.628110885620117,
+          0,
+          -15.805255889892578
+        ],
+        "max": [
+          21.628110885620117,
+          19.67121696472168,
+          22.605255126953125
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-borely-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

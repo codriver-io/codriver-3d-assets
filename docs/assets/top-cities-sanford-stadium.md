@@ -15,7 +15,7 @@ Dooley Field at Sanford Stadium: open asymmetrical football bowl, continuous low
 
 Completed 2025 open-air stadium exteriors by BullDawg2021 (CC BY 4.0) and TarheelBornBred (CC0) were inspected. September 2024 completed press-box photograph on Field Street Forum has no named photo creator or reuse license: treated all-rights-reserved comparison-only; no third-party geometry or pixels copied. The 2022 group portrait and historic postcard are context only, not current configuration references. Construction and proposed renderings excluded.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/sanford-stadium/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/sanford-stadium/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

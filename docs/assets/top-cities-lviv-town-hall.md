@@ -14,7 +14,7 @@ Lviv’s four-wing neoclassical town hall encloses the mapped open courtyard ben
 - [Lviv Center for Urban History: courtyard, tower and four wings](https://lia.lvivcenter.org/en/objects/city-hall/)
 - [Mapped courtyard inner boundary 40876519](https://www.openstreetmap.org/way/40876519)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/lviv-town-hall/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/lviv-town-hall/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

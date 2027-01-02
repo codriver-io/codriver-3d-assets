@@ -13,7 +13,7 @@ Cathedral of the Blessed Sacrament: a tall tiered central bell tower, two lesser
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | Blessed Sacrament Cathedral in Sacramento California01,2020 restored exterior | Always dreamin | CC BY-SA4.0 | https://commons.wikimedia.org/wiki/File:Blessed_Sacrament_Cathedral_in_Sacramento_California_01.jpg; 2.jpg | Cathedral of the Blessed Sacrament2025b, current west facade | Antony-22 | CC BY-SA4.0 | https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Blessed_Sacrament_2025b.jpg; 3.jpg | CathBSlow, restored2008 street exterior | Matthew Hendricks (SCUMATT) | CC BY-SA2.5 | https://commons.wikimedia.org/wiki/File:CathBSlow.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

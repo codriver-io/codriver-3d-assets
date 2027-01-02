@@ -1,0 +1,71 @@
+{
+  "id": "eglise-saint-etienne-du-mont",
+  "name": "Église Saint-Étienne-du-Mont",
+  "kind": "building",
+  "origin": [
+    2.34806,
+    48.84653
+  ],
+  "height": 54.7,
+  "padM": 16,
+  "nearM": 650,
+  "frontageBearing": 280.6,
+  "centre": [
+    -8,
+    -2
+  ],
+  "axisDeg": -79.4,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The church beside the Panthéon where Saint Geneviève is honoured (1494–1624): a front of three gables one above the other, a columned Renaissance porch, a rose, a tall pointed gable, and a slim bell tower with a round stair turret and a small domed lantern. Carved friezes and tracery are reduced to relief panels and spokes. The rood screen and the rest of the inside are not modelled. The presbytery behind and the Clovis tower stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/eglise-saint-etienne-du-mont-near.glb",
+      "bytes": 185340,
+      "triangles": 12948,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -41.04734420776367,
+          0,
+          -22.674245834350586
+        ],
+        "max": [
+          38.73411560058594,
+          54.70000076293945,
+          19.112096786499023
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/eglise-saint-etienne-du-mont-far.glb",
+      "bytes": 50236,
+      "triangles": 3188,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -40.244773864746094,
+          0,
+          -22.674245834350586
+        ],
+        "max": [
+          38.656551361083984,
+          54.70000076293945,
+          19.112096786499023
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/eglise-saint-etienne-du-mont/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

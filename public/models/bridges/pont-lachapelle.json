@@ -1,0 +1,66 @@
+{
+  "id": "pont-lachapelle",
+  "name": "Pont Lachapelle",
+  "kind": "bridge",
+  "origin": [
+    -73.72833,
+    45.53306
+  ],
+  "height": 26,
+  "padM": 60,
+  "frontageBearing": 51,
+  "footprintless": true,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Twin bridges of route 117 over the Rivière des Prairies between Montréal and Laval: a riveted steel cantilever truss of 1930 whose top chord rises to a peak over each river pier, and beside it three white-grey steel tied arches of 1976, the middle one 26 m above the river, both on the same long piers. Rivets, lattice faces and gusset plates are left out. The panel layout is read from the aerial picture; the exact member sizes are estimated from photographs. The access ramps on both banks are flat-map ramps, not the real street levels. Cityscape: the road lies on the deck, with a ramp down to the flat street at each end. Full 3D world: each end takes the ground of its street, so the deck runs from one bank to the other, and the piers reach the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-lachapelle-near.glb",
+      "bytes": 608500,
+      "triangles": 18908,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -109.20140838623047,
+          -0.20000000298023224,
+          -133.20498657226562
+        ],
+        "max": [
+          152.44683837890625,
+          26,
+          169.79574584960938
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-lachapelle-far.glb",
+      "bytes": 281956,
+      "triangles": 8160,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -108.81393432617188,
+          -0.20000000298023224,
+          -132.88897705078125
+        ],
+        "max": [
+          152.0593719482422,
+          26.049999237060547,
+          169.479736328125
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-lachapelle/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

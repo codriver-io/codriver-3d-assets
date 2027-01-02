@@ -12,7 +12,7 @@ The supplied dossier contains the OSM extract and three exterior Commons photogr
 - [Tiberiu Neag, Palatul Casei de Depuneri, Consemnațiuni și Economie Bucuresti](https://commons.wikimedia.org/wiki/File:Palatul_Casei_de_Depuneri,_Consemna%C8%9Biuni_%C8%99i_Economie_Bucuresti.jpg), CC BY-SA 3.0 Romania: entrance and glazing.
 - [Sailko, Bucarest, palazzo della cassa di risparmio, 01](https://commons.wikimedia.org/wiki/File:Bucarest,_palazzo_della_cassa_di_risparmio,_01.JPG), CC BY-SA 3.0: oblique frontage, corner dome and pilasters.
 
-Original geometry by Codriver (2026-10-13); model CC BY 4.0, code/docs MIT. The photo credits describe visual references only; those images remain in ignored scratch. No outside contributed asset or contributor consent is claimed.
+Original geometry by Codriver (2026-10-13); model CC BY 4.0, code CC BY 4.0, docs MIT. The photo credits describe visual references only; those images remain in ignored scratch. No outside contributed asset or contributor consent is claimed.
 
 ## Dimensions and frame
 

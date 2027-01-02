@@ -14,7 +14,7 @@
 
 Three exterior photos verified as this tower: Andreas Praefcke, Dallas Elm Place Renaissance Tower, CC BY 3.0; Justin Cozart, Dallas West End Station Renaissance Tower, CC BY 2.0; Johnny plane 1, Dallas Renaissance Tower June of 2025, CC BY-SA 4.0. Comparison-only.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/renaissance-tower-dallas/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/renaissance-tower-dallas/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

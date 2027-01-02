@@ -1,0 +1,284 @@
+{
+  "id": "aeroport-quebec-jean-lesage",
+  "name": "Aéroport international Jean-Lesage",
+  "kind": "building",
+  "origin": [
+    -71.38319,
+    46.79228
+  ],
+  "height": 43,
+  "padM": 265,
+  "frontageBearing": 115,
+  "nearM": 700,
+  "rangeM": 2600,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.3841858,
+          46.7920925
+        ],
+        [
+          -71.3842186,
+          46.7919729
+        ],
+        [
+          -71.3843282,
+          46.791576
+        ],
+        [
+          -71.3843502,
+          46.7914925
+        ],
+        [
+          -71.3845032,
+          46.7909418
+        ],
+        [
+          -71.384512,
+          46.7909017
+        ],
+        [
+          -71.3844446,
+          46.7908919
+        ],
+        [
+          -71.3844718,
+          46.7907869
+        ],
+        [
+          -71.3844985,
+          46.7906995
+        ],
+        [
+          -71.3845231,
+          46.7907031
+        ],
+        [
+          -71.3845436,
+          46.7907055
+        ],
+        [
+          -71.3845528,
+          46.7906656
+        ],
+        [
+          -71.3845095,
+          46.7906603
+        ],
+        [
+          -71.3845246,
+          46.7906039
+        ],
+        [
+          -71.3844348,
+          46.7904912
+        ],
+        [
+          -71.3844571,
+          46.7904827
+        ],
+        [
+          -71.3844769,
+          46.7904751
+        ],
+        [
+          -71.3844502,
+          46.7904449
+        ],
+        [
+          -71.3844085,
+          46.790459
+        ],
+        [
+          -71.3842667,
+          46.7902864
+        ],
+        [
+          -71.3841769,
+          46.7903235
+        ],
+        [
+          -71.3841984,
+          46.7903505
+        ],
+        [
+          -71.3844165,
+          46.790617
+        ],
+        [
+          -71.3843489,
+          46.7908651
+        ],
+        [
+          -71.3842391,
+          46.7908525
+        ],
+        [
+          -71.3842319,
+          46.7908761
+        ],
+        [
+          -71.3838666,
+          46.7908313
+        ],
+        [
+          -71.3837961,
+          46.7911108
+        ],
+        [
+          -71.3835685,
+          46.7919416
+        ],
+        [
+          -71.3835371,
+          46.7919763
+        ],
+        [
+          -71.3835109,
+          46.7919665
+        ],
+        [
+          -71.3834274,
+          46.7920143
+        ],
+        [
+          -71.3831749,
+          46.7921891
+        ],
+        [
+          -71.382525,
+          46.792639
+        ],
+        [
+          -71.3829859,
+          46.7929562
+        ],
+        [
+          -71.3832548,
+          46.7931441
+        ],
+        [
+          -71.3818254,
+          46.7941259
+        ],
+        [
+          -71.3820333,
+          46.7942637
+        ],
+        [
+          -71.3821044,
+          46.7942123
+        ],
+        [
+          -71.3824808,
+          46.7939513
+        ],
+        [
+          -71.3828402,
+          46.7937019
+        ],
+        [
+          -71.3832284,
+          46.7934327
+        ],
+        [
+          -71.3835917,
+          46.7931844
+        ],
+        [
+          -71.3836894,
+          46.7931117
+        ],
+        [
+          -71.3837947,
+          46.7930186
+        ],
+        [
+          -71.383884,
+          46.792917
+        ],
+        [
+          -71.383937,
+          46.7928447
+        ],
+        [
+          -71.3839813,
+          46.7927665
+        ],
+        [
+          -71.3840251,
+          46.7926667
+        ],
+        [
+          -71.3840591,
+          46.79255
+        ],
+        [
+          -71.3841117,
+          46.7923637
+        ],
+        [
+          -71.3841858,
+          46.7920925
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Passenger terminal of Québec City Jean Lesage International Airport: a long glazed hall with a north-east pier and boarding bridges, the landside canopies, and the control tower beside the forecourt.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-quebec-jean-lesage-near.glb",
+      "bytes": 80544,
+      "triangles": 5554,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -152.10000610351562,
+          0,
+          -246.10000610351562
+        ],
+        "max": [
+          104.42426300048828,
+          43,
+          231.10000610351562
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-quebec-jean-lesage-far.glb",
+      "bytes": 52728,
+      "triangles": 3134,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -152.10000610351562,
+          0,
+          -245.8186492919922
+        ],
+        "max": [
+          104.4596176147461,
+          43,
+          230.8186492919922
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-quebec-jean-lesage/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

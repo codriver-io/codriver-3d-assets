@@ -1,0 +1,133 @@
+{
+  "id": "mont-sainte-odile",
+  "name": "Mont Sainte-Odile",
+  "kind": "building",
+  "origin": [
+    7.4043,
+    48.43761
+  ],
+  "height": 23.6,
+  "padM": 30,
+  "frontageBearing": 232,
+  "nearM": 650,
+  "rangeM": 2500,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.403975,
+          48.4373944
+        ],
+        [
+          7.4044625,
+          48.4378975
+        ],
+        [
+          7.4047333,
+          48.4381131
+        ],
+        [
+          7.4051937,
+          48.4380951
+        ],
+        [
+          7.4054916,
+          48.4379154
+        ],
+        [
+          7.4053832,
+          48.4374842
+        ],
+        [
+          7.4050041,
+          48.4373944
+        ],
+        [
+          7.4047062,
+          48.4371429
+        ],
+        [
+          7.4043542,
+          48.437053
+        ],
+        [
+          7.403948,
+          48.4372866
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.4047062,
+        48.4375651
+      ],
+      [
+        7.4050447,
+        48.4377717
+      ],
+      [
+        7.4045708,
+        48.4374483
+      ],
+      [
+        7.4044625,
+        48.4373405
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The rock under the convent, the terraces, trees and the two small chapels stay out of the model.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/mont-sainte-odile-near.glb",
+      "bytes": 130592,
+      "triangles": 9030,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -23.599863052368164,
+          -2.9000000953674316,
+          -55.41448211669922
+        ],
+        "max": [
+          87.58474731445312,
+          23.538042068481445,
+          58.20906448364258
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/mont-sainte-odile-far.glb",
+      "bytes": 61536,
+      "triangles": 4359,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -23.599863052368164,
+          -2.9000000953674316,
+          -55.41448211669922
+        ],
+        "max": [
+          87.58474731445312,
+          23,
+          58.20906448364258
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/mont-sainte-odile/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

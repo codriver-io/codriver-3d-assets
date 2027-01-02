@@ -14,7 +14,7 @@
 
 Michael Barera, Fort Worth June 2016 49 and 55 (Bass Performance Hall), CC BY-SA 4.0: two verified completed exterior angles including both angels, corner domes and stage block. Dameon Hudson, Bass performance hall Fort Worth panoramio, CC BY 3.0: supplementary exterior. Photos are comparison-only; no sculpture mesh or texture imported or traced.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/bass-performance-hall/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/bass-performance-hall/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

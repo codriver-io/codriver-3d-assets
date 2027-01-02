@@ -1,0 +1,224 @@
+{
+  "id": "passerelle-simone-de-beauvoir",
+  "name": "Passerelle Simone-de-Beauvoir",
+  "kind": "bridge",
+  "origin": [
+    2.378,
+    48.8353
+  ],
+  "height": 10,
+  "padM": 30,
+  "frontageBearing": 140,
+  "pedestrianCorridors": [
+    {
+      "wayIds": [
+        593155783
+      ],
+      "coordinates": [
+        [
+          2.37963849,
+          48.83610597
+        ],
+        [
+          2.3795524,
+          48.836059
+        ],
+        [
+          2.378603,
+          48.8355411
+        ],
+        [
+          2.3775172,
+          48.8349525
+        ],
+        [
+          2.3774679,
+          48.8349257
+        ]
+      ],
+      "deckWidthM": 12,
+      "halfWidthM": 6,
+      "landingTrimM": 1
+    },
+    {
+      "wayIds": [
+        593157705
+      ],
+      "coordinates": [
+        [
+          2.378603,
+          48.8355411
+        ],
+        [
+          2.3785834,
+          48.8355549
+        ],
+        [
+          2.37899037,
+          48.83577086
+        ]
+      ],
+      "deckWidthM": 7,
+      "halfWidthM": 3.5,
+      "landingTrimM": 1
+    },
+    {
+      "wayIds": [
+        593157708
+      ],
+      "coordinates": [
+        [
+          2.37688266,
+          48.83465228
+        ],
+        [
+          2.3774285,
+          48.8349539
+        ],
+        [
+          2.3774679,
+          48.8349257
+        ]
+      ],
+      "deckWidthM": 7,
+      "halfWidthM": 3.5,
+      "landingTrimM": 1
+    },
+    {
+      "wayIds": [
+        699907158
+      ],
+      "coordinates": [
+        [
+          2.3774679,
+          48.8349257
+        ],
+        [
+          2.3769287,
+          48.8346298
+        ],
+        [
+          2.37645932,
+          48.83438005
+        ]
+      ],
+      "deckWidthM": 7,
+      "halfWidthM": 3.5,
+      "landingTrimM": 1
+    }
+  ],
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.376776,
+          48.834635
+        ],
+        [
+          2.377175,
+          48.834853
+        ],
+        [
+          2.377306,
+          48.83475
+        ],
+        [
+          2.376907,
+          48.834531
+        ],
+        [
+          2.376776,
+          48.834635
+        ]
+      ],
+      [
+        [
+          2.37875,
+          48.835715
+        ],
+        [
+          2.379349,
+          48.836043
+        ],
+        [
+          2.379479,
+          48.835939
+        ],
+        [
+          2.378881,
+          48.835611
+        ],
+        [
+          2.37875,
+          48.835715
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.376859,
+        48.83447
+      ],
+      [
+        2.379114,
+        48.835961
+      ]
+    ],
+    "datum": "median",
+    "featherM": 5
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "A footbridge over the Seine without a pier in the water, opened in 2006. A shallow arch and a hanging ribbon cross twice, so the walking paths weave through each other and leave an eye-shaped platform over the river. The cable net of the railings is drawn as three thin lines. The number and place of the inclined legs on the quays is estimated from photographs. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/passerelle-simone-de-beauvoir-near.glb",
+      "bytes": 283216,
+      "triangles": 19698,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -125.3814468383789,
+          -2.482128143310547,
+          -101.02912902832031
+        ],
+        "max": [
+          130.510986328125,
+          9.792305946350098,
+          114.95531463623047
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/passerelle-simone-de-beauvoir-far.glb",
+      "bytes": 60216,
+      "triangles": 3416,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -125.3814468383789,
+          -2.482128143310547,
+          -101.09300994873047
+        ],
+        "max": [
+          130.5879364013672,
+          9.842305183410645,
+          114.95531463623047
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/passerelle-simone-de-beauvoir/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

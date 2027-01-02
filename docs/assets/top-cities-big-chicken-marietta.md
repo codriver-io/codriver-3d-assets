@@ -12,7 +12,7 @@ Big Chicken roadside structure in its post-1993 steel form, above the mapped pos
 
 Jud McCranie, The Big Chicken Marietta GA US and The Big Chicken 2021 Marietta GA US, both CC BY-SA 4.0: two verified exterior angles of the same current steel chicken. The older view is used only for the unchanged bird profile, not its former restaurant facade or signs; 2021 image and the OSM building checked 2025 provide current context. John Goetzinger 2006 photo, CC BY-SA 2.0, is historical context only and not a current facade reference.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/big-chicken-marietta/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/big-chicken-marietta/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

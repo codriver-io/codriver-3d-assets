@@ -4,12 +4,13 @@ import { copyFile, cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/p
 import { resolve } from 'node:path';
 import { build } from 'esbuild';
 import { ROOT, loadAssetCatalog } from './asset-catalog.mjs';
-import { licenseModels } from './license-models.mjs';
+import { licenseModels, licenseTexts } from './license-models.mjs';
+import { isViewOnly, publicEntry } from './licenses.mjs';
 import { withAnalytics } from './analytics.mjs';
 import { modelDates } from './model-dates.mjs';
 
 export async function buildAssetCatalogPreview() {
-  await licenseModels();
+  await licenseModels();await licenseTexts();
   const catalog=await loadAssetCatalog(),out=resolve(ROOT,'dist');
   await rm(out,{recursive:true,force:true});await mkdir(out,{recursive:true});
   const pages=[['asset-catalog','prototypes/assets3d'],['asset-preview','prototypes/assets3d'],['bridge-preview','prototypes/bridges']];
@@ -19,7 +20,9 @@ export async function buildAssetCatalogPreview() {
   await cp(resolve(ROOT,'public/models'),resolve(out,'models'),{recursive:true});
   await cp(resolve(ROOT,'public/scenes'),resolve(out,'scenes'),{recursive:true});
   const dates=modelDates(catalog.assets);for(const entry of catalog.assets)Object.assign(entry,dates[entry.id]);
-  await writeFile(resolve(out,'asset-catalog.json'),JSON.stringify(catalog,null,2)+'\n');
+  await writeFile(resolve(out,'asset-catalog.json'),JSON.stringify({...catalog,assets:catalog.assets.map(publicEntry)},null,2)+'\n');
+  // Nothing published points at a view-only landmark's files; the viewer alone knows where they are.
+  for(const entry of catalog.assets.filter(isViewOnly))await rm(resolve(out,'.'+entry.manifest));
   await copyFile(resolve(ROOT,'prototypes/assets3d/places.json'),resolve(out,'places.json'));
   for(const file of ['LICENSE','LICENSE-MODELS.txt','LICENSES.md','THIRD_PARTY_NOTICES.md','CONTRIBUTOR-LICENSE.md'])await copyFile(resolve(ROOT,file),resolve(out,file));
   await mkdir(resolve(out,'docs'),{recursive:true});

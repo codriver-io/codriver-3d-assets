@@ -15,7 +15,7 @@ Denver Union Station historic headhouse: lower pink-rhyolite hotel wings with gr
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | Denver Colorado2025-03 cropped, historic headhouse exterior | Another Believer | CC BY-SA4.0 | https://commons.wikimedia.org/wiki/File:Denver,_Colorado_(2025)_-_03_(cropped).jpg; 2.jpg | Denver Colorado2025-04, historic headhouse exterior | Another Believer | CC BY-SA4.0 | https://commons.wikimedia.org/wiki/File:Denver,_Colorado_(2025)_-_04.jpg; 3.jpg | Denver Union Station June2022 exterior | Sarah Stierch (Missvain) | CC BY4.0 | https://commons.wikimedia.org/wiki/File:Denver_Union_Station_-_June_2022_-_Sarah_Stierch_01.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

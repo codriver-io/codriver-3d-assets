@@ -1,0 +1,159 @@
+{
+  "id": "bank-of-montreal-head-office",
+  "name": "Bank of Montreal, Place d’Armes",
+  "kind": "building",
+  "origin": [
+    -73.5576,
+    45.5052
+  ],
+  "height": 31.9,
+  "padM": 45,
+  "frontageBearing": 120,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.5586337,
+          45.5048179
+        ],
+        [
+          -73.558536,
+          45.5049831
+        ],
+        [
+          -73.5584112,
+          45.5051432
+        ],
+        [
+          -73.5583396,
+          45.5052289
+        ],
+        [
+          -73.558104,
+          45.5052973
+        ],
+        [
+          -73.5578684,
+          45.5052289
+        ],
+        [
+          -73.5575592,
+          45.5051076
+        ],
+        [
+          -73.5574615,
+          45.5049424
+        ],
+        [
+          -73.5575592,
+          45.5047772
+        ],
+        [
+          -73.5577913,
+          45.5045367
+        ],
+        [
+          -73.5580269,
+          45.5044683
+        ],
+        [
+          -73.5582625,
+          45.5045367
+        ],
+        [
+          -73.5583372,
+          45.5045667
+        ],
+        [
+          -73.558536,
+          45.5046527
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -73.5577208,
+        45.5048885
+      ],
+      [
+        -73.5577503,
+        45.5048527
+      ],
+      [
+        -73.5577798,
+        45.5048168
+      ],
+      [
+        -73.5578094,
+        45.504781
+      ],
+      [
+        -73.5578389,
+        45.5047451
+      ],
+      [
+        -73.5578684,
+        45.5047093
+      ],
+      [
+        -73.557898,
+        45.5046734
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Historic seat of the Bank of Montreal (1847, rebuilt behind its front by McKim, Mead & White in 1905): six tall Corinthian columns and a pediment with golden-brown sculpture, a high attic behind them, and a broad low copper dome on a stone drum. The capitals, the relief in the pediment and the cresting of the attic are simplified. The sides stand against other buildings and are plain. The bank tower next door is not part of the model. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/bank-of-montreal-head-office-near.glb",
+      "bytes": 90920,
+      "triangles": 4885,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -55.36594009399414,
+          0,
+          15.126836776733398
+        ],
+        "max": [
+          -15.843940734863281,
+          31.899999618530273,
+          56.85428237915039
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/bank-of-montreal-head-office-far.glb",
+      "bytes": 28536,
+      "triangles": 1104,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -55.36594009399414,
+          0,
+          15.126836776733398
+        ],
+        "max": [
+          -15.843940734863281,
+          31.899999618530273,
+          56.85428237915039
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/bank-of-montreal-head-office/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

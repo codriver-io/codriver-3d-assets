@@ -1,0 +1,197 @@
+{
+  "id": "palais-rohan-bordeaux",
+  "name": "Palais Rohan",
+  "kind": "building",
+  "origin": [
+    -0.579437,
+    44.837872
+  ],
+  "height": 26.6,
+  "padM": 62,
+  "frontageBearing": 82,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -0.5799187,
+          44.8383352
+        ],
+        [
+          -0.579887,
+          44.8383577
+        ],
+        [
+          -0.5797289,
+          44.8383734
+        ],
+        [
+          -0.5795777,
+          44.8383449
+        ],
+        [
+          -0.5794265,
+          44.8383164
+        ],
+        [
+          -0.5792752,
+          44.8382879
+        ],
+        [
+          -0.579124,
+          44.8382594
+        ],
+        [
+          -0.5789728,
+          44.838231
+        ],
+        [
+          -0.5789411,
+          44.8382085
+        ],
+        [
+          -0.5789232,
+          44.8381378
+        ],
+        [
+          -0.5788991,
+          44.8380162
+        ],
+        [
+          -0.578875,
+          44.8378946
+        ],
+        [
+          -0.5788509,
+          44.837773
+        ],
+        [
+          -0.5788406,
+          44.8377015
+        ],
+        [
+          -0.5788499,
+          44.8376856
+        ],
+        [
+          -0.578983,
+          44.8376225
+        ],
+        [
+          -0.579116,
+          44.8375593
+        ],
+        [
+          -0.5792491,
+          44.8374961
+        ],
+        [
+          -0.5793821,
+          44.837433
+        ],
+        [
+          -0.5795152,
+          44.8373698
+        ],
+        [
+          -0.5795376,
+          44.8373632
+        ],
+        [
+          -0.5796957,
+          44.8373475
+        ],
+        [
+          -0.5797274,
+          44.83737
+        ],
+        [
+          -0.5797702,
+          44.8374891
+        ],
+        [
+          -0.579813,
+          44.8376082
+        ],
+        [
+          -0.5798336,
+          44.8377125
+        ],
+        [
+          -0.5798543,
+          44.8378167
+        ],
+        [
+          -0.579875,
+          44.837921
+        ],
+        [
+          -0.5798956,
+          44.8380252
+        ],
+        [
+          -0.5799163,
+          44.8381295
+        ],
+        [
+          -0.5799175,
+          44.8382323
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Palace, wings and court screen. Flags, inscriptions and the arms are left out or reduced to plain shapes.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-rohan-bordeaux-near.glb",
+      "bytes": 271620,
+      "triangles": 20808,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -35.196285247802734,
+          0,
+          -53.09977340698242
+        ],
+        "max": [
+          44.26445388793945,
+          26.600000381469727,
+          55.646114349365234
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-rohan-bordeaux-far.glb",
+      "bytes": 47572,
+      "triangles": 3244,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -35.196285247802734,
+          0,
+          -53.09977340698242
+        ],
+        "max": [
+          44.26445388793945,
+          26.600000381469727,
+          55.646114349365234
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-rohan-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

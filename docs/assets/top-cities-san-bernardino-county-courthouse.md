@@ -13,7 +13,7 @@ Original procedural 1927 San Bernardino County Courthouse: long pale classical f
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:San Bernardino County Courthouse 2.jpg | Einbierbitte | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:San_Bernardino_County_Courthouse_2.jpg; 2.jpg | File:San Bernardino County Courthouse 1.jpg | Einbierbitte | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:San_Bernardino_County_Courthouse_1.jpg; 3.jpg | File:San Bernardino Courthouse 3.jpg | Einbierbitte | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:San_Bernardino_Courthouse_3.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

@@ -1,0 +1,149 @@
+{
+  "id": "chateau-des-ducs-de-bretagne",
+  "name": "Château des ducs de Bretagne",
+  "kind": "building",
+  "origin": [
+    -1.54914,
+    47.21614
+  ],
+  "height": 41,
+  "padM": 110,
+  "frontageBearing": 270,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.550502,
+          47.216436
+        ],
+        [
+          -1.549934,
+          47.216769
+        ],
+        [
+          -1.549431,
+          47.216868
+        ],
+        [
+          -1.5491,
+          47.216859
+        ],
+        [
+          -1.548413,
+          47.216679
+        ],
+        [
+          -1.548082,
+          47.216679
+        ],
+        [
+          -1.54795,
+          47.216589
+        ],
+        [
+          -1.54795,
+          47.216436
+        ],
+        [
+          -1.548346,
+          47.216383
+        ],
+        [
+          -1.548452,
+          47.21596
+        ],
+        [
+          -1.548611,
+          47.215844
+        ],
+        [
+          -1.549497,
+          47.215511
+        ],
+        [
+          -1.549656,
+          47.21543
+        ],
+        [
+          -1.549841,
+          47.21543
+        ],
+        [
+          -1.549934,
+          47.215547
+        ],
+        [
+          -1.55033,
+          47.215844
+        ],
+        [
+          -1.550357,
+          47.21605
+        ],
+        [
+          -1.550224,
+          47.216248
+        ],
+        [
+          -1.550502,
+          47.216293
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The castle of the dukes of Brittany, rebuilt from 1466 by Francis II and finished under Anne of Brittany: a ring of dark stone curtain walls and round towers, two machicolated drum towers at the entrance, and behind them the white tufa residence with tall carved dormers and the gilt-tipped Tour de la Couronne d'Or. The moat, water and lawns are not drawn: outer walls start at street level, so they look about 6 m shorter than seen from the moat. The courtyard is laid at street level (it is about 0.6 m lower). The entrance footbridge is humped to about 2 m so its arches show above flat ground. Carved ornament, arms and dormer tracery are simplified; wall plan is straightened. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-des-ducs-de-bretagne-near.glb",
+      "bytes": 277816,
+      "triangles": 20674,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -99.38651275634766,
+          0,
+          -76.99549865722656
+        ],
+        "max": [
+          85.71475982666016,
+          41,
+          76
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-des-ducs-de-bretagne-far.glb",
+      "bytes": 129548,
+      "triangles": 9272,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -99.38651275634766,
+          0,
+          -76.99549865722656
+        ],
+        "max": [
+          85.71475982666016,
+          41,
+          75.8499984741211
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-des-ducs-de-bretagne/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

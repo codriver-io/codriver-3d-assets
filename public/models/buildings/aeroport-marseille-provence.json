@@ -1,0 +1,193 @@
+{
+  "id": "aeroport-marseille-provence",
+  "name": "Marseille Provence Airport",
+  "kind": "building",
+  "origin": [
+    5.2215,
+    43.4415
+  ],
+  "height": 48.5,
+  "padM": 330,
+  "nearM": 1100,
+  "rangeM": 3500,
+  "frontageBearing": 45,
+  "centre": [
+    30,
+    20
+  ],
+  "axisDeg": 45,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.221355,
+          43.4422922
+        ],
+        [
+          5.2227198,
+          43.4413013
+        ],
+        [
+          5.2218011,
+          43.4406343
+        ],
+        [
+          5.2208214,
+          43.4413458
+        ],
+        [
+          5.2209263,
+          43.4414219
+        ],
+        [
+          5.220069,
+          43.4420445
+        ],
+        [
+          5.2205064,
+          43.4423621
+        ],
+        [
+          5.2209789,
+          43.442019
+        ]
+      ],
+      [
+        [
+          5.2196141,
+          43.4430735
+        ],
+        [
+          5.2197715,
+          43.4429591
+        ],
+        [
+          5.219684,
+          43.4428956
+        ],
+        [
+          5.2200209,
+          43.4426511
+        ],
+        [
+          5.2203533,
+          43.4428925
+        ],
+        [
+          5.2204451,
+          43.4428257
+        ],
+        [
+          5.2201565,
+          43.4426161
+        ],
+        [
+          5.2205064,
+          43.4423621
+        ],
+        [
+          5.2203839,
+          43.4422732
+        ],
+        [
+          5.220069,
+          43.4425018
+        ],
+        [
+          5.2196228,
+          43.4426987
+        ],
+        [
+          5.2195353,
+          43.4426352
+        ],
+        [
+          5.2194216,
+          43.4427177
+        ],
+        [
+          5.2195266,
+          43.442794
+        ],
+        [
+          5.2193866,
+          43.4429084
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.2229847,
+        43.4416797
+      ],
+      [
+        5.2219949,
+        43.442039
+      ],
+      [
+        5.2212526,
+        43.4424881
+      ],
+      [
+        5.2238507,
+        43.4407813
+      ]
+    ],
+    "datum": "median",
+    "featherM": 15
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Terminal 1 seen from the road and the apron: the 1961 concrete hall, the new glass hall under one skylit roof, the 1992 hall and pier, the apron gallery with round gate towers, and both control towers. Terminal 2, the car parks, aircraft, passenger bridges and vehicles are left out, and there are no names, logos or signs. The new central hall opened in 2024 and is newer than the LiDAR survey: its plan is the mapped outline, its height the published 22 m, its details simplified. Rooftop plant is reduced to plain boxes. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-marseille-provence-near.glb",
+      "bytes": 182280,
+      "triangles": 12667,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -170.81832885742188,
+          0,
+          -175.16146850585938
+        ],
+        "max": [
+          246.36807250976562,
+          48.41999816894531,
+          320.90838623046875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-marseille-provence-far.glb",
+      "bytes": 76560,
+      "triangles": 4713,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -170.81832885742188,
+          0,
+          -175.16146850585938
+        ],
+        "max": [
+          246.0068817138672,
+          47.400001525878906,
+          320.9576721191406
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-marseille-provence/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

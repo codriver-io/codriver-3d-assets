@@ -1,0 +1,65 @@
+{
+  "id": "cathedrale-saint-nicolas-nice",
+  "name": "Cathédrale Saint-Nicolas",
+  "kind": "building",
+  "origin": [
+    7.2538,
+    43.7038
+  ],
+  "height": 43,
+  "padM": 34,
+  "frontageBearing": 240,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Russian Orthodox cathedral of Nice, opened in 1912: a brick and white stone church with five green onion domes over a square tower, a belfry with a grey onion dome over the west front, two open porches turned by 45 degrees under blue tiled tents, and rows of keel-shaped gables with green majolica. The majolica pattern, the icon mosaics, the carved capitals and the chains of the crosses are left out or shown as plain coloured panels. The eagles on the tents are simple shapes. Windows of the north and east sides are placed by symmetry. The garden and the small chapel behind the church are not part of the model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-nicolas-nice-near.glb",
+      "bytes": 217384,
+      "triangles": 13826,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -14.329618453979492,
+          0,
+          -19.97468376159668
+        ],
+        "max": [
+          26.998363494873047,
+          42.900001525878906,
+          16.736167907714844
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-nicolas-nice-far.glb",
+      "bytes": 102712,
+      "triangles": 6240,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -14.329618453979492,
+          0,
+          -19.97468376159668
+        ],
+        "max": [
+          26.998363494873047,
+          42.900001525878906,
+          16.736167907714844
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-nicolas-nice/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

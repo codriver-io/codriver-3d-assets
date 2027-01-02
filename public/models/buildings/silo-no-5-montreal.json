@@ -1,0 +1,132 @@
+{
+  "id": "silo-no-5-montreal",
+  "name": "Silo no. 5",
+  "kind": "building",
+  "origin": [
+    -73.5505,
+    45.49716
+  ],
+  "height": 70,
+  "padM": 45,
+  "frontageBearing": 275,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.55041,
+          45.499186
+        ],
+        [
+          -73.54991,
+          45.499186
+        ],
+        [
+          -73.549423,
+          45.499113
+        ],
+        [
+          -73.549372,
+          45.498028
+        ],
+        [
+          -73.549372,
+          45.497377
+        ],
+        [
+          -73.54968,
+          45.495406
+        ],
+        [
+          -73.550321,
+          45.495496
+        ],
+        [
+          -73.550897,
+          45.495577
+        ],
+        [
+          -73.550897,
+          45.496473
+        ],
+        [
+          -73.550782,
+          45.496645
+        ],
+        [
+          -73.550474,
+          45.496726
+        ],
+        [
+          -73.550436,
+          45.497431
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -73.550883,
+        45.495968
+      ],
+      [
+        -73.550861,
+        45.496147
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Disused grain elevator complex of the port, on Pointe-du-Moulin beside the Lachine Canal: the steel elevator of 1906, its concrete annex of 1913–1914 to the south and the long concrete elevator of 1958 to the north, joined by raised conveyor galleries.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/silo-no-5-montreal-near.glb",
+      "bytes": 172216,
+      "triangles": 12075,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -25.45808219909668,
+          0,
+          -223.17457580566406
+        ],
+        "max": [
+          83.28823852539062,
+          70,
+          191.5657501220703
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/silo-no-5-montreal-far.glb",
+      "bytes": 68424,
+      "triangles": 4263,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -25.410293579101562,
+          0,
+          -221.63922119140625
+        ],
+        "max": [
+          83.48075103759766,
+          70,
+          191.5657501220703
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/silo-no-5-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

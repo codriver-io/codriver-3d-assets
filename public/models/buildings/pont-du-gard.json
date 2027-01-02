@@ -1,0 +1,142 @@
+{
+  "id": "pont-du-gard",
+  "name": "Pont du Gard",
+  "kind": "building",
+  "origin": [
+    4.535556,
+    43.947222
+  ],
+  "height": 48.9,
+  "padM": 14,
+  "nearM": 700,
+  "rangeM": 3200,
+  "frontageBearing": 222,
+  "centre": [
+    -19,
+    -3
+  ],
+  "axisDeg": 41.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.5352859,
+          43.9473303
+        ],
+        [
+          4.5353791,
+          43.9472705
+        ],
+        [
+          4.5352961,
+          43.9472035
+        ],
+        [
+          4.5352029,
+          43.9472632
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6,
+    "terraces": [
+      {
+        "ring": [
+          [
+            4.5340046,
+            43.9482124
+          ],
+          [
+            4.5342095,
+            43.9480809
+          ],
+          [
+            4.5340767,
+            43.9479736
+          ],
+          [
+            4.5338718,
+            43.9481051
+          ]
+        ],
+        "offsetM": 41,
+        "featherM": 24
+      },
+      {
+        "ring": [
+          [
+            4.5365944,
+            43.9465511
+          ],
+          [
+            4.5367993,
+            43.9464196
+          ],
+          [
+            4.5366665,
+            43.9463123
+          ],
+          [
+            4.5364616,
+            43.9464438
+          ]
+        ],
+        "offsetM": 44,
+        "featherM": 24
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Roman aqueduct bridge in golden limestone: six broad lower arches, eleven aligned arches above them and a row of small arches carrying the covered water channel, with the narrower 1743-47 bridge against its downstream side. Only people on foot cross it, so no road is fitted to it. On the flat map its two ends stand on short rock outcrops that follow the measured banks. The slight upstream bulge of the upper tiers is left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/pont-du-gard-near.glb",
+      "bytes": 150056,
+      "triangles": 10279,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -149.60214233398438,
+          0,
+          -123.922119140625
+        ],
+        "max": [
+          115.06134033203125,
+          48.900001525878906,
+          114.03959655761719
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/pont-du-gard-far.glb",
+      "bytes": 38512,
+      "triangles": 2186,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -149.60214233398438,
+          0,
+          -123.922119140625
+        ],
+        "max": [
+          115.06134033203125,
+          48.79999923706055,
+          114.03959655761719
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-du-gard/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

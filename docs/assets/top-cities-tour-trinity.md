@@ -11,7 +11,7 @@ Two unequal blue-glass office wings with a taller pale external lift core and re
 - [Reference photograph: Completed Trinity exterior 1 — Luc Boegly; ©Cro&Co as credited — All rights reserved; comparison only](https://croandco.archi/thumbs/projets/tour-trinity/tour_trinity_cro-co_photo_luc_boegly-058-1000x1060.jpg)
 - [Reference photograph: Completed Trinity exterior 2 — Luc Boegly; ©Cro&Co as credited — All rights reserved; comparison only](https://croandco.archi/thumbs/projets/tour-trinity/tour_trinity_cro-co_photo_luc_boegly-219-1-1000x1320.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-trinity/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-trinity/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

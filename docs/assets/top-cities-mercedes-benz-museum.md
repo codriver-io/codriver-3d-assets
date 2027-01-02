@@ -1,6 +1,6 @@
 # Mercedes-Benz Museum — Stuttgart
 
-Original procedural model of UNStudio's museum at Mercedesstraße 100, completed/opened in 2006, not the adjacent Mercedes-Benz sales centre. The smooth rounded trefoil, three deep glazing ribbons between aluminium bands, diagonal glazing supports, triangular atrium and small roof star are retained in both LODs. Source is MIT; original model is CC BY 4.0; mapped data is © OpenStreetMap contributors, ODbL 1.0. No photographs, textures or third-party meshes ship.
+Original procedural model of UNStudio's museum at Mercedesstraße 100, completed/opened in 2006, not the adjacent Mercedes-Benz sales centre. The smooth rounded trefoil, three deep glazing ribbons between aluminium bands, diagonal glazing supports, triangular atrium and small roof star are retained in both LODs. Source is CC BY 4.0; original model is CC BY 4.0; mapped data is © OpenStreetMap contributors, ODbL 1.0. No photographs, textures or third-party meshes ship.
 
 ## Sources and dimensions
 

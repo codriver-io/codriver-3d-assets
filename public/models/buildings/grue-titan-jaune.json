@@ -1,0 +1,65 @@
+{
+  "id": "grue-titan-jaune",
+  "name": "Grue Titan jaune",
+  "kind": "building",
+  "origin": [
+    -1.56974,
+    47.205093
+  ],
+  "height": 43,
+  "padM": 14,
+  "frontageBearing": 250,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local flat-map y=0 is the slab of the old slipways. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The yellow hammerhead crane of the former Loire shipyards, left standing on the slipways of the Île de Nantes. A tall flared pedestal carries a turning tower and a lattice jib about 59 m long. The jib is drawn in the direction seen on the aerial photograph. Heights of the tower, cabins and jib are scaled from photographs on the mapped height of 43 m; the lattice panels are regular and the ropes along the jib are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/grue-titan-jaune-near.glb",
+      "bytes": 58576,
+      "triangles": 3330,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -11.493206024169922,
+          -0.05000000074505806,
+          -23.965133666992188
+        ],
+        "max": [
+          11.266396522521973,
+          43,
+          34.73004150390625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/grue-titan-jaune-far.glb",
+      "bytes": 26328,
+      "triangles": 1332,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -11.493206024169922,
+          0,
+          -23.965133666992188
+        ],
+        "max": [
+          9.78934383392334,
+          42.959999084472656,
+          34.73004150390625
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/grue-titan-jaune/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

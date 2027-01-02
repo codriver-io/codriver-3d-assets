@@ -1,0 +1,73 @@
+{
+  "id": "pont-de-sully",
+  "name": "Pont de Sully",
+  "kind": "bridge",
+  "origin": [
+    2.3588,
+    48.8501
+  ],
+  "height": 6.7,
+  "padM": 30,
+  "nearM": 900,
+  "frontageBearing": 335.4,
+  "centre": [
+    -62,
+    37
+  ],
+  "axisDeg": -24.6,
+  "footprintless": true,
+  "belowGradeM": 8.6,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Two bridges in one line over the tip of the Île Saint-Louis (1877): three wide green iron arches slanting across the main river, and one iron arch between two small stone ones over the narrow arm. The small square between the two arms stays with the map. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-sully-near.glb",
+      "bytes": 725948,
+      "triangles": 25146,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -147.93069458007812,
+          -8.531331062316895,
+          -86.0870361328125
+        ],
+        "max": [
+          189.0708465576172,
+          6.7286696434021,
+          77.91816711425781
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-sully-far.glb",
+      "bytes": 102584,
+      "triangles": 2698,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -147.93069458007812,
+          -8.531331062316895,
+          -86.0870361328125
+        ],
+        "max": [
+          189.0708465576172,
+          6.678669452667236,
+          77.91816711425781
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-sully/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

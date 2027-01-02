@@ -1,0 +1,71 @@
+{
+  "id": "rotonde-de-la-villette",
+  "name": "Rotonde de la Villette",
+  "kind": "building",
+  "origin": [
+    2.3696,
+    48.8835
+  ],
+  "height": 18.4,
+  "padM": 14,
+  "nearM": 600,
+  "frontageBearing": 323.1,
+  "centre": [
+    -4,
+    4
+  ],
+  "axisDeg": -126.9,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The best kept of Claude-Nicolas Ledoux’s toll houses (1784–1788), between the Bassin de la Villette and place de la Bataille-de-Stalingrad: a round tower with twenty arches on paired columns over a square base with four pediments and porches of square piers. Café terraces, tents and planting are left out. The glazed centre of the roof follows the orthophoto. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/rotonde-de-la-villette-near.glb",
+      "bytes": 119536,
+      "triangles": 7524,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -25.09150505065918,
+          0,
+          -17.09150505065918
+        ],
+        "max": [
+          17.09150505065918,
+          18.299999237060547,
+          25.09150505065918
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/rotonde-de-la-villette-far.glb",
+      "bytes": 45796,
+      "triangles": 2424,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -25.09150505065918,
+          0,
+          -17.09150505065918
+        ],
+        "max": [
+          17.09150505065918,
+          18.299999237060547,
+          25.09150505065918
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/rotonde-de-la-villette/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "pont-des-arts",
+  "name": "Pont des Arts",
+  "kind": "bridge",
+  "origin": [
+    2.3375,
+    48.85835
+  ],
+  "height": 11,
+  "padM": 10,
+  "nearM": 700,
+  "frontageBearing": 288.5,
+  "centre": [
+    5,
+    -12
+  ],
+  "axisDeg": -71.5,
+  "belowGradeM": 3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.33709,
+          48.8577579
+        ],
+        [
+          2.3371307,
+          48.857838
+        ],
+        [
+          2.3373599,
+          48.8577875
+        ],
+        [
+          2.3373191,
+          48.8577075
+        ]
+      ],
+      [
+        [
+          2.3378173,
+          48.8591229
+        ],
+        [
+          2.337858,
+          48.859203
+        ],
+        [
+          2.3380276,
+          48.8591656
+        ],
+        [
+          2.3379869,
+          48.8590856
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.337213,
+        48.8577592
+      ],
+      [
+        2.3379235,
+        48.8591563
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the low quay; the Seine is about 2.6 m below and the deck 6 m above. Metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The footbridge between the Institut de France and the Louvre: seven shallow steel arches of slender ribs on long stone piers, with a plank deck, lattice railings and lanterns. Rebuilt in 1981–1984 after the first iron bridge of 1804. The glass panels that replaced the love locks are left out, and only the railing lattice is drawn. River and quay levels are set out on LiDAR; the steps at both ends come down to flat ground. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-des-arts-near.glb",
+      "bytes": 185556,
+      "triangles": 11946,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -27.79590606689453,
+          -2.950000047683716,
+          -94.5106201171875
+        ],
+        "max": [
+          37.819129943847656,
+          11.199999809265137,
+          70.35340118408203
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-des-arts-far.glb",
+      "bytes": 51780,
+      "triangles": 3068,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -27.79590606689453,
+          -2.950000047683716,
+          -94.5106201171875
+        ],
+        "max": [
+          37.819129943847656,
+          10.850000381469727,
+          70.35340118408203
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-des-arts/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

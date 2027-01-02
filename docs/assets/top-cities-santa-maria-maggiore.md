@@ -46,7 +46,7 @@ Original procedural exterior of Santa Maria Maggiore: 75 m Romanesque brick camp
 - [File:Apse of Santa Maria Maggiore.jpg — Basilica Santa Maria Maggiore; CC BY 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Apse_of_Santa_Maria_Maggiore.jpg)
 - [File:Basilica di Santa Maria Maggiore - Roma.jpg — NikonZ7II; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

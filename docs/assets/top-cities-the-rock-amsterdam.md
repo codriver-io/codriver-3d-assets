@@ -22,7 +22,7 @@ Origin 4.87002,52.337557; +X east/+Y up/+Z south, y=0 local exterior grade. Rota
 - [File:TheRock Zuidas.JPG — CumulusNL — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:TheRock_Zuidas.JPG)
 - [File:The Rock Amsterdam 2010.jpg — IK's World Trip — CC BY 2.0](https://commons.wikimedia.org/wiki/File:The_Rock_Amsterdam_2010.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

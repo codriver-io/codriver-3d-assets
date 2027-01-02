@@ -1,0 +1,95 @@
+{
+  "id": "pont-saint-benezet",
+  "name": "Pont Saint-Bénézet (Pont d’Avignon)",
+  "kind": "building",
+  "origin": [
+    4.805,
+    43.95388889
+  ],
+  "height": 24.4,
+  "padM": 16,
+  "nearM": 600,
+  "frontageBearing": 235,
+  "centre": [
+    -0.7,
+    17.6
+  ],
+  "axisDeg": 55.3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.8046061,
+          43.9541944
+        ],
+        [
+          4.8047126,
+          43.9540836
+        ],
+        [
+          4.8046306,
+          43.9540427
+        ],
+        [
+          4.804524,
+          43.9541535
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 5
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The broken medieval bridge of the song: four broad low arches of pale limestone that stop in the Rhône, pointed pier feet pierced by flood openings, the small chapel with its bell gable on the third pier, and the gate tower on the town bank. Only visitors on foot use it; the town road passes under the fourth arch and stays clear. y = 0 is the river, so on the flat map the road under the last arch lies about 2.8 m lower than in reality. The ramparts beyond the tower and the metal visitor lights are left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/pont-saint-benezet-near.glb",
+      "bytes": 101184,
+      "triangles": 6103,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -52.882564544677734,
+          0,
+          -54.14470291137695
+        ],
+        "max": [
+          59.10257339477539,
+          24.225000381469727,
+          99.52581024169922
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/pont-saint-benezet-far.glb",
+      "bytes": 29504,
+      "triangles": 1196,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -52.77516174316406,
+          0,
+          -54.040924072265625
+        ],
+        "max": [
+          59.10257339477539,
+          24.225000381469727,
+          99.4807357788086
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-saint-benezet/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

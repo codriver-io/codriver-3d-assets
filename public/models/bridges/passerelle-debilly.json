@@ -1,0 +1,124 @@
+{
+  "id": "passerelle-debilly",
+  "name": "Passerelle Debilly",
+  "kind": "bridge",
+  "origin": [
+    2.297,
+    48.86265
+  ],
+  "height": 15.8,
+  "padM": 10,
+  "nearM": 700,
+  "frontageBearing": 62.6,
+  "centre": [
+    -5.5,
+    10
+  ],
+  "axisDeg": 62.6,
+  "belowGradeM": 3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.2965429,
+          48.8631523
+        ],
+        [
+          2.296602,
+          48.8630774
+        ],
+        [
+          2.2964686,
+          48.8630319
+        ],
+        [
+          2.2964095,
+          48.8631069
+        ]
+      ],
+      [
+        [
+          2.2973812,
+          48.8620884
+        ],
+        [
+          2.2974403,
+          48.8620135
+        ],
+        [
+          2.2973069,
+          48.861968
+        ],
+        [
+          2.2972478,
+          48.862043
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.2964913,
+        48.8631105
+      ],
+      [
+        2.2973585,
+        48.8620099
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the low quay; the Seine is about 2.6 m below and the deck about 7 m above. Metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The steel footbridge of the 1900 world fair beside the Eiffel Tower: one high lattice arch over the river, two half arches to the banks, a timber deck hung between them, and four stone bank towers with green tiles. Rivets, tile patterns and temporary event structures are left out. The steps at both ends come down to flat ground. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/passerelle-debilly-near.glb",
+      "bytes": 122336,
+      "triangles": 7616,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -41.6843147277832,
+          -2.950000047683716,
+          -54.98422622680664
+        ],
+        "max": [
+          30.684314727783203,
+          15.869919776916504,
+          74.98422241210938
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/passerelle-debilly-far.glb",
+      "bytes": 39940,
+      "triangles": 2192,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -41.6843147277832,
+          -2.950000047683716,
+          -54.98422622680664
+        ],
+        "max": [
+          30.684314727783203,
+          15.850000381469727,
+          74.98422241210938
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/passerelle-debilly/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -15,7 +15,7 @@ Bella Sky: the two76.5 m leaning hotel towers with different upper/lower bends, 
 - [File:Bella Sky 1.jpg — DanNav; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Bella_Sky_1.jpg)
 - [File:Bella Center og Bella Sky.JPG — Orf3us; CC0; comparison only](https://commons.wikimedia.org/wiki/File:Bella_Center_og_Bella_Sky.JPG)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/bella-sky-copenhagen/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=12.5749168,55.6375034,12.5812832,55.6410966.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/bella-sky-copenhagen/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=12.5749168,55.6375034,12.5812832,55.6410966.
 
 ## Dimensions and geographic frame
 

@@ -30,7 +30,7 @@ Origin 4.886223625,52.3936575; +X east/+Y up/+Z south, y=0 local exterior grade.
 - [Bestand:2020 Gebouw Pontsteiger mei 2020 (10).jpg — Ceescamel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:2020_Gebouw_Pontsteiger_mei_2020_(10).jpg)
 - [Bestand:2020 Gebouw Pontsteiger mei 2020 (01).jpg — Ceescamel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:2020_Gebouw_Pontsteiger_mei_2020_(01).jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

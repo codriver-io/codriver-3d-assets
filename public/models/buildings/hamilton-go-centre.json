@@ -1,0 +1,168 @@
+{
+  "id": "hamilton-go-centre",
+  "name": "Hamilton GO Centre",
+  "kind": "building",
+  "origin": [
+    -79.8692,
+    43.253
+  ],
+  "height": 31.5,
+  "padM": 80,
+  "frontageBearing": 18,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -79.8699748,
+          43.2530709
+        ],
+        [
+          -79.8698724,
+          43.2533029
+        ],
+        [
+          -79.8697785,
+          43.2534681
+        ],
+        [
+          -79.8695517,
+          43.2535365
+        ],
+        [
+          -79.8692858,
+          43.2536015
+        ],
+        [
+          -79.8691087,
+          43.2535957
+        ],
+        [
+          -79.8688634,
+          43.2535261
+        ],
+        [
+          -79.868699,
+          43.2534541
+        ],
+        [
+          -79.8685174,
+          43.2532753
+        ],
+        [
+          -79.8684235,
+          43.2531101
+        ],
+        [
+          -79.8684646,
+          43.2530168
+        ],
+        [
+          -79.8685244,
+          43.2528814
+        ],
+        [
+          -79.8686183,
+          43.2527162
+        ],
+        [
+          -79.8688451,
+          43.2526478
+        ],
+        [
+          -79.8696541,
+          43.2528373
+        ],
+        [
+          -79.8698809,
+          43.2529057
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -79.8692286,
+        43.2534692
+      ],
+      [
+        -79.869171,
+        43.2534556
+      ],
+      [
+        -79.8691134,
+        43.253442
+      ],
+      [
+        -79.8690558,
+        43.2534283
+      ],
+      [
+        -79.8689982,
+        43.2534147
+      ],
+      [
+        -79.8689406,
+        43.2534011
+      ],
+      [
+        -79.868883,
+        43.2533874
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Art Moderne station of the Toronto, Hamilton and Buffalo Railway, finished in 1933 and used by GO trains since 1996: a stepped limestone block with a glazed slot and a flagpole up the middle, low wings with rounded corners, and the platform canopy behind. The bus terminal with its folded blue roofs, the tracks and the raised railway land are not part of the model; the canopy ends with the station outline although the real one runs on to the east. Signs and logos are left out. The concourse front is simplified. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hamilton-go-centre-near.glb",
+      "bytes": 42952,
+      "triangles": 2584,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -35.50504684448242,
+          0,
+          -40.89807891845703
+        ],
+        "max": [
+          37.67887878417969,
+          31.56999969482422,
+          1.48593270778656
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hamilton-go-centre-far.glb",
+      "bytes": 15728,
+      "triangles": 888,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -35.50504684448242,
+          0,
+          -40.766212463378906
+        ],
+        "max": [
+          37.67887878417969,
+          31.56999969482422,
+          1.48593270778656
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hamilton-go-centre/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

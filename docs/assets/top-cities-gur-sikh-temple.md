@@ -13,7 +13,7 @@ Historic Gur Sikh Temple: white raised-basement vernacular hall with a flat fals
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:Gur Sikh Temple 02.jpg | Jacobsimmonds | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gur_Sikh_Temple_02.jpg; 2.jpg | File:Gur Sikh Temple 01.jpg (southwest exterior) | Jacobsimmonds | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gur_Sikh_Temple_01.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

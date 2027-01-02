@@ -1,0 +1,79 @@
+{
+  "id": "unionville-station",
+  "name": "Unionville Historic Station",
+  "kind": "building",
+  "origin": [
+    -79.31119,
+    43.864527
+  ],
+  "height": 8.1,
+  "padM": 13,
+  "frontageBearing": 326,
+  "turn": -34,
+  "half": 9.55,
+  "walls": [
+    -4.75,
+    2.6
+  ],
+  "roof": [
+    -5.3,
+    5.15
+  ],
+  "ridge": [
+    -0.85,
+    6.75
+  ],
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the car park on Station Lane; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The former railway station of Unionville in Markham: a long board-and-batten building with a green wainscot, tall sashes in green frames, a cedar roof whose deep eave shelters the platform on timber brackets, a brick chimney and the station name on the gable. The openings of the platform wall are only partly visible on the photographs and are laid out by rhythm. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/unionville-station-near.glb",
+      "bytes": 48988,
+      "triangles": 2554,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -12.499444961547852,
+          0,
+          -10.15781307220459
+        ],
+        "max": [
+          11.940101623535156,
+          8.09000015258789,
+          10.624999046325684
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/unionville-station-far.glb",
+      "bytes": 15016,
+      "triangles": 280,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -12.499444961547852,
+          0,
+          -10.041747093200684
+        ],
+        "max": [
+          11.933746337890625,
+          8.09000015258789,
+          10.624999046325684
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/unionville-station/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

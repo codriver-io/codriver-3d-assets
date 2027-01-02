@@ -55,7 +55,7 @@ Gothic coronation cathedral: three deeply pointed portals, large west rose, pair
 - [9.jpg | File:Ange Chevet Cathédrale de Reims 210608.jpg | Vassil | CC BY 3.0](https://commons.wikimedia.org/wiki/File:Ange_Chevet_Cath%C3%A9drale_de_Reims_210608.jpg)
 - [10.jpg | File:Cathédrale ND de Reims - chevet -3).JPG | Fab5669 | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_ND_de_Reims_-_chevet_-3).JPG)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

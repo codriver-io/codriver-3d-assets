@@ -28,7 +28,7 @@ Origin 4.87291389,52.33716111; +X east/+Y up/+Z south, y=0 local exterior grade.
 - [File:Ito toren.jpg — franzconde — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Ito_toren.jpg)
 - [File:Toyo Ito-3-.jpg — (SketchUp) — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Toyo_Ito-3-.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

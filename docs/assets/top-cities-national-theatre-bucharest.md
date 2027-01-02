@@ -12,7 +12,7 @@ The restored National Theatre has a broad red upturned canopy over a bowed white
 - [TNB: amphitheatre is 24 m above University Square](https://www.tnb.ro/ro/amfiteatru-tnb-o-scena-in-aer-liber)
 - [TNB main hall: stage fly bars rise to 35 m](https://www.tnb.ro/ro/teatrul/sala-mare)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/national-theatre-bucharest/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/national-theatre-bucharest/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

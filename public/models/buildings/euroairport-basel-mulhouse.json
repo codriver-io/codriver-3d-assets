@@ -1,0 +1,205 @@
+{
+  "id": "euroairport-basel-mulhouse",
+  "name": "EuroAirport",
+  "kind": "building",
+  "origin": [
+    7.5304,
+    47.599
+  ],
+  "height": 51.5,
+  "padM": 60,
+  "frontageBearing": 65,
+  "nearM": 900,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.5316167,
+          47.6006311
+        ],
+        [
+          7.5329116,
+          47.5987585
+        ],
+        [
+          7.531825,
+          47.5984168
+        ],
+        [
+          7.5312282,
+          47.5992798
+        ],
+        [
+          7.5306125,
+          47.5990862
+        ],
+        [
+          7.5303647,
+          47.5994444
+        ],
+        [
+          7.5309805,
+          47.5996381
+        ],
+        [
+          7.5305301,
+          47.6002894
+        ]
+      ],
+      [
+        [
+          7.5293609,
+          47.5992695
+        ],
+        [
+          7.5305332,
+          47.5995749
+        ],
+        [
+          7.530773,
+          47.599018
+        ],
+        [
+          7.5298138,
+          47.5987036
+        ],
+        [
+          7.5293609,
+          47.5987305
+        ],
+        [
+          7.529201,
+          47.598461
+        ],
+        [
+          7.529201,
+          47.5973112
+        ],
+        [
+          7.528828,
+          47.5976974
+        ],
+        [
+          7.5289079,
+          47.5986856
+        ],
+        [
+          7.5286682,
+          47.5988653
+        ],
+        [
+          7.5273893,
+          47.5998444
+        ],
+        [
+          7.5280021,
+          47.5996109
+        ],
+        [
+          7.5289079,
+          47.5991078
+        ]
+      ],
+      [
+        [
+          7.5316389,
+          47.5987664
+        ],
+        [
+          7.5321185,
+          47.5987305
+        ],
+        [
+          7.5327313,
+          47.5978591
+        ],
+        [
+          7.5323983,
+          47.5977513
+        ],
+        [
+          7.5317055,
+          47.5986766
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.5296007,
+        47.5985958
+      ],
+      [
+        7.5286682,
+        47.598461
+      ],
+      [
+        7.5296007,
+        47.597922
+      ],
+      [
+        7.5284017,
+        47.599539
+      ],
+      [
+        7.5298671,
+        47.5996288
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "No aircraft, moving jet bridges or lettering; the departures viaduct and the car parks are left to the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/euroairport-basel-mulhouse-near.glb",
+      "bytes": 211924,
+      "triangles": 14897,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -223.2058563232422,
+          0,
+          -180.23963928222656
+        ],
+        "max": [
+          171.9913330078125,
+          51.5,
+          186.1557159423828
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/euroairport-basel-mulhouse-far.glb",
+      "bytes": 80060,
+      "triangles": 5133,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -223.7481231689453,
+          0,
+          -180.23963928222656
+        ],
+        "max": [
+          171.9913330078125,
+          51.5,
+          186.58729553222656
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/euroairport-basel-mulhouse/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

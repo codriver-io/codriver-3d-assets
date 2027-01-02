@@ -17,7 +17,7 @@ Origin [-0.57661897, 44.83760913], real metres +X east/+Y up/+Z south. Local y=0
 - [File:Bordeaux - Tour Pey Berland - Statue de la Vierge à l'Enfant - Depuis la rue Père Louis de Jabrun.jpg — Romainbehar, CC0](https://commons.wikimedia.org/wiki/File:Bordeaux_-_Tour_Pey_Berland_-_Statue_de_la_Vierge_%C3%A0_l%27Enfant_-_Depuis_la_rue_P%C3%A8re_Louis_de_Jabrun.jpg)
 - [File:Bordeaux Tour Pey Berland 3.jpg — Olivier Aumage, CC BY-SA 2.0 fr](https://commons.wikimedia.org/wiki/File:Bordeaux_Tour_Pey_Berland_3.jpg)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

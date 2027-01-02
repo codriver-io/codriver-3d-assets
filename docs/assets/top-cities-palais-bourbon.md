@@ -4,7 +4,7 @@ Original texture-free procedural model of the palace, centred on Bernard Poyet�
 
 ## Sources and dimensions
 
-The prepared dossier is `tmp/top-cities/palais-bourbon/`: `osm.json`, `osm.txt`, `facts.txt` and reference sheet. Geography is © OpenStreetMap contributors, ODbL 1.0; original source MIT, models CC BY 4.0. No photographs, scans, third-party meshes or textures ship.
+The prepared dossier is `tmp/top-cities/palais-bourbon/`: `osm.json`, `osm.txt`, `facts.txt` and reference sheet. Geography is © OpenStreetMap contributors, ODbL 1.0; original source CC BY 4.0, models CC BY 4.0. No photographs, scans, third-party meshes or textures ship.
 
 | Feature | Value | Evidence |
 | --- | --- | --- |

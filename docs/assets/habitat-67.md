@@ -6,7 +6,7 @@ Original procedural exterior authored 2026-09-28 from primary architectural and 
 
 Explicit 354-module composition approximates the researched zigzag footprint, three pyramids and two lower saddles; not apartment-accurate. Grounded flat-map plaza; no surveyed terrain or elevation. Software checks do not measure Tesla hardware.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

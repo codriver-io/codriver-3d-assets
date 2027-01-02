@@ -1,0 +1,187 @@
+{
+  "id": "basilique-de-la-daurade",
+  "name": "Basilique Notre-Dame de la Daurade",
+  "kind": "building",
+  "origin": [
+    1.439762,
+    43.60092
+  ],
+  "height": 30,
+  "padM": 26,
+  "frontageBearing": 232,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          1.4393584,
+          43.6009365
+        ],
+        [
+          1.4393704,
+          43.6009653
+        ],
+        [
+          1.4394486,
+          43.6010178
+        ],
+        [
+          1.4395973,
+          43.6010911
+        ],
+        [
+          1.439746,
+          43.6011645
+        ],
+        [
+          1.4398157,
+          43.6011933
+        ],
+        [
+          1.4398376,
+          43.6011999
+        ],
+        [
+          1.4400512,
+          43.6012363
+        ],
+        [
+          1.4402054,
+          43.6012368
+        ],
+        [
+          1.4402273,
+          43.6012302
+        ],
+        [
+          1.4402678,
+          43.6011825
+        ],
+        [
+          1.4402769,
+          43.6011666
+        ],
+        [
+          1.4403097,
+          43.6010511
+        ],
+        [
+          1.4403424,
+          43.6009356
+        ],
+        [
+          1.4403333,
+          43.6009197
+        ],
+        [
+          1.4402123,
+          43.6008642
+        ],
+        [
+          1.4400914,
+          43.6008088
+        ],
+        [
+          1.4399704,
+          43.6007533
+        ],
+        [
+          1.4398494,
+          43.6006978
+        ],
+        [
+          1.4397284,
+          43.6006423
+        ],
+        [
+          1.439686,
+          43.600637
+        ],
+        [
+          1.4396641,
+          43.6006436
+        ],
+        [
+          1.4395772,
+          43.6006871
+        ],
+        [
+          1.4394893,
+          43.6007689
+        ],
+        [
+          1.4394014,
+          43.6008506
+        ],
+        [
+          1.4393923,
+          43.6008665
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 14,
+    "refs": [
+      [
+        1.439515,
+        43.60067
+      ],
+      [
+        1.439362,
+        43.600811
+      ]
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The church and its attached vestries; the presbytery houses and the college to the south stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-de-la-daurade-near.glb",
+      "bytes": 145840,
+      "triangles": 9592,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -36.936031341552734,
+          -0.30000001192092896,
+          -34.35310363769531
+        ],
+        "max": [
+          37.9210319519043,
+          31,
+          33.12693405151367
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-de-la-daurade-far.glb",
+      "bytes": 41584,
+      "triangles": 2222,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -36.936031341552734,
+          -0.30000001192092896,
+          -34.35310363769531
+        ],
+        "max": [
+          37.84916687011719,
+          31,
+          33.12693405151367
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-de-la-daurade/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

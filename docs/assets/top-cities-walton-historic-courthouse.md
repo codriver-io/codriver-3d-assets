@@ -14,7 +14,7 @@ Walton’s restored 1883–84 courthouse: red brick, tall round-headed courtroom
 
 Completed exteriors by Rheave (CC BY-SA 3.0), Farrargirl (CC BY-SA 4.0), and Ncsr11 (CC BY-SA 3.0) were inspected; all show the current flat-crowned white tower and restored mansards. Historic pre-tornado dome and pre-clock photographs were not used for the present silhouette. No photographs, painted signs, digits or inscriptions redistributed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/walton-historic-courthouse/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/walton-historic-courthouse/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

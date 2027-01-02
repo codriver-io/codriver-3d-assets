@@ -13,7 +13,7 @@ Twin Paseo Colón towers with taller north block, repeated rounded western balco
 - [File:Torre 1 de Paseo Colón.jpg — JosephC5; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Torre_1_de_Paseo_Col%C3%B3n.jpg)
 - [Torre1 Paseo Colón exterior — PROYCON, individual photographer uncredited; Copyright; no explicit reuse licence stated; comparison only; comparison only](https://proycon.com/portfolio/torres-paseo-colon/)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

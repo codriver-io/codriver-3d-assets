@@ -21,7 +21,7 @@ Origin 4.937095599999999,52.3134096; +X east/+Y up/+Z south, y=0 local exterior 
 - [File:Ziggo Dome.JPG — Shirley de Jong — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Ziggo_Dome.JPG)
 - [ABT project exterior photograph — Ferdy Damman, credited by ABT — All rights reserved; comparison only, no redistribution](https://abt.eu/wp-content/uploads/2024/05/Ferdy-Damman-1280x967.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

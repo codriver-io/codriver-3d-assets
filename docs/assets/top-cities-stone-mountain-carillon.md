@@ -13,7 +13,7 @@ The 117-foot lakeside carillon speaker tower: three splayed steel supports, an o
 
 Michael Adams CC BY-SA 3.0 and Thomson200 February 2023 CC0 tower exteriors were inspected. Thomson200’s mountain-from-carillon photograph is landscape context only. AISC’s indexed original award description states 117 ft and the two principal materials; direct PDF retrieval returned 403, so its unseen diagrams were not used. No photos or source drawings redistributed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/stone-mountain-carillon/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/stone-mountain-carillon/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

@@ -1,0 +1,417 @@
+{
+  "id": "halle-olympique-albertville",
+  "name": "Halle Olympique d’Albertville",
+  "kind": "building",
+  "origin": [
+    6.373952,
+    45.663633
+  ],
+  "height": 25.2,
+  "padM": 122,
+  "frontageBearing": 300,
+  "nearM": 700,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.3724919,
+          45.6635475
+        ],
+        [
+          6.3725013,
+          45.6635634
+        ],
+        [
+          6.3726606,
+          45.6637633
+        ],
+        [
+          6.3726696,
+          45.6637689
+        ],
+        [
+          6.3732121,
+          45.6640802
+        ],
+        [
+          6.3732213,
+          45.6640848
+        ],
+        [
+          6.3733758,
+          45.6641576
+        ],
+        [
+          6.3739463,
+          45.664403
+        ],
+        [
+          6.3739568,
+          45.6644071
+        ],
+        [
+          6.3739796,
+          45.6644137
+        ],
+        [
+          6.3739916,
+          45.6644141
+        ],
+        [
+          6.3740027,
+          45.6644109
+        ],
+        [
+          6.3740254,
+          45.6644043
+        ],
+        [
+          6.3743197,
+          45.6642276
+        ],
+        [
+          6.3743306,
+          45.6642171
+        ],
+        [
+          6.3746025,
+          45.663917
+        ],
+        [
+          6.3747254,
+          45.6637159
+        ],
+        [
+          6.3747348,
+          45.6637
+        ],
+        [
+          6.3747355,
+          45.6636916
+        ],
+        [
+          6.3747309,
+          45.6636839
+        ],
+        [
+          6.3747215,
+          45.663668
+        ],
+        [
+          6.3747126,
+          45.6636624
+        ],
+        [
+          6.3741701,
+          45.6633511
+        ],
+        [
+          6.3741608,
+          45.6633465
+        ],
+        [
+          6.3740063,
+          45.6632737
+        ],
+        [
+          6.3734358,
+          45.6630283
+        ],
+        [
+          6.373059,
+          45.6628686
+        ],
+        [
+          6.3730363,
+          45.6628622
+        ],
+        [
+          6.3730136,
+          45.6628686
+        ],
+        [
+          6.3728527,
+          45.6630391
+        ],
+        [
+          6.3725998,
+          45.6633142
+        ],
+        [
+          6.3725366,
+          45.663383
+        ],
+        [
+          6.3725272,
+          45.6633989
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.3725272,
+        45.6633989
+      ],
+      [
+        6.3725366,
+        45.6634148
+      ],
+      [
+        6.3726088,
+        45.663488
+      ],
+      [
+        6.372681,
+        45.6635612
+      ],
+      [
+        6.3727532,
+        45.6636344
+      ],
+      [
+        6.3728254,
+        45.6637076
+      ],
+      [
+        6.3728977,
+        45.6637808
+      ],
+      [
+        6.3729699,
+        45.663854
+      ],
+      [
+        6.3730736,
+        45.6639005
+      ],
+      [
+        6.3731772,
+        45.663947
+      ],
+      [
+        6.3732809,
+        45.6639934
+      ],
+      [
+        6.3733846,
+        45.6640399
+      ],
+      [
+        6.3734883,
+        45.6640864
+      ],
+      [
+        6.3735919,
+        45.6641329
+      ],
+      [
+        6.3736956,
+        45.6641794
+      ],
+      [
+        6.3737993,
+        45.6642259
+      ],
+      [
+        6.373822,
+        45.6642325
+      ],
+      [
+        6.3739408,
+        45.6642329
+      ],
+      [
+        6.3740595,
+        45.6642333
+      ],
+      [
+        6.3741782,
+        45.6642337
+      ],
+      [
+        6.374297,
+        45.6642342
+      ],
+      [
+        6.3743197,
+        45.6642276
+      ],
+      [
+        6.3743904,
+        45.6641499
+      ],
+      [
+        6.3744611,
+        45.6640723
+      ],
+      [
+        6.3745318,
+        45.6639946
+      ],
+      [
+        6.3746025,
+        45.663917
+      ],
+      [
+        6.3746025,
+        45.6638852
+      ],
+      [
+        6.3745547,
+        45.6638085
+      ],
+      [
+        6.3745069,
+        45.6637319
+      ],
+      [
+        6.374459,
+        45.6636552
+      ],
+      [
+        6.3744112,
+        45.6635785
+      ],
+      [
+        6.374317,
+        45.6635222
+      ],
+      [
+        6.3742227,
+        45.6634658
+      ],
+      [
+        6.3741284,
+        45.6634095
+      ],
+      [
+        6.3740341,
+        45.6633531
+      ],
+      [
+        6.3739399,
+        45.6632968
+      ],
+      [
+        6.3738456,
+        45.6632405
+      ],
+      [
+        6.3737513,
+        45.6631841
+      ],
+      [
+        6.3736359,
+        45.6631315
+      ],
+      [
+        6.3735206,
+        45.663079
+      ],
+      [
+        6.3734052,
+        45.6630264
+      ],
+      [
+        6.3732898,
+        45.6629738
+      ],
+      [
+        6.3731744,
+        45.6629212
+      ],
+      [
+        6.373059,
+        45.6628686
+      ],
+      [
+        6.3730136,
+        45.6628686
+      ],
+      [
+        6.3729332,
+        45.6629539
+      ],
+      [
+        6.3728529,
+        45.6630391
+      ],
+      [
+        6.3727896,
+        45.6631079
+      ],
+      [
+        6.3727264,
+        45.6631767
+      ],
+      [
+        6.3726631,
+        45.6632455
+      ],
+      [
+        6.3725998,
+        45.6633142
+      ],
+      [
+        6.3725366,
+        45.663383
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The ice hall built for figure skating and short track at the 1992 Winter Olympics. The model shows the roof in square fields at five levels, the blue tubular space frame that carries it from above, the four great corner legs and the slighter pairs on the long sides, each on a white ball foot, the white sheet walls over a sloping skirt, and the lower halls added beside it. Only five photographs show it, all from a distance. The north leg is missing from the LiDAR and repeats the west one. Doors and windows of the low halls, added after the photographs, are guesses. The Olympic cauldron near the road, signs and rings are left out. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/halle-olympique-albertville-near.glb",
+      "bytes": 146016,
+      "triangles": 9120,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -111.25916290283203,
+          -0.30000001192092896,
+          -84.45521545410156
+        ],
+        "max": [
+          58.45736312866211,
+          25,
+          83.46785736083984
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/halle-olympique-albertville-far.glb",
+      "bytes": 52556,
+      "triangles": 2780,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -111.25916290283203,
+          -0.30000001192092896,
+          -84.45521545410156
+        ],
+        "max": [
+          58.45736312866211,
+          25,
+          83.46785736083984
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/halle-olympique-albertville/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

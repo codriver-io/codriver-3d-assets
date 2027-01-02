@@ -1,0 +1,184 @@
+{
+  "id": "chateau-de-vizille",
+  "name": "Château de Vizille",
+  "kind": "building",
+  "origin": [
+    5.7731,
+    45.0748
+  ],
+  "height": 46.6,
+  "padM": 90,
+  "nearM": 650,
+  "frontageBearing": 151,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.7726929,
+          45.0753929
+        ],
+        [
+          5.7727947,
+          45.0752312
+        ],
+        [
+          5.7731254,
+          45.0751953
+        ],
+        [
+          5.7734816,
+          45.075339
+        ],
+        [
+          5.7736343,
+          45.0755546
+        ],
+        [
+          5.7739396,
+          45.0759319
+        ],
+        [
+          5.7738632,
+          45.0759588
+        ],
+        [
+          5.7735325,
+          45.0755725
+        ],
+        [
+          5.7733799,
+          45.0755725
+        ],
+        [
+          5.7729982,
+          45.0756803
+        ],
+        [
+          5.7727947,
+          45.0756803
+        ],
+        [
+          5.7727438,
+          45.0755186
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.7731509,
+        45.0752671
+      ],
+      [
+        5.7733544,
+        45.075321
+      ],
+      [
+        5.7734816,
+        45.0753929
+      ],
+      [
+        5.7736088,
+        45.0755366
+      ],
+      [
+        5.7737615,
+        45.0757342
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10,
+    "terraces": [
+      {
+        "ring": [
+          [
+            5.7729982,
+            45.0757073
+          ],
+          [
+            5.7734053,
+            45.0755815
+          ],
+          [
+            5.7735325,
+            45.0755725
+          ],
+          [
+            5.7738505,
+            45.0759588
+          ],
+          [
+            5.773736,
+            45.0760037
+          ],
+          [
+            5.7734816,
+            45.0759498
+          ],
+          [
+            5.7730746,
+            45.075842
+          ],
+          [
+            5.7729474,
+            45.0757342
+          ]
+        ],
+        "offsetM": 8.9,
+        "featherM": 8
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The castle of the dukes of Lesdiguières south of Grenoble, now the museum of the French Revolution: two tall wings meet at a square tower under a slate dome, between a round tower and a great corner pavilion. The model shows the crossed outside staircases to the park, the balustraded terrace, the small tower on the street and the long arcaded gallery under the court of honour. The north, west and street fronts follow one photograph and LiDAR, so their window counts are partly estimated. The street climbs about 4 m along the west side and is not modelled. Reliefs, the two reclining statues on the pedestals of the stairs, the gate on the street, the corbelled turrets on the terrace, shutters and drain pipes are left out. The lettering on the gallery is left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-vizille-near.glb",
+      "bytes": 198524,
+      "triangles": 14987,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -30.417837142944336,
+          0,
+          -135.68113708496094
+        ],
+        "max": [
+          59.14287567138672,
+          46.599998474121094,
+          -52.951751708984375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-vizille-far.glb",
+      "bytes": 44156,
+      "triangles": 3045,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -30.417837142944336,
+          0,
+          -135.68113708496094
+        ],
+        "max": [
+          59.14287567138672,
+          46.599998474121094,
+          -52.97181701660156
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-vizille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

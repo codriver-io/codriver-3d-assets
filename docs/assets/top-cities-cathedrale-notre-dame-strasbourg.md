@@ -448,7 +448,7 @@ Asymmetric pink-sandstone cathedral with a broad pierced west screen, 13.6 m ros
 - [7.jpg | File:Strasbourg Cathedral Exterior - Diliff.jpg | Diliff | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg)
 - [8.jpg | File:Detail of west façade of Strasbourg Cathedral.jpg | Pascal Terjan from Bois Colombes, France | CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Detail_of_west_fa%C3%A7ade_of_Strasbourg_Cathedral.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

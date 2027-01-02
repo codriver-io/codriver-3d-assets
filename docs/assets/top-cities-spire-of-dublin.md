@@ -12,7 +12,7 @@ Spire of Dublin: the slender120 m stainless-steel cone,3 m at its base and150 mm
 - [File:The Spire-doyler79.jpg — Doyler79; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:The_Spire-doyler79.jpg)
 - [File:The Spire.jpg — Almbauer; Public domain; comparison only](https://commons.wikimedia.org/wiki/File:The_Spire.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/spire-of-dublin/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-6.2615039,53.3490814,-6.2590961,53.3505186.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/spire-of-dublin/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-6.2615039,53.3490814,-6.2590961,53.3505186.
 
 ## Dimensions and geographic frame
 

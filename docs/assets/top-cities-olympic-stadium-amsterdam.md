@@ -25,7 +25,7 @@ Origin 4.85406145,52.3435074; +X east/+Y up/+Z south, y=0 local exterior grade. 
 - [File:Marathontoren01.jpg — Vincent Steenberg at nl.wikipedia. — CC BY-SA 2.5](https://commons.wikimedia.org/wiki/File:Marathontoren01.jpg)
 - [File:Marathontoren 2018.jpg — Ceescamel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Marathontoren_2018.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

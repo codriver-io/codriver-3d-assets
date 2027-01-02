@@ -1,0 +1,67 @@
+{
+  "id": "stade-geoffroy-guichard",
+  "name": "Stade Geoffroy-Guichard",
+  "kind": "building",
+  "origin": [
+    4.39034,
+    45.46086
+  ],
+  "height": 39.8,
+  "padM": 150,
+  "frontageBearing": 282.5,
+  "nearM": 800,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The football ground of Saint-Étienne, opened in 1931 and rebuilt for Euro 2016 with one white roof on four sloping planes round the rectangular pitch. The model shows the grey clad fronts cut by tall deep bays with balconies, the solar panels on the west roof, and the older east stand with its four concrete cylinders and steel cable masts. The west bays are drawn with upright sides: the real piers lean a little. The bays on the north and south fronts repeat the west ones, their number is estimated. Seats are one green with a few white blocks. Lettering, club signs, floodlights, screens and roof trusses are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stade-geoffroy-guichard-near.glb",
+      "bytes": 55512,
+      "triangles": 2362,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -109.83602905273438,
+          0,
+          -108.45127868652344
+        ],
+        "max": [
+          85.6220474243164,
+          39.735111236572266,
+          130.1329345703125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stade-geoffroy-guichard-far.glb",
+      "bytes": 31320,
+      "triangles": 1138,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -109.83602905273438,
+          -0.04852866381406784,
+          -108.45127868652344
+        ],
+        "max": [
+          85.45455932617188,
+          39.885032653808594,
+          130.1329345703125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-geoffroy-guichard/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

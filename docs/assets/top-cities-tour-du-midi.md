@@ -22,7 +22,7 @@ Origin 4.337152550000001,50.83794210000001; +X east/+Y up/+Z south, y=0 local ex
 - [File:Bruxelles - Tour du Midi.jpg — Fred Romero from Paris, France — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Bruxelles_-_Tour_du_Midi.jpg)
 - [File:Tour du midi.jpg — Jim Linwood — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Tour_du_midi.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

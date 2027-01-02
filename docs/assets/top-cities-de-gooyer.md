@@ -25,7 +25,7 @@ Origin 4.926173,52.366807575; +X east/+Y up/+Z south, y=0 local exterior grade. 
 - [File:Windmill De Gooyer in Amsterdam.jpg — Zeljko.filipin — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Windmill_De_Gooyer_in_Amsterdam.jpg)
 - [File:"De Gooyer" windmill @ Amsterdam (19605122206).jpg — Guilhem Vellut from Annecy, France — CC BY 2.0](https://commons.wikimedia.org/wiki/File:%22De_Gooyer%22_windmill_@_Amsterdam_(19605122206).jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

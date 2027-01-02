@@ -1,0 +1,71 @@
+{
+  "id": "palais-brongniart",
+  "name": "Palais Brongniart",
+  "kind": "building",
+  "origin": [
+    2.3414,
+    48.86915
+  ],
+  "height": 31.8,
+  "padM": 18,
+  "nearM": 700,
+  "frontageBearing": 107.5,
+  "centre": [
+    -2.4,
+    1.2
+  ],
+  "axisDeg": 17.5,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The former Paris stock exchange (Alexandre-Théodore Brongniart, 1826): a Corinthian temple with columns on every side, widened to a cross in 1907, with an attic, glazed roofs and broad steps between seated statues. Corinthian capitals are turned bells with a square slab. The name over the columns is left out. The railings and trees stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-brongniart-near.glb",
+      "bytes": 266532,
+      "triangles": 18738,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -46.89445877075195,
+          0,
+          -43.72745895385742
+        ],
+        "max": [
+          43.29728317260742,
+          31.799999237060547,
+          46.12745666503906
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-brongniart-far.glb",
+      "bytes": 60112,
+      "triangles": 4030,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -46.89445877075195,
+          -2.220446049250313e-16,
+          -43.72745895385742
+        ],
+        "max": [
+          43.29728317260742,
+          31.799999237060547,
+          46.12745666503906
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-brongniart/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "chateau-de-beaucaire",
+  "name": "Château de Beaucaire",
+  "kind": "building",
+  "origin": [
+    4.645085,
+    43.809752
+  ],
+  "height": 63,
+  "padM": 125,
+  "nearM": 900,
+  "frontageBearing": 60,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.6454211,
+          43.8098778
+        ],
+        [
+          4.6454958,
+          43.8098598
+        ],
+        [
+          4.6454833,
+          43.8097161
+        ],
+        [
+          4.6454335,
+          43.8097161
+        ],
+        [
+          4.6454087,
+          43.8097879
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.6454335,
+        43.8098418
+      ],
+      [
+        4.6454584,
+        43.8097609
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Ruined royal castle on a cliff over Beaucaire: a tall keep on a triangular plan with a corbelled crown, a long crenellated curtain along the rock, a round tower to the north and a chapel with a twin-arched bell tower. The hill is a simplified rock body of its own: in Cityscape it stands on the flat map, in the 3D world the real hill covers most of its park side. The western outer walls, the cistern, the park and its trees are left out. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-beaucaire-near.glb",
+      "bytes": 88188,
+      "triangles": 5276,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -108.5,
+          0,
+          -107
+        ],
+        "max": [
+          31,
+          63.099998474121094,
+          56
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-beaucaire-far.glb",
+      "bytes": 41268,
+      "triangles": 2404,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -108.5,
+          0,
+          -107
+        ],
+        "max": [
+          31,
+          63.099998474121094,
+          56
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-beaucaire/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

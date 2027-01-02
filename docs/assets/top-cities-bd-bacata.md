@@ -27,7 +27,7 @@ BD Bacatá’s actual stepped twin towers: the216m south glass cascade with pale
 - [File:2018 Bd Bacatá, Bogotá Col.jpg — EEIM; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:2018_Bd_Bacat%C3%A1,_Bogot%C3%A1_Col.jpg)
 - [File:2018 Bogotá edificios BD Bacatá.jpg — Felipe Restrepo Acosta; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:2018_Bogot%C3%A1_edificios_BD_Bacat%C3%A1.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

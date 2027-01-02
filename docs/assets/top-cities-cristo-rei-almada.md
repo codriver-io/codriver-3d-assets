@@ -13,7 +13,7 @@ Original procedural exterior of Cristo Rei in Almada: four tapering concrete pyl
 - [File:Statue of Sacred Heart of Jesus Christ, Almada, Portugal, 20250604 1926 9508.jpg — Jakub Hałun; CC BY 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Statue_of_Sacred_Heart_of_Jesus_Christ,_Almada,_Portugal,_20250604_1926_9508.jpg)
 - [File:Statue of Sacred Heart of Jesus Christ, Almada, Portugal, 20250604 1923 9481.jpg — Jakub Hałun; CC BY 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Statue_of_Sacred_Heart_of_Jesus_Christ,_Almada,_Portugal,_20250604_1923_9481.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

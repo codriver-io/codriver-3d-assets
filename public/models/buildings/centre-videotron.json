@@ -1,0 +1,282 @@
+{
+  "id": "centre-videotron",
+  "name": "Centre Vidéotron",
+  "kind": "building",
+  "origin": [
+    -71.24814,
+    46.82903
+  ],
+  "height": 40,
+  "padM": 125,
+  "frontageBearing": 145,
+  "nearM": 700,
+  "rangeM": 2600,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.2481702,
+          46.8297035
+        ],
+        [
+          -71.248078,
+          46.8297141
+        ],
+        [
+          -71.2479695,
+          46.8297205
+        ],
+        [
+          -71.2478736,
+          46.8297182
+        ],
+        [
+          -71.2477379,
+          46.8296969
+        ],
+        [
+          -71.2476293,
+          46.8296694
+        ],
+        [
+          -71.2475294,
+          46.8296379
+        ],
+        [
+          -71.2473938,
+          46.8295754
+        ],
+        [
+          -71.2472784,
+          46.8294653
+        ],
+        [
+          -71.2472174,
+          46.8293632
+        ],
+        [
+          -71.2471537,
+          46.8292407
+        ],
+        [
+          -71.2471567,
+          46.8290919
+        ],
+        [
+          -71.247177,
+          46.8289877
+        ],
+        [
+          -71.2472224,
+          46.8288908
+        ],
+        [
+          -71.2472401,
+          46.8288529
+        ],
+        [
+          -71.2473394,
+          46.8287412
+        ],
+        [
+          -71.2475893,
+          46.8285322
+        ],
+        [
+          -71.247739,
+          46.8284681
+        ],
+        [
+          -71.2478892,
+          46.8284073
+        ],
+        [
+          -71.2481578,
+          46.8283431
+        ],
+        [
+          -71.2483711,
+          46.8283313
+        ],
+        [
+          -71.2485013,
+          46.8283384
+        ],
+        [
+          -71.2486467,
+          46.8283799
+        ],
+        [
+          -71.2487998,
+          46.8284304
+        ],
+        [
+          -71.2488784,
+          46.828485
+        ],
+        [
+          -71.2489492,
+          46.8285447
+        ],
+        [
+          -71.2489991,
+          46.8285926
+        ],
+        [
+          -71.2490805,
+          46.8287174
+        ],
+        [
+          -71.2491254,
+          46.828869
+        ],
+        [
+          -71.2491292,
+          46.828942
+        ],
+        [
+          -71.2491031,
+          46.8290139
+        ],
+        [
+          -71.2489796,
+          46.8292431
+        ],
+        [
+          -71.2488459,
+          46.8293803
+        ],
+        [
+          -71.2486511,
+          46.8295313
+        ],
+        [
+          -71.2484783,
+          46.8296048
+        ],
+        [
+          -71.2483365,
+          46.8296613
+        ],
+        [
+          -71.2481702,
+          46.8297035
+        ]
+      ],
+      [
+        [
+          -71.2470639,
+          46.8287123
+        ],
+        [
+          -71.2469805,
+          46.8287464
+        ],
+        [
+          -71.2468511,
+          46.8286196
+        ],
+        [
+          -71.246818,
+          46.8285908
+        ],
+        [
+          -71.2476918,
+          46.8281628
+        ],
+        [
+          -71.2477614,
+          46.8282335
+        ],
+        [
+          -71.2478892,
+          46.8284073
+        ],
+        [
+          -71.247739,
+          46.8284681
+        ],
+        [
+          -71.2475893,
+          46.8285322
+        ],
+        [
+          -71.2473394,
+          46.8287412
+        ],
+        [
+          -71.2472401,
+          46.8288529
+        ],
+        [
+          -71.2472224,
+          46.8288908
+        ],
+        [
+          -71.2471244,
+          46.8287851
+        ],
+        [
+          -71.2470639,
+          46.8287123
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Québec City's arena of 2015: a white drift-shaped drum cut by two irregular ribbons of windows, under a shallow white dome, with a rectangular glazed entrance hall on its south-east side.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/centre-videotron-near.glb",
+      "bytes": 107268,
+      "triangles": 6463,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -71.49595642089844,
+          0,
+          -73.60227966308594
+        ],
+        "max": [
+          103.26539611816406,
+          40,
+          99.07805633544922
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/centre-videotron-far.glb",
+      "bytes": 44296,
+      "triangles": 1921,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -71.29039001464844,
+          0,
+          -73.36499786376953
+        ],
+        "max": [
+          103.26539611816406,
+          40,
+          99.07805633544922
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/centre-videotron/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

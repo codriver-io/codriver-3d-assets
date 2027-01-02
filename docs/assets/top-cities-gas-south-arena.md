@@ -13,7 +13,7 @@ Operating Gas South Arena hull: broad grey hipped arena roof with two raised tri
 
 A1139530, Gas south Arena Outside.png, CC BY-SA 4.0: December 2025 exterior of the operating curved glazed entrance. Betp / USGS through NASA World Wind, ArenaatGwinnettCenterSat.png, public domain: roof plan and original permanent hull, not later landscaping. Commons source and public-domain basis checked explicitly. Performer and wrestling photographs were rejected. Operator September 2026 release establishes groundbreaking and projected early-2028 completion; no proposed 2028 design is represented as completed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/gas-south-arena/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/gas-south-arena/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

@@ -6,7 +6,7 @@ Original procedural geometry; mapped alignment © OpenStreetMap contributors (OD
 
 Approximate elevations and structural details; not surveyed. Both LODs checked in the app; Tesla hardware performance remains unmeasured.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

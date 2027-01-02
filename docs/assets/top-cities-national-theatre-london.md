@@ -29,7 +29,7 @@ National Theatre: Lasdun’s stepped concrete terraces, two differently oriented
 - [File:Royal National Theatre, London (Southwest View - 01).jpg — Doyle of London; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Royal_National_Theatre,_London_(Southwest_View_-_01).jpg)
 - [File:Royal National Theater.jpg — Mattsjc; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Royal_National_Theater.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/national-theatre-london/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1167422,51.5052932,-0.1112578,51.5087068.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/national-theatre-london/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1167422,51.5052932,-0.1112578,51.5087068.
 
 ## Dimensions and geographic frame
 

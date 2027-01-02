@@ -1,0 +1,67 @@
+{
+  "id": "fontaine-des-elephants",
+  "name": "Fontaine des Éléphants",
+  "kind": "building",
+  "footprintless": true,
+  "origin": [
+    5.92288,
+    45.56658
+  ],
+  "height": 17.65,
+  "padM": 9,
+  "frontageBearing": 234,
+  "nearM": 380,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The monument of 1838 to General de Boigne, known as the Quatre sans cul: the fore parts of four cast-iron elephants come out of a cross-shaped stone tower over an octagonal basin. The model shows the elephants with their ears, tusks and hanging trunks, the iron trophies, the palm-trunk column and the bronze statue on top, 17.65 m above the square. The LiDAR survey was flown while the monument was dismantled for its restoration, so nothing above the plinth could be measured. The trophies are a repeated group of cuirass, helmet, shields, lances and flags, not copies of the real panoplies; the four elephants are identical; the bronze reliefs and the inscription are plain dark panels; the Greek fret of the basin is reduced to sunk panels; the water jets are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/fontaine-des-elephants-near.glb",
+      "bytes": 191584,
+      "triangles": 11387,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -4.797772407531738,
+          -0.4000000059604645,
+          -7.547772407531738
+        ],
+        "max": [
+          8.197772979736328,
+          17.649999618530273,
+          5.44777250289917
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/fontaine-des-elephants-far.glb",
+      "bytes": 61204,
+      "triangles": 3342,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -4.800000190734863,
+          -0.4000000059604645,
+          -7.550000190734863
+        ],
+        "max": [
+          8.199999809265137,
+          17.649999618530273,
+          5.449999809265137
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/fontaine-des-elephants/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,138 @@
+{
+  "id": "palais-de-la-mediterranee-nice",
+  "name": "Palais de la Méditerranée",
+  "kind": "building",
+  "origin": [
+    7.263,
+    43.6953
+  ],
+  "height": 32,
+  "padM": 60,
+  "nearM": 650,
+  "frontageBearing": 173,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": -7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.262574,
+          43.6955609
+        ],
+        [
+          7.2627465,
+          43.6955761
+        ],
+        [
+          7.2627375,
+          43.6956297
+        ],
+        [
+          7.2630767,
+          43.6956598
+        ],
+        [
+          7.2630706,
+          43.6956954
+        ],
+        [
+          7.2632679,
+          43.695713
+        ],
+        [
+          7.2633514,
+          43.695295
+        ],
+        [
+          7.2633884,
+          43.6952983
+        ],
+        [
+          7.263428,
+          43.6950646
+        ],
+        [
+          7.2626388,
+          43.6949946
+        ],
+        [
+          7.2626301,
+          43.6950454
+        ],
+        [
+          7.2626609,
+          43.6950482
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.2628048,
+        43.694975
+      ],
+      [
+        7.2630514,
+        43.6949968
+      ]
+    ],
+    "datum": "median",
+    "featherM": 7
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The white art deco front of the promenade des Anglais: five arches with bowl-shaped balconies under a colonnade that is open to the sky behind it, between two pavilions carrying sculptured pylons, with a modern hotel round a raised court. The reliefs of sea horses and women, the heads and the ironwork are plain silhouettes. Lettering, awnings, the figure on the balcony and terrace furniture are left out. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-de-la-mediterranee-nice-near.glb",
+      "bytes": 178616,
+      "triangles": 13588,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -34.57294845581055,
+          0,
+          -46.248111724853516
+        ],
+        "max": [
+          35.54118728637695,
+          32.04999923706055,
+          35.088382720947266
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-de-la-mediterranee-nice-far.glb",
+      "bytes": 65380,
+      "triangles": 5337,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -34.57294845581055,
+          0,
+          -46.248111724853516
+        ],
+        "max": [
+          35.54118728637695,
+          32.02000045776367,
+          35.088382720947266
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-de-la-mediterranee-nice/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

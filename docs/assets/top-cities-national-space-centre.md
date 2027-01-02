@@ -14,7 +14,7 @@ National Space Centre: the42 m rounded ETFE Rocket Tower with inflated horizonta
 - [File:National Space Centre from main entrance.jpg — Timfilbert; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:National_Space_Centre_from_main_entrance.jpg)
 - [File:National Space Centre, Leicester.jpg — Ned Trifle; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:National_Space_Centre,_Leicester.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/national-space-centre/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-1.1355655,52.6518830,-1.1302345,52.6551170.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/national-space-centre/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-1.1355655,52.6518830,-1.1302345,52.6551170.
 
 ## Dimensions and geographic frame
 

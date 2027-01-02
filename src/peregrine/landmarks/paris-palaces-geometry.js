@@ -1,7 +1,7 @@
 import { PARIS_BUILDING_FRAMES, applyParisBuildingFrame } from './paris-building-placement.js';
 // Original procedural Paris palace exteriors, commissioned for Codriver, 2026.
 // Coordinates are local metres: east / up / south. No elevation or Mercator scale is baked in.
-// MIT source; exported models are CC BY 4.0. Geographic placement © OSM contributors, ODbL.
+// CC BY 4.0 source; exported models are CC BY 4.0. Geographic placement © OSM contributors, ODbL.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { architecture } from './paris-architecture.js';

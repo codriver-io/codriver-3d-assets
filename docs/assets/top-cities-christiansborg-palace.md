@@ -19,7 +19,7 @@ Christiansborg Palace: the mapped U-shaped stone palace, copper mansard roofs an
 - [File:Christiansborg Slot Copenhagen 2014 01.jpg — Julian Herzog (Website); CC BY 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Christiansborg_Slot_Copenhagen_2014_01.jpg)
 - [File:Kopenhagen (DK), Folketinget -- 2017 -- 1490.jpg — Dietmar Rabich; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Folketinget_--_2017_--_1490.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/christiansborg-palace/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=12.5764138,55.6744034,12.5827862,55.6779966.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/christiansborg-palace/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=12.5764138,55.6744034,12.5827862,55.6779966.
 
 ## Dimensions and geographic frame
 

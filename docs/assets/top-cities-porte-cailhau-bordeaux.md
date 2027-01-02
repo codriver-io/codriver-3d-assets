@@ -14,7 +14,7 @@ Origin [-0.56849737, 44.83875599], real metres +X east/+Y up/+Z south. Local y=0
 - [Fichier:Bordeaux Porte Cailhau R02.jpg — Marc Ryckaert (MJJR), CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Bordeaux_Porte_Cailhau_R02.jpg)
 - [Fichier:Bordeaux France.jpg — PLBechly, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bordeaux_France.jpg)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

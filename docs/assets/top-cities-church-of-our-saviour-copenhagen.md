@@ -156,7 +156,7 @@ Our Saviour’s Church: a steep-roofed Greek-cross brick church, square clock to
 - [File:The spiral staircase of Vor Frelsers Kirke in Copenhagen, Denmark.jpg — Guillaume Baviere from Helsingborg, Sweden; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:The_spiral_staircase_of_Vor_Frelsers_Kirke_in_Copenhagen,_Denmark.jpg)
 - [File:Copenhagen - Church of Our Saviour - 2013.jpg — Avda; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/church-of-our-saviour-copenhagen/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=12.5919291,55.6717322,12.5960709,55.6740678.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/church-of-our-saviour-copenhagen/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=12.5919291,55.6717322,12.5960709,55.6740678.
 
 ## Dimensions and geographic frame
 

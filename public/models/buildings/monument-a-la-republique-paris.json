@@ -1,0 +1,71 @@
+{
+  "id": "monument-a-la-republique-paris",
+  "name": "Monument à la République",
+  "kind": "building",
+  "origin": [
+    2.363834,
+    48.867504
+  ],
+  "height": 25.1,
+  "padM": 10,
+  "nearM": 450,
+  "frontageBearing": 222,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": 222,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The monument of the place de la République (Léopold and François-Charles Morice, 1883): a bronze Marianne raising an olive branch on a tall stone drum, with Liberty, Equality and Fraternity seated round it, twelve bronze scenes and a lion guarding the ballot urn. Faces, drapery and the twelve reliefs are simplified. Inscriptions, graffiti and the flat water mirror of the square are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/monument-a-la-republique-paris-near.glb",
+      "bytes": 93880,
+      "triangles": 5582,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -9.986295700073242,
+          0,
+          -9.986295700073242
+        ],
+        "max": [
+          9.986295700073242,
+          25.201618194580078,
+          9.986295700073242
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/monument-a-la-republique-paris-far.glb",
+      "bytes": 34052,
+      "triangles": 1797,
+      "drawCalls": 2,
+      "bounds": {
+        "min": [
+          -9.945219039916992,
+          0,
+          -9.945219039916992
+        ],
+        "max": [
+          9.945219039916992,
+          25.021617889404297,
+          9.945219039916992
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/monument-a-la-republique-paris/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

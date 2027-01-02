@@ -11,7 +11,7 @@ Jean Nouvel tower with blue-white-ochre-red deep sunshade lattice, recessed glas
 - [Reference photograph: Completed east facade and brise-soleil — Jérôme Cabanel / Ateliers Jean Nouvel — All rights reserved; comparison-only](https://www.jeannouvel.com/en/projects/la-marseillaise/)
 - [Reference photograph: North facade from port; published architect exterior — Michèle Clavel / Ateliers Jean Nouvel — All rights reserved; no general licence verified; comparison-only](https://www.jeannouvel.com/en/projects/la-marseillaise/)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-la-marseillaise/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-la-marseillaise/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

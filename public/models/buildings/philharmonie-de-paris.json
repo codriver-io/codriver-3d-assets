@@ -1,0 +1,186 @@
+{
+  "id": "philharmonie-de-paris",
+  "name": "Philharmonie de Paris",
+  "kind": "building",
+  "origin": [
+    2.394,
+    48.8915
+  ],
+  "height": 52.5,
+  "padM": 90,
+  "frontageBearing": 165,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.393414,
+          48.8921195
+        ],
+        [
+          2.3935728,
+          48.8913972
+        ],
+        [
+          2.3936787,
+          48.8911165
+        ],
+        [
+          2.3938808,
+          48.8911385
+        ],
+        [
+          2.3939488,
+          48.8911489
+        ],
+        [
+          2.3941423,
+          48.8911958
+        ],
+        [
+          2.3943386,
+          48.8912457
+        ],
+        [
+          2.3948043,
+          48.8913614
+        ],
+        [
+          2.3949642,
+          48.8914012
+        ],
+        [
+          2.3948388,
+          48.8914314
+        ],
+        [
+          2.3948495,
+          48.8916665
+        ],
+        [
+          2.3948419,
+          48.8917722
+        ],
+        [
+          2.3947975,
+          48.8920703
+        ],
+        [
+          2.3947657,
+          48.8922246
+        ],
+        [
+          2.3947237,
+          48.8921702
+        ],
+        [
+          2.3946614,
+          48.8924127
+        ],
+        [
+          2.394733,
+          48.8924526
+        ],
+        [
+          2.3946431,
+          48.8927111
+        ],
+        [
+          2.3942639,
+          48.8925554
+        ]
+      ],
+      [
+        [
+          2.3936584,
+          48.8912305
+        ],
+        [
+          2.3949291,
+          48.8915
+        ],
+        [
+          2.3954209,
+          48.8893261
+        ],
+        [
+          2.3944372,
+          48.890943
+        ],
+        [
+          2.394082,
+          48.890952
+        ],
+        [
+          2.3936584,
+          48.8912305
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.395421,
+        48.889254
+      ],
+      [
+        2.39359,
+        48.890916
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The concert hall opened in 2015 on the edge of the Parc de la Villette: a faceted aluminium hill one can walk on, cut by a tall tilted wall 100 m long and 52 m high, with a swirl of mirror-bright steel under its canopy. The bird-shaped panels are suggested by small dark tiles, the mirror swirl is one ribbed mound, and the interior and the park pavilions are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/philharmonie-de-paris-near.glb",
+      "bytes": 45224,
+      "triangles": 2123,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -42.900001525878906,
+          0,
+          -134.8000030517578
+        ],
+        "max": [
+          102.24616241455078,
+          52.29999923706055,
+          242.08602905273438
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/philharmonie-de-paris-far.glb",
+      "bytes": 19408,
+      "triangles": 486,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -42.900001525878906,
+          0,
+          -134.8000030517578
+        ],
+        "max": [
+          102,
+          52.29999923706055,
+          242
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/philharmonie-de-paris/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

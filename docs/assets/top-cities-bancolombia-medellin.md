@@ -14,7 +14,7 @@ The actual Medellín Bancolombia Dirección General: two exceptionally long twel
 - [File:2018 Fachada edificio Bancolombia Medellín - Ciudad del Río.jpg — Felipe Restrepo Acosta; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:2018_Fachada_edificio_Bancolombia_Medell%C3%ADn_-_Ciudad_del_R%C3%ADo.jpg)
 - [Dirección General Bancolombia project exterior — INTERVÉ, individual photographer uncredited; Copyright all rights reserved; comparison only; comparison only](https://www.interve.co/projects/direcci%C3%B3n-general-bancolombia)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

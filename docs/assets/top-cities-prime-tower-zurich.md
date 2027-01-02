@@ -14,7 +14,7 @@ Prime Tower’s green faceted polygonal core with four shallow cantilevered faca
 - [File:Prime Tower Zürich..jpg | Gostsens | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Prime_Tower_Z%C3%BCrich..jpg)
 - [File:Industriequartier - Prime Tower 2011-08-08 13-44-40.JPG | Roland zh | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Industriequartier_-_Prime_Tower_2011-08-08_13-44-40.JPG)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/prime-tower-zurich/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/prime-tower-zurich/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

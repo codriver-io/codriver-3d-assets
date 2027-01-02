@@ -12,7 +12,7 @@ St Michael’s Gothic hall church has a broad steep russet nave roof, lower poly
 - [Parish: 76 m tower, 80 m with cross, 50×24 m nave and 20×10 m sanctuary](https://szmk.ro/egyhaz/ter/templomaink/szent-mihaly-templom/)
 - [Municipal tourism: Gothic hall, north Neo-Gothic tower, 2016–2022 restoration and 80 m maximum](https://visitcluj.ro/tourist_spot/biserica-romano-catolica-sfantul-mihail-2/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/st-michaels-church-cluj/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/st-michaels-church-cluj/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

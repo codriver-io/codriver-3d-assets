@@ -1,0 +1,69 @@
+{
+  "id": "pont-de-leurope-strasbourg",
+  "name": "Pont de l'Europe",
+  "kind": "bridge",
+  "origin": [
+    7.8013,
+    48.5736
+  ],
+  "height": 20.4,
+  "padM": 200,
+  "frontageBearing": 158,
+  "rangeM": 2500,
+  "nearM": 900,
+  "belowGradeM": 0,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the Strasbourg river bank (137.6 m NGF); metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Girder, pier and deck of the 1960 road bridge. Walled ramps along the mapped streets bring the road down from the abutments; the real ones are planted embankments.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-leurope-strasbourg-near.glb",
+      "bytes": 564624,
+      "triangles": 18966,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -207.4534149169922,
+          -0.4000000059604645,
+          -181.68258666992188
+        ],
+        "max": [
+          301.5127258300781,
+          20.558469772338867,
+          135.04344177246094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-leurope-strasbourg-far.glb",
+      "bytes": 114896,
+      "triangles": 2848,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -207.4534149169922,
+          -0.4000000059604645,
+          -181.68258666992188
+        ],
+        "max": [
+          301.5127258300781,
+          20.537595748901367,
+          135.04344177246094
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-leurope-strasbourg/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

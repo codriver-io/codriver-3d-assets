@@ -1,0 +1,204 @@
+{
+  "id": "palais-rohan-strasbourg",
+  "name": "Palais Rohan",
+  "kind": "building",
+  "origin": [
+    7.752203,
+    48.581027
+  ],
+  "height": 27,
+  "padM": 40,
+  "frontageBearing": 327,
+  "belowGradeM": 3.2,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.7515599,
+          48.5811594
+        ],
+        [
+          7.7515698,
+          48.5811753
+        ],
+        [
+          7.7517463,
+          48.5812512
+        ],
+        [
+          7.751875,
+          48.5813052
+        ],
+        [
+          7.7520038,
+          48.5813591
+        ],
+        [
+          7.7521325,
+          48.5814131
+        ],
+        [
+          7.7522613,
+          48.5814671
+        ],
+        [
+          7.7522853,
+          48.5814737
+        ],
+        [
+          7.7524215,
+          48.5814487
+        ],
+        [
+          7.7525578,
+          48.5814237
+        ],
+        [
+          7.7525818,
+          48.5814171
+        ],
+        [
+          7.7526542,
+          48.5813196
+        ],
+        [
+          7.7527265,
+          48.5812222
+        ],
+        [
+          7.7527989,
+          48.5811247
+        ],
+        [
+          7.7528712,
+          48.5810272
+        ],
+        [
+          7.7529436,
+          48.5809298
+        ],
+        [
+          7.7529436,
+          48.580898
+        ],
+        [
+          7.7528046,
+          48.5808367
+        ],
+        [
+          7.7526656,
+          48.5807754
+        ],
+        [
+          7.7525323,
+          48.5807216
+        ],
+        [
+          7.7523989,
+          48.5806678
+        ],
+        [
+          7.7522656,
+          48.5806139
+        ],
+        [
+          7.7521322,
+          48.5805601
+        ],
+        [
+          7.7520842,
+          48.5805601
+        ],
+        [
+          7.7520012,
+          48.580638
+        ],
+        [
+          7.7519183,
+          48.5807159
+        ],
+        [
+          7.7518353,
+          48.5807938
+        ],
+        [
+          7.7517224,
+          48.5809023
+        ],
+        [
+          7.7516095,
+          48.5810107
+        ],
+        [
+          7.7515996,
+          48.5810266
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.751831,
+        48.581297
+      ],
+      [
+        7.752059,
+        48.581395
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The palace round its court, without the river terrace and its balustrade, which stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-rohan-strasbourg-near.glb",
+      "bytes": 536280,
+      "triangles": 40316,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -45.62283706665039,
+          -3.200000047683716,
+          -47.974098205566406
+        ],
+        "max": [
+          53.526065826416016,
+          27,
+          50.421451568603516
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-rohan-strasbourg-far.glb",
+      "bytes": 117192,
+      "triangles": 8685,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -45.62283706665039,
+          -3.200000047683716,
+          -47.974098205566406
+        ],
+        "max": [
+          53.526065826416016,
+          27,
+          50.421451568603516
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-rohan-strasbourg/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

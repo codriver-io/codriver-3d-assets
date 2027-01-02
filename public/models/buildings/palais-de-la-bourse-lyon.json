@@ -1,0 +1,259 @@
+{
+  "id": "palais-de-la-bourse-lyon",
+  "name": "Palais de la Bourse",
+  "kind": "building",
+  "origin": [
+    4.83638889,
+    45.76388889
+  ],
+  "height": 46.1,
+  "padM": 64,
+  "frontageBearing": 181.9,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.8359627,
+          45.7642851
+        ],
+        [
+          4.8359722,
+          45.764301
+        ],
+        [
+          4.8359949,
+          45.7643076
+        ],
+        [
+          4.8362431,
+          45.7643401
+        ],
+        [
+          4.836501,
+          45.7643342
+        ],
+        [
+          4.8367455,
+          45.7642893
+        ],
+        [
+          4.8367682,
+          45.7642827
+        ],
+        [
+          4.8367776,
+          45.7642669
+        ],
+        [
+          4.8367499,
+          45.763684
+        ],
+        [
+          4.8367405,
+          45.7636681
+        ],
+        [
+          4.8367177,
+          45.7636615
+        ],
+        [
+          4.8364919,
+          45.7636298
+        ],
+        [
+          4.8363618,
+          45.7636292
+        ],
+        [
+          4.8363426,
+          45.7636296
+        ],
+        [
+          4.8363233,
+          45.76363
+        ],
+        [
+          4.8361895,
+          45.7636368
+        ],
+        [
+          4.8359672,
+          45.7636789
+        ],
+        [
+          4.8359444,
+          45.7636855
+        ],
+        [
+          4.835935,
+          45.7637014
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.8359338,
+        45.7637052
+      ],
+      [
+        4.8359389,
+        45.7637903
+      ],
+      [
+        4.8359439,
+        45.7638754
+      ],
+      [
+        4.835949,
+        45.7639606
+      ],
+      [
+        4.835954,
+        45.7640457
+      ],
+      [
+        4.8359591,
+        45.7641308
+      ],
+      [
+        4.8359639,
+        45.7642085
+      ],
+      [
+        4.8359686,
+        45.7642861
+      ],
+      [
+        4.8360008,
+        45.7643086
+      ],
+      [
+        4.8361426,
+        45.7643043
+      ],
+      [
+        4.8362844,
+        45.7643
+      ],
+      [
+        4.8364262,
+        45.7642957
+      ],
+      [
+        4.836568,
+        45.7642915
+      ],
+      [
+        4.8367466,
+        45.7642861
+      ],
+      [
+        4.8367788,
+        45.7642636
+      ],
+      [
+        4.8367732,
+        45.7641669
+      ],
+      [
+        4.8367676,
+        45.7640702
+      ],
+      [
+        4.836762,
+        45.7639736
+      ],
+      [
+        4.8367565,
+        45.7638769
+      ],
+      [
+        4.8367509,
+        45.7637802
+      ],
+      [
+        4.8367453,
+        45.7636835
+      ],
+      [
+        4.8367131,
+        45.763661
+      ],
+      [
+        4.8365713,
+        45.7636651
+      ],
+      [
+        4.8364294,
+        45.7636691
+      ],
+      [
+        4.8362876,
+        45.7636731
+      ],
+      [
+        4.8361458,
+        45.7636771
+      ],
+      [
+        4.835966,
+        45.7636827
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The chamber of commerce building of 1860 between the place des Cordeliers and the place de la Bourse. The model shows its golden stone fronts with arcades and pedimented windows, four corner pavilions under steep slate roofs, the clock pavilion with its open lantern on the south side, the twin stairs in front of it, and the glazed roof of the great hall between two courts. The sculpture (cartouches, caryatids, the clock group, the fountain relief) is reduced to rounded masses. The bays of the long side fronts are assumed to be nine, since trees hide them in the photographs. The lettering on the fronts is left out. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-de-la-bourse-lyon-near.glb",
+      "bytes": 363184,
+      "triangles": 26743,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -33.20437240600586,
+          0,
+          -47.73246765136719
+        ],
+        "max": [
+          28.14634895324707,
+          46.099998474121094,
+          26.414051055908203
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-de-la-bourse-lyon-far.glb",
+      "bytes": 78828,
+      "triangles": 5503,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -33.20437240600586,
+          0,
+          -46.162906646728516
+        ],
+        "max": [
+          28.14634895324707,
+          46.099998474121094,
+          26.338972091674805
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-de-la-bourse-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

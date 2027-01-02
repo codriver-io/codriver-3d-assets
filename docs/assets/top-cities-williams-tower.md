@@ -38,7 +38,7 @@ Muted blue glass, silver-grey mullions, pale warm granite and cool grey metal te
 
 ## Provenance
 
-Original procedural source is MIT; original exported models CC BY 4.0. Mapped geographic data © OpenStreetMap contributors, ODbL 1.0. The ignored dossier photographs were studied for proportion only: *Williams Tower Front*, Ksaziz, CC BY-SA 4.0; *Wiliams Tower Texans* and *Uptown Houston*, Henry Han, CC BY-SA 3.0; *Williams Tower*, Bill Jacobus, CC BY 2.0; *Williams Tower Spotlight*, Trey Perry, CC BY 3.0. File links and licence credits are in the catalog record; no reference images are committed.
+Original procedural source is CC BY 4.0; original exported models CC BY 4.0. Mapped geographic data © OpenStreetMap contributors, ODbL 1.0. The ignored dossier photographs were studied for proportion only: *Williams Tower Front*, Ksaziz, CC BY-SA 4.0; *Wiliams Tower Texans* and *Uptown Houston*, Henry Han, CC BY-SA 3.0; *Williams Tower*, Bill Jacobus, CC BY 2.0; *Williams Tower Spotlight*, Trey Perry, CC BY 3.0. File links and licence credits are in the catalog record; no reference images are committed.
 
 ## Verification evidence
 

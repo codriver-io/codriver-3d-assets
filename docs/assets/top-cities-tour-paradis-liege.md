@@ -21,7 +21,7 @@ Origin 5.5720408500000005,50.626670000000004; +X east/+Y up/+Z south, y=0 local 
 - [File:Paradis-toren Luik 23-08-2018 11-41-01.jpg — Paul Hermans — CC BY 4.0](https://commons.wikimedia.org/wiki/File:Paradis-toren_Luik_23-08-2018_11-41-01.jpg)
 - [File:Tour des Finances in Luik.jpg — Smiley.toerist — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tour_des_Finances_in_Luik.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

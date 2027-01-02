@@ -11,7 +11,7 @@ Original Museo de Arte Costarricense in the former La Sabana airport terminal: w
 - [File:Museo de Arte Costarricense.jpg — Rodtico21; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Costarricense.jpg)
 - [Museo de Arte Costarricense building exterior — Confluencias / Ministerio de Cultura y Juventud, individual photographer not credited; Copyright; no image reuse licence stated; comparison only; comparison only](https://confluencias.go.cr/espacios-museisticos/museo-de-arte-costarricense/)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

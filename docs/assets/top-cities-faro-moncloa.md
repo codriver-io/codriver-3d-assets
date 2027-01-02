@@ -17,7 +17,7 @@ Original Faro de Moncloa with its slim pale concrete shaft, external slotted lif
 - [File:Madrid - Faro de la Moncloa.jpg — Tiia Monto; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Madrid_-_Faro_de_la_Moncloa.jpg)
 - [File:Faro De Moncloa.jpg — Carlos Reusser Monsalvez; CC0; comparison only](https://commons.wikimedia.org/wiki/File:Faro_De_Moncloa.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

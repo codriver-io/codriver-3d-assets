@@ -1,0 +1,14 @@
+// Abbaye d'Hautecombe. Dimensions and their evidence: docs/3d-top-cities-abbaye-de-hautecombe.md
+// The pad's level is the forecourt before the west front. Its ring runs 12 m outside the walls, as the real spur does, except at that front.
+// The app's coarse terrain draws the spur as one slope to the lake: a level taken behind the abbey sinks it by 10 m.
+export const SPEC = { id: 'abbaye-de-hautecombe', name: "Abbaye d'Hautecombe", kind: 'building', ready: true, origin: [5.8391, 45.7523], height: 35, padM: 125, frontageBearing: 240, nearM: 700,
+  terrainPad: { rings: [[[5.8389927,45.7527566],[5.8395746,45.7532209],[5.8392117,45.7530255],[5.8393146,45.7530659],[5.8394861,45.7531285],[5.839642,45.7531767],[5.8398382,45.7531558],[5.8404456,45.7529667],[5.8405443,45.7525914],[5.8402781,45.7524767],[5.8396985,45.752237],[5.8395252,45.7521673],[5.8390682,45.7526598]]], refs: [[5.839155, 45.752479], [5.839026, 45.752634]], datum: 'median', featherM: 12 } };
+export const PALETTES = {
+  light: { wall: '#d6cdb7', stone: '#c9c2b1', slate: '#51565e', tile: '#6d4b3f', brick: '#b48870', glass: '#4a4f54', shut: '#aab1ae', wood: '#6a5240', copper: '#62796f' },
+  dark: { wall: '#868272', stone: '#7f7c73', slate: '#393f48', tile: '#523c34', brick: '#74594b', glass: '#c79a58', shut: '#666c6c', wood: '#392e27', copper: '#40574f' },
+};
+export const MANIFEST = {
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Original procedural geometry for Codriver; mapped footprint © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright; heights and setting-out measured on IGN LiDAR HD and BD ORTHO, Licence Ouverte / Etalab 2.0",
+  "note": "The abbey on the lac du Bourget where the counts and dukes of Savoy are buried, rebuilt from 1824 for King Charles-Félix in the troubadour style. The model shows the church with its carved white west front and north porch, the bell tower with its green onion, the ranges round the cloister, the long garden front with its pavilion, the chapel of Saint-André and the octagonal brick and stone phare above the lake. On the flat map the abbey stands at street level, without its rock, retaining walls and terrace garden; the barns beside it are not modelled. The statues, tracery and lace of the west front and porch are reduced to piers, hoods, gablets and pinnacles, and the steps are a simplification. The cloister arcades, the north side of the transept and the apse windows are estimated. The scaffolding and crane of the recent works are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate."
+};

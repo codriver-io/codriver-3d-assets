@@ -1,0 +1,144 @@
+{
+  "id": "les-horizons-rennes",
+  "name": "Les Horizons",
+  "kind": "building",
+  "origin": [
+    -1.68985,
+    48.11215
+  ],
+  "height": 95.6,
+  "padM": 45,
+  "frontageBearing": 270,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.690329,
+          48.112537
+        ],
+        [
+          -1.6900072,
+          48.1126617
+        ],
+        [
+          -1.689644,
+          48.1125956
+        ],
+        [
+          -1.6894298,
+          48.1123616
+        ],
+        [
+          -1.6892516,
+          48.1120588
+        ],
+        [
+          -1.6893428,
+          48.1117791
+        ],
+        [
+          -1.6896781,
+          48.1116463
+        ],
+        [
+          -1.6900423,
+          48.1117225
+        ],
+        [
+          -1.6902502,
+          48.1119592
+        ],
+        [
+          -1.6904265,
+          48.112258
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.6902022,
+        48.1121192
+      ],
+      [
+        -1.6902022,
+        48.1121681
+      ],
+      [
+        -1.6902022,
+        48.112217
+      ],
+      [
+        -1.6902022,
+        48.1122659
+      ],
+      [
+        -1.6902022,
+        48.1123148
+      ],
+      [
+        -1.6902022,
+        48.1123637
+      ],
+      [
+        -1.6902022,
+        48.1124126
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The twin residential towers of 1970, joined into one figure of eight: thirty-odd floors of scalloped white precast panels with rounded window openings, and a slate-blue drum on each lobe. The circular car park, the lower slab blocks and the shops at the foot are not part of the model. No aerials. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/les-horizons-rennes-near.glb",
+      "bytes": 312188,
+      "triangles": 23992,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -17.474802017211914,
+          0,
+          -33.142127990722656
+        ],
+        "max": [
+          19.759254455566406,
+          95.5999984741211,
+          32.20000076293945
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/les-horizons-rennes-far.glb",
+      "bytes": 53984,
+      "triangles": 3886,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -17.100000381469727,
+          0,
+          -32.908477783203125
+        ],
+        "max": [
+          19.330678939819336,
+          95.5999984741211,
+          32.20000076293945
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/les-horizons-rennes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

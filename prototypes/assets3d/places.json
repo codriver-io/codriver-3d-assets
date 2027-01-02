@@ -4,7 +4,15 @@
     "region": "British Columbia",
     "continent": "North America"
   },
+  "Aigues-Mortes": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Aix-en-Provence": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Aix-les-Bains": {
     "country": "France",
     "continent": "Europe"
   },
@@ -12,6 +20,10 @@
     "country": "Costa Rica",
     "region": "Alajuela",
     "continent": "North America"
+  },
+  "Albertville": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Albi": {
     "country": "France",
@@ -21,6 +33,10 @@
     "country": "United States",
     "region": "Virginia",
     "continent": "North America"
+  },
+  "Allonzier-la-Caille": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Almada": {
     "country": "Portugal",
@@ -43,10 +59,22 @@
     "country": "France",
     "continent": "Europe"
   },
+  "Antibes": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Arles": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Arlington": {
     "country": "United States",
     "region": "Texas",
     "continent": "North America"
+  },
+  "Arras": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Athens": {
     "country": "Greece",
@@ -94,11 +122,11 @@
     "region": "Texas",
     "continent": "North America"
   },
-  "Belfort": {
+  "Beaucaire": {
     "country": "France",
     "continent": "Europe"
   },
-  "Bénouville": {
+  "Belfort": {
     "country": "France",
     "continent": "Europe"
   },
@@ -132,6 +160,18 @@
     "country": "France",
     "continent": "Europe"
   },
+  "Boulogne-Billancourt": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Braine-le-Comte": {
+    "country": "Belgium",
+    "continent": "Europe"
+  },
+  "Braine-l’Alleud": {
+    "country": "Belgium",
+    "continent": "Europe"
+  },
   "Brampton": {
     "country": "Canada",
     "region": "Ontario",
@@ -146,6 +186,11 @@
     "country": "Romania",
     "continent": "Europe"
   },
+  "Brossard": {
+    "country": "Canada",
+    "region": "Québec",
+    "continent": "North America"
+  },
   "Brussels": {
     "country": "Belgium",
     "continent": "Europe"
@@ -159,6 +204,18 @@
     "region": "Ontario",
     "continent": "North America"
   },
+  "Bègles": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Bénouville": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Béthune": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Caen": {
     "country": "France",
     "continent": "Europe"
@@ -171,6 +228,10 @@
   "Cali": {
     "country": "Colombia",
     "continent": "South America"
+  },
+  "Cannes": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Carcassonne": {
     "country": "France",
@@ -190,6 +251,18 @@
     "region": "Québec",
     "continent": "North America"
   },
+  "Chambéry": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Chantilly": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Charleroi": {
+    "country": "Belgium",
+    "continent": "Europe"
+  },
   "Charleston": {
     "country": "United States",
     "region": "South Carolina",
@@ -199,6 +272,10 @@
     "country": "United States",
     "region": "North Carolina",
     "continent": "North America"
+  },
+  "Chessy": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Chicago": {
     "country": "United States",
@@ -261,6 +338,10 @@
     "country": "United Kingdom",
     "continent": "Europe"
   },
+  "Deauville": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Delta": {
     "country": "Canada",
     "region": "British Columbia",
@@ -272,6 +353,10 @@
     "continent": "North America"
   },
   "Dijon": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Douai": {
     "country": "France",
     "continent": "Europe"
   },
@@ -288,6 +373,10 @@
     "country": "United States",
     "region": "Georgia",
     "continent": "North America"
+  },
+  "Décines-Charpieu": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Düsseldorf": {
     "country": "Germany",
@@ -312,6 +401,10 @@
     "region": "South Carolina",
     "continent": "North America"
   },
+  "Fontainebleau": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Fort Worth": {
     "country": "United States",
     "region": "Texas",
@@ -321,6 +414,10 @@
     "country": "France",
     "region": "Martinique",
     "continent": "North America"
+  },
+  "Fréjus": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Garden Grove": {
     "country": "United States",
@@ -340,6 +437,10 @@
     "country": "Belgium",
     "continent": "Europe"
   },
+  "Givenchy-en-Gohelle": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Goose Creek": {
     "country": "United States",
     "region": "South Carolina",
@@ -357,6 +458,11 @@
     "country": "Norway",
     "continent": "Europe"
   },
+  "Hamilton": {
+    "country": "Canada",
+    "region": "Ontario",
+    "continent": "North America"
+  },
   "Helsinki": {
     "country": "Finland",
     "continent": "Europe"
@@ -365,10 +471,6 @@
     "country": "Costa Rica",
     "region": "Heredia",
     "continent": "North America"
-  },
-  "Hérouville-Saint-Clair": {
-    "country": "France",
-    "continent": "Europe"
   },
   "Hillsboro Beach": {
     "country": "United States",
@@ -388,6 +490,10 @@
     "country": "United States",
     "region": "Alabama",
     "continent": "North America"
+  },
+  "Hérouville-Saint-Clair": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Jacksonville": {
     "country": "United States",
@@ -421,6 +527,14 @@
     "country": "Ukraine",
     "continent": "Europe"
   },
+  "La Grande-Motte": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "La Louvière": {
+    "country": "Belgium",
+    "continent": "Europe"
+  },
   "La Porte": {
     "country": "United States",
     "region": "Texas",
@@ -428,10 +542,6 @@
   },
   "La Rochelle": {
     "country": "France",
-    "continent": "Europe"
-  },
-  "Lærdal": {
-    "country": "Norway",
     "continent": "Europe"
   },
   "Lake Louise": {
@@ -463,6 +573,14 @@
     "region": "Georgia",
     "continent": "North America"
   },
+  "Le Bourget": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Le Viviers-du-Lac": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Leicester": {
     "country": "United Kingdom",
     "continent": "Europe"
@@ -471,8 +589,12 @@
     "country": "Norway",
     "continent": "Europe"
   },
-  "Liège": {
-    "country": "Belgium",
+  "Lens": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Lesquin": {
+    "country": "France",
     "continent": "Europe"
   },
   "Lille": {
@@ -481,6 +603,14 @@
   },
   "Lisbon": {
     "country": "Portugal",
+    "continent": "Europe"
+  },
+  "Lisieux": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Liège": {
+    "country": "Belgium",
     "continent": "Europe"
   },
   "London": {
@@ -514,12 +644,20 @@
     "country": "France",
     "continent": "Europe"
   },
+  "Lærdal": {
+    "country": "Norway",
+    "continent": "Europe"
+  },
   "Madrid": {
     "country": "Spain",
     "continent": "Europe"
   },
-  "Málaga": {
-    "country": "Spain",
+  "Maincy": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Maisons-Laffitte": {
+    "country": "France",
     "continent": "Europe"
   },
   "Manchester": {
@@ -536,12 +674,28 @@
     "region": "Georgia",
     "continent": "North America"
   },
+  "Marignane": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Markham": {
     "country": "Canada",
     "region": "Ontario",
     "continent": "North America"
   },
   "Marseille": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Martigues": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Mauguio": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Meaux": {
     "country": "France",
     "continent": "Europe"
   },
@@ -568,12 +722,24 @@
     "region": "Ontario",
     "continent": "North America"
   },
+  "Monaco": {
+    "country": "Monaco",
+    "continent": "Europe"
+  },
   "Monroe": {
     "country": "United States",
     "region": "Georgia",
     "continent": "North America"
   },
+  "Mons": {
+    "country": "Belgium",
+    "continent": "Europe"
+  },
   "Montbéliard": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Montigny-le-Bretonneux": {
     "country": "France",
     "continent": "Europe"
   },
@@ -599,11 +765,23 @@
     "country": "Germany",
     "continent": "Europe"
   },
+  "Málaga": {
+    "country": "Spain",
+    "continent": "Europe"
+  },
+  "Mérignac": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Namur": {
     "country": "Belgium",
     "continent": "Europe"
   },
   "Nancy": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Nanterre": {
     "country": "France",
     "continent": "Europe"
   },
@@ -620,16 +798,16 @@
     "region": "Tennessee",
     "continent": "North America"
   },
+  "Neuilly-sur-Seine": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "New Westminster": {
     "country": "Canada",
     "region": "British Columbia",
     "continent": "North America"
   },
   "Nice": {
-    "country": "France",
-    "continent": "Europe"
-  },
-  "Nîmes": {
     "country": "France",
     "continent": "Europe"
   },
@@ -641,6 +819,10 @@
     "country": "Belgium",
     "continent": "Europe"
   },
+  "Nogent-sur-Marne": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "North Charleston": {
     "country": "United States",
     "region": "South Carolina",
@@ -650,15 +832,27 @@
     "country": "United Kingdom",
     "continent": "Europe"
   },
+  "Nîmes": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Omaha": {
     "country": "United States",
     "region": "Nebraska",
     "continent": "North America"
   },
+  "Orange": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Orlando": {
     "country": "United States",
     "region": "Florida",
     "continent": "North America"
+  },
+  "Orly": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Orschwiller": {
     "country": "France",
@@ -673,6 +867,10 @@
     "region": "Ontario",
     "continent": "North America"
   },
+  "Ottrott": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Paris": {
     "country": "France",
     "continent": "Europe"
@@ -681,6 +879,14 @@
     "country": "United States",
     "region": "California",
     "continent": "North America"
+  },
+  "Pau": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Perpignan": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Perris": {
     "country": "United States",
@@ -697,15 +903,19 @@
     "region": "British Columbia",
     "continent": "North America"
   },
+  "Pointe-Claire": {
+    "country": "Canada",
+    "region": "Québec",
+    "continent": "North America"
+  },
   "Pointe-à-Pitre": {
     "country": "France",
     "region": "Guadeloupe",
     "continent": "North America"
   },
-  "Pointe-Claire": {
-    "country": "Canada",
-    "region": "Québec",
-    "continent": "North America"
+  "Pontoise": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Port Coquitlam": {
     "country": "Canada",
@@ -734,7 +944,15 @@
     "country": "Israel",
     "continent": "Asia"
   },
+  "Rambouillet": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Reims": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Rennes": {
     "country": "France",
     "continent": "Europe"
   },
@@ -753,8 +971,16 @@
     "region": "Maryland",
     "continent": "North America"
   },
+  "Roissy-en-France": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Rome": {
     "country": "Italy",
+    "continent": "Europe"
+  },
+  "Roubaix": {
+    "country": "France",
     "continent": "Europe"
   },
   "Rouen": {
@@ -775,19 +1001,74 @@
     "country": "France",
     "continent": "Europe"
   },
+  "Saint-Denis (La Réunion)": {
+    "country": "France",
+    "continent": "Africa"
+  },
   "Saint-Denis (Réunion)": {
     "country": "France",
     "continent": "Africa"
+  },
+  "Saint-Germain-en-Laye": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Hyacinthe": {
+    "country": "Canada",
+    "region": "Québec",
+    "continent": "North America"
+  },
+  "Saint-Jacques-de-la-Lande": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Jean-sur-Richelieu": {
+    "country": "Canada",
+    "region": "Québec",
+    "continent": "North America"
+  },
+  "Saint-Jérôme": {
+    "country": "Canada",
+    "region": "Québec",
+    "continent": "North America"
   },
   "Saint-Lambert": {
     "country": "Canada",
     "region": "Québec",
     "continent": "North America"
   },
+  "Saint-Louis (Haut-Rhin)": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Nazaire": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Pierre-de-Curtille": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Raphaël": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Étienne": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Saint-Étienne-de-Saint-Geoirs": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Sainte-Anne-de-Beaupré": {
     "country": "Canada",
     "region": "Québec",
     "continent": "North America"
+  },
+  "Sainte-Marie (La Réunion)": {
+    "country": "France",
+    "continent": "Africa"
   },
   "San Antonio": {
     "country": "United States",
@@ -823,6 +1104,10 @@
     "country": "United States",
     "region": "Maryland",
     "continent": "North America"
+  },
+  "Sceaux": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Silver Spring": {
     "country": "United States",
@@ -875,10 +1160,18 @@
     "region": "British Columbia",
     "continent": "North America"
   },
+  "Sélestat": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Tampa": {
     "country": "United States",
     "region": "Florida",
     "continent": "North America"
+  },
+  "Tarascon": {
+    "country": "France",
+    "continent": "Europe"
   },
   "Tbilisi": {
     "country": "Georgia",
@@ -893,6 +1186,10 @@
     "region": "Québec",
     "continent": "North America"
   },
+  "Thann": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Toronto": {
     "country": "Canada",
     "region": "Ontario",
@@ -903,6 +1200,14 @@
     "continent": "Europe"
   },
   "Toulouse": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Tourcoing": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Tremblay-en-France": {
     "country": "France",
     "continent": "Europe"
   },
@@ -928,9 +1233,18 @@
     "country": "Norway",
     "continent": "Europe"
   },
+  "Valenciennes": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Vancouver": {
     "country": "Canada",
     "region": "British Columbia",
+    "continent": "North America"
+  },
+  "Varennes": {
+    "country": "Canada",
+    "region": "Québec",
     "continent": "North America"
   },
   "Versailles": {
@@ -946,7 +1260,15 @@
     "region": "British Columbia",
     "continent": "North America"
   },
+  "Vienne": {
+    "country": "France",
+    "continent": "Europe"
+  },
   "Villeneuve-d’Ascq": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Villeneuve-lès-Avignon": {
     "country": "France",
     "continent": "Europe"
   },
@@ -955,6 +1277,10 @@
     "continent": "Europe"
   },
   "Vincennes": {
+    "country": "France",
+    "continent": "Europe"
+  },
+  "Vizille": {
     "country": "France",
     "continent": "Europe"
   },
@@ -990,8 +1316,16 @@
     "country": "Netherlands",
     "continent": "Europe"
   },
+  "Zaventem": {
+    "country": "Belgium",
+    "continent": "Europe"
+  },
   "Zürich": {
     "country": "Switzerland",
+    "continent": "Europe"
+  },
+  "Évry-Courcouronnes": {
+    "country": "France",
     "continent": "Europe"
   }
 }

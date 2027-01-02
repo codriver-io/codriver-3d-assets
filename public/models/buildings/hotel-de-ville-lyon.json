@@ -1,0 +1,65 @@
+{
+  "id": "hotel-de-ville-lyon",
+  "name": "Hôtel de Ville de Lyon",
+  "kind": "building",
+  "origin": [
+    4.8355,
+    45.7675
+  ],
+  "height": 52.9,
+  "padM": 104,
+  "frontageBearing": 262,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lyon's town hall between place des Terreaux and place de la Comédie, built by Simon Maupin in 1646-1672 and given its present front by Jules Hardouin-Mansart after the fire of 1674. The model shows the front with its two domed pavilions, the equestrian relief of Henri IV and the clock tower, the long slate-roofed wings, the two belvederes and the open courts. Statues, trophies, garlands and the coats of arms are simple shapes. Window counts on the wings and court sides follow the photographed rhythm, not a survey. The curved court side of the arcade is drawn in three flats. The lower court has no floor of its own and shows the map's ground. Flags are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-de-ville-lyon-near.glb",
+      "bytes": 247708,
+      "triangles": 18406,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -98.91378021240234,
+          0,
+          -46.74848175048828
+        ],
+        "max": [
+          25.42206573486328,
+          52.900001525878906,
+          17.310367584228516
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-de-ville-lyon-far.glb",
+      "bytes": 53828,
+      "triangles": 3822,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -98.91378021240234,
+          0,
+          -46.74848175048828
+        ],
+        "max": [
+          25.42206573486328,
+          52.900001525878906,
+          17.197036743164062
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-de-ville-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

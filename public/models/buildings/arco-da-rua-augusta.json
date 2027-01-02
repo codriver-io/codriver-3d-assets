@@ -1,0 +1,75 @@
+{
+  "id": "arco-da-rua-augusta",
+  "name": "Arco da Rua Augusta",
+  "kind": "building",
+  "origin": [
+    -9.1368,
+    38.7084
+  ],
+  "height": 37.8,
+  "padM": 24,
+  "frontageBearing": 163,
+  "turn": -17.2,
+  "half": 4.2,
+  "spring": 15.2,
+  "columns": [
+    2,
+    12.4
+  ],
+  "cornice": 28,
+  "parapet": 29.7,
+  "group": 31.9,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at Praça do Comércio; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The triumphal arch between Praça do Comércio and Rua Augusta in Lisbon, finished in 1875: paired columns and river gods, four statues before the attic, the royal arms towards the square, the great clock towards the street, and Glory crowning Valour and Genius on top. No open elevation model of Lisbon was available, so heights come from photographs scaled on the mapped width, within about a metre. The side arches inside the passage are closed niches. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/arco-da-rua-augusta-near.glb",
+      "bytes": 220916,
+      "triangles": 14301,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -15.938616752624512,
+          0,
+          -15.762384414672852
+        ],
+        "max": [
+          16.054393768310547,
+          37.79999923706055,
+          7.1580071449279785
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/arco-da-rua-augusta-far.glb",
+      "bytes": 61436,
+      "triangles": 3455,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -15.938616752624512,
+          0,
+          -15.762384414672852
+        ],
+        "max": [
+          16.054393768310547,
+          37.79999923706055,
+          7.1580071449279785
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/arco-da-rua-augusta/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

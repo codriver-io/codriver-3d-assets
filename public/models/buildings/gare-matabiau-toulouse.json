@@ -1,0 +1,66 @@
+{
+  "id": "gare-matabiau-toulouse",
+  "name": "Gare de Toulouse-Matabiau",
+  "kind": "building",
+  "origin": [
+    1.4537,
+    43.6112
+  ],
+  "height": 27.2,
+  "padM": 50,
+  "nearM": 700,
+  "frontageBearing": 259,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Toulouse’s main station, opened in 1905: a long front in pale Saintonge stone between two projecting end pavilions with square slate domes, a third slate dome over the clock in the middle, tall arched windows, coloured coats of arms between the upper windows, a glass canopy, brick walls towards the tracks and two parallel gabled train sheds. The coats of arms are plain coloured shields; the city names, carved cartouches, lettering and the war memorial are left out. The separate platform canopies, the tracks, the Marengo hall and the metro entrance are not part of the model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-matabiau-toulouse-near.glb",
+      "bytes": 191932,
+      "triangles": 13469,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -42.012359619140625,
+          0,
+          -111.25977325439453
+        ],
+        "max": [
+          69.99213409423828,
+          27.399999618530273,
+          63.419578552246094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-matabiau-toulouse-far.glb",
+      "bytes": 73992,
+      "triangles": 4935,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -42.012359619140625,
+          0,
+          -111.25977325439453
+        ],
+        "max": [
+          69.99213409423828,
+          27.399999618530273,
+          63.419578552246094
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-matabiau-toulouse/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

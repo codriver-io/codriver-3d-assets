@@ -24,7 +24,7 @@ The Ziggurat: a pale gold ten-tier stepped office pyramid, continuous dark horiz
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:Ziggurat Building.jpg | Coolcaesar at en.wikipedia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ziggurat_Building.jpg; 2.jpg | File:The Ziggurat West Sacramento 2021-06-22.jpg | Mackinacbridge | CC0 | https://commons.wikimedia.org/wiki/File:The_Ziggurat_West_Sacramento_2021-06-22.jpg; 3.jpg | File:The Ziggurat in West Sacramento, CA.jpg | J.smith | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:The_Ziggurat_in_West_Sacramento,_CA.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

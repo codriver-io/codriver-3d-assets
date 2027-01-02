@@ -1,0 +1,117 @@
+{
+  "id": "porte-de-bourgogne-bordeaux",
+  "name": "Porte de Bourgogne",
+  "kind": "building",
+  "origin": [
+    -0.566259,
+    44.836332
+  ],
+  "height": 21,
+  "padM": 22,
+  "frontageBearing": 58,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -0.5663849,
+          44.836387
+        ],
+        [
+          -0.5663756,
+          44.8364029
+        ],
+        [
+          -0.5663109,
+          44.8364333
+        ],
+        [
+          -0.5662661,
+          44.8364333
+        ],
+        [
+          -0.5662011,
+          44.8363638
+        ],
+        [
+          -0.566136,
+          44.8362943
+        ],
+        [
+          -0.566136,
+          44.8362625
+        ],
+        [
+          -0.5662007,
+          44.8362321
+        ],
+        [
+          -0.5662455,
+          44.8362321
+        ],
+        [
+          -0.5663105,
+          44.8363016
+        ],
+        [
+          -0.5663756,
+          44.8363711
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The gate alone; the square, tram wires and lamp posts belong to the base map. No inscription is modelled.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-de-bourgogne-bordeaux-near.glb",
+      "bytes": 38928,
+      "triangles": 2318,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -9.576562881469727,
+          -0.009999999776482582,
+          -11.024048805236816
+        ],
+        "max": [
+          9.576562881469727,
+          21.020000457763672,
+          11.024048805236816
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-de-bourgogne-bordeaux-far.glb",
+      "bytes": 10496,
+      "triangles": 518,
+      "drawCalls": 1,
+      "bounds": {
+        "min": [
+          -9.576562881469727,
+          -0.009999999776482582,
+          -11.024048805236816
+        ],
+        "max": [
+          9.576562881469727,
+          21.020000457763672,
+          11.024048805236816
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-de-bourgogne-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

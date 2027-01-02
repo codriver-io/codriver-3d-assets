@@ -1,0 +1,68 @@
+{
+  "id": "aeroport-toulouse-blagnac",
+  "name": "Aéroport de Toulouse-Blagnac",
+  "kind": "building",
+  "origin": [
+    1.373107,
+    43.630946
+  ],
+  "height": 22.9,
+  "padM": 520,
+  "nearM": 850,
+  "rangeM": 3000,
+  "frontageBearing": 326,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The passenger terminal of Toulouse-Blagnac airport, halls A to D in one curved line: the grey panelled front of halls B and C bending round the forecourt with its two-level kerb and long canopy, the red metal roofs of hall B, the high white hall D with a curved glass front, the crescent-shaped boarding satellite with its glazed gangways, and the low pier with a saw-tooth roof beyond hall A. The airport name, signs, movable jet bridges, aircraft, the raised departures road and its ramps, the car parks and the hotel at the end of hall A are left out. The control tower stands well away from the terminal and is not part of the model. Window spacing on the airside and on hall A is approximate. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-toulouse-blagnac-near.glb",
+      "bytes": 338096,
+      "triangles": 28803,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -282.4571533203125,
+          0,
+          -227.47665405273438
+        ],
+        "max": [
+          378.1438903808594,
+          22.899999618530273,
+          366.88250732421875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-toulouse-blagnac-far.glb",
+      "bytes": 105148,
+      "triangles": 9727,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -282.4571533203125,
+          0,
+          -227.47665405273438
+        ],
+        "max": [
+          378.1438903808594,
+          22.899999618530273,
+          366.88250732421875
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-toulouse-blagnac/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}
