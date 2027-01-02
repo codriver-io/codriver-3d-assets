@@ -1,0 +1,125 @@
+{
+  "id": "porte-d-auguste-nimes",
+  "name": "Porte d’Auguste",
+  "kind": "building",
+  "origin": [
+    4.36325,
+    43.8394
+  ],
+  "height": 7.3,
+  "padM": 25,
+  "nearM": 400,
+  "frontageBearing": 96,
+  "centre": [
+    4,
+    0
+  ],
+  "axisDeg": -84.4,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.3632992,
+          43.8393034
+        ],
+        [
+          4.3632744,
+          43.8393052
+        ],
+        [
+          4.3631407,
+          43.8393336
+        ],
+        [
+          4.3630029,
+          43.8393695
+        ],
+        [
+          4.3630654,
+          43.8394437
+        ],
+        [
+          4.3631496,
+          43.8394919
+        ],
+        [
+          4.3631935,
+          43.8395014
+        ],
+        [
+          4.3633252,
+          43.8394948
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.3633273,
+        43.8393259
+      ],
+      [
+        4.3633371,
+        43.8393974
+      ],
+      [
+        4.3633468,
+        43.8394689
+      ]
+    ],
+    "datum": "median",
+    "featherM": 5
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Roman gate where the road from Italy entered Nîmes: a weathered limestone wall with two wide cart arches between two low doors with niches, a crumbled cornice, and behind it the paved court with its round basin and a bronze figure of Augustus. The emperor is a plain silhouette of a cast, not a copy. The worn inscription is not modelled and there is no lettering. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-d-auguste-nimes-near.glb",
+      "bytes": 43724,
+      "triangles": 2072,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -20.17536735534668,
+          0,
+          -13.255077362060547
+        ],
+        "max": [
+          7.168947696685791,
+          7.259407043457031,
+          10.88117790222168
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-d-auguste-nimes-far.glb",
+      "bytes": 25756,
+      "triangles": 1074,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -20.17536735534668,
+          0,
+          -13.255077362060547
+        ],
+        "max": [
+          6.205420017242432,
+          7.158505439758301,
+          10.77579116821289
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-d-auguste-nimes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

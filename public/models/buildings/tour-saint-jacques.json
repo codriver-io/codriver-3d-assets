@@ -1,0 +1,65 @@
+{
+  "id": "tour-saint-jacques",
+  "name": "Tour Saint-Jacques",
+  "kind": "building",
+  "origin": [
+    2.3489,
+    48.858
+  ],
+  "height": 63.4,
+  "padM": 25,
+  "frontageBearing": 22,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The flamboyant Gothic bell tower, finished in 1522, that is all that remains of the church of Saint-Jacques-de-la-Boucherie. It stands alone in its square, open at the foot, with a statue of Saint James on its stair turret. The lace of canopies, crockets and blind tracery is reduced to its main ribs, and the nineteen statues are simple figures. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-saint-jacques-near.glb",
+      "bytes": 144060,
+      "triangles": 9671,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -8.097970008850098,
+          0,
+          -9.187454223632812
+        ],
+        "max": [
+          10.497969627380371,
+          63.41999816894531,
+          9.187454223632812
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-saint-jacques-far.glb",
+      "bytes": 39824,
+      "triangles": 2172,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -8.097970008850098,
+          0,
+          -9.187454223632812
+        ],
+        "max": [
+          10.497969627380371,
+          63.400001525878906,
+          9.187454223632812
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-saint-jacques/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

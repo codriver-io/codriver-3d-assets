@@ -25,7 +25,7 @@
   "elevationDatum": "Local y=0 is the entrance plaza plane; terrain placement belongs to the host.",
   "orientation": "Geometry is east/up/south. Explicit volumes and open courtyards are fixed in geographic orientation.",
   "license": "CC-BY-4.0",
-  "codeLicense": "MIT",
+  "codeLicense": "CC-BY-4.0",
   "attribution": "Codriver / 9570-6198 Québec inc.; geographic placement © OpenStreetMap contributors",
   "geographicDataLicense": "ODbL-1.0",
   "geographicDataUrl": "https://www.openstreetmap.org/copyright",

@@ -1,0 +1,68 @@
+{
+  "id": "tours-ile-verte-grenoble",
+  "name": "Tours de l’Île Verte",
+  "kind": "building",
+  "origin": [
+    5.73762,
+    45.19262
+  ],
+  "height": 98.6,
+  "padM": 215,
+  "frontageBearing": 90,
+  "nearM": 900,
+  "rangeM": 4200,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The three residential towers Vercors, Mont-Blanc and Belledonne, built from 1963 to 1967 and at 98 m the tallest inhabited towers of Europe when they opened. Each is a stepped lens in plan, covered by stacks of two-storey concrete boxes that shift by half a step from bay to bay. The three towers are drawn alike; the ground floor halls were not seen on a photograph and are plain. Balcony rails and blinds are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tours-ile-verte-grenoble-near.glb",
+      "bytes": 471324,
+      "triangles": 41691,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -132.89999389648438,
+          -2.0999999046325684,
+          -191.10000610351562
+        ],
+        "max": [
+          82.0999984741211,
+          98.9000015258789,
+          125.69999694824219
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tours-ile-verte-grenoble-far.glb",
+      "bytes": 65520,
+      "triangles": 6141,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -132.4499969482422,
+          -2.0999999046325684,
+          -190.64999389648438
+        ],
+        "max": [
+          81.6500015258789,
+          98.9000015258789,
+          125.25
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tours-ile-verte-grenoble/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

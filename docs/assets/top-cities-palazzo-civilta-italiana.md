@@ -14,7 +14,7 @@ Original procedural exterior of the Palazzo della Civiltà Italiana: a travertin
 - [File:Square colosseum - Flickr - batintherain.jpg — batintherain from Pesaro, Italy; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Square_colosseum_-_Flickr_-_batintherain.jpg)
 - [File:Palazzo della civiltà del lavoro (EUR, Rome) (5904657870).jpg — dalbera from Paris, France; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Palazzo_della_civilt%C3%A0_del_lavoro_(EUR,_Rome)_(5904657870).jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

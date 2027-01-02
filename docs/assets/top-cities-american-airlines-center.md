@@ -31,7 +31,7 @@
 
 Three completed exterior references verified: Joe Mabel, American Airlines Center 02, CC BY-SA 3.0; NoTalkMan, American Airlines Center Dallas.JPG, CC0; Michael Barera, Dallas November 2018 2 (American Airlines Center), CC BY-SA 4.0. Signs, screen content and logos omitted.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/american-airlines-center/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/american-airlines-center/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

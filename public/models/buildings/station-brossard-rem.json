@@ -1,0 +1,66 @@
+{
+  "id": "station-brossard-rem",
+  "name": "Brossard REM station",
+  "kind": "building",
+  "origin": [
+    -73.431746,
+    45.437286
+  ],
+  "height": 8,
+  "padM": 195,
+  "frontageBearing": 336,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "The southern terminus of the Réseau express métropolitain (opened 31 July 2023): two long glazed platform halls with flat roofs, a west entrance block under a frosted-glass upper box, and the covered platforms of the Brossard bus terminus.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/station-brossard-rem-near.glb",
+      "bytes": 57136,
+      "triangles": 3620,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -166.4644775390625,
+          0,
+          -118.1688232421875
+        ],
+        "max": [
+          143.60928344726562,
+          7.849999904632568,
+          98.98138427734375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/station-brossard-rem-far.glb",
+      "bytes": 34596,
+      "triangles": 1800,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -166.4644775390625,
+          0,
+          -118.1688232421875
+        ],
+        "max": [
+          143.60928344726562,
+          7.849999904632568,
+          98.98138427734375
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/station-brossard-rem/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

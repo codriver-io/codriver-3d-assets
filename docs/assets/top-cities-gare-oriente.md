@@ -14,7 +14,7 @@ Original procedural Gare do Oriente with its 60 branching steel tree canopies, e
 - [File:2023 (challenge No. 3 - old unpublished pics ) - Day 151 - Gare do Oriente roof, Lisbon, Portugal 2020 (52939852050).jpg — Forbes Johnston from Winchester, UK; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:2023_(challenge_No._3_-_old_unpublished_pics_)_-_Day_151_-_Gare_do_Oriente_roof,_Lisbon,_Portugal_2020_(52939852050).jpg)
 - [File:Gare do Oriente (12914354233).jpg — Francisco Restivo from Porto, Portugal; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Gare_do_Oriente_(12914354233).jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

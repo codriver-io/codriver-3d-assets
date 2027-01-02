@@ -1,0 +1,376 @@
+{
+  "id": "brussels-south-charleroi-airport",
+  "name": "Brussels South Charleroi Airport",
+  "kind": "building",
+  "origin": [
+    4.470318,
+    50.469569
+  ],
+  "height": 14.2,
+  "padM": 250,
+  "frontageBearing": 155.6,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.4726227,
+          50.4703479
+        ],
+        [
+          4.4726776,
+          50.4702688
+        ],
+        [
+          4.4727027,
+          50.4702775
+        ],
+        [
+          4.4727387,
+          50.4702262
+        ],
+        [
+          4.4726861,
+          50.4702103
+        ],
+        [
+          4.4726609,
+          50.4702439
+        ],
+        [
+          4.4721585,
+          50.4700987
+        ],
+        [
+          4.4718086,
+          50.4699976
+        ],
+        [
+          4.4714746,
+          50.469901
+        ],
+        [
+          4.4716723,
+          50.4696224
+        ],
+        [
+          4.4717269,
+          50.4696382
+        ],
+        [
+          4.4717502,
+          50.4696053
+        ],
+        [
+          4.4716939,
+          50.469589
+        ],
+        [
+          4.4717241,
+          50.4695463
+        ],
+        [
+          4.4720249,
+          50.4696325
+        ],
+        [
+          4.4720044,
+          50.4696623
+        ],
+        [
+          4.4721087,
+          50.4696965
+        ],
+        [
+          4.4721299,
+          50.4696619
+        ],
+        [
+          4.4722837,
+          50.4697061
+        ],
+        [
+          4.4723233,
+          50.4696573
+        ],
+        [
+          4.4723867,
+          50.469579
+        ],
+        [
+          4.4689419,
+          50.468584
+        ],
+        [
+          4.4688906,
+          50.468654
+        ],
+        [
+          4.469298,
+          50.4687896
+        ],
+        [
+          4.4693857,
+          50.4688187
+        ],
+        [
+          4.4694139,
+          50.4688281
+        ],
+        [
+          4.4694029,
+          50.4688437
+        ],
+        [
+          4.4694006,
+          50.4688469
+        ],
+        [
+          4.4693903,
+          50.4688615
+        ],
+        [
+          4.4693877,
+          50.4688651
+        ],
+        [
+          4.4695973,
+          50.4689256
+        ],
+        [
+          4.4693554,
+          50.4692821
+        ],
+        [
+          4.4684798,
+          50.4690304
+        ],
+        [
+          4.4684411,
+          50.4690821
+        ],
+        [
+          4.4684668,
+          50.4690895
+        ],
+        [
+          4.4684351,
+          50.4691343
+        ],
+        [
+          4.4698444,
+          50.4695427
+        ],
+        [
+          4.4697122,
+          50.4697342
+        ],
+        [
+          4.4714329,
+          50.4702301
+        ],
+        [
+          4.4713765,
+          50.4703146
+        ],
+        [
+          4.4718808,
+          50.4704623
+        ],
+        [
+          4.4724008,
+          50.4702836
+        ]
+      ],
+      [
+        [
+          4.4717269,
+          50.4696382
+        ],
+        [
+          4.4720122,
+          50.4697214
+        ],
+        [
+          4.4719613,
+          50.4697904
+        ],
+        [
+          4.4718552,
+          50.4699344
+        ],
+        [
+          4.4718086,
+          50.4699976
+        ],
+        [
+          4.4721585,
+          50.4700987
+        ],
+        [
+          4.4722039,
+          50.4700376
+        ],
+        [
+          4.4723148,
+          50.4698884
+        ],
+        [
+          4.472373,
+          50.4698102
+        ],
+        [
+          4.4735612,
+          50.470149
+        ],
+        [
+          4.4736712,
+          50.4699886
+        ],
+        [
+          4.4735049,
+          50.4699425
+        ],
+        [
+          4.4734325,
+          50.470044
+        ],
+        [
+          4.4733909,
+          50.4700338
+        ],
+        [
+          4.473462,
+          50.4699356
+        ],
+        [
+          4.47244,
+          50.4696411
+        ],
+        [
+          4.4724105,
+          50.469683
+        ],
+        [
+          4.4723233,
+          50.4696573
+        ],
+        [
+          4.4722837,
+          50.4697061
+        ],
+        [
+          4.4721299,
+          50.4696619
+        ],
+        [
+          4.4721087,
+          50.4696965
+        ],
+        [
+          4.4720044,
+          50.4696623
+        ],
+        [
+          4.4720249,
+          50.4696325
+        ],
+        [
+          4.4717241,
+          50.4695463
+        ],
+        [
+          4.4716939,
+          50.469589
+        ],
+        [
+          4.4717502,
+          50.4696053
+        ]
+      ],
+      [
+        [
+          4.4726572,
+          50.4701997
+        ],
+        [
+          4.4727112,
+          50.4702154
+        ],
+        [
+          4.4728094,
+          50.4700784
+        ],
+        [
+          4.4727553,
+          50.4700627
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.471123,
+        50.469088
+      ],
+      [
+        4.470352,
+        50.468864
+      ]
+    ],
+    "datum": "median",
+    "featherM": 25
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Charleroi's terminal 1: a very long low gallery glazed in a deep white frame, a set-back upper storey with its sunshade and long blank sign panel, the dark look-out cab hanging in front of that panel, the long thin entrance canopy on leaning steel struts between two timber pylons, and the white peaked tent roofs of the bus stands. The apron lies 6 m below the street and the model stands at street level, so the apron front's ground floor, with its grey and orange cladding and gate doors, is left out. Lettering, logos and advertising are left out. The position and extent of the entrance canopy rest on one photograph and the mapped outline, not on a survey. The landside facade is schematic for lack of photographs. Terminal 2, the car parks and the remote control tower are left to the map. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/brussels-south-charleroi-airport-near.glb",
+      "bytes": 122216,
+      "triangles": 8392,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -133.03317260742188,
+          -0.11833849549293518,
+          -84.9715576171875
+        ],
+        "max": [
+          238.09649658203125,
+          14.199999809265137,
+          110.3030776977539
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/brussels-south-charleroi-airport-far.glb",
+      "bytes": 32264,
+      "triangles": 1872,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -133.03317260742188,
+          -0.20709235966205597,
+          -84.9715576171875
+        ],
+        "max": [
+          238.09649658203125,
+          13,
+          110.3030776977539
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/brussels-south-charleroi-airport/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

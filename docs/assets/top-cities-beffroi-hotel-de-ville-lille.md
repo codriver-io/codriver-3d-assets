@@ -11,7 +11,7 @@
 - [Reference photograph: File:Lille hotel de ville cote.jpg — Velvet — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Lille_hotel_de_ville_cote.jpg)
 - [Reference photograph: File:Lille mairie face.jpg — Under — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Lille_mairie_face.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/beffroi-hotel-de-ville-lille/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/beffroi-hotel-de-ville-lille/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

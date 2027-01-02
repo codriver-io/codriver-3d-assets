@@ -1,0 +1,167 @@
+{
+  "id": "gare-de-mulhouse",
+  "name": "Gare de Mulhouse-Ville",
+  "kind": "building",
+  "origin": [
+    7.34275,
+    47.74234
+  ],
+  "height": 29,
+  "padM": 60,
+  "frontageBearing": 321,
+  "corner": [
+    0,
+    0
+  ],
+  "turnDeg": -39,
+  "nearM": 650,
+  "belowGradeM": 3.2,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.3415905,
+          47.7418091
+        ],
+        [
+          7.3422865,
+          47.7421972
+        ],
+        [
+          7.3423479,
+          47.7422744
+        ],
+        [
+          7.3425162,
+          47.7423364
+        ],
+        [
+          7.3429864,
+          47.7425924
+        ],
+        [
+          7.3430145,
+          47.742649
+        ],
+        [
+          7.3432523,
+          47.7427793
+        ],
+        [
+          7.3433364,
+          47.7427811
+        ],
+        [
+          7.3438053,
+          47.7430335
+        ],
+        [
+          7.3439175,
+          47.742941
+        ],
+        [
+          7.3437252,
+          47.7428368
+        ],
+        [
+          7.3438,
+          47.742773
+        ],
+        [
+          7.3435475,
+          47.7425197
+        ],
+        [
+          7.3427901,
+          47.7421073
+        ],
+        [
+          7.3424842,
+          47.7420328
+        ],
+        [
+          7.3417762,
+          47.7416537
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.3426151,
+        47.7424514
+      ],
+      [
+        7.3430973,
+        47.7427371
+      ],
+      [
+        7.343454,
+        47.742897
+      ],
+      [
+        7.3423078,
+        47.7423077
+      ],
+      [
+        7.3419138,
+        47.7420355
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The footbridge over the tracks and the platform canopies are left to the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-mulhouse-near.glb",
+      "bytes": 122084,
+      "triangles": 8320,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -87.47518157958984,
+          -2.9000000953674316,
+          -79.08570098876953
+        ],
+        "max": [
+          87.95138549804688,
+          29,
+          76.38131713867188
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-mulhouse-far.glb",
+      "bytes": 37356,
+      "triangles": 2220,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -87.7564697265625,
+          -2.9000000953674316,
+          -79.08570098876953
+        ],
+        "max": [
+          88.09203338623047,
+          29,
+          76.38131713867188
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-mulhouse/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

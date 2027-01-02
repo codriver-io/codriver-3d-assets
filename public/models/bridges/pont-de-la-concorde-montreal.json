@@ -1,0 +1,69 @@
+{
+  "id": "pont-de-la-concorde-montreal",
+  "name": "Pont de la Concorde",
+  "kind": "bridge",
+  "origin": [
+    -73.53819,
+    45.50558
+  ],
+  "height": 27.6,
+  "padM": 60,
+  "frontageBearing": 152,
+  "footprintless": true,
+  "nearM": 900,
+  "rangeM": 3200,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Five-span steel box-girder bridge of 1965 that carries avenue Pierre-Dupuy from Cité du Havre to Île Sainte-Hélène, built for Expo 67: a pale blue girder of constant depth on four concrete piers with raked ice-breaking noses.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-la-concorde-montreal-near.glb",
+      "bytes": 591532,
+      "triangles": 19510,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -476.16058349609375,
+          0,
+          -317.7030334472656
+        ],
+        "max": [
+          409.3173522949219,
+          27.279979705810547,
+          322.0114440917969
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-la-concorde-montreal-far.glb",
+      "bytes": 220896,
+      "triangles": 6460,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -476.16058349609375,
+          0,
+          -317.7030334472656
+        ],
+        "max": [
+          409.3173522949219,
+          27.349960327148438,
+          322.0114440917969
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-la-concorde-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

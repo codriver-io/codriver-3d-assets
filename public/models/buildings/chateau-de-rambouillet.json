@@ -1,0 +1,155 @@
+{
+  "id": "chateau-de-rambouillet",
+  "name": "Château de Rambouillet",
+  "kind": "building",
+  "origin": [
+    1.8175,
+    48.6454
+  ],
+  "height": 27.5,
+  "padM": 44,
+  "frontageBearing": 165,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          1.8167693,
+          48.6456393
+        ],
+        [
+          1.8168755,
+          48.6458135
+        ],
+        [
+          1.8171356,
+          48.6458863
+        ],
+        [
+          1.817299,
+          48.6459084
+        ],
+        [
+          1.8175956,
+          48.6458377
+        ],
+        [
+          1.8181148,
+          48.6455985
+        ],
+        [
+          1.8182363,
+          48.6454175
+        ],
+        [
+          1.8181298,
+          48.6452324
+        ],
+        [
+          1.8178731,
+          48.6450048
+        ],
+        [
+          1.8176091,
+          48.6449278
+        ],
+        [
+          1.8173226,
+          48.6449942
+        ],
+        [
+          1.8169379,
+          48.6451389
+        ],
+        [
+          1.816821,
+          48.6453149
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        1.8176637,
+        48.6450972
+      ],
+      [
+        1.8176513,
+        48.645095
+      ],
+      [
+        1.817639,
+        48.6450928
+      ],
+      [
+        1.8176266,
+        48.6450906
+      ],
+      [
+        1.8176143,
+        48.6450884
+      ],
+      [
+        1.8176019,
+        48.6450862
+      ],
+      [
+        1.8175895,
+        48.645084
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The château of Rambouillet as Napoleon left it: two ranges in an L after the third was pulled down, under grey slate mansards with brick chimney stacks, the squat battlemented tower of Francis I at the north end and three slim corner towers under pointed cones towards the gardens. Shutters, climbing plants, the forecourt railings and the small gate lodge are left out; the carving over the garden windows is not modelled. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-rambouillet-near.glb",
+      "bytes": 168840,
+      "triangles": 12343,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -27.761777877807617,
+          0,
+          -31.30007553100586
+        ],
+        "max": [
+          28.9078369140625,
+          27.5,
+          27.507837295532227
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-rambouillet-far.glb",
+      "bytes": 49720,
+      "triangles": 3330,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -27.761777877807617,
+          0,
+          -31.299999237060547
+        ],
+        "max": [
+          28.925670623779297,
+          27.5,
+          27.469070434570312
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-rambouillet/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

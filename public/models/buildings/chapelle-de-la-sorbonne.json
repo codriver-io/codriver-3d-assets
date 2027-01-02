@@ -1,0 +1,71 @@
+{
+  "id": "chapelle-de-la-sorbonne",
+  "name": "Chapelle de la Sorbonne",
+  "kind": "building",
+  "origin": [
+    2.34285,
+    48.8485
+  ],
+  "height": 52.1,
+  "padM": 16,
+  "nearM": 650,
+  "frontageBearing": 288,
+  "centre": [
+    25,
+    7.3
+  ],
+  "axisDeg": -72,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The domed chapel of the Sorbonne (Jacques Lemercier, 1635–1642), built for Cardinal Richelieu: a two-storey front of columns and pilasters with a clock, a ribbed slate dome with a lantern, four small corner lanterns, and a temple porch on the college court. Capitals, coats of arms and the clock ornament are simplified. The college buildings that touch the chapel stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chapelle-de-la-sorbonne-near.glb",
+      "bytes": 137452,
+      "triangles": 8413,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -2.7870430946350098,
+          -5.551115123125783e-17,
+          -15.579530715942383
+        ],
+        "max": [
+          53.22526168823242,
+          52.099998474121094,
+          24.74525260925293
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chapelle-de-la-sorbonne-far.glb",
+      "bytes": 50276,
+      "triangles": 2737,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -2.7870430946350098,
+          0,
+          -15.579530715942383
+        ],
+        "max": [
+          53.24480056762695,
+          52.099998474121094,
+          24.74525260925293
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chapelle-de-la-sorbonne/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

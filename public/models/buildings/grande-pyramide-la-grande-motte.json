@@ -1,0 +1,154 @@
+{
+  "id": "grande-pyramide-la-grande-motte",
+  "name": "La Grande Pyramide",
+  "kind": "building",
+  "origin": [
+    4.07889,
+    43.56049
+  ],
+  "height": 60.6,
+  "padM": 90,
+  "nearM": 900,
+  "frontageBearing": 146,
+  "centre": [
+    0,
+    0
+  ],
+  "axisDeg": 0,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.0785181,
+          43.5604451
+        ],
+        [
+          4.0787164,
+          43.5606517
+        ],
+        [
+          4.0795098,
+          43.5609931
+        ],
+        [
+          4.0795842,
+          43.5608853
+        ],
+        [
+          4.078952,
+          43.5606068
+        ],
+        [
+          4.0787908,
+          43.5604631
+        ],
+        [
+          4.0787784,
+          43.5603553
+        ],
+        [
+          4.0791627,
+          43.5601217
+        ],
+        [
+          4.0790759,
+          43.5600319
+        ],
+        [
+          4.0787164,
+          43.5602205
+        ],
+        [
+          4.0785553,
+          43.5602295
+        ],
+        [
+          4.0783693,
+          43.5599959
+        ],
+        [
+          4.0781958,
+          43.5600229
+        ],
+        [
+          4.0782454,
+          43.5601666
+        ],
+        [
+          4.0783817,
+          43.5603014
+        ],
+        [
+          4.078295,
+          43.5603912
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.0793859,
+        43.5600858
+      ],
+      [
+        4.0781462,
+        43.5605798
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The tallest of the white pyramids of the harbour front: three wings of stepped flats, scalloped balconies and a pierced curving skyline that climbs to a curled crest. Bay widths, awning colours and the eyes of the skyline screen follow a simple rule; the ground-floor shops and the garden walls are left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/grande-pyramide-la-grande-motte-near.glb",
+      "bytes": 172212,
+      "triangles": 13105,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -56.936092376708984,
+          -0.5,
+          -56.604820251464844
+        ],
+        "max": [
+          56.117488861083984,
+          60.80249786376953,
+          55.54440689086914
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/grande-pyramide-la-grande-motte-far.glb",
+      "bytes": 100204,
+      "triangles": 7043,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -56.936092376708984,
+          -0.5,
+          -56.54963684082031
+        ],
+        "max": [
+          56.089637756347656,
+          60.781890869140625,
+          55.54440689086914
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/grande-pyramide-la-grande-motte/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

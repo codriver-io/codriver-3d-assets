@@ -22,7 +22,7 @@ Origin 5.5717034000000005,50.64013345; +X east/+Y up/+Z south, y=0 local exterio
 - [Restored Saint Paul Cathedral exterior, published October2025 — Photographer not credited in fetched metadata; published by RCF Liège — All rights reserved; comparison only, no redistribution](https://assets.radiorcf.com/styles/890x500/assets/2025-10/cathedrale-saint-paul-liege.png.webp)
 - [Restored Saint Paul Cathedral exterior, published2022 — Photographer not credited in fetched metadata; published by RTBF — All rights reserved; comparison only, no redistribution](https://ds.static.rtbf.be/article/image/1920x1080/0/3/6/798cebccb32617ad94123450fd137104-1655197300.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

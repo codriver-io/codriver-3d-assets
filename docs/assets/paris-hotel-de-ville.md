@@ -1,6 +1,6 @@
 # Hôtel de Ville de Paris
 
-Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code/docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Approximate placement uses OpenStreetMap geographic data, © contributors, ODbL 1.0.
+Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code CC BY 4.0, docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Approximate placement uses OpenStreetMap geographic data, © contributors, ODbL 1.0.
 
 [Ville de Paris](https://www.paris.fr/pages/l-hotel-de-ville-abrite-cinq-lieux-insolites-7659) reports the clock campanile at 50 m, and its [history](https://www.paris.fr/pages/l-histoire-de-l-hotel-de-ville-en-sept-dates-marquantes-7667) describes the 1873–1882 Ballu–Deperthes rebuilding. The long Renaissance Revival facade and steep roofscape were checked against the [City of Paris exterior image](https://www.paris.fr/lieux/hotel-de-ville-19154). The 148 m by roughly 100 m perimeter, wing lengths, pavilion spacing and window rhythm are map/photo estimates, not survey measurements. The court remains open and the western public square is outside the model. No third-party image or mesh is included.
 

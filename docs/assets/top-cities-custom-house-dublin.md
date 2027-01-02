@@ -1,6 +1,6 @@
 # Custom House, Dublin
 
-Original procedural model of the restored Custom House on the north bank of the Liffey, completed in 1791 to James Gandon’s design. The river frontage faces south. Original code MIT; model CC BY 4.0; mapped geography © OpenStreetMap contributors, ODbL 1.0. No photograph, texture, scan or third-party mesh ships.
+Original procedural model of the restored Custom House on the north bank of the Liffey, completed in 1791 to James Gandon’s design. The river frontage faces south. Original code CC BY 4.0; model CC BY 4.0; mapped geography © OpenStreetMap contributors, ODbL 1.0. No photograph, texture, scan or third-party mesh ships.
 
 ## Evidence and dimensions
 

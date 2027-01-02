@@ -1,0 +1,114 @@
+{
+  "id": "viaduc-de-nogent-sur-marne",
+  "name": "Viaduc de Nogent-sur-Marne",
+  "kind": "bridge",
+  "origin": [
+    2.4967,
+    48.8322
+  ],
+  "height": 24.5,
+  "padM": 480,
+  "frontageBearing": 300,
+  "terrainPad": {
+    "datum": "median",
+    "featherM": 2,
+    "rings": [
+      [
+        [
+          2.4963725,
+          48.832616
+        ],
+        [
+          2.4964271,
+          48.832616
+        ],
+        [
+          2.4964271,
+          48.8325798
+        ],
+        [
+          2.4963725,
+          48.8325798
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.4961541,
+        48.833023
+      ],
+      [
+        2.4963725,
+        48.8326884
+      ],
+      [
+        2.4964817,
+        48.8325256
+      ],
+      [
+        2.4970275,
+        48.8316936
+      ],
+      [
+        2.4972459,
+        48.8313589
+      ]
+    ]
+  },
+  "belowGradeM": 4,
+  "rangeM": 3200,
+  "nearM": 700,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The railway viaduct that carries the Paris–Mulhouse line and the RER E over the Marne: twenty-five tall round masonry arches curving down from Nogent, four wide concrete arches rebuilt in 1945 over the river and the island, and later beam spans over the motorway. Trains, overhead wires and signals are left out. The low town arches are drawn evenly; their exact widths were not surveyed. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/viaduc-de-nogent-sur-marne-near.glb",
+      "bytes": 151112,
+      "triangles": 10780,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -166.79080200195312,
+          -3.5999999046325684,
+          -470.7936096191406
+        ],
+        "max": [
+          163.53179931640625,
+          31.100000381469727,
+          333.3434753417969
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/viaduc-de-nogent-sur-marne-far.glb",
+      "bytes": 85164,
+      "triangles": 5752,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -166.79080200195312,
+          -3.5999999046325684,
+          -470.7936096191406
+        ],
+        "max": [
+          163.53179931640625,
+          31.100000381469727,
+          333.3434753417969
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/viaduc-de-nogent-sur-marne/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

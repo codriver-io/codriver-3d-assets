@@ -1,0 +1,66 @@
+{
+  "id": "beffroi-arras",
+  "name": "Beffroi et hôtel de ville d'Arras",
+  "kind": "building",
+  "origin": [
+    2.777009,
+    50.291121
+  ],
+  "height": 77,
+  "padM": 55,
+  "frontageBearing": 127,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The town hall of Arras on the place des Héros and its belfry: a Gothic hall on seven arcades with eight windows, roundels and a steep dormered slate roof, Renaissance wings, and a 77 m stone belfry ending in an open crown and a golden lion. Rebuilt after 1918. Carved ornament is suggested as plain bosses and mouldings; flamboyant tracery of the windows, parapet and belfry is simplified to single mullions and posts. The courtyard fronts are plain Renaissance bays. The lion is a few blocks. Interiors and the arcade vaults are not modelled. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/beffroi-arras-near.glb",
+      "bytes": 216204,
+      "triangles": 15345,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -34.95429992675781,
+          0,
+          -38.895999908447266
+        ],
+        "max": [
+          25.830928802490234,
+          77,
+          22.75524139404297
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/beffroi-arras-far.glb",
+      "bytes": 82068,
+      "triangles": 5713,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -34.95429992675781,
+          0,
+          -38.895999908447266
+        ],
+        "max": [
+          25.830928802490234,
+          77,
+          22.75524139404297
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/beffroi-arras/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

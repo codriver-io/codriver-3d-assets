@@ -1,0 +1,66 @@
+{
+  "id": "pont-bonaparte-lyon",
+  "name": "Pont Bonaparte",
+  "kind": "bridge",
+  "origin": [
+    4.828695,
+    45.759469
+  ],
+  "height": 13.2,
+  "padM": 80,
+  "frontageBearing": 203,
+  "belowGradeM": 9.7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The bridge between Bellecour and the cathedral of Saint-Jean, rebuilt from 1946 to 1950 as three arches of reinforced concrete clad in Hauteville stone. The model shows the wide middle arch, the two smaller side arches, the tall pointed pier heads that rise through the parapet and the parapet on its row of small arches. Arch rise, cornice and lamp masts are estimated from photographs; the curved corners at the quays are reduced to pedestals. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-bonaparte-lyon-near.glb",
+      "bytes": 256968,
+      "triangles": 7508,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -58.92444610595703,
+          -9.65999984741211,
+          -36.96657180786133
+        ],
+        "max": [
+          60.29562759399414,
+          13.213743209838867,
+          37.40633010864258
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-bonaparte-lyon-far.glb",
+      "bytes": 65848,
+      "triangles": 1308,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -58.92444610595703,
+          -9.65999984741211,
+          -36.96657180786133
+        ],
+        "max": [
+          60.29562759399414,
+          13.213743209838867,
+          37.40633010864258
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-bonaparte-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -11,7 +11,7 @@
 - [8.jpg | Valode & Pistre project exterior, © project photographers; all rights reserved, comparison only](https://v-p.com/wp-content/uploads/2023/05/Grand-Stade-de-Lille_1-couv-scaled-e1701880280205.jpg)
 - [9.jpg | Valode & Pistre project comparison, © project photographers; all rights reserved, comparison only](https://v-p.com/wp-content/uploads/2023/05/Grand-Stade-de-Lille_3-scaled-e1701880258286.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

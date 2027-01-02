@@ -1,0 +1,65 @@
+{
+  "id": "basilique-saint-denis",
+  "name": "Basilique cathédrale de Saint-Denis",
+  "kind": "building",
+  "origin": [
+    2.359722,
+    48.935556
+  ],
+  "height": 60.4,
+  "padM": 75,
+  "frontageBearing": 288,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The royal necropolis: Suger's crenellated west front with its single south tower, a Rayonnant vessel under green copper roofs, two great rose windows, flying buttresses and the ring of radiating chapels. The north tower and spire, taken down in 1847, are being rebuilt from 2025; the model shows the front with the south tower only, as in the aerial survey and the photographs, and will need the new tower when it stands. Portal sculpture is reduced to plain archivolts. The abbey buildings to the south stay with the map. Cityscape light, dark and with lane details, and Full 3D world: checked in the app on 2026-12-31, the ground, the neighbours and the roads read correctly.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-saint-denis-near.glb",
+      "bytes": 176044,
+      "triangles": 12525,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -55.364524841308594,
+          -2.200000047683716,
+          -22.990964889526367
+        ],
+        "max": [
+          56.2529411315918,
+          60.20000076293945,
+          45.064117431640625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-saint-denis-far.glb",
+      "bytes": 48504,
+      "triangles": 3415,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -55.364524841308594,
+          -2.200000047683716,
+          -22.990964889526367
+        ],
+        "max": [
+          56.13151931762695,
+          60.20000076293945,
+          43.992103576660156
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-saint-denis/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

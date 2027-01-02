@@ -1,0 +1,65 @@
+{
+  "id": "chateau-d-eau-toulouse",
+  "name": "Château d’eau Laganne",
+  "kind": "building",
+  "origin": [
+    1.4369331,
+    43.5986982
+  ],
+  "height": 28.3,
+  "padM": 22,
+  "frontageBearing": 315,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Toulouse’s brick water tower of the 1820s at the head of the Pont Neuf, now the city’s photography gallery: a round tapering tower with flat window bays, a railed gallery and a small domed lantern, standing on a wide low brick drum. The bank behind the tower is higher ground: the footbridge that reaches it ends on a plain brick pier here. Brick joints, lettering, lamps and the garden are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-d-eau-toulouse-near.glb",
+      "bytes": 82552,
+      "triangles": 5230,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -9.65999984741211,
+          0,
+          -9.65999984741211
+        ],
+        "max": [
+          16.681026458740234,
+          28.299999237060547,
+          19.46982192993164
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-d-eau-toulouse-far.glb",
+      "bytes": 31112,
+      "triangles": 1522,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -9.490342140197754,
+          0,
+          -9.490342140197754
+        ],
+        "max": [
+          16.681026458740234,
+          28.299999237060547,
+          19.46982192993164
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-d-eau-toulouse/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -11,7 +11,7 @@ Pale glass courthouse with an L-shaped podium, three shrinking stacked slabs and
 - [Reference photograph: File:Tribunal de Paris - Octobre 2019.jpg — Vincevinss — CC-BY-4.0](https://en.wikipedia.org/wiki/File:Tribunal_de_Paris_-_Octobre_2019.jpg)
 - [Reference photograph: File:Tribunal de Paris seen from Batignolles park.jpg — Coppertarzan — CC0](https://commons.wikimedia.org/wiki/File:Tribunal_de_Paris_seen_from_Batignolles_park.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tribunal-de-paris/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tribunal-de-paris/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

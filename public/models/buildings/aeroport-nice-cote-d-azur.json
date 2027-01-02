@@ -1,0 +1,68 @@
+{
+  "id": "aeroport-nice-cote-d-azur",
+  "name": "Aéroport Nice-Côte d’Azur, Terminal 1",
+  "kind": "building",
+  "origin": [
+    7.2133105,
+    43.6651269
+  ],
+  "height": 41.5,
+  "padM": 60,
+  "nearM": 800,
+  "rangeM": 3000,
+  "frontageBearing": 351.5,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Terminal 1 of Nice’s airport beside the Promenade des Anglais: a hall 138 m long under two concave white slatted roofs that sweep up to a glazed crest, slate-blue steel arms that hook down over the road and the airside walkway, the older beige airport building with its small former tower, and the control tower, a white ribbed shaft inside eight free-standing columns with a flared dark glass cab. Terminal 2, the tram stop, the long low pier west of the terminal, the office block north of the tower, the boarding bridges, all lettering and the aerials on the tower are left out. The west halls, the annex and the interior of the glazed ends are simplified. The road side stands about 2 m above the apron on site; the model uses one ground plane between the two. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-nice-cote-d-azur-near.glb",
+      "bytes": 292936,
+      "triangles": 22521,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -226.66375732421875,
+          0,
+          -74.17840576171875
+        ],
+        "max": [
+          141.03231811523438,
+          41.5,
+          81.31890106201172
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-nice-cote-d-azur-far.glb",
+      "bytes": 108560,
+      "triangles": 8559,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -226.66375732421875,
+          0,
+          -74.17840576171875
+        ],
+        "max": [
+          140.9536590576172,
+          40.20000076293945,
+          81.31890106201172
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-nice-cote-d-azur/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

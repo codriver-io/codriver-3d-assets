@@ -1,0 +1,205 @@
+{
+  "id": "cathedrale-saint-francois-de-sales-chambery",
+  "name": "Cathédrale Saint-François-de-Sales",
+  "kind": "building",
+  "origin": [
+    5.92306,
+    45.56528
+  ],
+  "height": 40.1,
+  "padM": 54,
+  "frontageBearing": 234,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.9225416,
+          45.5651472
+        ],
+        [
+          5.9225573,
+          45.5651763
+        ],
+        [
+          5.9226451,
+          45.5652389
+        ],
+        [
+          5.9227329,
+          45.5653016
+        ],
+        [
+          5.9228206,
+          45.5653642
+        ],
+        [
+          5.9229084,
+          45.5654269
+        ],
+        [
+          5.9229962,
+          45.5654895
+        ],
+        [
+          5.9230839,
+          45.5655522
+        ],
+        [
+          5.9231066,
+          45.5655588
+        ],
+        [
+          5.9231776,
+          45.5655785
+        ],
+        [
+          5.9232695,
+          45.5655909
+        ],
+        [
+          5.9232922,
+          45.5655843
+        ],
+        [
+          5.9233948,
+          45.565552
+        ],
+        [
+          5.9234974,
+          45.5655198
+        ],
+        [
+          5.9235451,
+          45.5654475
+        ],
+        [
+          5.9235588,
+          45.5654223
+        ],
+        [
+          5.9235808,
+          45.5653591
+        ],
+        [
+          5.9235837,
+          45.5653482
+        ],
+        [
+          5.9235754,
+          45.5653099
+        ],
+        [
+          5.923566,
+          45.565294
+        ],
+        [
+          5.9235151,
+          45.5652312
+        ],
+        [
+          5.9235042,
+          45.565223
+        ],
+        [
+          5.9234212,
+          45.5651713
+        ],
+        [
+          5.9233229,
+          45.5651192
+        ],
+        [
+          5.9232317,
+          45.5650716
+        ],
+        [
+          5.9231237,
+          45.5650168
+        ],
+        [
+          5.9230157,
+          45.564962
+        ],
+        [
+          5.9229077,
+          45.5649071
+        ],
+        [
+          5.9228709,
+          45.5648997
+        ],
+        [
+          5.9228144,
+          45.5649044
+        ],
+        [
+          5.9227555,
+          45.5649318
+        ],
+        [
+          5.9226635,
+          45.5650214
+        ],
+        [
+          5.9225714,
+          45.5651109
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The cathedral of Chambéry, a Franciscan church of the fifteenth and sixteenth centuries with a flamboyant front of 1522. The model shows the tall gable between stepped piers, the great pointed doorway under a pierced balustrade, the traceried window, the half gables of the aisles with their side doors, the ring of buttressed chapels with small pointed slate roofs, the high choir, and the older bell tower with its octagon and slim spire. The museum in the former cloister hides the north aisle, which is therefore plain. LiDAR has no points on the spire, so its height is a photograph estimate. Statues, capitals and tracery patterns are simplified. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-francois-de-sales-chambery-near.glb",
+      "bytes": 153016,
+      "triangles": 10546,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -38.31364822387695,
+          0,
+          -32.072696685791016
+        ],
+        "max": [
+          38.44115447998047,
+          40.099998474121094,
+          39.87046432495117
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-francois-de-sales-chambery-far.glb",
+      "bytes": 57552,
+      "triangles": 3434,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -38.31364822387695,
+          0,
+          -32.072696685791016
+        ],
+        "max": [
+          38.44115447998047,
+          40.099998474121094,
+          39.87046432495117
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-francois-de-sales-chambery/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

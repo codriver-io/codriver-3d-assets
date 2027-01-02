@@ -1,0 +1,137 @@
+{
+  "id": "opera-de-toulon",
+  "name": "Opéra de Toulon",
+  "kind": "building",
+  "origin": [
+    5.9325,
+    43.1243
+  ],
+  "height": 31.4,
+  "padM": 45,
+  "nearM": 600,
+  "frontageBearing": 195,
+  "centre": [
+    2,
+    -15
+  ],
+  "axisDeg": 15,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.9324792,
+          43.1247934
+        ],
+        [
+          5.9328097,
+          43.1247287
+        ],
+        [
+          5.9326173,
+          43.1242046
+        ],
+        [
+          5.932603,
+          43.1242074
+        ],
+        [
+          5.93258,
+          43.124145
+        ],
+        [
+          5.9325575,
+          43.1241494
+        ],
+        [
+          5.9325399,
+          43.1241016
+        ],
+        [
+          5.9322831,
+          43.1241518
+        ],
+        [
+          5.9323006,
+          43.1241996
+        ],
+        [
+          5.9322781,
+          43.124204
+        ],
+        [
+          5.932301,
+          43.1242664
+        ],
+        [
+          5.9322867,
+          43.1242692
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.9322815,
+        43.1241196
+      ],
+      [
+        5.9324582,
+        43.1240803
+      ]
+    ],
+    "datum": "median",
+    "featherM": 7
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The largest provincial opera house of its time, in cream stone: an arched porch and a loggia with rose columns between two figure niches on the square, a tiled gable and a high curved stage roof behind, and six statues along the back front. Muses, seated figures and the group over the front are plain silhouettes. Posters, banners and lettering are left out. The land rises almost 3 m towards the back; there the model has a taller plain base, which the ground covers in the 3D world. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/opera-de-toulon-near.glb",
+      "bytes": 172624,
+      "triangles": 12190,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -18.521726608276367,
+          0,
+          -55.77371597290039
+        ],
+        "max": [
+          26.015287399291992,
+          31.299999237060547,
+          23.340967178344727
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/opera-de-toulon-far.glb",
+      "bytes": 56684,
+      "triangles": 3495,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -18.521726608276367,
+          0,
+          -55.77371597290039
+        ],
+        "max": [
+          26.015287399291992,
+          31.299999237060547,
+          23.340967178344727
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/opera-de-toulon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

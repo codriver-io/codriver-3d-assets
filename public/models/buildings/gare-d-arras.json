@@ -1,0 +1,172 @@
+{
+  "id": "gare-d-arras",
+  "name": "Gare d’Arras",
+  "kind": "building",
+  "origin": [
+    2.7816,
+    50.2867
+  ],
+  "height": 9.6,
+  "padM": 60,
+  "frontageBearing": 323.3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.7804203,
+          50.2865541
+        ],
+        [
+          2.7805032,
+          50.2867751
+        ],
+        [
+          2.7806102,
+          50.2869414
+        ],
+        [
+          2.7809493,
+          50.2871209
+        ],
+        [
+          2.7811388,
+          50.2872134
+        ],
+        [
+          2.7814423,
+          50.2873607
+        ],
+        [
+          2.7815159,
+          50.2873964
+        ],
+        [
+          2.7817744,
+          50.2874652
+        ],
+        [
+          2.7820329,
+          50.2873964
+        ],
+        [
+          2.7822296,
+          50.2873092
+        ],
+        [
+          2.7822898,
+          50.2872593
+        ],
+        [
+          2.7823968,
+          50.287093
+        ],
+        [
+          2.7822898,
+          50.2869267
+        ],
+        [
+          2.7811035,
+          50.286339
+        ],
+        [
+          2.780845,
+          50.2862702
+        ],
+        [
+          2.7805865,
+          50.286339
+        ],
+        [
+          2.7805273,
+          50.2863878
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.7808519,
+        50.286878
+      ],
+      [
+        2.7809836,
+        50.2869412
+      ],
+      [
+        2.7811154,
+        50.2870043
+      ],
+      [
+        2.7812471,
+        50.2870675
+      ],
+      [
+        2.7813788,
+        50.2871307
+      ],
+      [
+        2.7815105,
+        50.2871938
+      ],
+      [
+        2.7816423,
+        50.287257
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The rebuilt station of Arras: a long low hall between two orange brick end walls, its whole front one window behind forty slim white fins, with a round clock hung on the glass and a thin canopy over the doors. The station name, operator and shop signs, lettering, tracks and wires are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-d-arras-near.glb",
+      "bytes": 34012,
+      "triangles": 1350,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -56.27398681640625,
+          0,
+          -59.92332458496094
+        ],
+        "max": [
+          33.10027313232422,
+          9.600000381469727,
+          23.254575729370117
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-d-arras-far.glb",
+      "bytes": 16516,
+      "triangles": 372,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -56.27398681640625,
+          0,
+          -59.92332458496094
+        ],
+        "max": [
+          33.10027313232422,
+          9.600000381469727,
+          23.254575729370117
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-d-arras/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

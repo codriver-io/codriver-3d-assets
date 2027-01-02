@@ -17,7 +17,7 @@ One Canada Square: stainless-steel office tower with its four stepped shoulder w
 - [File:One Canada Square, Canary Wharf (south side).jpg — The wub; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:One_Canada_Square,_Canary_Wharf_(south_side).jpg)
 - [File:Canada Wharf (6905220480).jpg — Tony Hisgett from Birmingham, UK; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Canada_Wharf_(6905220480).jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/one-canada-square/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.0212318,51.5040220,-0.0177682,51.5061780.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/one-canada-square/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.0212318,51.5040220,-0.0177682,51.5061780.
 
 ## Dimensions and geographic frame
 

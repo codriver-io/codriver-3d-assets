@@ -1,0 +1,67 @@
+{
+  "id": "gare-de-grenoble",
+  "name": "Gare de Grenoble",
+  "kind": "building",
+  "origin": [
+    5.7147,
+    45.1912
+  ],
+  "height": 14.6,
+  "padM": 170,
+  "frontageBearing": 72.4,
+  "nearM": 700,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The station rebuilt for the 1968 Winter Olympics: a glass box 153 m long behind thin upright fins, closed at the south end by a concrete wall that keeps the marks of its boards and carries a large bronze clock. The model includes the white canopy on the square and the three nearest platform roofs. Calder's steel sculpture on the square is left out: it is a protected work of art. The glass bays of the track side repeat the front, they were not seen on a photograph. Shop signs and lettering are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-grenoble-near.glb",
+      "bytes": 53572,
+      "triangles": 2598,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -87.71060180664062,
+          -0.6000000238418579,
+          -200.56167602539062
+        ],
+        "max": [
+          29.30905532836914,
+          14.600000381469727,
+          149.70269775390625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-grenoble-far.glb",
+      "bytes": 22244,
+      "triangles": 800,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -87.71060180664062,
+          -0.6000000238418579,
+          -200.56167602539062
+        ],
+        "max": [
+          29.30905532836914,
+          13.5,
+          149.70269775390625
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-grenoble/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "pont-ile-d-orleans",
+  "name": "Pont de l'Île-d'Orléans",
+  "kind": "bridge",
+  "origin": [
+    -71.1341302,
+    46.8794745
+  ],
+  "height": 75,
+  "padM": 60,
+  "frontageBearing": 196,
+  "footprintless": true,
+  "nearM": 1000,
+  "rangeM": 3800,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Green steel suspension bridge of 1935 between Québec City and Île d'Orléans: a 323 m main span between cross-braced towers, with long deck-truss approaches on twin-shaft concrete piers.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-ile-d-orleans-near.glb",
+      "bytes": 846784,
+      "triangles": 29868,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -804.1749877929688,
+          -0.6000000238418579,
+          -233.25222778320312
+        ],
+        "max": [
+          1045.3607177734375,
+          75.30000305175781,
+          304.999267578125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-ile-d-orleans-far.glb",
+      "bytes": 411024,
+      "triangles": 13080,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -804.1749877929688,
+          -0.6000000238418579,
+          -233.25222778320312
+        ],
+        "max": [
+          1045.3607177734375,
+          75.42819213867188,
+          304.999267578125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-ile-d-orleans/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

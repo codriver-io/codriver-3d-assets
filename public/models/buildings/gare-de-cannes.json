@@ -1,0 +1,122 @@
+{
+  "id": "gare-de-cannes",
+  "name": "Gare de Cannes",
+  "kind": "building",
+  "origin": [
+    7.019718,
+    43.554123
+  ],
+  "height": 11,
+  "padM": 75,
+  "nearM": 600,
+  "frontageBearing": 181,
+  "centre": [
+    0,
+    20
+  ],
+  "axisDeg": 0.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.0189779,
+          43.554011
+        ],
+        [
+          7.0191194,
+          43.5540304
+        ],
+        [
+          7.0199673,
+          43.5540228
+        ],
+        [
+          7.0206362,
+          43.5539945
+        ],
+        [
+          7.0206343,
+          43.5538778
+        ],
+        [
+          7.0200935,
+          43.5538574
+        ],
+        [
+          7.0191167,
+          43.553866
+        ],
+        [
+          7.0189756,
+          43.5538816
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.0192202,
+        43.553831
+      ],
+      [
+        7.0203359,
+        43.5538301
+      ]
+    ],
+    "datum": "median",
+    "featherM": 5
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The renewed station of the festival city: a long white frame with a glass wall hanging over a recessed glazed hall, an open terrace at its east end, and a white portal beam over the terrace that leads up to the road above the tracks. The tracks run under the expressway behind the building and are not modelled. The roof is drawn 0.8 m too high, because the map has a 10 m block over the tracks that would otherwise lie on it. The station name, operator marks and the sign tower are left out. Cityscape: tested, pass: the roof is drawn 80 cm high to clear the map's block over the tracks. Full 3D world: tested, pass: the roof is drawn 80 cm high to clear the map's block over the tracks.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-cannes-near.glb",
+      "bytes": 28560,
+      "triangles": 983,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -59.87861251831055,
+          0,
+          10.631905555725098
+        ],
+        "max": [
+          74.07511138916016,
+          11.149999618530273,
+          29.570711135864258
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-cannes-far.glb",
+      "bytes": 18792,
+      "triangles": 441,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -59.87861251831055,
+          0,
+          10.631905555725098
+        ],
+        "max": [
+          74.07511138916016,
+          11.100000381469727,
+          29.570711135864258
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-cannes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

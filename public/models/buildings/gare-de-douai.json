@@ -1,0 +1,164 @@
+{
+  "id": "gare-de-douai",
+  "name": "Gare de Douai",
+  "kind": "building",
+  "origin": [
+    3.0905,
+    50.3718
+  ],
+  "height": 14.5,
+  "padM": 80,
+  "frontageBearing": 270.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.0896073,
+          50.371313
+        ],
+        [
+          3.0896256,
+          50.3720591
+        ],
+        [
+          3.0896317,
+          50.3723078
+        ],
+        [
+          3.089739,
+          50.3724741
+        ],
+        [
+          3.0899979,
+          50.3725429
+        ],
+        [
+          3.0902186,
+          50.3725407
+        ],
+        [
+          3.0903134,
+          50.3725318
+        ],
+        [
+          3.0905723,
+          50.372463
+        ],
+        [
+          3.0906796,
+          50.3722967
+        ],
+        [
+          3.090653,
+          50.3713255
+        ],
+        [
+          3.0905457,
+          50.3711592
+        ],
+        [
+          3.0902868,
+          50.3710904
+        ],
+        [
+          3.0901943,
+          50.3710758
+        ],
+        [
+          3.0899735,
+          50.3710779
+        ],
+        [
+          3.0897146,
+          50.3711467
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.0898618,
+        50.3713847
+      ],
+      [
+        3.0898637,
+        50.3715268
+      ],
+      [
+        3.0898657,
+        50.3716689
+      ],
+      [
+        3.0898676,
+        50.3718111
+      ],
+      [
+        3.0898695,
+        50.3719532
+      ],
+      [
+        3.0898715,
+        50.3720953
+      ],
+      [
+        3.0898734,
+        50.3722374
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The brick station of the post-war reconstruction: a long four-storey office range with ribbons of cream-framed windows, and before it a ticket hall with seven tall lights in one cream frame and a clock among them. The station name, operator signs, the modern footbridge, the outer platforms and the steel arch on the square are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-douai-near.glb",
+      "bytes": 95500,
+      "triangles": 7270,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -41.55331802368164,
+          0,
+          -57.417049407958984
+        ],
+        "max": [
+          -14.026700973510742,
+          13.899999618530273,
+          55.27814483642578
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-douai-far.glb",
+      "bytes": 28968,
+      "triangles": 1950,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -41.55331802368164,
+          0,
+          -57.417049407958984
+        ],
+        "max": [
+          -14.026700973510742,
+          13.899999618530273,
+          55.27814483642578
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-douai/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "eglise-saint-germain-des-pres",
+  "name": "Église Saint-Germain-des-Prés",
+  "kind": "building",
+  "origin": [
+    2.334,
+    48.854
+  ],
+  "height": 57,
+  "padM": 62,
+  "nearM": 650,
+  "frontageBearing": 284.5,
+  "centre": [
+    30,
+    0
+  ],
+  "axisDeg": 14.5,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The oldest church of Paris: the 11th-century west tower with its paired belfry openings and slate spire, a Romanesque nave, the stumps of the two choir towers and the early Gothic choir (1163) with some of the first flying buttresses. Carved capitals, tracery and the statues of the porch are simplified. The presbytery and the chapel of Saint-Symphorien beside the tower stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/eglise-saint-germain-des-pres-near.glb",
+      "bytes": 142812,
+      "triangles": 10177,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -16.551197052001953,
+          0,
+          -19.81104278564453
+        ],
+        "max": [
+          84.52857208251953,
+          57.400001525878906,
+          23.126096725463867
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/eglise-saint-germain-des-pres-far.glb",
+      "bytes": 43480,
+      "triangles": 2674,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -16.551197052001953,
+          0,
+          -19.81104278564453
+        ],
+        "max": [
+          84.53768920898438,
+          57.400001525878906,
+          23.126096725463867
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/eglise-saint-germain-des-pres/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

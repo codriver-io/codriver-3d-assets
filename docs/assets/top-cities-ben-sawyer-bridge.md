@@ -11,7 +11,7 @@ Original procedural model of the **2010 replacement**, closed to navigation and 
 - [Current open swing span, 2025](https://commons.wikimedia.org/wiki/File:Swing_span_of_Ben_Sawyer_Bridge_open_in_2025.jpg): Peter Burka, **CC BY-SA 2.0**, license verified on Commons. Shows this replacement span, pivot and overhead cabin, with marine traffic position used only to understand its structure.
 - [2010 replacement aerial](https://commons.wikimedia.org/wiki/File:Ben_Sawyer_Bridge_Aerial_View_SC_(8424392896).jpg): Federal Highway Administration, **public domain US DOT work**, also verified Flickr CC BY 2.0. Shows the correct site and both temporary old/new superstructures; these are distinguished rather than modeled as parallel bridges.
 
-Photos stay outside tracked paths and are comparison-only, never traced into a texture. Original geometry and docs use the commissioned-model precedent's CC BY 4.0 / MIT credit. No agent acceptance of contributor terms; separate product permission is a maintainer review.
+Photos stay outside tracked paths and are comparison-only, never traced into a texture. Original geometry and docs use the commissioned-model precedent's credit: CC BY 4.0, docs MIT. No agent acceptance of contributor terms; separate product permission is a maintainer review.
 
 ## Mapped frame and roadway
 
@@ -66,7 +66,7 @@ Local y=0 remains the reusable support-foot/flat-map datum, not a surveyed sea-l
 | Near | 11,110 / 8 / 165,096 | **18,572 / 8 / 551,076** |
 | Far | 5,302 / 8 / 88,124 | **13,556 / 8 / 410,228** |
 
-Both remain below the bridge budgets: near 120k / 40 / 4.5 MB; far 30k / 10 / 1.2 MB. Both preserve the identical final envelope and 26.5 m top. `_bridgelift`, normals, named materials and CC BY 4.0 / MIT / ODbL metadata survive the codec round trip. HD overlay costs are not claimed: the stock QA sessions leave HD off.
+Both remain below the bridge budgets: near 120k / 40 / 4.5 MB; far 30k / 10 / 1.2 MB. Both preserve the identical final envelope and 26.5 m top. `_bridgelift`, normals, named materials and CC BY 4.0 / ODbL metadata survive the codec round trip. HD overlay costs are not claimed: the stock QA sessions leave HD off.
 
 `pnpm build:top-cities-landmarks ben-sawyer-bridge`, `pnpm assets:check` (445 records / 878 variants), `pnpm assets:preview`, and the targeted depth `--check` pass. The generated depth ranks remain unchanged; there are **zero material cycles**. Final geometry QA has **no issues, no coplanar/layered candidates and 0% external back-face hits**. Logs: `tmp/ben-sawyer/{build,assets-check,assets-preview,depth-generate,depth-check,qa-metrics}.log`; numerical metrics: `tmp/ben-sawyer/qa-metrics.json`.
 

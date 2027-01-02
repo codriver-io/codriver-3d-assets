@@ -1,0 +1,66 @@
+{
+  "id": "notre-dame-de-la-treille",
+  "name": "Cathédrale Notre-Dame-de-la-Treille",
+  "kind": "building",
+  "origin": [
+    3.062361,
+    50.639972
+  ],
+  "height": 38.2,
+  "padM": 45,
+  "frontageBearing": 235,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lille's cathedral, begun in 1854 and closed in 1999 by a contemporary front: a grey stone screen round a thirty-metre ogive of translucent marble slabs in a steel arch, with a painted glass rose, before a neo-Gothic nave, transept and crown of chapels under steep slate roofs. Tracery, balustrades and pinnacles are reduced to their main members. Both transept fronts are unfinished in reality and are drawn as plain masses; the south flank of the choir is hidden by trees in every photograph found and follows the aerial survey. The old brick bell tower beside the cathedral stays with the map. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/notre-dame-de-la-treille-near.glb",
+      "bytes": 173148,
+      "triangles": 12580,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -35.14678192138672,
+          -0.4000000059604645,
+          -64.20012664794922
+        ],
+        "max": [
+          76.90206146240234,
+          38.20000076293945,
+          20.169198989868164
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/notre-dame-de-la-treille-far.glb",
+      "bytes": 45832,
+      "triangles": 2617,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -35.14678192138672,
+          -0.4000000059604645,
+          -63.530311584472656
+        ],
+        "max": [
+          76.90206146240234,
+          38.20000076293945,
+          20.169198989868164
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/notre-dame-de-la-treille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

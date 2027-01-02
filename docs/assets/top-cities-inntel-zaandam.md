@@ -21,7 +21,7 @@ Origin 4.815708600000001,52.4380662; +X east/+Y up/+Z south, y=0 local exterior 
 - [Bestand:1211 Zaandam 051.JPG — Microtoerisme — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:1211_Zaandam_051.JPG)
 - [Bestand:Hotel Inntel.jpg — Pat boen — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Hotel_Inntel.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

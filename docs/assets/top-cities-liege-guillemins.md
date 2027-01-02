@@ -21,7 +21,7 @@ Origin 5.567512300000001,50.623865699999996; +X east/+Y up/+Z south, y=0 local e
 - [File:Liège Luik Lüttich (4411635751).jpg — Bert Kaufmann from Roermond, Netherlands — CC BY 2.0](https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Luik_L%C3%BCttich_(4411635751).jpg)
 - [File:Station Luik-Guillemins 23-08-2018 11-36-01.jpg — Paul Hermans — CC BY 4.0](https://commons.wikimedia.org/wiki/File:Station_Luik-Guillemins_23-08-2018_11-36-01.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

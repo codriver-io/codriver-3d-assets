@@ -1,0 +1,112 @@
+{
+  "id": "chateau-de-tarascon",
+  "name": "Château de Tarascon",
+  "kind": "building",
+  "origin": [
+    4.655028,
+    43.806556
+  ],
+  "height": 41.6,
+  "padM": 85,
+  "nearM": 800,
+  "frontageBearing": 90,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.654779,
+          43.8062057
+        ],
+        [
+          4.6551525,
+          43.8062057
+        ],
+        [
+          4.6552645,
+          43.8064482
+        ],
+        [
+          4.6553392,
+          43.8064841
+        ],
+        [
+          4.6553392,
+          43.8066818
+        ],
+        [
+          4.6551774,
+          43.806556
+        ],
+        [
+          4.655028,
+          43.8063763
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.655277,
+        43.8064482
+      ],
+      [
+        4.6551152,
+        43.8062506
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Fifteenth-century royal castle on the Rhône: a massive pale stone block with two round towers towards the town and a square one over the river, all under one level machicolated terrace, with an inner court and a lower ward behind a curtain wall and three square towers. The river water and the moat are not modelled. The bridge is kept and its town end comes down between its own walls to the kerb of the boulevard, because the map has the street at the level of the moat. Banners, signs and carved court fronts are left out. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-tarascon-near.glb",
+      "bytes": 194980,
+      "triangles": 13928,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -38.92401885986328,
+          0,
+          -62.11909103393555
+        ],
+        "max": [
+          39.091827392578125,
+          41.599998474121094,
+          44.887413024902344
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-tarascon-far.glb",
+      "bytes": 80564,
+      "triangles": 5098,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -38.67721176147461,
+          0,
+          -62.11909103393555
+        ],
+        "max": [
+          39.091827392578125,
+          41.599998474121094,
+          44.66546630859375
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-tarascon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

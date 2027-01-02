@@ -12,7 +12,7 @@
 - [File:3 Arena (Dublin) in 2025.01.jpg — CAPTAIN RAJU; CC0; comparison only](https://commons.wikimedia.org/wiki/File:3_Arena_(Dublin)_in_2025.01.jpg)
 - [File:The O2 In Dublin (5864444928).jpg — William Murphy from Dublin, Ireland; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:The_O2_In_Dublin_(5864444928).jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/3arena-dublin/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-6.2311077,53.3460627,-6.2262923,53.3489373.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/3arena-dublin/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-6.2311077,53.3460627,-6.2262923,53.3489373.
 
 ## Dimensions and geographic frame
 

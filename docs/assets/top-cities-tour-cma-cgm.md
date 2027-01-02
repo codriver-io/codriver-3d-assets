@@ -11,7 +11,7 @@ Curving147 m port tower with two pale glass wings converging at a waist around a
 - [Reference photograph: Fichier:Digue du Fort Saint-Jean, Marseille - panoramio (1).jpg — Patrick Nouhailler's… — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Digue_du_Fort_Saint-Jean,_Marseille_-_panoramio_(1).jpg)
 - [Reference photograph: Completed tower exterior002 — Hufton + Crow — All rights reserved; comparison-only](https://www.huftonandcrow.com/projects/gallery/cma-cgm-headquarters/)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-cma-cgm/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-cma-cgm/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

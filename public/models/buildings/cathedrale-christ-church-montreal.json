@@ -1,0 +1,66 @@
+{
+  "id": "cathedrale-christ-church-montreal",
+  "name": "Christ Church Cathedral",
+  "kind": "building",
+  "origin": [
+    -73.5701,
+    45.5037
+  ],
+  "height": 70,
+  "padM": 40,
+  "frontageBearing": 125,
+  "axisDeg": 34.6,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Montréal’s Anglican cathedral of 1857–1859 by Frank Wills, finished by Thomas Seaton Scott: grey limestone with cream dressings, a triple-gabled porch front under a rose window between two turrets, steep green copper roofs, and a square crossing tower with its dark aluminium spire rebuilt in 1940.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-christ-church-montreal-near.glb",
+      "bytes": 147616,
+      "triangles": 9933,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -30.13358497619629,
+          0,
+          -26.085519790649414
+        ],
+        "max": [
+          29.390016555786133,
+          70,
+          23.6694393157959
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-christ-church-montreal-far.glb",
+      "bytes": 68024,
+      "triangles": 4245,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -29.96156120300293,
+          0,
+          -25.913496017456055
+        ],
+        "max": [
+          29.390016555786133,
+          70,
+          23.49741554260254
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-christ-church-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -11,7 +11,7 @@ Jerusalem YMCA’s stone campanile has paired open belfries, four small corner c
 - [File:West Jerusalem YMCA tower.jpg | Neta | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:West_Jerusalem_YMCA_tower.jpg)
 - [YMCA Three Arches operator: 152-foot tower, domes and arches](https://www.ymca3arches.com/history-and-architecture)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/jerusalem-ymca/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/jerusalem-ymca/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

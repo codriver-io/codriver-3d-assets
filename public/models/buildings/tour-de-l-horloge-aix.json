@@ -1,0 +1,113 @@
+{
+  "id": "tour-de-l-horloge-aix",
+  "name": "Tour de l’Horloge and Hôtel de Ville, Aix-en-Provence",
+  "kind": "building",
+  "origin": [
+    5.4475,
+    43.5298
+  ],
+  "height": 33,
+  "padM": 45,
+  "nearM": 600,
+  "frontageBearing": 90,
+  "centre": [
+    -7,
+    -6
+  ],
+  "tower": [
+    18.6,
+    -29.3
+  ],
+  "towerDeg": -13.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.4476908,
+          43.5300551
+        ],
+        [
+          5.4477007,
+          43.5297227
+        ],
+        [
+          5.4471209,
+          43.5296419
+        ],
+        [
+          5.4470676,
+          43.5299222
+        ],
+        [
+          5.4471184,
+          43.5299635
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.4477478,
+        43.5299617
+      ],
+      [
+        5.4477602,
+        43.5297641
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The clock tower of the old town gate, golden stone over an arched street with its clock, astronomical dial and wrought-iron bell cage, joined to the seventeenth-century town hall with its columned doorway, iron balcony and closed courtyard. The figures beside the clock, the season figure and the bust over the door are plain silhouettes. The dials carry hands but no numerals. Flags and the façade’s carved garlands are left out. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-de-l-horloge-aix-near.glb",
+      "bytes": 111996,
+      "triangles": 7568,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -35.6375617980957,
+          0,
+          -33.9852180480957
+        ],
+        "max": [
+          23.802465438842773,
+          33,
+          18.426799774169922
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-de-l-horloge-aix-far.glb",
+      "bytes": 36792,
+      "triangles": 2103,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -35.6375617980957,
+          0,
+          -33.9852180480957
+        ],
+        "max": [
+          23.802465438842773,
+          33,
+          18.426799774169922
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-de-l-horloge-aix/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

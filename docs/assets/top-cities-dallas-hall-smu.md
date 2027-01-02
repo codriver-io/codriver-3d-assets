@@ -14,7 +14,7 @@
 
 Jeffrey Beall, Dallas Hall (Southern Methodist University).JPG, CC BY-SA 3.0, and Abrown4055, Dallas Hall at SMU looking northeast, CC BY-SA 4.0: two completed exterior photographs. DallasCityHallB.jpg and Fre Florence Hall were rejected as different buildings; the historic SMU library image was context only, not a current exterior source.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/dallas-hall-smu/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/dallas-hall-smu/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

@@ -1,0 +1,402 @@
+{
+  "id": "berlaymont",
+  "name": "Berlaymont building",
+  "kind": "building",
+  "origin": [
+    4.3827,
+    50.8437
+  ],
+  "height": 57.4,
+  "padM": 118,
+  "frontageBearing": 143,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.3811975,
+          50.843403
+        ],
+        [
+          4.3819752,
+          50.8435778
+        ],
+        [
+          4.3819507,
+          50.8436117
+        ],
+        [
+          4.3819856,
+          50.8436199
+        ],
+        [
+          4.382085,
+          50.8436433
+        ],
+        [
+          4.3821983,
+          50.8438577
+        ],
+        [
+          4.3821101,
+          50.8438771
+        ],
+        [
+          4.3822109,
+          50.8440591
+        ],
+        [
+          4.3821372,
+          50.84423
+        ],
+        [
+          4.3824585,
+          50.8442974
+        ],
+        [
+          4.3824669,
+          50.8442835
+        ],
+        [
+          4.3825168,
+          50.8442999
+        ],
+        [
+          4.3831994,
+          50.8441581
+        ],
+        [
+          4.3831883,
+          50.8441354
+        ],
+        [
+          4.3834278,
+          50.844083
+        ],
+        [
+          4.3834487,
+          50.8440933
+        ],
+        [
+          4.3836392,
+          50.8439269
+        ],
+        [
+          4.3832244,
+          50.8437035
+        ],
+        [
+          4.3831235,
+          50.8436487
+        ],
+        [
+          4.3830877,
+          50.8436296
+        ],
+        [
+          4.3830655,
+          50.8436137
+        ],
+        [
+          4.3830422,
+          50.8435874
+        ],
+        [
+          4.3830249,
+          50.8435542
+        ],
+        [
+          4.3830209,
+          50.8435382
+        ],
+        [
+          4.3830209,
+          50.8435104
+        ],
+        [
+          4.3830269,
+          50.8434858
+        ],
+        [
+          4.3830374,
+          50.8434701
+        ],
+        [
+          4.3830631,
+          50.843438
+        ],
+        [
+          4.3833685,
+          50.8431373
+        ],
+        [
+          4.3834378,
+          50.8430691
+        ],
+        [
+          4.3834105,
+          50.8430571
+        ],
+        [
+          4.3834152,
+          50.8430432
+        ],
+        [
+          4.3834158,
+          50.8430315
+        ],
+        [
+          4.3834172,
+          50.8430037
+        ],
+        [
+          4.3833973,
+          50.8429754
+        ],
+        [
+          4.3833571,
+          50.842953
+        ],
+        [
+          4.3833032,
+          50.8429466
+        ],
+        [
+          4.3832653,
+          50.8429524
+        ],
+        [
+          4.38323,
+          50.8429578
+        ],
+        [
+          4.3832034,
+          50.8429661
+        ],
+        [
+          4.383166,
+          50.8429497
+        ],
+        [
+          4.3829523,
+          50.8431206
+        ],
+        [
+          4.3828394,
+          50.8432097
+        ],
+        [
+          4.3827523,
+          50.843281
+        ],
+        [
+          4.3826561,
+          50.8433287
+        ],
+        [
+          4.3825677,
+          50.8433607
+        ],
+        [
+          4.3824912,
+          50.843378
+        ],
+        [
+          4.3824297,
+          50.8433841
+        ],
+        [
+          4.3823752,
+          50.8433861
+        ],
+        [
+          4.3823154,
+          50.8433817
+        ],
+        [
+          4.3822405,
+          50.8433716
+        ],
+        [
+          4.3821679,
+          50.8433589
+        ],
+        [
+          4.3812986,
+          50.8432012
+        ]
+      ],
+      [
+        [
+          4.3831019,
+          50.8432177
+        ],
+        [
+          4.3831485,
+          50.843224
+        ],
+        [
+          4.383197,
+          50.8432223
+        ],
+        [
+          4.3832518,
+          50.8432099
+        ],
+        [
+          4.3833073,
+          50.8431822
+        ],
+        [
+          4.3833533,
+          50.8431435
+        ],
+        [
+          4.3833836,
+          50.8431073
+        ],
+        [
+          4.3834036,
+          50.8430771
+        ],
+        [
+          4.3834105,
+          50.8430571
+        ],
+        [
+          4.3834152,
+          50.8430432
+        ],
+        [
+          4.3834158,
+          50.8430315
+        ],
+        [
+          4.3834172,
+          50.8430037
+        ],
+        [
+          4.3833973,
+          50.8429754
+        ],
+        [
+          4.3833571,
+          50.842953
+        ],
+        [
+          4.3833032,
+          50.8429466
+        ],
+        [
+          4.3832653,
+          50.8429524
+        ],
+        [
+          4.38323,
+          50.8429578
+        ],
+        [
+          4.3832034,
+          50.8429661
+        ],
+        [
+          4.3831491,
+          50.8429831
+        ],
+        [
+          4.3830991,
+          50.8430136
+        ],
+        [
+          4.383053,
+          50.8430541
+        ],
+        [
+          4.3830239,
+          50.8430975
+        ],
+        [
+          4.3830175,
+          50.8431387
+        ],
+        [
+          4.3830316,
+          50.8431705
+        ],
+        [
+          4.38306,
+          50.8432025
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.383647,
+        50.842976
+      ],
+      [
+        4.383306,
+        50.842813
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "soffit": 5.4,
+  "roof": 50.9,
+  "floors": 13,
+  "louvres": 36,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The European Commission’s headquarters above the Schuman roundabout: four wings of unequal length curving out of one core, their long concave fronts screened by rows of silver louvres on white posts, terracotta end walls split by a dark glazed strip, a recessed ground floor under the hanging body, and the elliptical council room standing on the roof of the Schuman wing. The ground falls about five metres from the roundabout to the west; the model stands on one level, the forecourt. The rows of louvres are wider apart than the real blades. Banners, flags, emblems, the name on the wall, gardens and moat are left out; the flagpoles are plain. The north side is set out from aerial and height data only. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/berlaymont-near.glb",
+      "bytes": 350836,
+      "triangles": 24959,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -105.63809204101562,
+          0,
+          -66.34797668457031
+        ],
+        "max": [
+          66.70996856689453,
+          57.400001525878906,
+          84.2059097290039
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/berlaymont-far.glb",
+      "bytes": 73088,
+      "triangles": 4897,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -105.67476654052734,
+          0,
+          -66.38517761230469
+        ],
+        "max": [
+          66.74901580810547,
+          57.400001525878906,
+          84.24494171142578
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/berlaymont/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

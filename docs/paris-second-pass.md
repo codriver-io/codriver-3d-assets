@@ -30,7 +30,7 @@ Second pass: projecting pavilions, chimney stacks, cross-mullioned windows, pedi
 - [Orsay architecture guide](https://www.musee-orsay.fr/sites/default/files/2021-07/De_La_Gare_Au_Musee.pdf) and [river-side reference](https://www.cometoparis.com/fre/ce/musee-d-orsay-m9000636): published hall 138 × 40 × 32 m; roof, towers and seven central arch bays follow the exterior elevation. The hotel envelope is estimated.
 - [Ville de Paris campanile](https://www.paris.fr/pages/l-hotel-de-ville-abrite-cinq-lieux-insolites-7659) and [frontispiece reference](https://www.tourmag.com/Journees-Europeennes-du-Patrimoine-Visite-de-l-Hotel-de-Ville-de-Paris_a105184.html): 50 m campanile; roof cresting, chimneys, statue niches and cross-mullioned windows are simplified original geometry.
 
-Reference photos are linked, not redistributed. The models remain architectural approximations; no survey, close-up sculpture fidelity or exact historic pane counts are claimed. Code MIT and model CC BY 4.0 attribution are unchanged.
+Reference photos are linked, not redistributed. The models remain architectural approximations; no survey, close-up sculpture fidelity or exact historic pane counts are claimed. Code CC BY 4.0 and model CC BY 4.0 attribution are unchanged.
 
 ## Placement and verification
 

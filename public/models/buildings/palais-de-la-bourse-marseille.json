@@ -1,0 +1,121 @@
+{
+  "id": "palais-de-la-bourse-marseille",
+  "name": "Palais de la Bourse",
+  "kind": "building",
+  "origin": [
+    5.37528,
+    43.29611
+  ],
+  "height": 33.3,
+  "padM": 50,
+  "nearM": 650,
+  "frontageBearing": 155,
+  "centre": [
+    10.61,
+    -1.98
+  ],
+  "axisDeg": -25,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3749556,
+          43.2963242
+        ],
+        [
+          5.375497,
+          43.2965079
+        ],
+        [
+          5.3758402,
+          43.2959722
+        ],
+        [
+          5.3757563,
+          43.2959437
+        ],
+        [
+          5.3757804,
+          43.2959063
+        ],
+        [
+          5.3754068,
+          43.2957794
+        ],
+        [
+          5.3753827,
+          43.2958169
+        ],
+        [
+          5.3752988,
+          43.2957884
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3758329,
+        43.2958943
+      ],
+      [
+        5.3750046,
+        43.2961882
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The exchange and chamber of commerce on La Canebière: a rusticated ground floor with five arches, a deep loggia of ten giant Corinthian columns, an attic with roundels and a clock under the city arms, and behind it a hipped zinc roof with the long glazed lantern of the great hall. The arms, the sea figures, the statues in the niches and the reliefs are plain silhouettes. The inscription, the names on the roundels, flags and railings are left out. The back and side fronts are set out as a regular order of arches and hooded windows; no close photograph of them was found. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-de-la-bourse-marseille-near.glb",
+      "bytes": 178652,
+      "triangles": 12439,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -26.814905166625977,
+          0,
+          -44.822227478027344
+        ],
+        "max": [
+          45.92181396484375,
+          33.349998474121094,
+          36.65998458862305
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-de-la-bourse-marseille-far.glb",
+      "bytes": 61652,
+      "triangles": 3731,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -26.814905166625977,
+          0,
+          -44.822227478027344
+        ],
+        "max": [
+          45.92181396484375,
+          33.08399963378906,
+          36.65998458862305
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-de-la-bourse-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -15,7 +15,7 @@ Emirates Stadium: mapped oval bowl with a rounded-rectangle open roof aperture, 
 - [File:Emirates Stadium - canons.jpg — Ronnie Macdonald; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Emirates_Stadium_-_canons.jpg)
 - [File:London Emirates Stadium arsenal.jpg — Arne Müseler; CC BY-SA 3.0 de; comparison only](https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/emirates-stadium/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1120120,51.5527542,-0.1047880,51.5572458.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/emirates-stadium/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1120120,51.5527542,-0.1047880,51.5572458.
 
 ## Dimensions and geographic frame
 

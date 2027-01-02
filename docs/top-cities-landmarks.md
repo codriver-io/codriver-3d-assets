@@ -1,10 +1,10 @@
 # Top-cities landmarks
 
-Original procedural models of landmarks and architectural road bridges in the cities where Codriver is driven most, beyond the Paris, Toronto, Montréal, Québec, San Francisco and Calgary sets. Each one is published here as soon as it passes review, as a high-detail (`near`) and a low-detail (`far`) self-contained GLB. Code and generators are MIT, models are CC BY 4.0, and mapped footprints and alignments come from OpenStreetMap (ODbL 1.0).
+Original procedural models of landmarks and architectural road bridges in the cities where Codriver is driven most, beyond the Paris, Toronto, Montréal, Québec, San Francisco and Calgary sets. Each one is published here as soon as it passes review, as a high-detail (`near`) and a low-detail (`far`) self-contained GLB. Models and the scripts that draw them are CC BY 4.0, and mapped footprints and alignments come from OpenStreetMap (ODbL 1.0). Landmarks marked **viewing only** in the table are shown in the viewer without a download, and no licence is granted for them or their scripts: see [LICENSES.md](../LICENSES.md#landmarks-shown-for-viewing-only).
 
 Build the released models: `pnpm build:top-cities-landmarks` (one or more ids, or `--all`). Each landmark has its own documentation page in [docs/assets](assets/), named `top-cities-<id>.md`.
 
-## The collection (570 released)
+## The collection (967 released)
 
 | id | Landmark | City | Kind |
 | --- | --- | --- | --- |
@@ -578,6 +578,403 @@ Build the released models: `pnpm build:top-cities-landmarks` (one or more ids, o
 | `cathedrale-la-major-marseille` | Cathédrale La Major | Marseille | building |
 | `stade-velodrome-marseille` | Stade Vélodrome | Marseille | building |
 | `chateau-du-haut-koenigsbourg` | Château du Haut-Kœnigsbourg | Orschwiller | building |
+| `1250-rene-levesque-montreal` | 1250, boulevard René-Lévesque | Montréal | building, viewing only |
+| `abbaye-de-hautecombe` | Abbaye d'Hautecombe | Saint-Pierre-de-Curtille | building |
+| `abbaye-saint-victor-marseille` | Abbaye Saint-Victor | Marseille | building |
+| `aerogare-du-bourget` | Le Bourget historic terminal (1937) | Le Bourget | building, viewing only |
+| `aeroport-bordeaux-merignac` | Aéroport de Bordeaux-Mérignac | Mérignac | building, viewing only |
+| `aeroport-caen-carpiquet` | Caen-Carpiquet Airport terminal | Caen | building, viewing only |
+| `aeroport-chambery-savoie` | Aéroport Chambéry Savoie Mont Blanc | Le Viviers-du-Lac | building, viewing only |
+| `aeroport-de-perpignan` | Aéroport de Perpignan-Rivesaltes | Perpignan | building, viewing only |
+| `aeroport-de-rennes` | Aéroport de Rennes-Bretagne | Saint-Jacques-de-la-Lande | building, viewing only |
+| `aeroport-grenoble-alpes-isere` | Aéroport Grenoble Alpes Isère | Saint-Étienne-de-Saint-Geoirs | building, viewing only |
+| `aeroport-lille-lesquin` | Lille-Lesquin airport terminal | Lesquin | building, viewing only |
+| `aeroport-lyon-saint-exupery` | Aéroport Lyon-Saint-Exupéry | Lyon | building, viewing only |
+| `aeroport-marseille-provence` | Marseille Provence Airport | Marignane | building, viewing only |
+| `aeroport-montpellier` | Montpellier Méditerranée Airport | Mauguio | building, viewing only |
+| `aeroport-nantes-atlantique` | Aéroport Nantes Atlantique | Nantes | building, viewing only |
+| `aeroport-nice-cote-d-azur` | Aéroport Nice-Côte d’Azur, Terminal 1 | Nice | building, viewing only |
+| `aeroport-pau-pyrenees` | Aéroport Pau-Pyrénées | Pau | building, viewing only |
+| `aeroport-quebec-jean-lesage` | Aéroport international Jean-Lesage | Québec | building, viewing only |
+| `aeroport-roland-garros-reunion` | Aéroport Roland-Garros | Sainte-Marie (La Réunion) | building, viewing only |
+| `aeroport-strasbourg` | Aéroport de Strasbourg | Strasbourg | building, viewing only |
+| `aeroport-toulouse-blagnac` | Aéroport de Toulouse-Blagnac | Toulouse | building, viewing only |
+| `aeroportul-henri-coanda` | Henri Coandă Airport terminal | Bucharest | building, viewing only |
+| `aga-khan-museum` | Aga Khan Museum | Toronto | building, viewing only |
+| `allianz-riviera` | Allianz Riviera | Nice | building, viewing only |
+| `american-cathedral-paris` | American Cathedral in Paris | Paris | building |
+| `amphitheatre-de-frejus` | Amphithéâtre de Fréjus | Fréjus | building, viewing only |
+| `ancien-hotel-de-ville-saint-denis` | Ancien hôtel de ville de Saint-Denis | Saint-Denis (La Réunion) | building |
+| `arco-da-rua-augusta` | Arco da Rua Augusta | Lisbon | building |
+| `arenes-d-arles` | Arènes d’Arles | Arles | building |
+| `ascenseur-strepy-thieu` | Strépy-Thieu boat lift | La Louvière | building, viewing only |
+| `bank-of-montreal-head-office` | Bank of Montreal, Place d’Armes | Montréal | building |
+| `barrage-vauban-strasbourg` | Barrage Vauban | Strasbourg | building |
+| `barriere-du-trone` | Barrière du Trône | Paris | building |
+| `basilique-de-la-daurade` | Basilique Notre-Dame de la Daurade | Toulouse | building |
+| `basilique-notre-dame-de-la-victoire-saint-raphael` | Basilique Notre-Dame-de-la-Victoire | Saint-Raphaël | building |
+| `basilique-notre-dame-du-port` | Basilique Notre-Dame-du-Port | Clermont-Ferrand | building |
+| `basilique-saint-denis` | Basilique cathédrale de Saint-Denis | Saint-Denis | building |
+| `basilique-saint-epvre-nancy` | Basilique Saint-Epvre | Nancy | building |
+| `basilique-saint-martin-d-ainay` | Basilique Saint-Martin d’Ainay | Lyon | building |
+| `basilique-saint-michel-bordeaux` | Basilique Saint-Michel | Bordeaux | building |
+| `basilique-saint-nicolas-de-nantes` | Basilique Saint-Nicolas de Nantes | Nantes | building |
+| `basilique-saint-patrick-montreal` | St. Patrick's Basilica | Montréal | building |
+| `basilique-sainte-anne-varennes` | Basilique Sainte-Anne de Varennes | Varennes | building |
+| `basilique-sainte-clotilde` | Basilique Sainte-Clotilde | Paris | building |
+| `basilique-sainte-therese-lisieux` | Basilique Sainte-Thérèse de Lisieux | Lisieux | building, viewing only |
+| `bastille-grenoble` | Fort de la Bastille | Grenoble | building, viewing only |
+| `beffroi-arras` | Beffroi et hôtel de ville d'Arras | Arras | building, viewing only |
+| `beffroi-chambre-de-commerce-lille` | Belfry of the Chamber of Commerce, Lille | Lille | building |
+| `beffroi-de-bethune` | Beffroi de Béthune | Béthune | building |
+| `beffroi-de-charleroi` | Charleroi Belfry and Town Hall | Charleroi | building, viewing only |
+| `beffroi-de-mons` | Mons belfry | Mons | building |
+| `beffroi-douai` | Beffroi et hôtel de ville de Douai | Douai | building |
+| `berlaymont` | Berlaymont building | Brussels | building, viewing only |
+| `biblioteca-centrala-universitara-bucuresti` | Central University Library | Bucharest | building, viewing only |
+| `billy-bishop-airport-terminal` | Billy Bishop Toronto City Airport terminal | Toronto | building, viewing only |
+| `biserica-kretzulescu` | Kretzulescu Church | Bucharest | building, viewing only |
+| `bmo-field` | BMO Field | Toronto | building, viewing only |
+| `brussels-airport` | Brussels Airport (Zaventem) | Zaventem | building, viewing only |
+| `brussels-south-charleroi-airport` | Brussels South Charleroi Airport | Charleroi | building, viewing only |
+| `butte-du-lion-waterloo` | Lion’s Mound (Butte du Lion) | Braine-l’Alleud | building |
+| `canada-life-building-toronto` | Canada Life Building | Toronto | building, viewing only |
+| `carlton-cannes` | Carlton | Cannes | building, viewing only |
+| `casino-de-deauville` | Casino de Deauville | Deauville | building |
+| `casino-de-monte-carlo` | Casino de Monte-Carlo | Monaco | building |
+| `casino-grand-cercle` | Casino Grand Cercle | Aix-les-Bains | building |
+| `castillet-perpignan` | Le Castillet | Perpignan | building |
+| `cathedrale-christ-church-montreal` | Christ Church Cathedral | Montréal | building |
+| `cathedrale-de-la-resurrection-evry` | Cathédrale de la Résurrection | Évry-Courcouronnes | building, viewing only |
+| `cathedrale-de-nantes` | Cathédrale Saint-Pierre-et-Saint-Paul de Nantes | Nantes | building |
+| `cathedrale-de-toulon` | Cathédrale Notre-Dame-de-la-Seds de Toulon | Toulon | building |
+| `cathedrale-notre-dame-et-saint-vaast-arras` | Cathédrale Notre-Dame-et-Saint-Vaast d’Arras | Arras | building, viewing only |
+| `cathedrale-notre-dame-grenoble` | Cathédrale Notre-Dame de Grenoble | Grenoble | building |
+| `cathedrale-saint-andre-bordeaux` | Cathédrale Saint-André de Bordeaux | Bordeaux | building |
+| `cathedrale-saint-etienne-de-meaux` | Cathédrale Saint-Étienne de Meaux | Meaux | building |
+| `cathedrale-saint-etienne-toulouse` | Cathédrale Saint-Étienne | Toulouse | building |
+| `cathedrale-saint-francois-de-sales-chambery` | Cathédrale Saint-François-de-Sales | Chambéry | building |
+| `cathedrale-saint-hyacinthe` | Saint-Hyacinthe Cathedral | Saint-Hyacinthe | building |
+| `cathedrale-saint-jerome` | Saint-Jérôme Cathedral | Saint-Jérôme | building |
+| `cathedrale-saint-louis-de-versailles` | Cathédrale Saint-Louis de Versailles | Versailles | building |
+| `cathedrale-saint-maclou-de-pontoise` | Cathédrale Saint-Maclou de Pontoise | Pontoise | building |
+| `cathedrale-saint-maurice-vienne` | Cathédrale Saint-Maurice | Vienne | building |
+| `cathedrale-saint-nicolas-nice` | Cathédrale Saint-Nicolas | Nice | building |
+| `cathedrale-saint-pierre-de-lisieux` | Cathédrale Saint-Pierre de Lisieux | Lisieux | building |
+| `cathedrale-saint-pierre-de-rennes` | Cathédrale Saint-Pierre de Rennes | Rennes | building |
+| `cathedrale-saint-pierre-montpellier` | Cathédrale Saint-Pierre | Montpellier | building |
+| `cathedrale-saint-sauveur-aix` | Cathédrale Saint-Sauveur | Aix-en-Provence | building |
+| `cathedrale-saints-michel-et-gudule` | Cathedral of St Michael and St Gudula | Brussels | building |
+| `cathedrale-trois-rivieres` | Cathédrale de l'Assomption de Trois-Rivières | Trois-Rivières | building |
+| `cdg-terminal-1` | Paris Charles de Gaulle Airport, Terminal 1 | Roissy-en-France | building, viewing only |
+| `cdg-terminal-2` | Paris Charles de Gaulle Airport, Terminal 2 and TGV station | Tremblay-en-France | building, viewing only |
+| `centre-videotron` | Centre Vidéotron | Québec | building, viewing only |
+| `chapelle-bon-secours-montreal` | Chapelle Notre-Dame-de-Bon-Secours | Montréal | building |
+| `chapelle-de-la-sorbonne` | Chapelle de la Sorbonne | Paris | building |
+| `chateau-borely-marseille` | Château Borély | Marseille | building |
+| `chateau-d-annecy` | Château d'Annecy | Annecy | building |
+| `chateau-d-eau-toulouse` | Château d’eau Laganne | Toulouse | building |
+| `chateau-d-if` | Château d'If | Marseille | building |
+| `chateau-de-beaucaire` | Château de Beaucaire | Beaucaire | building |
+| `chateau-de-chantilly` | Château de Chantilly | Chantilly | building |
+| `chateau-de-fontainebleau` | Château de Fontainebleau | Fontainebleau | building |
+| `chateau-de-maisons-laffitte` | Château de Maisons-Laffitte | Maisons-Laffitte | building |
+| `chateau-de-pau` | Château de Pau | Pau | building |
+| `chateau-de-rambouillet` | Château de Rambouillet | Rambouillet | building |
+| `chateau-de-saint-germain-en-laye` | Château de Saint-Germain-en-Laye | Saint-Germain-en-Laye | building |
+| `chateau-de-sceaux` | Château de Sceaux | Sceaux | building |
+| `chateau-de-tarascon` | Château de Tarascon | Tarascon | building |
+| `chateau-de-vizille` | Château de Vizille | Vizille | building |
+| `chateau-des-ducs-de-bretagne` | Château des ducs de Bretagne | Nantes | building |
+| `chateau-des-ducs-de-savoie` | Château des ducs de Savoie | Chambéry | building |
+| `chateau-montbeliard` | Château des ducs de Wurtemberg | Montbéliard | building |
+| `chateau-vaux-le-vicomte` | Château de Vaux-le-Vicomte | Maincy | building |
+| `cinquantenaire-arcade` | Cinquantenaire Arcade | Brussels | building |
+| `cirque-d-hiver` | Cirque d'Hiver | Paris | building |
+| `citadelle-de-quebec` | Citadelle de Québec | Québec | building |
+| `citadelle-lion-belfort` | Citadelle et Lion de Belfort | Belfort | building |
+| `cite-des-sciences-geode` | Cité des sciences et de l’Industrie and La Géode | Paris | building, viewing only |
+| `cite-radieuse-marseille` | Cité radieuse | Marseille | building, viewing only |
+| `cnit-la-defense` | CNIT | Puteaux | building, viewing only |
+| `coeur-defense` | Cœur Défense | Courbevoie | building, viewing only |
+| `collegiale-saint-martin-colmar` | Collégiale Saint-Martin | Colmar | building |
+| `collegiale-saint-thiebaut-thann` | Collégiale Saint-Thiébaut | Thann | building |
+| `colonne-vendome` | Colonne Vendôme | Paris | building |
+| `commerce-court-north` | Commerce Court North | Toronto | building |
+| `court-philippe-chatrier` | Court Philippe-Chatrier | Paris | building, viewing only |
+| `croix-du-mont-royal` | Croix du Mont-Royal | Montréal | building, viewing only |
+| `ecole-militaire-paris` | École militaire | Paris | building |
+| `edifice-aldred` | Édifice Aldred | Montréal | building, viewing only |
+| `edifice-price-quebec` | Édifice Price | Québec | building |
+| `eglise-de-la-trinite-paris` | Église de la Trinité | Paris | building |
+| `eglise-du-val-de-grace` | Église du Val-de-Grâce | Paris | building |
+| `eglise-saint-etienne-du-mont` | Église Saint-Étienne-du-Mont | Paris | building |
+| `eglise-saint-eustache` | Église Saint-Eustache | Paris | building |
+| `eglise-saint-germain-des-pres` | Église Saint-Germain-des-Prés | Paris | building |
+| `eglise-saint-nizier-lyon` | Église Saint-Nizier | Lyon | building |
+| `eglise-saint-paul-strasbourg` | Église Saint-Paul | Strasbourg | building |
+| `eglise-saint-sulpice` | Église Saint-Sulpice | Paris | building |
+| `eglise-saint-vincent-de-paul-paris` | Église Saint-Vincent-de-Paul | Paris | building |
+| `eglise-sainte-foy-selestat` | Église Sainte-Foy | Sélestat | building |
+| `estacade-champlain` | Estacade du pont Champlain | Montréal | bridge, viewing only |
+| `estacao-do-rossio` | Rossio station | Lisbon | building |
+| `euroairport-basel-mulhouse` | EuroAirport | Saint-Louis (Haut-Rhin) | building, viewing only |
+| `fontaine-de-la-rotonde-aix` | Fontaine de la Rotonde | Aix-en-Provence | building |
+| `fontaine-des-elephants` | Fontaine des Éléphants | Chambéry | building |
+| `fontaine-saint-michel` | Fontaine Saint-Michel | Paris | building |
+| `fort-carre-antibes` | Fort Carré | Antibes | building |
+| `fort-saint-andre-villeneuve` | Fort Saint-André | Villeneuve-lès-Avignon | building |
+| `fort-saint-nicolas-marseille` | Fort Saint-Nicolas | Marseille | building |
+| `galeries-lafayette-haussmann` | Galeries Lafayette Haussmann | Paris | building, viewing only |
+| `gara-de-nord-bucuresti` | Gara de Nord | Bucharest | building |
+| `gare-aix-en-provence-tgv` | Gare d’Aix-en-Provence TGV | Aix-en-Provence | building, viewing only |
+| `gare-avignon-tgv` | Gare d’Avignon TGV | Avignon | building, viewing only |
+| `gare-belfort-montbeliard-tgv` | Gare de Belfort - Montbéliard TGV | Belfort | building, viewing only |
+| `gare-d-aix-les-bains` | Aix-les-Bains station | Aix-les-Bains | building, viewing only |
+| `gare-d-annecy` | Annecy station | Annecy | building, viewing only |
+| `gare-d-arras` | Gare d’Arras | Arras | building, viewing only |
+| `gare-d-austerlitz` | Gare d'Austerlitz | Paris | building |
+| `gare-de-bruxelles-midi` | Brussels-South station (Bruxelles-Midi) | Brussels | building, viewing only |
+| `gare-de-caen` | Gare de Caen | Caen | building |
+| `gare-de-cannes` | Gare de Cannes | Cannes | building, viewing only |
+| `gare-de-chambery` | Gare de Chambéry – Challes-les-Eaux | Chambéry | building, viewing only |
+| `gare-de-charleroi-central` | Charleroi-Central station | Charleroi | building |
+| `gare-de-colmar` | Gare de Colmar | Colmar | building, viewing only |
+| `gare-de-douai` | Gare de Douai | Douai | building, viewing only |
+| `gare-de-grenoble` | Gare de Grenoble | Grenoble | building, viewing only |
+| `gare-de-l-est` | Gare de l'Est | Paris | building, viewing only |
+| `gare-de-lens` | Gare de Lens | Lens | building, viewing only |
+| `gare-de-luxembourg` | Luxembourg station | Luxembourg | building, viewing only |
+| `gare-de-lyon-part-dieu` | Gare de Lyon-Part-Dieu | Lyon | building, viewing only |
+| `gare-de-lyon-perrache` | Gare de Lyon-Perrache | Lyon | building |
+| `gare-de-marne-la-vallee-chessy` | Gare de Marne-la-Vallée – Chessy | Chessy | building, viewing only |
+| `gare-de-mons` | Mons station | Mons | building, viewing only |
+| `gare-de-mulhouse` | Gare de Mulhouse-Ville | Mulhouse | building, viewing only |
+| `gare-de-namur` | Namur station | Namur | building, viewing only |
+| `gare-de-nancy` | Gare de Nancy-Ville | Nancy | building, viewing only |
+| `gare-de-nantes` | Gare de Nantes | Nantes | building, viewing only |
+| `gare-de-nice-ville` | Gare de Nice-Ville | Nice | building |
+| `gare-de-nimes` | Gare de Nîmes | Nîmes | building |
+| `gare-de-pau` | Gare de Pau | Pau | building |
+| `gare-de-perpignan` | Gare de Perpignan | Perpignan | building |
+| `gare-de-rennes` | Gare de Rennes | Rennes | building, viewing only |
+| `gare-de-roubaix` | Gare de Roubaix | Roubaix | building |
+| `gare-de-saint-etienne-chateaucreux` | Gare de Saint-Étienne-Châteaucreux | Saint-Étienne | building |
+| `gare-de-strasbourg` | Gare de Strasbourg | Strasbourg | building, viewing only |
+| `gare-de-toulon` | Gare de Toulon | Toulon | building |
+| `gare-de-tourcoing` | Gare de Tourcoing | Tourcoing | building |
+| `gare-de-trouville-deauville` | Gare de Trouville-Deauville | Deauville | building, viewing only |
+| `gare-de-valenciennes` | Gare de Valenciennes | Valenciennes | building, viewing only |
+| `gare-de-versailles-chantiers` | Gare de Versailles-Chantiers | Versailles | building |
+| `gare-de-versailles-chateau-rive-gauche` | Gare de Versailles Château Rive Gauche | Versailles | building |
+| `gare-du-nord` | Gare du Nord | Paris | building |
+| `gare-jean-talon-montreal` | Gare Jean-Talon (Park Avenue station) | Montréal | building, viewing only |
+| `gare-lille-europe` | Gare de Lille-Europe | Lille | building, viewing only |
+| `gare-lille-flandres` | Gare de Lille-Flandres | Lille | building |
+| `gare-lyon-saint-exupery-tgv` | Gare de Lyon-Saint-Exupéry TGV | Lyon | building, viewing only |
+| `gare-matabiau-toulouse` | Gare de Toulouse-Matabiau | Toulouse | building |
+| `gare-montparnasse` | Gare Montparnasse | Paris | building, viewing only |
+| `gare-montpellier-saint-roch` | Gare de Montpellier-Saint-Roch | Montpellier | building, viewing only |
+| `gare-montpellier-sud-de-france` | Gare de Montpellier-Sud-de-France | Montpellier | building, viewing only |
+| `gare-saint-charles-marseille` | Gare Saint-Charles | Marseille | building, viewing only |
+| `gare-saint-jean-bordeaux` | Gare Saint-Jean | Bordeaux | building |
+| `gare-saint-lazare` | Gare Saint-Lazare | Paris | building |
+| `gare-windsor-montreal` | Windsor Station | Montréal | building |
+| `grand-theatre-bordeaux` | Grand Théâtre de Bordeaux | Bordeaux | building |
+| `grand-theatre-de-quebec` | Grand Théâtre de Québec | Québec | building, viewing only |
+| `grand-trianon` | Grand Trianon | Versailles | building |
+| `grande-bibliotheque-montreal` | Grande Bibliothèque | Montréal | building, viewing only |
+| `grande-galerie-de-l-evolution` | Grande Galerie de l'Évolution | Paris | building |
+| `grande-halle-de-la-villette` | Grande halle de la Villette | Paris | building, viewing only |
+| `grande-mosquee-de-paris` | Grande Mosquée de Paris | Paris | building, viewing only |
+| `grande-pyramide-la-grande-motte` | La Grande Pyramide | La Grande-Motte | building, viewing only |
+| `groupama-stadium` | Groupama Stadium | Décines-Charpieu | building, viewing only |
+| `grue-titan-jaune` | Grue Titan jaune | Nantes | building |
+| `halle-aux-grains-toulouse` | Halle aux Grains | Toulouse | building |
+| `halle-olympique-albertville` | Halle Olympique d’Albertville | Albertville | building, viewing only |
+| `halle-tony-garnier` | Halle Tony Garnier | Lyon | building |
+| `hamilton-go-centre` | Hamilton GO Centre | Hamilton | building, viewing only |
+| `hotel-d-assezat` | Hôtel d’Assézat | Toulouse | building |
+| `hotel-de-la-marine` | Hôtel de la Marine | Paris | building, viewing only |
+| `hotel-de-region-montpellier` | Hôtel de Région (Montpellier) | Montpellier | building, viewing only |
+| `hotel-de-ville-de-bruxelles` | Brussels Town Hall | Brussels | building |
+| `hotel-de-ville-de-rennes` | Hôtel de Ville de Rennes | Rennes | building |
+| `hotel-de-ville-lyon` | Hôtel de Ville de Lyon | Lyon | building |
+| `hotel-de-ville-marseille` | Hôtel de Ville de Marseille | Marseille | building |
+| `hotel-de-ville-montpellier` | Hôtel de Ville de Montpellier | Montpellier | building, viewing only |
+| `hotel-de-ville-roubaix` | Hôtel de ville de Roubaix | Roubaix | building |
+| `hotel-de-ville-saint-etienne` | Hôtel de ville de Saint-Étienne | Saint-Étienne | building |
+| `hotel-dieu-saint-jacques-toulouse` | Hôtel-Dieu Saint-Jacques | Toulouse | building |
+| `hotel-le-concorde-quebec` | Hôtel Le Concorde | Québec | building, viewing only |
+| `hotel-lutetia` | Hôtel Lutetia | Paris | building |
+| `l-tower-toronto` | L Tower | Toronto | building, viewing only |
+| `la-piscine-roubaix` | La Piscine | Roubaix | building, viewing only |
+| `la-samaritaine` | La Samaritaine | Paris | building, viewing only |
+| `la-seine-musicale` | La Seine Musicale | Boulogne-Billancourt | building, viewing only |
+| `la-station-ile-des-soeurs` | La Station (Mies van der Rohe service station) | Montréal | building, viewing only |
+| `ldlc-arena` | LDLC Arena | Décines-Charpieu | building, viewing only |
+| `le-bon-marche` | Le Bon Marché Rive Gauche | Paris | building |
+| `le-silo-marseille` | Le Silo | Marseille | building, viewing only |
+| `les-champs-libres-rennes` | Les Champs Libres | Rennes | building, viewing only |
+| `les-horizons-rennes` | Les Horizons | Rennes | building, viewing only |
+| `lisbon-airport-terminal-1` | Lisbon Airport Terminal 1 | Lisbon | building, viewing only |
+| `louvre-lens` | Louvre-Lens | Lens | building, viewing only |
+| `manege-militaire-quebec` | Voltigeurs de Québec Armoury | Québec | building, viewing only |
+| `matmut-atlantique` | Matmut Atlantique | Bordeaux | building, viewing only |
+| `mc2-grenoble` | MC2, Maison de la culture de Grenoble | Grenoble | building, viewing only |
+| `mcgill-arts-building` | McGill Arts Building | Montréal | building |
+| `meca-bordeaux` | MÉCA | Bordeaux | building, viewing only |
+| `mediatheque-jose-cabanis` | Médiathèque José-Cabanis (Arche Marengo) | Toulouse | building, viewing only |
+| `memorial-de-vimy` | Mémorial national du Canada à Vimy | Givenchy-en-Gohelle | building |
+| `mont-sainte-odile` | Mont Sainte-Odile | Ottrott | building |
+| `montreal-trudeau-airport` | Montréal–Trudeau International Airport terminal | Montréal | building, viewing only |
+| `monument-a-la-republique-paris` | Monument à la République | Paris | building |
+| `mosteiro-dos-jeronimos` | Jerónimos Monastery | Lisbon | building |
+| `moulin-rouge` | Moulin Rouge | Paris | building |
+| `musee-de-grenoble` | Musée de Grenoble | Grenoble | building, viewing only |
+| `musee-de-la-civilisation` | Musée de la civilisation | Québec | building, viewing only |
+| `musee-de-la-romanite-nimes` | Musée de la Romanité | Nîmes | building, viewing only |
+| `musee-unterlinden-colmar` | Musée Unterlinden | Colmar | building, viewing only |
+| `new-york-life-building-montreal` | New York Life Building | Montréal | building |
+| `notre-dame-de-la-treille` | Cathédrale Notre-Dame-de-la-Treille | Lille | building, viewing only |
+| `nouvelle-route-littoral-reunion` | Nouvelle Route du Littoral | Saint-Denis (La Réunion) | bridge, viewing only |
+| `observatoire-de-paris` | Observatoire de Paris | Paris | building |
+| `opera-comedie-montpellier` | Opéra Comédie | Montpellier | building |
+| `opera-de-lille` | Opéra de Lille | Lille | building |
+| `opera-de-marseille` | Opéra de Marseille | Marseille | building, viewing only |
+| `opera-de-nice` | Opéra de Nice | Nice | building |
+| `opera-de-rennes` | Opéra de Rennes | Rennes | building |
+| `opera-de-toulon` | Opéra de Toulon | Toulon | building |
+| `orly-terminal-4` | Paris-Orly Airport, Orly 4 (former South Terminal) | Orly | building, viewing only |
+| `osgoode-hall-toronto` | Osgoode Hall | Toronto | building |
+| `palais-brongniart` | Palais Brongniart | Paris | building |
+| `palais-d-iena` | Palais d'Iéna | Paris | building, viewing only |
+| `palais-de-justice-bruxelles` | Palais de Justice de Bruxelles | Brussels | building |
+| `palais-de-justice-historique-lyon` | Palais de justice historique de Lyon | Lyon | building |
+| `palais-de-l-europe-strasbourg` | Palais de l’Europe | Strasbourg | building, viewing only |
+| `palais-de-la-bourse-lyon` | Palais de la Bourse | Lyon | building |
+| `palais-de-la-bourse-marseille` | Palais de la Bourse | Marseille | building |
+| `palais-de-la-mediterranee-nice` | Palais de la Méditerranée | Nice | building, viewing only |
+| `palais-de-tokyo` | Palais de Tokyo | Paris | building, viewing only |
+| `palais-des-beaux-arts-de-lille` | Palais des Beaux-Arts de Lille | Lille | building |
+| `palais-des-festivals-cannes` | Palais des Festivals et des Congrès | Cannes | building, viewing only |
+| `palais-des-rois-de-majorque` | Palais des rois de Majorque | Perpignan | building |
+| `palais-des-sports-grenoble` | Palais des sports de Grenoble | Grenoble | building, viewing only |
+| `palais-du-pharo` | Palais du Pharo | Marseille | building |
+| `palais-du-rhin` | Palais du Rhin | Strasbourg | building |
+| `palais-longchamp` | Palais Longchamp | Marseille | building |
+| `palais-parlement-dauphine` | Palais du Parlement du Dauphiné | Grenoble | building |
+| `palais-rohan-bordeaux` | Palais Rohan | Bordeaux | building |
+| `palais-rohan-strasbourg` | Palais Rohan | Strasbourg | building |
+| `palais-royal-de-bruxelles` | Royal Palace of Brussels | Brussels | building |
+| `palais-royal` | Palais-Royal | Paris | building |
+| `palais-saint-georges-rennes` | Palais Saint-Georges | Rennes | building |
+| `paris-la-defense-arena` | Paris La Défense Arena | Nanterre | building, viewing only |
+| `parlement-de-bretagne-rennes` | Parlement de Bretagne | Rennes | building |
+| `passerelle-debilly` | Passerelle Debilly | Paris | bridge |
+| `passerelle-deux-rives-strasbourg` | Passerelle des Deux Rives | Strasbourg | bridge, viewing only |
+| `passerelle-palais-de-justice-lyon` | Passerelle du Palais de Justice | Lyon | bridge, viewing only |
+| `passerelle-simone-de-beauvoir` | Passerelle Simone-de-Beauvoir | Paris | bridge, viewing only |
+| `philharmonie-de-paris` | Philharmonie de Paris | Paris | building, viewing only |
+| `place-de-la-bourse-bordeaux` | Place de la Bourse | Bordeaux | building |
+| `place-des-arts-montreal` | Salle Wilfrid-Pelletier, Place des Arts | Montréal | building, viewing only |
+| `place-des-vosges` | Place des Vosges | Paris | building |
+| `place-stanislas-nancy` | Place Stanislas | Nancy | building |
+| `plan-incline-de-ronquieres` | Ronquières inclined plane tower | Braine-le-Comte | building, viewing only |
+| `pont-au-change` | Pont au Change | Paris | bridge |
+| `pont-bonaparte-lyon` | Pont Bonaparte | Lyon | bridge |
+| `pont-charles-de-gaulle-montreal` | Pont Charles-De Gaulle | Montréal | bridge, viewing only |
+| `pont-d-austerlitz` | Pont d’Austerlitz | Paris | bridge |
+| `pont-de-chevire` | Pont de Cheviré | Nantes | bridge, viewing only |
+| `pont-de-la-caille` | Pont de la Caille | Allonzier-la-Caille | bridge |
+| `pont-de-la-concorde-montreal` | Pont de la Concorde | Montréal | bridge, viewing only |
+| `pont-de-la-guillotiere` | Pont de la Guillotière | Lyon | bridge |
+| `pont-de-leurope-strasbourg` | Pont de l'Europe | Strasbourg | bridge, viewing only |
+| `pont-de-neuilly` | Pont de Neuilly | Neuilly-sur-Seine | bridge, viewing only |
+| `pont-de-pierre-bordeaux` | Pont de pierre | Bordeaux | bridge |
+| `pont-de-saint-nazaire` | Pont de Saint-Nazaire | Saint-Nazaire | bridge, viewing only |
+| `pont-de-sully` | Pont de Sully | Paris | bridge |
+| `pont-de-tolbiac` | Pont de Tolbiac | Paris | bridge |
+| `pont-des-amours-annecy` | Pont des Amours | Annecy | bridge |
+| `pont-des-arts` | Pont des Arts | Paris | bridge, viewing only |
+| `pont-du-gard` | Pont du Gard | Nîmes | building |
+| `pont-du-garigliano` | Pont du Garigliano | Paris | bridge, viewing only |
+| `pont-francois-mitterrand-bordeaux` | Pont François-Mitterrand | Bègles | bridge, viewing only |
+| `pont-gouin` | Pont Gouin | Saint-Jean-sur-Richelieu | bridge, viewing only |
+| `pont-ile-d-orleans` | Pont de l'Île-d'Orléans | Québec | bridge, viewing only |
+| `pont-jacques-chaban-delmas` | Pont Jacques-Chaban-Delmas | Bordeaux | bridge, viewing only |
+| `pont-lachapelle` | Pont Lachapelle | Montréal | bridge |
+| `pont-lafayette-lyon` | Pont Lafayette | Lyon | bridge |
+| `pont-marie` | Pont Marie | Paris | bridge |
+| `pont-mederic-martin` | Pont Médéric-Martin | Montréal | bridge |
+| `pont-olivier-charbonneau` | Pont Olivier-Charbonneau | Montréal | bridge, viewing only |
+| `pont-saint-benezet` | Pont Saint-Bénézet (Pont d’Avignon) | Avignon | building |
+| `pont-saint-jean-bordeaux` | Pont Saint-Jean | Bordeaux | bridge, viewing only |
+| `pont-viau` | Pont Viau | Montréal | bridge |
+| `pont-wilson-lyon` | Pont Wilson | Lyon | bridge |
+| `ponts-couverts-strasbourg` | Ponts Couverts | Strasbourg | building |
+| `porte-d-aix-marseille` | Porte d’Aix | Marseille | building |
+| `porte-d-auguste-nimes` | Porte d’Auguste | Nîmes | building |
+| `porte-de-bourgogne-bordeaux` | Porte de Bourgogne | Bordeaux | building |
+| `porte-de-hal-bruxelles` | Halle Gate | Brussels | building |
+| `porte-de-paris-lille` | Porte de Paris | Lille | building |
+| `porte-royale-citadelle-de-lille` | Porte Royale de la citadelle de Lille | Lille | building |
+| `porte-saint-denis` | Porte Saint-Denis | Paris | building |
+| `porte-saint-louis-quebec` | Porte Saint-Louis | Québec | building |
+| `porte-saint-martin` | Porte Saint-Martin | Paris | building |
+| `portes-mordelaises` | Portes Mordelaises | Rennes | building |
+| `prefecture-de-l-isere` | Préfecture de l'Isère | Grenoble | building |
+| `princes-gates` | Princes’ Gates | Toronto | building, viewing only |
+| `printemps-haussmann` | Printemps Haussmann | Paris | building |
+| `rc-harris-water-treatment-plant` | R.C. Harris Water Treatment Plant | Toronto | building, viewing only |
+| `roazhon-park` | Roazhon Park | Rennes | building, viewing only |
+| `rotonde-de-la-villette` | Rotonde de la Villette | Paris | building |
+| `roy-thomson-hall` | Roy Thomson Hall | Toronto | building, viewing only |
+| `royal-bank-building-montreal` | Royal Bank Building | Montréal | building |
+| `silo-no-5-montreal` | Silo no. 5 | Montréal | building, viewing only |
+| `st-james-cathedral-toronto` | Cathedral Church of St. James | Toronto | building |
+| `st-michaels-cathedral-toronto` | St. Michael's Cathedral | Toronto | building |
+| `stade-bollaert-delelis` | Stade Bollaert-Delelis | Lens | building, viewing only |
+| `stade-de-la-beaujoire` | Stade de la Beaujoire | Nantes | building, viewing only |
+| `stade-de-la-meinau` | Stade de la Meinau | Strasbourg | building, viewing only |
+| `stade-ernest-wallon` | Stade Ernest-Wallon | Toulouse | building, viewing only |
+| `stade-geoffroy-guichard` | Stade Geoffroy-Guichard | Saint-Étienne | building, viewing only |
+| `stade-marcel-michelin` | Stade Marcel-Michelin | Clermont-Ferrand | building, viewing only |
+| `stade-michel-d-ornano` | Stade Michel-d’Ornano | Caen | building, viewing only |
+| `stade-percival-molson-montreal` | Stade Percival-Molson | Montréal | building, viewing only |
+| `stade-saputo-montreal` | Stade Saputo | Montréal | building, viewing only |
+| `stadium-de-toulouse` | Stadium de Toulouse | Toulouse | building, viewing only |
+| `station-brossard-rem` | Brossard REM station | Brossard | building, viewing only |
+| `sun-life-building-montreal` | Sun Life Building | Montréal | building |
+| `temple-auguste-et-livie-vienne` | Temple d'Auguste et de Livie | Vienne | building |
+| `temple-saint-etienne-mulhouse` | Temple Saint-Étienne | Mulhouse | building |
+| `terminal-yhu-saint-hubert` | Terminal YHU, aéroport métropolitain de Montréal (Saint-Hubert) | Longueuil | building, viewing only |
+| `theatre-antique-d-orange` | Théâtre antique d'Orange | Orange | building, viewing only |
+| `theatre-des-celestins` | Théâtre des Célestins | Lyon | building |
+| `theatre-graslin` | Théâtre Graslin | Nantes | building |
+| `toronto-pearson-terminal-1` | Toronto Pearson Airport Terminal 1 | Mississauga | building, viewing only |
+| `toronto-pearson-terminal-3` | Toronto Pearson Terminal 3 | Mississauga | building, viewing only |
+| `tour-cibc-montreal` | Tour CIBC | Montréal | building, viewing only |
+| `tour-de-constance-aigues-mortes` | Tour de Constance and ramparts | Aigues-Mortes | building |
+| `tour-de-l-horloge-aix` | Tour de l’Horloge and Hôtel de Ville, Aix-en-Provence | Aix-en-Provence | building |
+| `tour-de-la-bourse-montreal` | Tour de la Bourse | Montréal | building, viewing only |
+| `tour-hekla` | Tour Hekla | Puteaux | building, viewing only |
+| `tour-magne-nimes` | Tour Magne | Nîmes | building |
+| `tour-majunga` | Tour Majunga | Puteaux | building, viewing only |
+| `tour-saint-jacques` | Tour Saint-Jacques | Paris | building |
+| `tour-swiss-life-lyon` | Tour Swiss Life | Lyon | building, viewing only |
+| `tour-thiers-nancy` | Tour Thiers | Nancy | building, viewing only |
+| `tour-to-lyon` | Tour To-Lyon | Lyon | building, viewing only |
+| `tour-zamansky` | Tour Zamansky | Paris | building, viewing only |
+| `tours-duo` | Tours Duo | Paris | building, viewing only |
+| `tours-ile-verte-grenoble` | Tours de l’Île Verte | Grenoble | building, viewing only |
+| `unionville-station` | Unionville historic station | Markham | building |
+| `velodrome-national-saint-quentin-en-yvelines` | Vélodrome national de Saint-Quentin-en-Yvelines | Montigny-le-Bretonneux | building, viewing only |
+| `viaduc-d-austerlitz` | Viaduc d'Austerlitz | Paris | bridge |
+| `viaduc-de-caronte` | Viaduc de Caronte | Martigues | bridge |
+| `viaduc-de-nogent-sur-marne` | Viaduc de Nogent-sur-Marne | Nogent-sur-Marne | bridge |
+| `vieille-bourse-de-lille` | Vieille Bourse de Lille | Lille | building |
+| `vieille-charite-marseille` | Vieille Charité | Marseille | building |
 
 ## A landmark is a folder
 

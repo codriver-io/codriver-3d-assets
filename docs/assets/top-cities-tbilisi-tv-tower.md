@@ -20,7 +20,7 @@ Current Tbilisi TV tower: white tubular core, two splayed red lattice legs, open
 - [Official Georgia Travel: modern tower, 2017 antenna, red-white markings](https://georgia.travel/tbilisi-television-tower-tv-tower)
 - [Lighting designer: programmable tower lighting (night colours vary)](https://www.griven.com/en/essentials/projects/tbilisi-tv-tower)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/tbilisi-tv-tower/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/tbilisi-tv-tower/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

@@ -1,0 +1,65 @@
+{
+  "id": "chateau-de-maisons-laffitte",
+  "name": "Château de Maisons-Laffitte",
+  "kind": "building",
+  "origin": [
+    2.1541,
+    48.9472
+  ],
+  "height": 37.4,
+  "padM": 48,
+  "frontageBearing": 128,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "François Mansart’s château of Maisons (1640s), the model of the French classical country house: a long two-storey stone range with stacked orders, a frontispiece that steps in under a domed slate roof with a lantern, two end pavilions under tall cut-off roofs with pairs of stout chimneys, and low balustraded wings on the court side. Capitals, triglyphs and carved reliefs are suggested by plain blocks. The dry moat, the garden terrace wall and the approach bridges are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-maisons-laffitte-near.glb",
+      "bytes": 233508,
+      "triangles": 16636,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -57.58814239501953,
+          0,
+          -39.568668365478516
+        ],
+        "max": [
+          10.896896362304688,
+          37.400001525878906,
+          34.845848083496094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-maisons-laffitte-far.glb",
+      "bytes": 45780,
+      "triangles": 2846,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -57.58814239501953,
+          0,
+          -39.568668365478516
+        ],
+        "max": [
+          10.896896362304688,
+          37.400001525878906,
+          34.845848083496094
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-maisons-laffitte/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

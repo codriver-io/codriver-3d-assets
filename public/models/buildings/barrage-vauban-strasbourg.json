@@ -1,0 +1,68 @@
+{
+  "id": "barrage-vauban-strasbourg",
+  "name": "Barrage Vauban",
+  "kind": "building",
+  "origin": [
+    7.738,
+    48.5796
+  ],
+  "height": 13.7,
+  "padM": 25,
+  "frontageBearing": 45,
+  "turnDeg": 45,
+  "nearM": 500,
+  "rangeM": 1500,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The gallery inside the dam is not modelled; the arches are open from side to side.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/barrage-vauban-strasbourg-near.glb",
+      "bytes": 69612,
+      "triangles": 4306,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -49.99245071411133,
+          0,
+          -50.13386917114258
+        ],
+        "max": [
+          50.41671371459961,
+          13.699999809265137,
+          50.275291442871094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/barrage-vauban-strasbourg-far.glb",
+      "bytes": 22068,
+      "triangles": 1036,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -49.99245071411133,
+          0,
+          -50.13386917114258
+        ],
+        "max": [
+          50.41671371459961,
+          13.699999809265137,
+          50.275291442871094
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/barrage-vauban-strasbourg/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "edifice-price-quebec",
+  "name": "Édifice Price",
+  "kind": "building",
+  "origin": [
+    -71.20811,
+    46.81295
+  ],
+  "height": 82,
+  "padM": 24,
+  "frontageBearing": 2,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Old Québec's art deco tower of 1931, grey limestone with vertical piers, stepping back to a steep green copper roof.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/edifice-price-quebec-near.glb",
+      "bytes": 112684,
+      "triangles": 8497,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -12.330626487731934,
+          0,
+          -13.959707260131836
+        ],
+        "max": [
+          11.954289436340332,
+          82,
+          14.593751907348633
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/edifice-price-quebec-far.glb",
+      "bytes": 59824,
+      "triangles": 4515,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -12.330626487731934,
+          0,
+          -13.8460111618042
+        ],
+        "max": [
+          11.954289436340332,
+          82,
+          14.593751907348633
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/edifice-price-quebec/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

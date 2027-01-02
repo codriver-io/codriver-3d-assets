@@ -10,7 +10,7 @@ Original procedural exterior of the surviving Ostiense gas-holder frame: twenty 
 - [File:Roma Gazometro.jpg — Gidipa; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Roma_Gazometro.jpg)
 - [File:Roma Gazometro Ostiense.jpg — Blackcat; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Roma_Gazometro_Ostiense.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

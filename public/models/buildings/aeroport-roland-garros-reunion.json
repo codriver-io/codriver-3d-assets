@@ -1,0 +1,226 @@
+{
+  "id": "aeroport-roland-garros-reunion",
+  "name": "Aéroport Roland-Garros",
+  "kind": "building",
+  "origin": [
+    55.5118,
+    -20.8921
+  ],
+  "height": 26.5,
+  "padM": 50,
+  "frontageBearing": 206,
+  "nearM": 900,
+  "belowGradeM": 6,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          55.5115922,
+          -20.8909498
+        ],
+        [
+          55.5132297,
+          -20.8916861
+        ],
+        [
+          55.5130129,
+          -20.892107
+        ],
+        [
+          55.5130909,
+          -20.8924113
+        ],
+        [
+          55.5130357,
+          -20.8924562
+        ],
+        [
+          55.5112419,
+          -20.8916297
+        ]
+      ],
+      [
+        [
+          55.5105674,
+          -20.891137
+        ],
+        [
+          55.5113385,
+          -20.8914837
+        ],
+        [
+          55.5109465,
+          -20.8922446
+        ],
+        [
+          55.5101754,
+          -20.8918979
+        ]
+      ],
+      [
+        [
+          55.513551,
+          -20.8921396
+        ],
+        [
+          55.513629,
+          -20.8921746
+        ],
+        [
+          55.5135914,
+          -20.8922475
+        ],
+        [
+          55.5135135,
+          -20.8922124
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        55.5114418,
+        -20.8917595
+      ],
+      [
+        55.5117884,
+        -20.8919153
+      ],
+      [
+        55.512135,
+        -20.8920712
+      ],
+      [
+        55.5124815,
+        -20.892227
+      ],
+      [
+        55.5127415,
+        -20.8923439
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8,
+    "terraces": [
+      {
+        "ring": [
+          [
+            55.5105674,
+            -20.891137
+          ],
+          [
+            55.5113385,
+            -20.8914837
+          ],
+          [
+            55.5109465,
+            -20.8922446
+          ],
+          [
+            55.5101754,
+            -20.8918979
+          ]
+        ],
+        "offsetM": -5.3,
+        "featherM": 5
+      },
+      {
+        "ring": [
+          [
+            55.5115922,
+            -20.8909498
+          ],
+          [
+            55.5132297,
+            -20.8916861
+          ],
+          [
+            55.5130296,
+            -20.8920746
+          ],
+          [
+            55.511392,
+            -20.8913383
+          ]
+        ],
+        "offsetM": -4.4,
+        "featherM": 6
+      },
+      {
+        "ring": [
+          [
+            55.513551,
+            -20.8921396
+          ],
+          [
+            55.513629,
+            -20.8921746
+          ],
+          [
+            55.5135914,
+            -20.8922475
+          ],
+          [
+            55.5135135,
+            -20.8922124
+          ]
+        ],
+        "offsetM": -1.6,
+        "featherM": 5
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "No aircraft, boarding bridges or lettering; car parks, walkway canopies and service buildings are left to the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-roland-garros-reunion-near.glb",
+      "bytes": 212296,
+      "triangles": 14192,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -166.9365692138672,
+          -5.400000095367432,
+          -125.6484603881836
+        ],
+        "max": [
+          189.22299194335938,
+          26.5,
+          37.002525329589844
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-roland-garros-reunion-far.glb",
+      "bytes": 58644,
+      "triangles": 3284,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -166.9365692138672,
+          -5.400000095367432,
+          -126.28850555419922
+        ],
+        "max": [
+          189.1928253173828,
+          26.5,
+          37.002525329589844
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-roland-garros-reunion/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

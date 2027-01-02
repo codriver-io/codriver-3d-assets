@@ -1,0 +1,211 @@
+{
+  "id": "eglise-saint-nizier-lyon",
+  "name": "Église Saint-Nizier",
+  "kind": "building",
+  "origin": [
+    4.833598,
+    45.764711
+  ],
+  "height": 57.6,
+  "padM": 56,
+  "frontageBearing": 268,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.8331952,
+          45.7647318
+        ],
+        [
+          4.833196,
+          45.7647453
+        ],
+        [
+          4.8332035,
+          45.7648103
+        ],
+        [
+          4.8332129,
+          45.7648262
+        ],
+        [
+          4.8332402,
+          45.7648523
+        ],
+        [
+          4.833293,
+          45.7648703
+        ],
+        [
+          4.8334216,
+          45.7648814
+        ],
+        [
+          4.8335502,
+          45.7648926
+        ],
+        [
+          4.8336789,
+          45.7649038
+        ],
+        [
+          4.8338075,
+          45.764915
+        ],
+        [
+          4.833951,
+          45.7649243
+        ],
+        [
+          4.8340748,
+          45.7649003
+        ],
+        [
+          4.8340976,
+          45.7648937
+        ],
+        [
+          4.8341745,
+          45.764847
+        ],
+        [
+          4.8341839,
+          45.7648311
+        ],
+        [
+          4.8341911,
+          45.764726
+        ],
+        [
+          4.8341983,
+          45.7646208
+        ],
+        [
+          4.8341889,
+          45.7646049
+        ],
+        [
+          4.8341127,
+          45.7645469
+        ],
+        [
+          4.8340899,
+          45.7645403
+        ],
+        [
+          4.8339749,
+          45.7645113
+        ],
+        [
+          4.8338497,
+          45.7645079
+        ],
+        [
+          4.8338367,
+          45.7645076
+        ],
+        [
+          4.8337039,
+          45.764514
+        ],
+        [
+          4.8335711,
+          45.7645204
+        ],
+        [
+          4.8334382,
+          45.7645268
+        ],
+        [
+          4.8333054,
+          45.7645331
+        ],
+        [
+          4.8332555,
+          45.7645469
+        ],
+        [
+          4.8332236,
+          45.7645699
+        ],
+        [
+          4.8332142,
+          45.7645858
+        ],
+        [
+          4.833201,
+          45.7646498
+        ],
+        [
+          4.8331999,
+          45.7646635
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20,
+    "refs": [
+      [
+        4.8332129,
+        45.7648262
+      ],
+      [
+        4.8335711,
+        45.7645204
+      ]
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Flamboyant Gothic church of the Presqu’île, built from the fifteenth century on. The model shows its west front with the coffered Renaissance porch between two towers, the clock, the pink brick spire on the north and the open stone spire on the south, the tall nave with its flying buttresses, the transept with its great windows, and the five-sided choir above an arcaded terrace of shops. Tracery, crockets and pinnacles are simplified, and statues are reduced to turned masses. The south spire is a closed pyramid with dark slots in place of its real openwork. The nave windows are partly assumed, because the streets are too narrow for a full view. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/eglise-saint-nizier-lyon-near.glb",
+      "bytes": 309584,
+      "triangles": 22581,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -27.53980255126953,
+          0,
+          -22.185211181640625
+        ],
+        "max": [
+          44.327945709228516,
+          57.599998474121094,
+          21.400285720825195
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/eglise-saint-nizier-lyon-far.glb",
+      "bytes": 91216,
+      "triangles": 5767,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -27.53980255126953,
+          0,
+          -22.185211181640625
+        ],
+        "max": [
+          44.327945709228516,
+          57.599998474121094,
+          21.400285720825195
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/eglise-saint-nizier-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

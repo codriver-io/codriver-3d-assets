@@ -1,0 +1,187 @@
+{
+  "id": "palais-des-beaux-arts-de-lille",
+  "name": "Palais des Beaux-Arts de Lille",
+  "kind": "building",
+  "origin": [
+    3.0626,
+    50.6305
+  ],
+  "height": 39,
+  "padM": 80,
+  "frontageBearing": 311,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.0616667,
+          50.6304627
+        ],
+        [
+          3.0617745,
+          50.630629
+        ],
+        [
+          3.0624424,
+          50.6311171
+        ],
+        [
+          3.0627028,
+          50.6311859
+        ],
+        [
+          3.0628549,
+          50.631198
+        ],
+        [
+          3.0629296,
+          50.631196
+        ],
+        [
+          3.06319,
+          50.6311272
+        ],
+        [
+          3.0632611,
+          50.631088
+        ],
+        [
+          3.0638516,
+          50.630646
+        ],
+        [
+          3.0638999,
+          50.630594
+        ],
+        [
+          3.0640077,
+          50.6304277
+        ],
+        [
+          3.0639005,
+          50.6302534
+        ],
+        [
+          3.0633745,
+          50.6298663
+        ],
+        [
+          3.0632593,
+          50.6297824
+        ],
+        [
+          3.0629989,
+          50.6297136
+        ],
+        [
+          3.0627252,
+          50.6297823
+        ],
+        [
+          3.0626404,
+          50.6298049
+        ],
+        [
+          3.0618609,
+          50.6301122
+        ],
+        [
+          3.06179,
+          50.6301518
+        ],
+        [
+          3.0616822,
+          50.6303181
+        ],
+        [
+          3.0616712,
+          50.6303684
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.0619066,
+        50.6304787
+      ],
+      [
+        3.0620318,
+        50.6305707
+      ],
+      [
+        3.0621571,
+        50.6306627
+      ],
+      [
+        3.0622824,
+        50.6307548
+      ],
+      [
+        3.0624076,
+        50.6308468
+      ],
+      [
+        3.0625329,
+        50.6309388
+      ],
+      [
+        3.0626581,
+        50.6310308
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The fine-arts museum on the Place de la République: a richly columned front with great arched windows between two steep-roofed pavilions, domed corner rotundas, and long wings with glazed ridges round a glass-roofed atrium. Statues, carved friezes, the forecourt pond and gardens, and the separate glass office blade of 1997 behind the museum are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-des-beaux-arts-de-lille-near.glb",
+      "bytes": 273680,
+      "triangles": 19504,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -41.2133674621582,
+          0,
+          -51.42143249511719
+        ],
+        "max": [
+          76.04705047607422,
+          39,
+          64.57369232177734
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-des-beaux-arts-de-lille-far.glb",
+      "bytes": 66392,
+      "triangles": 4250,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -41.2133674621582,
+          0,
+          -51.42143249511719
+        ],
+        "max": [
+          76.04705047607422,
+          39,
+          64.57369232177734
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-des-beaux-arts-de-lille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

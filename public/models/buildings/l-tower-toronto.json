@@ -1,0 +1,164 @@
+{
+  "id": "l-tower-toronto",
+  "name": "L Tower",
+  "kind": "building",
+  "origin": [
+    -79.3764,
+    43.6464
+  ],
+  "height": 205,
+  "padM": 50,
+  "frontageBearing": 254,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -79.3769301,
+          43.6464472
+        ],
+        [
+          -79.3768355,
+          43.6466124
+        ],
+        [
+          -79.3766073,
+          43.6466808
+        ],
+        [
+          -79.3763801,
+          43.646676
+        ],
+        [
+          -79.3761519,
+          43.6466076
+        ],
+        [
+          -79.3759437,
+          43.6465406
+        ],
+        [
+          -79.3758491,
+          43.6463754
+        ],
+        [
+          -79.375752,
+          43.6461181
+        ],
+        [
+          -79.3758466,
+          43.6459529
+        ],
+        [
+          -79.3761895,
+          43.6458099
+        ],
+        [
+          -79.3764177,
+          43.6457415
+        ],
+        [
+          -79.3766459,
+          43.6458099
+        ],
+        [
+          -79.3767405,
+          43.6459751
+        ],
+        [
+          -79.3768497,
+          43.6462378
+        ],
+        [
+          -79.3768713,
+          43.646292
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -79.3765314,
+        43.645988
+      ],
+      [
+        -79.3765581,
+        43.6460556
+      ],
+      [
+        -79.3765849,
+        43.6461231
+      ],
+      [
+        -79.3766116,
+        43.6461906
+      ],
+      [
+        -79.3766384,
+        43.6462581
+      ],
+      [
+        -79.3766651,
+        43.6463256
+      ],
+      [
+        -79.3766919,
+        43.6463931
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Condominium tower of 58 storeys by Daniel Libeskind, finished in 2015 beside Meridian Hall: a blue-green glass blade whose north face rises straight, then curves back to a point over the south wall. Balcony slots run up the sides in broken columns. Balcony slots and blinds follow a repeating pattern, not the exact plan of every floor. The chamfer at the foot of one corner, seen in construction photographs, is left out. The foyer is simplified to four facets. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/l-tower-toronto-near.glb",
+      "bytes": 79448,
+      "triangles": 5159,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -20.051393508911133,
+          0,
+          -4.8616557121276855
+        ],
+        "max": [
+          28.660465240478516,
+          205.20648193359375,
+          51.17804718017578
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/l-tower-toronto-far.glb",
+      "bytes": 22580,
+      "triangles": 1260,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -19.87064552307129,
+          0,
+          -4.6842803955078125
+        ],
+        "max": [
+          28.171268463134766,
+          205,
+          50.824092864990234
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/l-tower-toronto/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

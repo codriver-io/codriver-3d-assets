@@ -1,0 +1,106 @@
+{
+  "id": "court-philippe-chatrier",
+  "name": "Court Philippe-Chatrier",
+  "kind": "building",
+  "origin": [
+    2.24925,
+    48.8471
+  ],
+  "height": 29.8,
+  "padM": 14,
+  "nearM": 900,
+  "frontageBearing": 21,
+  "centre": [
+    2.8,
+    -12.9
+  ],
+  "axisDeg": 21,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.248826,
+          48.8478522
+        ],
+        [
+          2.2502457,
+          48.8474936
+        ],
+        [
+          2.2496821,
+          48.8465275
+        ],
+        [
+          2.2482624,
+          48.8468861
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.249445,
+        48.847767
+      ],
+      [
+        2.249699,
+        48.847703
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The centre court of Roland-Garros: a square stadium of white screens and steep stands round the clay court, rebuilt for 2019, with the eleven winged beams of the folding roof of 2020 parked over the north stand. No sponsor boards, club names or lettering. The clay is about two metres below the outside ground in life and is drawn just above it, so the map ground does not cover it. The roof is always shown open. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/court-philippe-chatrier-near.glb",
+      "bytes": 135184,
+      "triangles": 8876,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -67.6235122680664,
+          -0.30000001192092896,
+          -80.79804992675781
+        ],
+        "max": [
+          71.84847259521484,
+          29.75,
+          59.824363708496094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/court-philippe-chatrier-far.glb",
+      "bytes": 25796,
+      "triangles": 916,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -67.10673522949219,
+          0,
+          -80.79804992675781
+        ],
+        "max": [
+          71.84847259521484,
+          29.700000762939453,
+          59.307586669921875
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/court-philippe-chatrier/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

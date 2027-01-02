@@ -1,0 +1,114 @@
+{
+  "id": "hotel-de-ville-montpellier",
+  "name": "Hôtel de Ville de Montpellier",
+  "kind": "building",
+  "origin": [
+    3.896774,
+    43.598564
+  ],
+  "height": 35,
+  "padM": 60,
+  "nearM": 700,
+  "frontageBearing": 330,
+  "centre": [
+    9,
+    8.5
+  ],
+  "axisDeg": 60,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.8968466,
+          43.5989588
+        ],
+        [
+          3.8974234,
+          43.5982353
+        ],
+        [
+          3.896897,
+          43.5980152
+        ],
+        [
+          3.8963202,
+          43.5987388
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.8965631,
+        43.5988922
+      ],
+      [
+        3.8964557,
+        43.5988473
+      ],
+      [
+        3.8972082,
+        43.5980831
+      ],
+      [
+        3.8971007,
+        43.5980382
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "A blue-black steel and glass block 93 m long, pierced by a tall passage from the park, a wide opening over its pool and a violet loggia on the square, with slatted sun shades across the park end and a solar canopy on the roof. The building stands in a pool some 13 m below the square on its river side; the model starts at the level of the square, so the pool storeys are left out. The panel mosaic and window strips are placed by a fixed rule; the motto on the loggia and the flags are left out. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-de-ville-montpellier-near.glb",
+      "bytes": 128744,
+      "triangles": 8114,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -36.583648681640625,
+          0,
+          -43.95319366455078
+        ],
+        "max": [
+          54.0115966796875,
+          34.880001068115234,
+          63.962371826171875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-de-ville-montpellier-far.glb",
+      "bytes": 38312,
+      "triangles": 1950,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -36.583648681640625,
+          -0.10000000149011612,
+          -43.95319366455078
+        ],
+        "max": [
+          53.951595306396484,
+          34.880001068115234,
+          63.85844802856445
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-de-ville-montpellier/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

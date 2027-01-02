@@ -17,7 +17,7 @@ The single OSM outline measures about57.0 ×28.9m for the hall and includes the4
 - [File:Eglise Saint Pierre et Saint Paul - PA00105864 04.JPG — Aristoi, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Eglise_Saint_Pierre_et_Saint_Paul_-_PA00105864_04.JPG)
 - [File:Eglise Saint Pierre et Saint Paul - PA00105864 14.JPG — Aristoi, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Eglise_Saint_Pierre_et_Saint_Paul_-_PA00105864_14.JPG)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

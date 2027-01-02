@@ -1,0 +1,238 @@
+{
+  "id": "grande-mosquee-de-paris",
+  "name": "Grande Mosquée de Paris",
+  "kind": "building",
+  "origin": [
+    2.3551,
+    48.84205
+  ],
+  "height": 33.3,
+  "padM": 18,
+  "nearM": 700,
+  "frontageBearing": 256,
+  "centre": [
+    0,
+    5
+  ],
+  "axisDeg": -14,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.3547821,
+          48.8414448
+        ],
+        [
+          2.354864,
+          48.8414448
+        ],
+        [
+          2.3554782,
+          48.8415533
+        ],
+        [
+          2.3556113,
+          48.8415669
+        ],
+        [
+          2.3556625,
+          48.8415804
+        ],
+        [
+          2.355683,
+          48.8416008
+        ],
+        [
+          2.355683,
+          48.841655
+        ],
+        [
+          2.3556011,
+          48.8418517
+        ],
+        [
+          2.3554578,
+          48.8418856
+        ],
+        [
+          2.3553963,
+          48.8419263
+        ],
+        [
+          2.3553349,
+          48.842001
+        ],
+        [
+          2.3553144,
+          48.8420552
+        ],
+        [
+          2.3553144,
+          48.8421027
+        ],
+        [
+          2.3553451,
+          48.842157
+        ],
+        [
+          2.3554066,
+          48.8421977
+        ],
+        [
+          2.3555294,
+          48.8422316
+        ],
+        [
+          2.3555396,
+          48.8422994
+        ],
+        [
+          2.3554987,
+          48.842374
+        ],
+        [
+          2.3553861,
+          48.8426928
+        ],
+        [
+          2.3553656,
+          48.8427131
+        ],
+        [
+          2.3553042,
+          48.8427199
+        ],
+        [
+          2.3545057,
+          48.8425911
+        ],
+        [
+          2.3544443,
+          48.8425571
+        ],
+        [
+          2.3544443,
+          48.8425097
+        ],
+        [
+          2.3546081,
+          48.8421027
+        ],
+        [
+          2.3546388,
+          48.8420891
+        ],
+        [
+          2.3547412,
+          48.8420891
+        ],
+        [
+          2.3548231,
+          48.8420688
+        ],
+        [
+          2.3548947,
+          48.8420213
+        ],
+        [
+          2.3549357,
+          48.8419399
+        ],
+        [
+          2.3549357,
+          48.8418789
+        ],
+        [
+          2.3548947,
+          48.8417975
+        ],
+        [
+          2.3548333,
+          48.8417568
+        ],
+        [
+          2.3547207,
+          48.8417364
+        ],
+        [
+          2.3546695,
+          48.8417025
+        ],
+        [
+          2.3546695,
+          48.8416618
+        ],
+        [
+          2.3547412,
+          48.8414719
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.354522,
+        48.842232
+      ],
+      [
+        2.354456,
+        48.842407
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Moorish mosque of the Latin Quarter (1922–1926): a square minaret with tiled panels, a prayer hall under a green octagonal roof, an arcaded patio with white awnings, a garden court with water channels, and the baths with their small domes. Tile and stucco patterns are reduced to a plain lattice; no writing is shown. The street trees stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/grande-mosquee-de-paris-near.glb",
+      "bytes": 252944,
+      "triangles": 18097,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -41.41232681274414,
+          0,
+          -67.05460357666016
+        ],
+        "max": [
+          34.855552673339844,
+          33.29999923706055,
+          62.38798141479492
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/grande-mosquee-de-paris-far.glb",
+      "bytes": 65344,
+      "triangles": 4854,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -41.121238708496094,
+          0,
+          -67.05460357666016
+        ],
+        "max": [
+          34.855552673339844,
+          33.29999923706055,
+          62.38798141479492
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/grande-mosquee-de-paris/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

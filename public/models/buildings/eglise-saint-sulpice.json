@@ -1,0 +1,93 @@
+{
+  "id": "eglise-saint-sulpice",
+  "name": "Église Saint-Sulpice",
+  "kind": "building",
+  "origin": [
+    2.3348,
+    48.851
+  ],
+  "height": 71,
+  "padM": 75,
+  "frontageBearing": 262.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.3339626,
+          48.8512011
+        ],
+        [
+          2.3356823,
+          48.8513461
+        ],
+        [
+          2.3357881,
+          48.8508025
+        ],
+        [
+          2.3340684,
+          48.8506576
+        ],
+        [
+          2.3339626,
+          48.8512011
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The great church of the Left Bank, begun in 1646 (Gamard, Le Vau, Gittard, Oppenord); its west front by Giovanni Servandoni (from 1733) sets an open Ionic loggia on a Doric portico. The two towers differ: the taller north one was rebuilt by Jean-François Chalgrin (from 1777), the south one was never finished. Capitals, reliefs, balusters and statues are simplified; side chapels, sacristies and roofs behind the transept are regularised; interiors are not modelled. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/eglise-saint-sulpice-near.glb",
+      "bytes": 318936,
+      "triangles": 23133,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -59.326019287109375,
+          0,
+          -32.936702728271484
+        ],
+        "max": [
+          66.92992401123047,
+          70,
+          35.76866149902344
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/eglise-saint-sulpice-far.glb",
+      "bytes": 105836,
+      "triangles": 7259,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -59.326019287109375,
+          0,
+          -32.936702728271484
+        ],
+        "max": [
+          66.92992401123047,
+          70,
+          35.76866149902344
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/eglise-saint-sulpice/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

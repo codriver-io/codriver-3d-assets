@@ -14,7 +14,7 @@ London Stadium in its post-2016 form: broad open cable-net roof, white lattice c
 - [File:London Olympic Stadium West Ham.jpg — Arne Müseler; CC BY-SA 3.0 de; comparison only](https://commons.wikimedia.org/wiki/File:London_Olympic_Stadium_West_Ham.jpg)
 - [File:London Olympic Stadium September 2016.jpg — Kittelträger; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:London_Olympic_Stadium_September_2016.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/london-stadium/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.0206439,51.5360847,-0.0125561,51.5411153.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/london-stadium/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.0206439,51.5360847,-0.0125561,51.5411153.
 
 ## Dimensions and geographic frame
 

@@ -12,7 +12,7 @@ HVB Tower’s three pointed suspended prisms are carried by unequal silver cylin
 - [HVB property owner interview with Oliver Betz: four pylons and suspended pointed floors](https://www.hvbimmobilien.com/de/immobilien/objekte/tower/interview-oliver-betz)
 - [CTBUH: 113.7 m architectural height](https://www.skyscrapercenter.com/building/hvb-tower/4886)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/hypo-haus-munich/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/hypo-haus-munich/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

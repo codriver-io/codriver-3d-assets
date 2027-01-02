@@ -1,0 +1,131 @@
+{
+  "id": "temple-auguste-et-livie-vienne",
+  "name": "Temple d'Auguste et de Livie",
+  "kind": "building",
+  "origin": [
+    4.8742,
+    45.5255
+  ],
+  "height": 18.1,
+  "padM": 32,
+  "frontageBearing": 90,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.8741062,
+          45.5255392
+        ],
+        [
+          4.8741383,
+          45.5255617
+        ],
+        [
+          4.8742691,
+          45.525562
+        ],
+        [
+          4.8744,
+          45.5255624
+        ],
+        [
+          4.8744505,
+          45.5255609
+        ],
+        [
+          4.8744826,
+          45.5255384
+        ],
+        [
+          4.8744836,
+          45.5254171
+        ],
+        [
+          4.8744515,
+          45.5253869
+        ],
+        [
+          4.8744007,
+          45.5253851
+        ],
+        [
+          4.8742698,
+          45.5253848
+        ],
+        [
+          4.874139,
+          45.5253844
+        ],
+        [
+          4.8741069,
+          45.5254069
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20,
+    "refs": [
+      [
+        4.8744505,
+        45.5255609
+      ],
+      [
+        4.8744007,
+        45.5253851
+      ]
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Roman temple of Vienne, begun in the last decades of the first century BC and dedicated to Augustus and then Livia. The model shows its podium and front stairs, the sixteen fluted Corinthian columns, the solid back wall with its pilasters, the rebuilt cella, the entablature on modillions, both pediments and the tile roof. The capitals are turned shapes with a square abacus, not carved leaves. The wear of the stone and the holes of the lost bronze letters are not shown. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/temple-auguste-et-livie-vienne-near.glb",
+      "bytes": 96064,
+      "triangles": 6364,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -5.3655009269714355,
+          0,
+          -4.6567301750183105
+        ],
+        "max": [
+          20.315410614013672,
+          18.100000381469727,
+          10.717667579650879
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/temple-auguste-et-livie-vienne-far.glb",
+      "bytes": 24972,
+      "triangles": 964,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -5.3655009269714355,
+          0,
+          -4.507045269012451
+        ],
+        "max": [
+          20.315410614013672,
+          18.100000381469727,
+          10.568611145019531
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/temple-auguste-et-livie-vienne/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

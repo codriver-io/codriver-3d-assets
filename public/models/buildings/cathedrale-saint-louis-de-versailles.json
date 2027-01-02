@@ -1,0 +1,187 @@
+{
+  "id": "cathedrale-saint-louis-de-versailles",
+  "name": "Cathédrale Saint-Louis de Versailles",
+  "kind": "building",
+  "origin": [
+    2.124,
+    48.7986
+  ],
+  "height": 60.4,
+  "padM": 48,
+  "frontageBearing": 23,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.1234112,
+          48.7981876
+        ],
+        [
+          2.1234283,
+          48.7982237
+        ],
+        [
+          2.1235322,
+          48.79839
+        ],
+        [
+          2.123593,
+          48.7984811
+        ],
+        [
+          2.1239794,
+          48.7988298
+        ],
+        [
+          2.1242301,
+          48.7988986
+        ],
+        [
+          2.1243053,
+          48.7989173
+        ],
+        [
+          2.1244278,
+          48.7988951
+        ],
+        [
+          2.1246785,
+          48.7988263
+        ],
+        [
+          2.1248309,
+          48.798782
+        ],
+        [
+          2.1249262,
+          48.798735
+        ],
+        [
+          2.1249603,
+          48.7987023
+        ],
+        [
+          2.1250642,
+          48.798536
+        ],
+        [
+          2.1252193,
+          48.7980348
+        ],
+        [
+          2.1251154,
+          48.7978685
+        ],
+        [
+          2.1250725,
+          48.7978052
+        ],
+        [
+          2.1248218,
+          48.7977364
+        ],
+        [
+          2.124069,
+          48.7976542
+        ],
+        [
+          2.1237658,
+          48.7977263
+        ],
+        [
+          2.1235327,
+          48.7979549
+        ],
+        [
+          2.1234288,
+          48.7981212
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.124336,
+        48.7987647
+      ],
+      [
+        2.1244057,
+        48.7987451
+      ],
+      [
+        2.1244753,
+        48.7987254
+      ],
+      [
+        2.124545,
+        48.7987058
+      ],
+      [
+        2.1246147,
+        48.7986862
+      ],
+      [
+        2.1246844,
+        48.7986666
+      ],
+      [
+        2.124754,
+        48.798647
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The cathedral of Versailles (Jacques Hardouin-Mansart de Sagonne, 1743–1754): a two-order column front between twin bell stages with leaded caps, a slate dome over the crossing with a tall lantern, rounded transepts and ambulatory, and the domed axial chapel behind. Capitals, urn carving and the chapel interiors are left out. The low sacristy buildings are plain. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-louis-de-versailles-near.glb",
+      "bytes": 214376,
+      "triangles": 15230,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -15.972832679748535,
+          0,
+          -12.539125442504883
+        ],
+        "max": [
+          63.83477020263672,
+          60.29999923706055,
+          79.37085723876953
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-louis-de-versailles-far.glb",
+      "bytes": 64452,
+      "triangles": 4076,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -15.972832679748535,
+          0,
+          -12.474003791809082
+        ],
+        "max": [
+          63.83477020263672,
+          60.29999923706055,
+          79.35114288330078
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-louis-de-versailles/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

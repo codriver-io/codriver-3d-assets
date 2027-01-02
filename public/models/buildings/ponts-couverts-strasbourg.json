@@ -1,0 +1,181 @@
+{
+  "id": "ponts-couverts-strasbourg",
+  "name": "Ponts Couverts",
+  "kind": "building",
+  "origin": [
+    7.739375,
+    48.579816
+  ],
+  "height": 27.9,
+  "padM": 64,
+  "frontageBearing": 243,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.7389393,
+          48.5803044
+        ],
+        [
+          7.7389492,
+          48.5803203
+        ],
+        [
+          7.7390581,
+          48.5803529
+        ],
+        [
+          7.7391061,
+          48.5803529
+        ],
+        [
+          7.7391566,
+          48.5802835
+        ],
+        [
+          7.7392267,
+          48.580185
+        ],
+        [
+          7.7392968,
+          48.5800865
+        ],
+        [
+          7.7393668,
+          48.5799879
+        ],
+        [
+          7.7394369,
+          48.5798894
+        ],
+        [
+          7.739507,
+          48.5797909
+        ],
+        [
+          7.7395771,
+          48.5796924
+        ],
+        [
+          7.7396471,
+          48.5795939
+        ],
+        [
+          7.7397172,
+          48.5794954
+        ],
+        [
+          7.7397873,
+          48.5793969
+        ],
+        [
+          7.7397873,
+          48.5793651
+        ],
+        [
+          7.7396814,
+          48.5793307
+        ],
+        [
+          7.7396334,
+          48.5793307
+        ],
+        [
+          7.7395612,
+          48.5794282
+        ],
+        [
+          7.7394889,
+          48.5795256
+        ],
+        [
+          7.7394167,
+          48.5796231
+        ],
+        [
+          7.7393444,
+          48.5797206
+        ],
+        [
+          7.7392722,
+          48.579818
+        ],
+        [
+          7.7392076,
+          48.5799121
+        ],
+        [
+          7.739143,
+          48.5800062
+        ],
+        [
+          7.7390784,
+          48.5801003
+        ],
+        [
+          7.7390138,
+          48.5801944
+        ],
+        [
+          7.7389492,
+          48.5802885
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Three separate towers; the stone bridges, the quays and the Vauban dam stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/ponts-couverts-strasbourg-near.glb",
+      "bytes": 144264,
+      "triangles": 10703,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -30.22007179260254,
+          -0.800000011920929,
+          -58.64530944824219
+        ],
+        "max": [
+          29.240806579589844,
+          27.899999618530273,
+          52.9408073425293
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/ponts-couverts-strasbourg-far.glb",
+      "bytes": 25588,
+      "triangles": 1369,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -30.22007179260254,
+          -0.800000011920929,
+          -58.64530944824219
+        ],
+        "max": [
+          29.240806579589844,
+          27.899999618530273,
+          52.9408073425293
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/ponts-couverts-strasbourg/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

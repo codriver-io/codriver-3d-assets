@@ -11,7 +11,7 @@ Original procedural building at **800 Griffiths Way**, opened 21 September 1995 
 - [Rogers Arena](https://commons.wikimedia.org/wiki/File:Rogers_Arena.jpg), Hucul002, 23 August 2011, CC BY-SA 3.0: north viaduct-side glass bays and upper louvres.
 - [Vancouver-gmplace3](https://commons.wikimedia.org/wiki/File:Vancouver-gmplace3.jpg), Buchanan-Hermit, 7 June 2007, Attribution licence: historic north-side structure only; former GM signage is not reproduced.
 
-All photos stay in ignored `tmp/top-cities/rogers-arena/refs/`. Source and meshes are original, texture-free; no external meshes or font assets. Source MIT; model CC BY 4.0; geographic data © OpenStreetMap contributors, ODbL 1.0.
+All photos stay in ignored `tmp/top-cities/rogers-arena/refs/`. Source and meshes are original, texture-free; no external meshes or font assets. Source CC BY 4.0; model CC BY 4.0; geographic data © OpenStreetMap contributors, ODbL 1.0.
 
 Origin `[-123.10889, 49.27778]`; real metres, east/up/south, rigid y=0 local grade. The OSM edges are built directly, so rotation is baked once. The eastern entrance edge from `[-123.1078218,49.2779732]` to `[-123.1078392,49.2773545]` gives outward bearing approximately 91°. The south edge from `[-123.1078392,49.2773545]` to `[-123.1085124,49.2773581]` confirms its near east-west alignment. The local equirectangular conversion differs from Mercator-derived ground metres by less than 2 cm over this site.
 

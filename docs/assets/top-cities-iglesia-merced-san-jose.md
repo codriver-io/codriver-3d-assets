@@ -11,7 +11,7 @@ Neo-Gothic La Merced church with its distinctive single cream tower, three point
 - [File:Iglesia de la Merced, San José, Costa Rica.jpg — Rodtico21; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Merced,_San_Jos%C3%A9,_Costa_Rica.jpg)
 - [File:Iglesia la Merced, San José, Costa Rica.jpg — Pequeño mar; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Iglesia_la_Merced,_San_Jos%C3%A9,_Costa_Rica.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

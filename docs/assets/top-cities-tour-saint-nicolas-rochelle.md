@@ -18,7 +18,7 @@ Origin [-1.1533735, 46.15577436], real metres +X east/+Y up/+Z south. Local y=0 
 - [Fichier:Torre de San Nicolás La Rochela 04.JPG — B25es, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Torre_de_San_Nicol%C3%A1s_La_Rochela_04.JPG)
 - [Tour Saint-Nicolas — Freyssinet 2026 project exterior — Photographer uncredited; Freyssinet publisher, All rights reserved](https://www.freyssinet.fr/references/tour-saint-nicolas-securisation-durgence/)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

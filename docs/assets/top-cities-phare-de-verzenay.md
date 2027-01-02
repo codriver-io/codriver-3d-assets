@@ -10,7 +10,7 @@ Vineyard lighthouse with a tapered pale octagonal shaft, flared gallery capital,
 - [4.jpg | File:Phare de Verzenay en contre-plongée.jpg | Drouetj92 | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Phare_de_Verzenay_en_contre-plong%C3%A9e.jpg)
 - [5.jpg | File:20120429 Phare de Verzenay.jpg | Donarreiskoffer | CC BY 3.0](https://commons.wikimedia.org/wiki/File:20120429_Phare_de_Verzenay.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

@@ -1,0 +1,72 @@
+{
+  "id": "tour-zamansky",
+  "name": "Tour Zamansky",
+  "kind": "building",
+  "origin": [
+    2.3555,
+    48.84687
+  ],
+  "height": 89.5,
+  "padM": 14,
+  "nearM": 900,
+  "frontageBearing": 0.8,
+  "centre": [
+    -0.3,
+    -0.2
+  ],
+  "axisDeg": 0.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The glass tower of the Jussieu campus (Édouard Albert, 1970; new façades by Thierry Van de Wyngaert, 2009): a slim square tower standing at an angle to the university blocks, with cut glass corners, fine upright fins and a tall hall at its foot. The university blocks around it stay with the base map. The lamp posts, garden and the coloured light show on the façade are not modelled. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-zamansky-near.glb",
+      "bytes": 87912,
+      "triangles": 6170,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -12.56723690032959,
+          0,
+          -12.467236518859863
+        ],
+        "max": [
+          11.967236518859863,
+          89.4000015258789,
+          12.06723690032959
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-zamansky-far.glb",
+      "bytes": 28788,
+      "triangles": 1792,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -12.607651710510254,
+          0,
+          -12.507651329040527
+        ],
+        "max": [
+          12.007651329040527,
+          87.4000015258789,
+          12.107651710510254
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-zamansky/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

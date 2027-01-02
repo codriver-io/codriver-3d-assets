@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27 from public structural/photo re
 
 Visual approximation, not surveyed. Museum volumes and geodesic frequencies are simplified.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

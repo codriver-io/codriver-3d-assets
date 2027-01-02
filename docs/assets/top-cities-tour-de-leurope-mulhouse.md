@@ -9,7 +9,7 @@ Mulhouse skyline tower with three concave residential faces, full-height concret
 - [1.jpg | Fichier:Tour de l'Europe (Mulhouse) (1).jpg | Gzen92 | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tour_de_l%27Europe_(Mulhouse)_(1).jpg)
 - [2.jpg | Fichier:Tour de l Europe incendie Mulhouse20100116.JPG | MlibFR | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Tour_de_l_Europe_incendie_Mulhouse20100116.JPG)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

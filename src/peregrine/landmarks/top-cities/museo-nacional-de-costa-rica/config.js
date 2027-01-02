@@ -18,6 +18,6 @@ export const PALETTES = {
 };
 export const MANIFEST = {
   elevationDatum: 'Rigid local base y=0 at the plaza-side stair foot; historic upper terrace at +3.2 m, no DEM or absolute altitude baked in.',
-  attribution: 'Original procedural model for Codriver, CC BY 4.0; source MIT. Mapped outline © OpenStreetMap contributors (ODbL 1.0), https://www.openstreetmap.org/copyright',
+  attribution: 'Original procedural model for Codriver, CC BY 4.0; source CC BY 4.0. Mapped outline © OpenStreetMap contributors (ODbL 1.0), https://www.openstreetmap.org/copyright',
   note: 'Mapped outer envelope and facade bearing; heights, terrace levels, windows and pavilion proportions are photo/official-plan estimates. Rotation baked once. Cityscape and Full 3D world not tested; placement checked separately.',
 };

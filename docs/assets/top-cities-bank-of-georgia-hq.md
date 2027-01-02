@@ -12,7 +12,7 @@ Five two-storey concrete office bars interlock at right angles above three circu
 - [Architects’ renovation account: five two-storey bars and raised foundation](https://www.archdaily.com/228934/new-headquarters-of-bank-of-georgia-illuminated-translucent-concrete-for-interior-design-architectural-group-partners)
 - [Georgian heritage register object 4944](https://memkvidreoba.gov.ge/objects/immovable/immovableObject?id=4944)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/bank-of-georgia-hq/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/bank-of-georgia-hq/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

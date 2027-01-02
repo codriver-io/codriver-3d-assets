@@ -1,0 +1,159 @@
+{
+  "id": "gare-de-tourcoing",
+  "name": "Gare de Tourcoing",
+  "kind": "building",
+  "origin": [
+    3.1682,
+    50.7166
+  ],
+  "height": 26.5,
+  "padM": 62,
+  "frontageBearing": 341,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.1670577,
+          50.7168709
+        ],
+        [
+          3.1673185,
+          50.7169397
+        ],
+        [
+          3.1687538,
+          50.7172435
+        ],
+        [
+          3.1690146,
+          50.7171747
+        ],
+        [
+          3.1691227,
+          50.7170084
+        ],
+        [
+          3.1692032,
+          50.7168676
+        ],
+        [
+          3.169226,
+          50.7168276
+        ],
+        [
+          3.1692396,
+          50.7167898
+        ],
+        [
+          3.1691315,
+          50.7166235
+        ],
+        [
+          3.1688707,
+          50.7165547
+        ],
+        [
+          3.1674242,
+          50.716253
+        ],
+        [
+          3.1671634,
+          50.7163218
+        ],
+        [
+          3.1670553,
+          50.7164881
+        ],
+        [
+          3.1669583,
+          50.7166797
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.1673797,
+        50.7167946
+      ],
+      [
+        3.1675846,
+        50.7168395
+      ],
+      [
+        3.1677895,
+        50.7168845
+      ],
+      [
+        3.1679944,
+        50.7169295
+      ],
+      [
+        3.1681992,
+        50.7169744
+      ],
+      [
+        3.1684041,
+        50.7170194
+      ],
+      [
+        3.168609,
+        50.7170644
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The border station of Tourcoing: a tall glass gable of seven arched lights under a white clock turret, striped brick-and-stone piers, long arcaded wings and two mansard pavilions at the ends. The station name, operator signs, tracks, wires, stairs to the metro and street furniture are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-tourcoing-near.glb",
+      "bytes": 305656,
+      "triangles": 22874,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -63.034305572509766,
+          0,
+          -46.33884048461914
+        ],
+        "max": [
+          47.19805145263672,
+          26.5,
+          12.738058090209961
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-tourcoing-far.glb",
+      "bytes": 58580,
+      "triangles": 3957,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -63.034305572509766,
+          0,
+          -46.33884048461914
+        ],
+        "max": [
+          47.19805145263672,
+          26.5,
+          12.738058090209961
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-tourcoing/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

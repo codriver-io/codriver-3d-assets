@@ -237,7 +237,7 @@ Original procedural exterior of Castel Sant’Angelo: four projecting bastions a
 - [File:Castel Sant'Angelo at Night.jpg — Livioandronico2013; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg)
 - [File:Castel Sant'Angelo from Southeast, Rome, Italy.jpg — Julian Lupyan; CC0; comparison only](https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_from_Southeast,_Rome,_Italy.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

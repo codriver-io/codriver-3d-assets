@@ -19,7 +19,8 @@ The data is included alongside its consuming generators. In particular:
 - Mapped origin/placement coordinates in the landmark `*-config.js`, profile
   modules and model manifests.
 
-The OSM-derived data retains ODbL 1.0; original surrounding code is MIT.
+The OSM-derived data retains ODbL 1.0; the scripts around it
+have the licence [LICENSES.md](LICENSES.md) gives them.
 Model metadata and the public catalog carry OSM attribution. For geographic
 data changes, retain the applicable source attribution and data license.
 

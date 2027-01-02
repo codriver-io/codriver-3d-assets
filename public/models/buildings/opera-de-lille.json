@@ -1,0 +1,163 @@
+{
+  "id": "opera-de-lille",
+  "name": "Opéra de Lille",
+  "kind": "building",
+  "origin": [
+    3.065,
+    50.6374
+  ],
+  "height": 41,
+  "padM": 46,
+  "frontageBearing": 209,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.0645532,
+          50.6376642
+        ],
+        [
+          3.0646245,
+          50.637748
+        ],
+        [
+          3.0650082,
+          50.6381825
+        ],
+        [
+          3.0652686,
+          50.6382513
+        ],
+        [
+          3.065529,
+          50.6381825
+        ],
+        [
+          3.0657473,
+          50.6381072
+        ],
+        [
+          3.065996,
+          50.6380214
+        ],
+        [
+          3.0661039,
+          50.6378551
+        ],
+        [
+          3.065996,
+          50.6376888
+        ],
+        [
+          3.0656309,
+          50.637246
+        ],
+        [
+          3.0655595,
+          50.6371635
+        ],
+        [
+          3.0652885,
+          50.6370904
+        ],
+        [
+          3.0649855,
+          50.637164
+        ],
+        [
+          3.0645861,
+          50.6373028
+        ],
+        [
+          3.0644469,
+          50.6374905
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.0651958,
+        50.6372628
+      ],
+      [
+        3.0651268,
+        50.6372872
+      ],
+      [
+        3.0650578,
+        50.6373116
+      ],
+      [
+        3.0649888,
+        50.637336
+      ],
+      [
+        3.0649198,
+        50.6373604
+      ],
+      [
+        3.0648508,
+        50.6373849
+      ],
+      [
+        3.0647818,
+        50.6374093
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Belle Époque opera house on the Place du Théâtre: a pale stone front with three tall arched windows between columns and relief groups, a crown of statues round Apollo, and behind it the low auditorium cone and the steep curved roof of the stage house. The carved reliefs and statues are simplified figures; season banners, posters, lamps and lettering are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/opera-de-lille-near.glb",
+      "bytes": 148916,
+      "triangles": 10156,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -14.897865295410156,
+          0,
+          -69.86468505859375
+        ],
+        "max": [
+          53.29033279418945,
+          41.04999923706055,
+          12.23696231842041
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/opera-de-lille-far.glb",
+      "bytes": 39392,
+      "triangles": 2236,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -14.897865295410156,
+          0,
+          -69.86468505859375
+        ],
+        "max": [
+          53.29033279418945,
+          41.04999923706055,
+          11.80616569519043
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/opera-de-lille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

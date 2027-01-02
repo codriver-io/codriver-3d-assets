@@ -1,0 +1,70 @@
+{
+  "id": "pont-de-saint-nazaire",
+  "name": "Pont de Saint-Nazaire",
+  "kind": "bridge",
+  "origin": [
+    -2.1669,
+    47.2806
+  ],
+  "height": 125,
+  "padM": 1950,
+  "nearM": 2400,
+  "frontageBearing": 240,
+  "rangeM": 9000,
+  "terrainPolicy": "absolute-deck",
+  "belowGradeM": 0,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local flat-map y=0 is the low land at both ends (about 1.9 m above the French levelling datum); the road surface comes down to it over the first and last 190 m and has its crest at 61.8 m. No Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 3,356 m road bridge over the mouth of the Loire, opened in 1975: an S-shaped line of paired concrete piers rising to a 404 m cable-stayed span between two red and white steel pylons. Stay anchor distances, the section of the girders and the H-shaped piers are estimated from photographs and the published counts. Bearings, the measuring gear on the pylons and road signs are left out. The real abutments stand on embankments of 5 to 6 m that the map does not have: the ends of the viaducts come down instead.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-saint-nazaire-near.glb",
+      "bytes": 932836,
+      "triangles": 35344,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -854.759521484375,
+          -0.4000000059604645,
+          -1852.827880859375
+        ],
+        "max": [
+          365.1719970703125,
+          129.1999969482422,
+          1249.40283203125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-saint-nazaire-far.glb",
+      "bytes": 176572,
+      "triangles": 5340,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -854.759521484375,
+          -0.4000000059604645,
+          -1852.819091796875
+        ],
+        "max": [
+          365.1719970703125,
+          125,
+          1249.3818359375
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-saint-nazaire/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

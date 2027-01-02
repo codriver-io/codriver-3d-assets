@@ -10,7 +10,7 @@ Flared vase-shaped glass tower with a narrow rounded base, broad asymmetrical to
 - [Reference photograph: File:La Défense depuis l'Arc de Triomphe Janvier 2023.jpg — Arthur Weidmann — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_depuis_l%27Arc_de_Triomphe_Janvier_2023.jpg)
 - [Reference photograph: File:Tour Alto Paris La Défense.jpg — McSyl — CC0](https://en.wikipedia.org/wiki/File:Tour_Alto_Paris_La_D%C3%A9fense.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-alto/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-alto/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

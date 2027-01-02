@@ -1,0 +1,73 @@
+{
+  "id": "pont-d-austerlitz",
+  "name": "Pont d’Austerlitz",
+  "kind": "bridge",
+  "origin": [
+    2.3657,
+    48.8447
+  ],
+  "height": 9.4,
+  "padM": 30,
+  "nearM": 900,
+  "frontageBearing": 319.5,
+  "centre": [
+    24,
+    -26
+  ],
+  "axisDeg": -40.5,
+  "footprintless": true,
+  "belowGradeM": 10.4,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The wide stone bridge between the Jardin des plantes and the Bastille side: five equal flat arches with tall pale voussoirs and a dark carved trophy on each pier (rebuilt 1854, widened 1885). The trophies are simple carved shapes without the names of the officers. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-d-austerlitz-near.glb",
+      "bytes": 223452,
+      "triangles": 6320,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -54.730289459228516,
+          -10.371661186218262,
+          -95.85330963134766
+        ],
+        "max": [
+          102.09976959228516,
+          9.426066398620605,
+          44.65483856201172
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-d-austerlitz-far.glb",
+      "bytes": 47612,
+      "triangles": 944,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -54.730289459228516,
+          -10.371661186218262,
+          -95.85330963134766
+        ],
+        "max": [
+          102.09976959228516,
+          9.376067161560059,
+          44.65483856201172
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-d-austerlitz/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

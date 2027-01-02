@@ -1,0 +1,71 @@
+{
+  "id": "eglise-saint-vincent-de-paul-paris",
+  "name": "Église Saint-Vincent-de-Paul",
+  "kind": "building",
+  "origin": [
+    2.35183,
+    48.879
+  ],
+  "height": 44.6,
+  "padM": 14,
+  "nearM": 700,
+  "frontageBearing": 189.7,
+  "centre": [
+    1.9,
+    31.1
+  ],
+  "axisDeg": 189.7,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "A temple between two towers above the place Franz-Liszt (Lepère and Hittorff, 1824–1844): a six-column Ionic porch with a carved gable, painted panels round the door, a gallery with the four evangelists, and two square towers with a clock and a calendar dial. The curved ramps and stairs of the square below the platform stay with the base map. The enamel panels are plain blue fields. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/eglise-saint-vincent-de-paul-paris-near.glb",
+      "bytes": 152312,
+      "triangles": 9969,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -17.414701461791992,
+          0,
+          -44.63710021972656
+        ],
+        "max": [
+          29.858613967895508,
+          43.720001220703125,
+          54.36081314086914
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/eglise-saint-vincent-de-paul-paris-far.glb",
+      "bytes": 48252,
+      "triangles": 2722,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -17.414701461791992,
+          0,
+          -44.602027893066406
+        ],
+        "max": [
+          29.858613967895508,
+          43.599998474121094,
+          54.36081314086914
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/eglise-saint-vincent-de-paul-paris/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "pont-de-chevire",
+  "name": "Pont de Cheviré",
+  "kind": "bridge",
+  "origin": [
+    -1.6145,
+    47.1923
+  ],
+  "height": 50.8,
+  "belowGradeM": 29.9,
+  "padM": 900,
+  "frontageBearing": 90,
+  "rangeM": 6000,
+  "nearM": 1500,
+  "terrainPolicy": "bank-fit",
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The high motorway viaduct over the Loire west of Nantes: a kilometre and a half of slender concrete girder with a red edge, rising in a curve to a 242 m river span whose middle is a rust-red steel box, on tall split piers with flared feet. Traffic signs, wind screens, cameras, lettering and the ships below are left out. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-chevire-near.glb",
+      "bytes": 300452,
+      "triangles": 9690,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -123.14214324951172,
+          -29.837955474853516,
+          -712.5092163085938
+        ],
+        "max": [
+          86.15482330322266,
+          50.771793365478516,
+          790.181884765625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-chevire-far.glb",
+      "bytes": 140196,
+      "triangles": 4134,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -123.14214324951172,
+          -29.837955474853516,
+          -712.5092163085938
+        ],
+        "max": [
+          86.15779113769531,
+          50.77189254760742,
+          790.181884765625
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-chevire/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

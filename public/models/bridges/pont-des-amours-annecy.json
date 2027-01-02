@@ -1,0 +1,126 @@
+{
+  "id": "pont-des-amours-annecy",
+  "name": "Pont des Amours",
+  "kind": "bridge",
+  "origin": [
+    6.131428,
+    45.900157
+  ],
+  "height": 6.5,
+  "padM": 24,
+  "frontageBearing": 0,
+  "footprintless": true,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.1311944,
+          45.9003686
+        ],
+        [
+          6.1315145,
+          45.9003686
+        ],
+        [
+          6.1315145,
+          45.9002972
+        ],
+        [
+          6.1311944,
+          45.9002972
+        ],
+        [
+          6.1311944,
+          45.9003686
+        ]
+      ],
+      [
+        [
+          6.1311944,
+          45.9000847
+        ],
+        [
+          6.1315145,
+          45.9000847
+        ],
+        [
+          6.1315145,
+          45.9000132
+        ],
+        [
+          6.1311944,
+          45.9000132
+        ],
+        [
+          6.1311944,
+          45.9000847
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.1313544,
+        45.900374
+      ],
+      [
+        6.1313544,
+        45.9000087
+      ]
+    ],
+    "datum": "median",
+    "featherM": 3
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local flat-map y=0 is the level of the quay streets; metres, +X east, +Y up, +Z south. The deck stands just proud of it and the river, piers and arches hang below. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The iron footbridge of 1907 where the Vassé canal meets the lake of Annecy, between the Pâquier and the Jardins de l’Europe. The model shows its flat arch of five riveted ribs, the slender posts that carry the gently curved deck, the lattice railings, and the stone landings with ramps along the quays and lamp posts at the corners. Tall plane trees hide the south landing on LiDAR and on the air photograph, so it mirrors the north one. Sources give two opening days in 1907, 9 June and 8 November. The navigation sign and the scrolls of the railing are left out. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-des-amours-annecy-near.glb",
+      "bytes": 147228,
+      "triangles": 11680,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -18.1299991607666,
+          -1.2999999523162842,
+          -23.399999618530273
+        ],
+        "max": [
+          6.730000019073486,
+          6.3258562088012695,
+          15.899999618530273
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-des-amours-annecy-far.glb",
+      "bytes": 50068,
+      "triangles": 3072,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -18.15999984741211,
+          -1.2999999523162842,
+          -23.399999618530273
+        ],
+        "max": [
+          6.760000228881836,
+          6.3258562088012695,
+          15.899999618530273
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-des-amours-annecy/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

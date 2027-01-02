@@ -12,7 +12,7 @@ The Glasshouse, formerly Sage Gateshead: a continuous undulating stainless-steel
 - [File:Gateshead - The Glasshouse International Centre for Music.jpg — Benjamin Smith; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Gateshead_-_The_Glasshouse_International_Centre_for_Music.jpg)
 - [File:The Sage Building (1186227427).jpg — Tony Hisgett from Birmingham, UK; CC BY 2.0; comparison only](https://commons.wikimedia.org/wiki/File:The_Sage_Building_(1186227427).jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/sage-gateshead/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-1.6051298,54.9661034,-1.5988702,54.9696966.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/sage-gateshead/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-1.6051298,54.9661034,-1.5988702,54.9696966.
 
 ## Dimensions and geographic frame
 

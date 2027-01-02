@@ -1,0 +1,328 @@
+{
+  "id": "plan-incline-de-ronquieres",
+  "name": "Ronquières Inclined Plane",
+  "kind": "building",
+  "origin": [
+    4.21999,
+    50.59095
+  ],
+  "height": 157.5,
+  "padM": 345,
+  "frontageBearing": 188,
+  "turn": 8.8,
+  "deck": 25.9,
+  "water": 25,
+  "tower": 148,
+  "incline": {
+    "top": 18.6,
+    "slope": 0.05,
+    "from": -16,
+    "to": -368
+  },
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.2199083,
+          50.5908804
+        ],
+        [
+          4.2199037,
+          50.5908603
+        ],
+        [
+          4.2200291,
+          50.5908487
+        ],
+        [
+          4.2200338,
+          50.5908672
+        ],
+        [
+          4.2200622,
+          50.5909762
+        ],
+        [
+          4.220075,
+          50.5910275
+        ],
+        [
+          4.2199493,
+          50.5910386
+        ],
+        [
+          4.2199369,
+          50.5909891
+        ]
+      ],
+      [
+        [
+          4.2199083,
+          50.5908804
+        ],
+        [
+          4.2199369,
+          50.5909891
+        ],
+        [
+          4.2199109,
+          50.5909913
+        ],
+        [
+          4.2198182,
+          50.5910004
+        ],
+        [
+          4.2196699,
+          50.5910152
+        ],
+        [
+          4.2195518,
+          50.5910267
+        ],
+        [
+          4.2195262,
+          50.5909182
+        ],
+        [
+          4.2197092,
+          50.5909001
+        ],
+        [
+          4.2197921,
+          50.5908919
+        ],
+        [
+          4.2198665,
+          50.5908845
+        ]
+      ],
+      [
+        [
+          4.2200757,
+          50.5908632
+        ],
+        [
+          4.2201591,
+          50.5908551
+        ],
+        [
+          4.2202355,
+          50.5908478
+        ],
+        [
+          4.2204182,
+          50.5908302
+        ],
+        [
+          4.2204451,
+          50.5909381
+        ],
+        [
+          4.220333,
+          50.5909493
+        ],
+        [
+          4.2201855,
+          50.5909639
+        ],
+        [
+          4.2200865,
+          50.5909737
+        ],
+        [
+          4.2200622,
+          50.5909762
+        ],
+        [
+          4.2200338,
+          50.5908672
+        ]
+      ],
+      [
+        [
+          4.2188591,
+          50.5880343
+        ],
+        [
+          4.2187699,
+          50.5880426
+        ],
+        [
+          4.2193345,
+          50.5903592
+        ],
+        [
+          4.2195054,
+          50.5910725
+        ],
+        [
+          4.2196723,
+          50.5910571
+        ],
+        [
+          4.2196699,
+          50.5910152
+        ],
+        [
+          4.2198182,
+          50.5910004
+        ],
+        [
+          4.2199109,
+          50.5909913
+        ],
+        [
+          4.219928,
+          50.5910701
+        ],
+        [
+          4.2199726,
+          50.5910661
+        ],
+        [
+          4.2200239,
+          50.5912967
+        ],
+        [
+          4.2200524,
+          50.5912941
+        ],
+        [
+          4.2200595,
+          50.5913258
+        ],
+        [
+          4.2201053,
+          50.5913217
+        ],
+        [
+          4.2200983,
+          50.591292
+        ],
+        [
+          4.2201261,
+          50.5912893
+        ],
+        [
+          4.2200751,
+          50.5910597
+        ],
+        [
+          4.2201053,
+          50.5910571
+        ],
+        [
+          4.2200865,
+          50.5909737
+        ],
+        [
+          4.2201855,
+          50.5909639
+        ],
+        [
+          4.220333,
+          50.5909493
+        ],
+        [
+          4.2203438,
+          50.5909903
+        ],
+        [
+          4.2205106,
+          50.5909746
+        ],
+        [
+          4.2203367,
+          50.5902464
+        ],
+        [
+          4.2203286,
+          50.5902162
+        ],
+        [
+          4.2197738,
+          50.5879402
+        ],
+        [
+          4.2196838,
+          50.5879501
+        ],
+        [
+          4.2196268,
+          50.5879586
+        ],
+        [
+          4.2189169,
+          50.5880285
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.2207,
+        50.59095
+      ],
+      [
+        4.21914,
+        50.59095
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 on the valley road beside the tower; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling. Full 3D world levels the valley floor under the model through terrainPad.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The 148 m concrete tower of the Ronquières boat lift with its lights under the roof and lattice mast, the two turquoise gate galleries cantilevered on raking legs, the canal arriving on a bridge of 70 round columns, and the railed double slope with a water tank waiting at the top. The lower lock basins, the counterweights, the cable drums and the museum buildings are left out. The canal south of the bridge stays with the base map. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/plan-incline-de-ronquieres-near.glb",
+      "bytes": 117784,
+      "triangles": 7996,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -79.6029052734375,
+          0,
+          -368.86956787109375
+        ],
+        "max": [
+          89.89855194091797,
+          157.5,
+          334.60284423828125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/plan-incline-de-ronquieres-far.glb",
+      "bytes": 38960,
+      "triangles": 1762,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -79.6029052734375,
+          0,
+          -368.86956787109375
+        ],
+        "max": [
+          89.89855194091797,
+          157.5,
+          334.60284423828125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/plan-incline-de-ronquieres/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

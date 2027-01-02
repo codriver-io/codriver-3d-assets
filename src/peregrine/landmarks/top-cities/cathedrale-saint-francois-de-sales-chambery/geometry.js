@@ -1,0 +1,92 @@
+import { masonry, rect, circle } from './cathedrale-saint-francois-de-sales-chambery-parts.js';
+import { SPEC, PALETTES } from './config.js';
+
+// Frame: x along the nave towards the choir, z towards the south chapels, front at -x. y = 0 is the square.
+const F = -38.35, AX = 4.8, HW = 6.5, EAVE = 21.1, RIDGE = 25.2, CX = 21.3;
+/** Outer corners of the south chapels, from the front to the choir, each group closed by the point where it meets the next. */
+const CHAPELS = [
+  [[F, 17.2, 11], [[-36.8, 20.3], [-34.7, 22.4], [-29.5, 22.3]], [-32.4, 17.7, 13.1]],
+  [[-27.9, 20.6], [[-25.7, 22.3], [-20.5, 22.2]], [-23.1, 17.7, 13.1]], [[-18.8, 20.3], [[-16.8, 22.1], [-11.6, 22.2]], [-14.2, 17.7, 13.2]], [[-9.7, 20.3], [[-7.4, 22.2], [-2.5, 22]], [-5, 17.6, 13]],
+  [[-.6, 20.2], [[1.5, 22], [6.4, 22.1]], [4, 17.4, 13.1]], [[8.4, 20.1], [[10.9, 22.1], [15.7, 21.9]], [13.3, 17.4, 13.2]], [[17.5, 20], [[19.6, 21.4], [24.8, 21.2]], [22.1, 17, 13.4]],
+  [[26.3, 19.3], [[28, 19.7], [32.3, 17.7], [34.4, 15.6]], [30, 14.6, 13.1]], [[35.1, 12.4], [[37.2, 7.8], [37.6, 3.6]], [33.7, 6.6, 12.7]], [[35.7, 1], [], null],
+];
+const APSE = [90, 54, 18, -18, -54, -90].map((d) => [CX + 6.6 * Math.cos(d * Math.PI / 180), AX + 6.6 * Math.sin(d * Math.PI / 180)]);
+/** Point of the nave or choir wall behind each place where two chapels meet. */
+const BACK = CHAPELS.map(([g], i) => (i < 7 ? [g[0], AX + HW] : APSE[i - 6]));
+
+export function create({ detail = 'near' } = {}) {
+  const k = masonry(SPEC, PALETTES.light, detail, { far: { verge: 'stone', warm: 'molasse', trim: 'stone' } }), { near } = k;
+  // Facade work in the frame of one wall: x runs along it, -Z is outside.
+  const edge = (a, c, fn) => k.within({ x: a[0], z: a[1], r: Math.atan2(c[1] - a[1], c[0] - a[0]) }, () => fn(Math.hypot(c[0] - a[0], c[1] - a[1])));
+  const slab = (mat, x0, x1, y0, y1, by, skip = 's') => k.block(mat, [(x0 + x1) / 2, (y0 + y1) / 2, -by / 2], [x1 - x0, y1 - y0, by], { skip });
+  /** Pinnacle: a square shaft with a small spire, foot at y0. */
+  const pinnacle = (x, z, y0, y1, w = .7, mat = 'trim') => { const m = y0 + (y1 - y0) * .42; k.block(mat, [x, (y0 + m) / 2, z], [w, m - y0, w], { skip: 'bt' }); if (near) k.block(mat, [x, m, z], [w * 1.35, w * .3, w * 1.35], { skip: '' }); k.spire(mat, rect(w * 1.15, w * 1.15, x, z), m, y1); };
+  /** Buttress against a wall face (outside is -Z), stepping back twice. */
+  const buttress = (mat, x, w, d, y0, y1) => { const h = y1 - y0, a = y0 + h * .45, b = y0 + h * .8; for (const [lo, hi, t] of [[y0, a, 1], [a, b, .78], [b, y1, .55]]) { slab(mat, x - w / 2, x + w / 2, lo, hi - d * .16, d * t, 'sbt'); const o = d * t, i = hi === y1 ? 0 : d * (t === 1 ? .78 : .55); k.quad(mat, [x - w / 2, hi - d * .16, -o], [x + w / 2, hi - d * .16, -o], [x + w / 2, hi + (hi === y1 ? d * .2 : 0), -i], [x - w / 2, hi + (hi === y1 ? d * .2 : 0), -i], [0, 1, -.5]); for (const s of [-1, 1]) k.poly(mat, [[x + s * w / 2, hi - d * .16, -o], [x + s * w / 2, hi - d * .16, 0], [x + s * w / 2, hi + (hi === y1 ? d * .2 : 0), 0], [x + s * w / 2, hi + (hi === y1 ? d * .2 : 0), -i]], [s, 0, 0]); } };
+  /** Pointed window with its tracery bars and a raised hood; openings are cut by the caller from the same record. */
+  const lancet = (u, w, y0, y1, o = {}) => ({ u, w, y0, y1, arch: Math.min(w * .85, (y1 - y0) * .6), pointed: true, depth: .45, side: 'trim', steps: near ? 8 : 4, ...o });
+  const tracery = (o, bars = 2, mat = 'trim') => { if (!near) return; const sp = o.y1 - o.arch, z = (o.depth || .45) - .1; for (let i = 1; i <= bars; i++) { const x = o.u - o.w / 2 + i * o.w / (bars + 1); k.block(mat, [x, (o.y0 + sp) / 2, z], [.12, sp - o.y0, .12], { skip: 'bts' }); } const n = 8, r = o.w * .2, y = sp + o.arch * .3; for (let i = 0; i < n; i++) { const t0 = i * 2 * Math.PI / n, t1 = t0 + 2 * Math.PI / n, p = (t, R) => [o.u + Math.cos(t) * R, y + Math.sin(t) * R, z - .06]; k.quad(mat, p(t0, r), p(t0, r + .12), p(t1, r + .12), p(t1, r), [0, 0, -1]); } k.block(mat, [o.u, sp - .08, z], [o.w, .14, .12], { skip: 'sew' }); };
+  /** Pointed arch moulding standing proud of a wall, following an opening record. */
+  const pointed = (mat, o, r0, r1, by) => { const n = near ? 10 : 6, sp = o.y1 - o.arch, P = (r, q) => { const c = q <= .5 ? q * 2 : (1 - q) * 2, s = q <= .5 ? 1 : -1; return [o.u + s * (o.w / 2 + r) * (1 - c * c * .15 - c * .85), sp + (o.arch + r * 1.25) * Math.sin(c * 1.445) / .992]; }; for (let i = 0; i < n; i++) { const a0 = P(r0, i / n), a1 = P(r0, (i + 1) / n), b0 = P(r1, i / n), b1 = P(r1, (i + 1) / n); k.quad(mat, [...a0, -by], [...b0, -by], [...b1, -by], [...a1, -by], [0, 0, -1]); k.quad(mat, [...b0, -by], [...b0, 0], [...b1, 0], [...b1, -by], [(b0[0] + b1[0]) / 2 - o.u, .5, 0]); if (near) k.quad(mat, [...a0, -by], [...a0, 0], [...a1, 0], [...a1, -by], [o.u - (a0[0] + a1[0]) / 2, -.5, 0]); } };
+  /** Pierced parapet along x at depth z. */
+  const parapet = (mat, x0, x1, y, h = 1.1, z = .15) => { const c = (x0 + x1) / 2, L = x1 - x0; k.block(mat, [c, y + h - .1, z], [L, .2, .3], { skip: '' }); k.block(mat, [c, y + .1, z], [L, .2, .3]); if (near) { const n = Math.max(1, Math.round(L / .9)); for (let i = 0; i < n; i++) { const u = x0 + L * (i + .5) / n, w = L / n / 2 - .04; for (const s of [-1, 1]) k.poly(mat, [[u - s * w, y + .2, z - .08], [u - s * w + s * .16, y + .2, z - .08], [u + s * w, y + h - .2, z - .08], [u + s * w - s * .16, y + h - .2, z - .08]], [0, 0, -1]); for (const s of [-1, 1]) k.poly(mat, [[u - s * w, y + .2, z + .08], [u - s * w + s * .16, y + .2, z + .08], [u + s * w, y + h - .2, z + .08], [u + s * w - s * .16, y + h - .2, z + .08]], [0, 0, 1]); } } else for (const s of [-1, 1]) k.quad(mat, [x0, y + .2, z + s * .08], [x1, y + .2, z + s * .08], [x1, y + h - .2, z + s * .08], [x0, y + h - .2, z + s * .08], [0, 0, s]); };
+  const tile = (...p) => k.poly('slate', p.map(([x, z, y]) => [x, y, z]), [0, 1, 0]);
+  /** Local frame at a point with its outside towards (nx, nz). */
+  const facing = (p, nx, nz, fn) => k.within({ x: p[0], z: p[1], r: Math.atan2(nx, -nz) }, fn);
+  /** Wall above the aisles held by a thin sloping stay. */
+  const stay = (a, b, ya, yb, foot) => k.within({ x: a[0], z: a[1], r: Math.atan2(b[1] - a[1], b[0] - a[0]) }, () => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]), w = near ? .26 : .32; for (const s of [-1, 1]) k.quad('warm', [0, foot, s * w], [L, foot - 1.6, s * w], [L, yb, s * w], [0, ya, s * w], [0, 0, s]); k.quad('warm', [0, ya, -w], [L, yb, -w], [L, yb, w], [0, ya, w], [0, 1, 0]); k.quad('warm', [L, foot - 1.6, -w], [L, foot - 1.6, w], [L, yb, w], [L, yb, -w], [1, 0, 0]); });
+  /** Slate verge standing out over a front wall, with its pale board. */
+  const verge = (za, ya, zb, yb, out = .95) => { const n = za < zb ? [[za, ya], [zb, yb]] : [[zb, yb], [za, ya]], [[a, p], [b, q]] = n, u = F - out; k.quad('slate', [u, p, a], [F + .1, p, a], [F + .1, q, b], [u, q, b], [0, 1, 0]); k.quad('verge', [u, p - .5, a], [u, q - .5, b], [u, q, b], [u, p, a], [-1, 0, 0]); k.quad('verge', [u, p - .5, a], [F, p - .5, a], [F, q - .5, b], [u, q - .5, b], [0, -1, 0]); };
+  /** Doorway: deep pointed arch, mouldings on both sides, plain tympanum over the lintel. */
+  const portal = (o, rings, leaves, high) => {
+    const sp = o.y1 - o.arch; for (const [a, b, by] of rings) { pointed('trim', o, a, b, by); for (const s of [-1, 1]) { const p = o.u + s * (o.w / 2 + a), q = o.u + s * (o.w / 2 + b); slab('trim', Math.min(p, q), Math.max(p, q), 0, sp, by, 'sbt'); } }
+    const w = (o.w - .25 * (leaves + 1)) / leaves; for (let i = 0; i < leaves; i++) { const x = o.u - o.w / 2 + .25 + w / 2 + i * (w + .25); k.block(leaves > 1 ? 'louvre' : 'door', [x, high / 2, o.depth - .1], [w, high, .2], { skip: 'bs' }); if (near) for (const [lo, hi] of [[.3, high * .55], [high * .62, high - .3]]) k.block(leaves > 1 ? 'door' : 'louvre', [x, (lo + hi) / 2, o.depth - .3], [w * .72, hi - lo, .22], { skip: 's' }); } k.block('trim', [o.u, high + .2, o.depth - .2], [o.w, .4, .4], { skip: 'sew' }); if (leaves > 1) k.block('trim', [o.u, high / 2, o.depth - .25], [.3, high, .5], { skip: 'sbt' });
+  };
+  k.within({ r: -35.7 * Math.PI / 180 }, () => {
+    // ---- Front: a tall gable between two stepped piers, lower half gables over the aisles.
+    edge([F, AX + HW], [F, AX - HW], (L) => {
+      const c = L / 2, door = lancet(c, 4.9, 0, 8.6, { arch: 3.8, depth: 1.5, glass: 'warm', keepDepth: true }), win = lancet(c, 3.2, 12.6, 18.4, { arch: 2.3, depth: .7 }), slit = [-1, 1].map((s) => ({ u: c + s * 2.75, w: .75, y0: 19.9, y1: 21.1, depth: .5, glass: 'dark' }));
+      k.wall('warm', [0, 0], [L, 0], 0, 20.9, [door, win, ...slit], { top: [[L, 20.9], [c, 24.75], [0, 20.9]] });
+      portal(door, near ? [[.02, .42, .14], [.5, .9, .28], [1, 1.5, .44]] : [[.1, 1.5, .4]], 2, 4.6); tracery(win, 3); pointed('trim', win, .05, near ? .5 : .7, .22); if (near) k.block('dark', [c, 5.7, 1.42], [.8, .9, .14], { skip: 's' });
+      for (const s of [-1, 1]) {
+        const x = s < 0 ? .75 : L - .75; for (const [lo, hi, d] of [[0, 7.1, 1.1], [7.1, 15.2, 1], [15.2, 21, .9]]) { slab('stone', x - .75, x + .75, lo, hi, d, 'sb'); if (near) slab('trim', x - .87, x + .87, hi - .12, hi + .12, d + .14, 's'); }
+        if (!near) { for (const d of [2.3, 4.3]) slab('trim', c + s * d - .22, c + s * d + .22, 12.4, 20.6, .3); continue; } // Flamboyant frame: shafts, blind tracery, figures' brackets and the gable over the window.
+        for (const d of [2.15, 3.4, 4.6]) slab('trim', c + s * d - .1, c + s * d + .1, 12.4, d > 4 ? 20.6 : 21.4, .26); slab('trim', c + s * 2.78 - .45, c + s * 2.78 + .45, 15.3, 17.6, .2); slab('trim', c + s * 4 - .4, c + s * 4 + .4, 15.3, 17.6, .2); for (const d of [2.78, 4]) { k.lathe('trim', c + s * d, -.3, [[.16, 12.7], [.24, 13.1], [.14, 13.9]], 6); slab('trim', c + s * d - .3, c + s * d + .3, 12.4, 12.7, .5); }
+        k.quad('trim', [c + s * 1.75, 18.3, -.3], [c + s * 1.45, 18.3, -.3], [c, 20.7, -.3], [c, 21.3, -.3], [0, 0, -1]); k.quad('trim', [c + s * 1.75, 18.3, -.3], [c, 21.3, -.3], [c, 21.3, 0], [c + s * 1.75, 18.3, 0], [s, .7, 0]); pinnacle(c + s * 4.45, -.75, 6.6, 14.8, .62); pinnacle(c + s * 4.45, -.35, 0, 6.5, .5);
+      }
+      slab('trim', c - 4.2, c + 4.2, 10.8, 11.1, .95, 's'); if (near) for (let i = 0; i < 9; i++) if (Math.abs(i - 4) > 1) slab('trim', c - 3.9 + i * .975 - .22, c - 3.9 + i * .975 + .22, 9.9, 10.8, .6, 'st'); parapet('trim', c - 4.1, c + 4.1, 11.1, 1.25, -.75);
+    });
+    const nook = (L, x, win, piers, top) => { const o = lancet(x, 2.3, 0, 6.6, { arch: 1.9, depth: .9, glass: 'warm', keepDepth: true }); k.wall('stone', [0, 0], [L, 0], 0, Math.min(...top.map((p) => p[1])), [o, { u: win[0], w: .85, y0: win[1], y1: win[1] + 1.4, depth: .5, glass: 'dark' }], { top }); portal(o, near ? [[.02, .38, .14], [.48, .85, .28]] : [[.1, .85, .26]], 1, 4.2); k.poly('dark', circle(.45, near ? 14 : 8, x, 5.25).map(([a, b]) => [a, b, .72]), [0, 0, -1]); for (const p of piers) { slab('stone', p - .7, p + .7, 0, 4.6, 1.5, 'sb'); slab('stone', p - .62, p + .62, 4.6, 7.5, 1.15, 'sbt'); k.quad('stone', [p - .62, 7.5, -1.15], [p + .62, 7.5, -1.15], [p + .62, 9.5, 0], [p - .62, 9.5, 0], [0, 1, -1]); for (const s of [-1, 1]) k.poly('stone', [[p + s * .62, 7.5, 0], [p + s * .62, 7.5, -1.15], [p + s * .62, 9.5, 0]], [s, 0, 0]); } if (near) { slab('trim', x + 1.95, L, 8.1, 8.3, .13); slab('trim', 0, Math.max(.05, x - 1.95), 8.1, 8.3, .13); } };
+    edge([F, AX - HW], [F, -10.3], (L) => nook(L, 2.15, [3.1, 11.2], [4.95, 7.8], [[L, 10.95], [0, 14.05]])); edge([F, 17.2], [F, AX + HW], (L) => nook(L, 3.6, [4.2, 10.1], [.72], [[L, 13.35], [0, 10.6]]));
+    verge(AX - HW - .9, EAVE, AX, RIDGE, 1.15); verge(AX, RIDGE, AX + HW + .9, EAVE, 1.15); verge(AX - HW, 14.6, -10.9, 11.3); verge(AX + HW, 13.8, 17.8, 10.8);
+    // ---- Nave and choir above the aisles, windows in pairs.
+    const pair = (x) => [-1, 1].map((s) => lancet(x + s * .95, 1.15, 16.2, 19.5, { depth: .4, side: 'stone' })), spots = [-33, -23.4, -14.2, -5.1, 3.9, 12.9]; edge([F, AX - HW], [CX, AX - HW], (L) => { const w = spots.flatMap((u) => pair(u - F)); k.wall('stone', [0, 0], [L, 0], 11, EAVE, w); w.forEach((o) => tracery(o, 1)); }); edge([CX, AX + HW], [F, AX + HW], (L) => { const w = spots.flatMap((u) => pair(CX - u)); k.wall('stone', [0, 0], [L, 0], 11, EAVE, w); w.forEach((o) => tracery(o, 1)); });
+    const A = [[CX, AX + HW], ...APSE.slice(1, 5), [CX, AX - HW]].reverse(); A.slice(1).forEach((b, i) => edge(A[i], b, (L) => { const o = lancet(L / 2, 1.6, 15.9, 19.7, { depth: .4, side: 'stone' }); k.wall('stone', [0, 0], [L, 0], 10, EAVE, [o]); tracery(o, 1); }));
+    const E = .9, zn = AX - HW - E, zs = AX + HW + E, H = A.map(([x, z]) => [CX + (x - CX) * 1.137, AX + (z - AX) * 1.137, EAVE]), top = [CX + 1.2, AX, RIDGE]; H[0] = [CX, zn, EAVE]; H[5] = [CX, zs, EAVE]; tile([F - .1, zn, EAVE], H[0], top, [F - .1, AX, RIDGE]); tile([F - .1, zs, EAVE], H[5], top, [F - .1, AX, RIDGE]); H.slice(1).forEach((b, i) => tile(H[i], b, top));
+    const rim = [[F - .1, zn], ...H.map(([x, z]) => [x, z]), [F - .1, zs]]; rim.slice(1).forEach((b, i) => { const a = rim[i]; edge(a, b, (L) => { k.quad('verge', [0, EAVE - .35, 0], [L, EAVE - .35, 0], [L, EAVE, 0], [0, EAVE, 0], [0, 0, -1]); k.quad('verge', [0, EAVE - .35, 0], [L, EAVE - .35, 0], [L, EAVE - .35, E], [0, EAVE - .35, E], [0, -1, 0]); }); });
+    // ---- North aisle under one slope.
+    edge([F, -10.3], [19, -10.3], (L) => k.wall('stone', [0, 0], [L, 0], 0, 11.3)); tile([F - .1, -10.9, 11.25], [19, -10.9, 11.25], [19, AX - HW, 14.6], [F - .1, AX - HW, 14.6]); k.quad('verge', [F, 11, -10.9], [19, 11, -10.9], [19, 11.25, -10.9], [F, 11.25, -10.9], [0, 0, -1]); for (const x of [-28, -18.4, -8.6, .4, 9.6]) stay([x, AX - HW], [x, -8], 16.2, 14.2, 13.6);
+    // ---- South chapels and the ring round the choir, each under its own pointed roof.
+    const Y = 9.9, Q = CHAPELS.map(([g], i) => { const b = BACK[i]; return [g[0] + (b[0] - g[0]) * .6, g[1] + (b[1] - g[1]) * .6, i ? 11.8 : 12.4]; });
+    CHAPELS.slice(0, -1).forEach(([g, P, tip], i) => {
+      const h = CHAPELS[i + 1][0], line = [[g[0], g[1], g[2] || Y], ...P.map((p) => [...p, Y]), [h[0], h[1], h[2] || Y]], b0 = [...BACK[i], 13.75], b1 = [...BACK[i + 1], 13.75], bm = i === 6 ? [CX, AX + HW, 13.75] : [(b0[0] + b1[0]) / 2, (b0[1] + b1[1]) / 2, 13.75], v0 = Q[i], v1 = Q[i + 1];
+      line.slice(1).forEach((q, j) => { const p = line[j]; tile(p, q, tip); edge(q, p, (L) => { const o = L > 2 ? [lancet(L / 2, L > 4 ? 2 : 1.35, 2.9, 8.3, { depth: .5 })] : []; k.wall('molasse', [0, 0], [L, 0], 0, Math.min(p[2], q[2]), o, { top: [[L, p[2]], [0, q[2]]] }); o.forEach((w) => { tracery(w, w.w > 1.6 ? 2 : 1); if (near) pointed('stone', w, .05, .3, .13); }); slab('stone', 0, L, 2.3, 2.6, .18); slab('verge', 0, L, Y - .3, Y, .28); if (near) slab('stone', 0, L, 0, 1, .16); }); });
+      tile(line[0], tip, v0); tile(line.at(-1), v1, tip); tile(v0, tip, bm); tile(tip, v1, bm); tile(v0, bm, b0); tile(v1, b1, bm); if (near) k.lathe('trim', tip[0], tip[1], [[.12, tip[2] - .1], [.18, tip[2] + .35], [.03, tip[2] + 1]], 6);
+      P.forEach((p, j) => { const a = line[j], c = line[j + 2], x = c[0] - a[0], z = c[1] - a[1], l = Math.hypot(x, z); if (i === 0 && j === 0) return; facing(p, -z / l, x / l, () => buttress('molasse', 0, .95, 1.35, 0, 8.7)); });
+      if (i) { const b = BACK[i], x = g[0] - b[0], z = g[1] - b[1], l = Math.hypot(x, z); facing(g, x / l, z / l, () => buttress('molasse', 0, 1, .7, 0, 9.6)); stay(b, [b[0] + x * .8, b[1] + z * .8], 16, 14, 13.4); }
+    });
+    // ---- Sacristies on the north side of the choir, one slate slope down to the garden.
+    const S = [[19, -21.2, 8.1], [25.3, -19.9, 8.5], [25.1, -17.6, 9.5], [32, -16.5, 9.6], [31.5, -10.9, 11.3], [34.1, -8.2, 11.5], [35.9, -6.1, 11.5], [38.1, -1.3, 11.9], [35.7, 1, 13]], j = [...APSE[3], 14.5], l = [...APSE[4], 15.3], m = [CX, AX - HW, 15.3], n = [19, AX - HW, 15.2];
+    S.slice(1).forEach((q, i) => { const p = S[i]; edge(p, q, (L) => { const y = Math.min(p[2], q[2]) - .1, o = L > 5 ? [{ u: L / 2, w: 1.1, y0: 4.4, y1: 6.4, depth: .35, glass: 'glass' }] : []; k.wall('molasse', [0, 0], [L, 0], 0, y, o, { top: [[L, q[2] - .05], [0, p[2] - .05]] }); }); }); edge([19, -9], [19, -21.2], (L) => k.wall('molasse', [0, 0], [L, 0], 0, 8, [], { top: [[L, 8.05], [0, 12.5]] }));
+    const [a, b, c, d, e, f, g, h, o] = S; tile(a, b, c); tile(a, c, n); tile(c, m, n); tile(c, d, e); tile(c, e, m); tile(e, l, m); tile(e, f, l); tile(f, g, l); tile(g, j, l); tile(g, h, j); tile(h, o, j); k.quad('stone', [o[0], Y, o[1]], [j[0], 11, j[1]], [j[0], j[2], j[1]], [o[0], o[2], o[1]], [0, 0, 1]);
+    // ---- Bell tower of the thirteenth-century priory with its octagon and slender spire.
+    k.within({ x: 15.3, z: -11.3, r: 2.7 * Math.PI / 180 }, () => {
+      const R = rect(6.9, 6.9); R.forEach((p, i) => edge(p, R[(i + 1) % 4], (L) => { const w = { u: L / 2, w: 1.25, y0: 19.9, y1: 23.2, arch: true, depth: .5, glass: 'dark' }; k.wall('stone', [0, 0], [L, 0], 0, 26.4, [w]); if (near) for (let y = 20.2; y < 22.4; y += .55) k.quad('louvre', [w.u - .6, y, .1], [w.u + .6, y, .1], [w.u + .6, y + .3, .42], [w.u - .6, y + .3, .42], [0, 1, -1]); }));
+      k.band('trim', R, 18.75, 19.05, .16, { lid: true, under: true }); k.band('trim', R, 26.2, 26.6, .24, { lid: true, under: true }); k.flat('stone', R, 26.5);
+      const O = circle(3.35, 8, 0, 0, Math.PI / 8); O.forEach((p, i) => { const q = O[(i + 1) % 8], mid = Math.atan2(p[1] + q[1], p[0] + q[0]) / (Math.PI / 2); const a0 = [p, q], w = Math.abs(mid - Math.round(mid)) < .01; edge(...a0, (L) => { const o = w ? [{ u: L / 2, w: 1.35, y0: 27.4, y1: 29.7, arch: true, depth: .5, glass: 'dark' }] : []; k.wall('stone', [0, 0], [L, 0], 26.5, 30.4, o); if (near && w) for (let y = 27.6; y < 29; y += .5) k.quad('louvre', [L / 2 - .65, y, .1], [L / 2 + .65, y, .1], [L / 2 + .65, y + .28, .42], [L / 2 - .65, y + .28, .42], [0, 1, -1]); }); });
+      for (const x of [-1, 1]) for (const z of [-1, 1]) pinnacle(x * 3.05, z * 3.05, 26.5, 29.7, .62, 'stone');
+      const big = circle(4.05, 8, 0, 0, Math.PI / 8), mid = circle(1.95, 8, 0, 0, Math.PI / 8); k.prism('verge', big, 30.35, 30.6, { bottom: true, cap: false }); k.loft('slate', big, 30.6, mid, 32.2); k.spire('slate', mid, 32.2, 38.6); k.block('dark', [0, 39.3, 0], [.1, 1.6, .1], { skip: 'b' }); k.block('dark', [0, 39.6, 0], [.8, .1, .1], { skip: '' });
+    });
+  });
+  return k.finish();
+}

@@ -1,0 +1,146 @@
+{
+  "id": "bastille-grenoble",
+  "name": "Fort de la Bastille",
+  "kind": "building",
+  "origin": [
+    5.7247,
+    45.1988
+  ],
+  "height": 45,
+  "padM": 120,
+  "frontageBearing": 183,
+  "nearM": 800,
+  "rangeM": 4200,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.72423984923661,
+          45.19932332106236
+        ],
+        [
+          5.726094554108255,
+          45.19944592393857
+        ],
+        [
+          5.726142592291972,
+          45.19879930020097
+        ],
+        [
+          5.725829657940951,
+          45.198715686412726
+        ],
+        [
+          5.725707686746123,
+          45.19863913264825
+        ],
+        [
+          5.725406816075185,
+          45.1985649704135
+        ],
+        [
+          5.725101275025274,
+          45.19855367437546
+        ],
+        [
+          5.724797735566352,
+          45.198515435681685
+        ],
+        [
+          5.724594708730074,
+          45.19849892410441
+        ],
+        [
+          5.724281828513207,
+          45.198586417804066
+        ],
+        [
+          5.724244357213119,
+          45.19874713240196
+        ],
+        [
+          5.72423984923661,
+          45.19932332106236
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.724348981286049,
+        45.19905718918279
+      ],
+      [
+        5.724352984468025,
+        45.19900330387132
+      ],
+      [
+        5.725805079920405,
+        45.19939019414256
+      ],
+      [
+        5.7255537983637925,
+        45.199335876351306
+      ],
+      [
+        5.724789729202399,
+        45.19862320630462
+      ]
+    ],
+    "datum": "median",
+    "featherM": 14
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The top of the fort above Grenoble, built from 1823 to 1848 under General Haxo: the long block of vaulted casemates under its grass roof, the gate and its gallery, the two bastions on the ditch, and the terrace that looks over the city. The model includes the restaurant, the upper cable-car station with five of its round cabins at the dock, and the two radio masts. The number and spacing of the vaults on the terrace follow one oblique photograph and are partly estimated. The side towards the plateau was not seen on a photograph and is left plain. The cabins are docked outside the station; the cables down to the city are left out. The heights of the masts are estimated. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/bastille-grenoble-near.glb",
+      "bytes": 118572,
+      "triangles": 7018,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -33.69172286987305,
+          -0.699999988079071,
+          -68.12377166748047
+        ],
+        "max": [
+          107.58211517333984,
+          44,
+          46.33781814575195
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/bastille-grenoble-far.glb",
+      "bytes": 47368,
+      "triangles": 2216,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -33.69172286987305,
+          -0.699999988079071,
+          -68.12377166748047
+        ],
+        "max": [
+          107.58211517333984,
+          44,
+          46.31661605834961
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/bastille-grenoble/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

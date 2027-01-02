@@ -1,0 +1,180 @@
+{
+  "id": "roazhon-park",
+  "name": "Roazhon Park",
+  "kind": "building",
+  "origin": [
+    -1.71263,
+    48.10756
+  ],
+  "height": 36.4,
+  "padM": 130,
+  "frontageBearing": 339,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.7147783,
+          48.1077736
+        ],
+        [
+          -1.7146758,
+          48.1079399
+        ],
+        [
+          -1.7144285,
+          48.1080087
+        ],
+        [
+          -1.7120673,
+          48.108618
+        ],
+        [
+          -1.71182,
+          48.1085492
+        ],
+        [
+          -1.7115266,
+          48.1082374
+        ],
+        [
+          -1.7114241,
+          48.1080711
+        ],
+        [
+          -1.7110915,
+          48.1074886
+        ],
+        [
+          -1.7111824,
+          48.1073198
+        ],
+        [
+          -1.7112849,
+          48.1071535
+        ],
+        [
+          -1.7113623,
+          48.1070366
+        ],
+        [
+          -1.7115189,
+          48.1069575
+        ],
+        [
+          -1.7117662,
+          48.1068887
+        ],
+        [
+          -1.7133236,
+          48.1064868
+        ],
+        [
+          -1.7135187,
+          48.1064752
+        ],
+        [
+          -1.7140082,
+          48.1066007
+        ],
+        [
+          -1.7142555,
+          48.1066695
+        ],
+        [
+          -1.714358,
+          48.1068358
+        ],
+        [
+          -1.7147004,
+          48.1074353
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.7142984,
+        48.1078847
+      ],
+      [
+        -1.7139611,
+        48.1079717
+      ],
+      [
+        -1.7136238,
+        48.1080588
+      ],
+      [
+        -1.7132865,
+        48.1081458
+      ],
+      [
+        -1.7129492,
+        48.1082328
+      ],
+      [
+        -1.7126118,
+        48.1083199
+      ],
+      [
+        -1.7122745,
+        48.1084069
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The home ground of Rennes beside the Vilaine: three tall stands under sloping metal roofs, a lower river stand with rounded corners, red seating, a dark clad storey behind concrete fins and a lattice girder along the main stand. Club badges, sponsor names, gate signs, floodlights and screens are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/roazhon-park-near.glb",
+      "bytes": 100676,
+      "triangles": 5382,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -134.0417938232422,
+          -0.699999988079071,
+          -91.92694091796875
+        ],
+        "max": [
+          89.00641632080078,
+          36,
+          94.46127319335938
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/roazhon-park-far.glb",
+      "bytes": 42204,
+      "triangles": 1932,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -134.0417938232422,
+          0,
+          -91.92694091796875
+        ],
+        "max": [
+          89.00641632080078,
+          36,
+          94.54761505126953
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/roazhon-park/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

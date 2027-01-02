@@ -1,0 +1,65 @@
+{
+  "id": "gare-de-versailles-chantiers",
+  "name": "Gare de Versailles-Chantiers",
+  "kind": "building",
+  "origin": [
+    2.1357,
+    48.7957
+  ],
+  "height": 16,
+  "padM": 30,
+  "frontageBearing": 347,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 1932 station of Versailles-Chantiers: a gently bowed pale-stone hall front with five tall arches between two pylons, a shallow vault behind it, low flat-roofed wings with a thin canopy, and the long glazed concourse added to the west. The station and railway lettering is left out, as are the platform canopies and their stairs and the lower street floor of the western concourse, which stands below the forecourt. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-versailles-chantiers-near.glb",
+      "bytes": 57952,
+      "triangles": 3635,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -115.69989776611328,
+          0,
+          -28.454010009765625
+        ],
+        "max": [
+          56.253170013427734,
+          15.899999618530273,
+          71.20721435546875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-versailles-chantiers-far.glb",
+      "bytes": 22908,
+      "triangles": 1281,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -115.69989776611328,
+          0,
+          -28.454010009765625
+        ],
+        "max": [
+          56.253170013427734,
+          15.899999618530273,
+          71.20721435546875
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-versailles-chantiers/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

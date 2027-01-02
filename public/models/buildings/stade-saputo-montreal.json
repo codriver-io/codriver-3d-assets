@@ -1,0 +1,133 @@
+{
+  "id": "stade-saputo-montreal",
+  "name": "Stade Saputo",
+  "kind": "building",
+  "origin": [
+    -73.55245,
+    45.5629
+  ],
+  "height": 52,
+  "padM": 155,
+  "frontageBearing": 180,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.553399,
+          45.563587
+        ],
+        [
+          -73.553387,
+          45.564076
+        ],
+        [
+          -73.552322,
+          45.564076
+        ],
+        [
+          -73.551552,
+          45.563841
+        ],
+        [
+          -73.551436,
+          45.563443
+        ],
+        [
+          -73.551424,
+          45.562538
+        ],
+        [
+          -73.551501,
+          45.562104
+        ],
+        [
+          -73.552707,
+          45.562086
+        ],
+        [
+          -73.553425,
+          45.56214
+        ],
+        [
+          -73.553656,
+          45.562448
+        ],
+        [
+          -73.553784,
+          45.563171
+        ],
+        [
+          -73.553759,
+          45.563515
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -73.552301,
+        45.56213
+      ],
+      [
+        -73.552558,
+        45.56213
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20
+  },
+  "axisDeg": -11.6,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Montréal’s open-air soccer stadium of 2008, enlarged in 2012: a long blue stand wrapped round three sides of the pitch under a flat white roof with triangular trusses on exposed steel, a separate west stand under its sloped canopy, the white club building, and tall floodlight masts.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stade-saputo-montreal-near.glb",
+      "bytes": 195152,
+      "triangles": 13494,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -98.9704360961914,
+          0,
+          -127.85597229003906
+        ],
+        "max": [
+          86.51029205322266,
+          52,
+          86.95439910888672
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stade-saputo-montreal-far.glb",
+      "bytes": 91688,
+      "triangles": 5750,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -98.9704360961914,
+          0,
+          -127.06166076660156
+        ],
+        "max": [
+          86.51029205322266,
+          52,
+          86.95439910888672
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-saputo-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

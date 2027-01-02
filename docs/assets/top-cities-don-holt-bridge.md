@@ -9,7 +9,7 @@ Original procedural model of the current 1992 I-526 crossing over the Cooper Riv
 - [Donholt.JPG](https://commons.wikimedia.org/wiki/File:Donholt.JPG): Citm2000, public-domain dedication; the approved comparison shows the truss before repainting.
 - [SCDOT painting update](https://info2.scdot.org/SCDOTPress/Lists/Posts/Post.aspx?ID=2616) and [2017 repaint report](https://www.live5news.com/story/36522491/don-holt-bridge-gets-makeover-in-citadel-blue-color-as-painting-resumes/): reference-only, not redistributed.
 
-No imported mesh, photograph, texture, lettering or logo. Original generator/docs MIT; original commissioned models CC BY 4.0; geographic data ODbL. Existing author credit is retained; no contributor declaration was fabricated or signed. Separate product permission remains the maintainer's provenance review.
+No imported mesh, photograph, texture, lettering or logo. Original generator CC BY 4.0, docs MIT; original commissioned models CC BY 4.0; geographic data ODbL. Existing author credit is retained; no contributor declaration was fabricated or signed. Separate product permission remains the maintainer's provenance review.
 
 ## Mapped roadway and ownership
 

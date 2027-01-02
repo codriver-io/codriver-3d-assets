@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27 from operator history and publi
 
 18.3m sphere follows operator near-60ft account; secondary 40ft reports conflict. Mapped envelope ~21.1m. Height, facade bearing and roadside sign offset are photo estimates; flat-map grade y=0. No Tesla hardware measurements.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

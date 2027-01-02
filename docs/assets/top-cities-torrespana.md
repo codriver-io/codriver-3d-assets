@@ -24,7 +24,7 @@ Original Torrespaña broadcasting tower with its long concrete shaft, broad dark
 - [File:Torrespaña Según la perspectiva.jpg — Gregorio Puga Bailón from Murcia, Spain; CC BY-SA 2.0; comparison only](https://commons.wikimedia.org/wiki/File:Torrespa%C3%B1a_Seg%C3%BAn_la_perspectiva.jpg)
 - [File:El Piruli and neighbourhood.jpg — Xauxa Håkan Svensson; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:El_Piruli_and_neighbourhood.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

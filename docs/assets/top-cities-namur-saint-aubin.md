@@ -22,7 +22,7 @@ Origin 4.86002485,50.464516849999995; +X east/+Y up/+Z south, y=0 local exterior
 - [Fichier:Namur Belgium Cathédrale-Saint-Aubain-02.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Namur_Belgium_Cath%C3%A9drale-Saint-Aubain-02.jpg)
 - [File:Namur Belgium Cathédrale-Saint-Aubain-03.jpg — CEphoto, Uwe Aranas — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Namur_Belgium_Cath%C3%A9drale-Saint-Aubain-03.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

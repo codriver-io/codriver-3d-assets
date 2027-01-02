@@ -14,7 +14,7 @@ Current circular Astrodome shell, after removal of the external ramp towers: a b
 
 EricEnfermero January 2014 exterior (CC BY-SA 3.0) and US CBP aerial exterior (public domain, shared park reference) were inspected. The edited 2014 b image is the same exposure and not counted as a second photo. Mark Hodgins 2009 and Michael Martin 2012 exteriors show the removed ramp cylinders; they are historical context only. 1965 photograph and 1969 scoreboard are not current exterior evidence. National Register PDF elevation was rendered and visually inspected; no drawing traced or redistributed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/astrodome/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/astrodome/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

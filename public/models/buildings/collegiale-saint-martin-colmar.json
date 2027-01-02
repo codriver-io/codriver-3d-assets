@@ -1,0 +1,67 @@
+{
+  "id": "collegiale-saint-martin-colmar",
+  "name": "Collégiale Saint-Martin",
+  "kind": "building",
+  "origin": [
+    7.35821,
+    48.07735
+  ],
+  "height": 71,
+  "padM": 45,
+  "frontageBearing": 205,
+  "turnDeg": 25,
+  "nearM": 600,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Tracery, statues and carved portals are simplified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/collegiale-saint-martin-colmar-near.glb",
+      "bytes": 135632,
+      "triangles": 8879,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -40.236663818359375,
+          0,
+          -28.872400283813477
+        ],
+        "max": [
+          40.01214599609375,
+          71,
+          29.511924743652344
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/collegiale-saint-martin-colmar-far.glb",
+      "bytes": 40632,
+      "triangles": 2491,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -40.236663818359375,
+          0,
+          -28.872400283813477
+        ],
+        "max": [
+          40.01214599609375,
+          71,
+          29.511924743652344
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/collegiale-saint-martin-colmar/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

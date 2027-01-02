@@ -11,7 +11,7 @@ Five slender red-granite arches form an open pentagonal crown above a stepped da
 - [File:Bucharest - Carol Park (20162803280).jpg | Ștefan Jurcă from Munich, Germany | CC BY 2.0](https://commons.wikimedia.org/wiki/File:Bucharest_-_Carol_Park_(20162803280).jpg)
 - [National Museum of Romanian Literature: published 48 m and identity](https://mnlr.ro/memorialul-eroilor-neamului-din-bucuresti/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/mausoleum-carol-park/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/mausoleum-carol-park/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

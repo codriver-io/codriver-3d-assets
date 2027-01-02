@@ -14,7 +14,7 @@ Moshe Aviv Tower: a 235 m rounded blue-glass shaft beside a lower 211 m pale off
 - [File:City Gate Ramat Gan 2008.jpg | Michael Yutsis | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:City_Gate_Ramat_Gan_2008.jpg)
 - [File:Moshe Aviv Tower.jpg | Little Savage | Public domain](https://commons.wikimedia.org/wiki/File:Moshe_Aviv_Tower.jpg)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/moshe-aviv-tower/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/moshe-aviv-tower/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

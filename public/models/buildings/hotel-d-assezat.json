@@ -1,0 +1,141 @@
+{
+  "id": "hotel-d-assezat",
+  "name": "Hôtel d’Assézat",
+  "kind": "building",
+  "origin": [
+    1.442025,
+    43.600327
+  ],
+  "height": 35.2,
+  "padM": 24,
+  "frontageBearing": 205,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          1.4417757,
+          43.6005067
+        ],
+        [
+          1.4418067,
+          43.6005292
+        ],
+        [
+          1.4419564,
+          43.6005292
+        ],
+        [
+          1.442106,
+          43.6005292
+        ],
+        [
+          1.4422557,
+          43.6005292
+        ],
+        [
+          1.4422867,
+          43.6005067
+        ],
+        [
+          1.4422867,
+          43.6004168
+        ],
+        [
+          1.4422793,
+          43.6003005
+        ],
+        [
+          1.4422718,
+          43.6001842
+        ],
+        [
+          1.4422346,
+          43.600115
+        ],
+        [
+          1.4422036,
+          43.6000925
+        ],
+        [
+          1.4421817,
+          43.6000991
+        ],
+        [
+          1.4420353,
+          43.6001481
+        ],
+        [
+          1.441889,
+          43.600197
+        ],
+        [
+          1.4417848,
+          43.6002338
+        ],
+        [
+          1.4417757,
+          43.6002497
+        ],
+        [
+          1.4417757,
+          43.6003782
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The four ranges round the court; adjoining houses stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-d-assezat-near.glb",
+      "bytes": 196960,
+      "triangles": 14376,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -18,
+          0,
+          -20.200000762939453
+        ],
+        "max": [
+          18.899999618530273,
+          35.20000076293945,
+          24.579999923706055
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-d-assezat-far.glb",
+      "bytes": 69060,
+      "triangles": 4762,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -18,
+          0,
+          -20.200000762939453
+        ],
+        "max": [
+          18.899999618530273,
+          35.20000076293945,
+          24.579999923706055
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-d-assezat/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

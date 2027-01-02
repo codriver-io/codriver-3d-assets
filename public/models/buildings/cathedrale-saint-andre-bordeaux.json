@@ -1,0 +1,65 @@
+{
+  "id": "cathedrale-saint-andre-bordeaux",
+  "name": "Cathédrale Saint-André de Bordeaux",
+  "kind": "building",
+  "origin": [
+    -0.5776,
+    44.8378
+  ],
+  "height": 81,
+  "padM": 40,
+  "frontageBearing": 353,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Gothic cathedral of Bordeaux: twin openwork spires 81 m high over the north transept, two square flat-topped towers over the south transept, a long nave without aisles held by a few massive buttresses, and a tall slate-roofed choir ringed by flying buttresses, pinnacles and chapels under tiled roofs. The carved portals, the tracery of the windows and roses, the crockets and the openwork of the spires are simplified. The low sacristies on the south side are plain gabled volumes. The bell tower, the Tour Pey-Berland, stands apart and is a separate model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-andre-bordeaux-near.glb",
+      "bytes": 332884,
+      "triangles": 24411,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -76.81439971923828,
+          0,
+          -16.862348556518555
+        ],
+        "max": [
+          53.02687454223633,
+          81,
+          50.35348129272461
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-andre-bordeaux-far.glb",
+      "bytes": 90428,
+      "triangles": 6063,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -76.81439971923828,
+          0,
+          -16.528024673461914
+        ],
+        "max": [
+          53.02687454223633,
+          81,
+          50.35348129272461
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-andre-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

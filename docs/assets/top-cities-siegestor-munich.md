@@ -11,7 +11,7 @@ Siegestor with three open barrel-vaulted passages, eight classical facade column
 - [Munich city: gate identity and Bavaria/lion quadriga](https://www.muenchen.de/en/sights/siegestor)
 - [Official Munich tourism: current restored quadriga](https://www.munich.travel/en/pois/urban-districts/siegestor)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/siegestor-munich/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/siegestor-munich/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

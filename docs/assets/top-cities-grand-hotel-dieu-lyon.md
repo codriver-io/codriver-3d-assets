@@ -20,7 +20,7 @@ Long pale-stone Rhône facade and eight real courtyard openings,with Soufflot ce
 - [Reference photograph: File:Façade detail of Hôtel-Dieu de Lyon, Lyon, France julesvernex2.jpg — Jules Verne Times Two — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_detail_of_H%C3%B4tel-Dieu_de_Lyon,_Lyon,_France_julesvernex2.jpg)
 - [Reference photograph: Lyon riverfront (52164665586) — Kent Wang — CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Lyon_(52164665586).jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/grand-hotel-dieu-lyon/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/grand-hotel-dieu-lyon/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

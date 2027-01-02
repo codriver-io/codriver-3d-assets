@@ -1,0 +1,66 @@
+{
+  "id": "la-station-ile-des-soeurs",
+  "name": "La Station (Mies van der Rohe service station)",
+  "kind": "building",
+  "origin": [
+    -73.5446,
+    45.4601
+  ],
+  "height": 5.4,
+  "padM": 36,
+  "frontageBearing": 226,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Ludwig Mies van der Rohe's 1969 service station on Nuns' Island, now a community centre: one long thin black steel roof on black columns over a buff brick pavilion, a glass pavilion and the open pump court.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/la-station-ile-des-soeurs-near.glb",
+      "bytes": 37048,
+      "triangles": 1654,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -22.027433395385742,
+          0,
+          -23.84140396118164
+        ],
+        "max": [
+          29.276226043701172,
+          5.400000095367432,
+          28.079790115356445
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/la-station-ile-des-soeurs-far.glb",
+      "bytes": 29200,
+      "triangles": 1102,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -22.027433395385742,
+          0,
+          -23.84140396118164
+        ],
+        "max": [
+          29.276226043701172,
+          5.400000095367432,
+          28.079790115356445
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/la-station-ile-des-soeurs/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

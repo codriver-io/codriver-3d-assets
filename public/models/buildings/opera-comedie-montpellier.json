@@ -1,0 +1,109 @@
+{
+  "id": "opera-comedie-montpellier",
+  "name": "Opéra Comédie",
+  "kind": "building",
+  "origin": [
+    3.878692,
+    43.607802
+  ],
+  "height": 32.7,
+  "padM": 75,
+  "nearM": 600,
+  "frontageBearing": 41.5,
+  "centre": [
+    2.25,
+    -1.95
+  ],
+  "axisDeg": 41.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.8788679,
+          43.6081684
+        ],
+        [
+          3.8791802,
+          43.6079685
+        ],
+        [
+          3.8786313,
+          43.6074325
+        ],
+        [
+          3.8782002,
+          43.6077087
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.8789723,
+        43.6081616
+      ],
+      [
+        3.8790652,
+        43.6081021
+      ],
+      [
+        3.8791581,
+        43.6080426
+      ]
+    ],
+    "datum": "median",
+    "featherM": 6
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Opera house of 1888 that closes place de la Comédie: rusticated stone front with three tall arched windows between Corinthian columns, a crest with a clock and winged figures, corner pavilions, and behind them stepped zinc roofs over the hall and the stage. Lettering, banners, flags, lamps and café terraces are left out; carved work is reduced to plain shapes. The street falls about 3 m from the square to the back: the model stands level at the square and the ground is brought up to it in the 3D world. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/opera-comedie-montpellier-near.glb",
+      "bytes": 178856,
+      "triangles": 12305,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -40.22842788696289,
+          0,
+          -41.542335510253906
+        ],
+        "max": [
+          40.03217315673828,
+          32.70000076293945,
+          41.77075958251953
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/opera-comedie-montpellier-far.glb",
+      "bytes": 55636,
+      "triangles": 3358,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -40.22842788696289,
+          0,
+          -41.542335510253906
+        ],
+        "max": [
+          40.03217315673828,
+          32.70000076293945,
+          41.77075958251953
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/opera-comedie-montpellier/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

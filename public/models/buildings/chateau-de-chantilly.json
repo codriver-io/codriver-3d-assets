@@ -1,0 +1,163 @@
+{
+  "id": "chateau-de-chantilly",
+  "name": "Château de Chantilly",
+  "kind": "building",
+  "origin": [
+    2.4853,
+    49.1939
+  ],
+  "height": 42,
+  "padM": 74,
+  "frontageBearing": 110,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.484427,
+          49.1937454
+        ],
+        [
+          2.484638,
+          49.1943234
+        ],
+        [
+          2.4847427,
+          49.1944897
+        ],
+        [
+          2.4850327,
+          49.1945834
+        ],
+        [
+          2.4855824,
+          49.1945408
+        ],
+        [
+          2.4858476,
+          49.1944695
+        ],
+        [
+          2.4863353,
+          49.1943353
+        ],
+        [
+          2.4864683,
+          49.194147
+        ],
+        [
+          2.4860887,
+          49.193448
+        ],
+        [
+          2.485984,
+          49.1932817
+        ],
+        [
+          2.4856988,
+          49.1931922
+        ],
+        [
+          2.4851525,
+          49.193072
+        ],
+        [
+          2.4848998,
+          49.1931408
+        ],
+        [
+          2.4845854,
+          49.1935113
+        ],
+        [
+          2.4845317,
+          49.1935791
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.4862045,
+        49.1940792
+      ],
+      [
+        2.4861453,
+        49.1939721
+      ],
+      [
+        2.4860861,
+        49.1938651
+      ],
+      [
+        2.4860269,
+        49.193758
+      ],
+      [
+        2.4859676,
+        49.193651
+      ],
+      [
+        2.4859084,
+        49.1935439
+      ],
+      [
+        2.4858492,
+        49.1934369
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the water of the lake (42 m); metres, +X east, +Y up, +Z south. The upper court stands at 6.2 m. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The château of the Condé Museum, rising from its lake: the triangular Grand Château rebuilt from 1875 with three domed round towers, steep slate roofs, open galleries over the water, a gate pavilion and a chapel with a tall lead spire, joined to the lower Renaissance Petit Château with its arched dormers and columned south front. Carved panels, niches and the arms over the gate are left out. The parterre of the aviary garden, the footbridges and the esplanade are the map’s own. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-chantilly-near.glb",
+      "bytes": 640556,
+      "triangles": 49645,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -37.95418930053711,
+          -0.30000001192092896,
+          -51.29999923706055
+        ],
+        "max": [
+          75.39826965332031,
+          42,
+          66.552001953125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-chantilly-far.glb",
+      "bytes": 141508,
+      "triangles": 10934,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -37.95418930053711,
+          -0.30000001192092896,
+          -51.03081130981445
+        ],
+        "max": [
+          75.39826965332031,
+          42,
+          66.552001953125
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-chantilly/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

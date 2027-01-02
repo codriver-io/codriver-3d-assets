@@ -1,0 +1,71 @@
+{
+  "id": "palais-royal",
+  "name": "Palais-Royal",
+  "kind": "building",
+  "origin": [
+    2.3371,
+    48.8638
+  ],
+  "height": 25.6,
+  "padM": 105,
+  "nearM": 650,
+  "frontageBearing": 198.8,
+  "centre": [
+    -4,
+    30
+  ],
+  "axisDeg": 18.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The former palace of Cardinal Richelieu and the Orléans family, now the seat of the Conseil d’État: the main building between its two courts, the slate-roofed ranges and porticoes of the court of honour, the open double colonnades of the Galerie d’Orléans and the arcaded screen on the place du Palais-Royal. The striped columns by Daniel Buren (1986) and the ball fountains by Pol Bury (1985) are recent artworks and are left out on purpose. The long garden galleries, the theatre of the Comédie-Française and the trees stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-royal-near.glb",
+      "bytes": 623216,
+      "triangles": 48760,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -59.663978576660156,
+          0,
+          -41.978702545166016
+        ],
+        "max": [
+          69.46916198730469,
+          25.5,
+          115.98104858398438
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-royal-far.glb",
+      "bytes": 141712,
+      "triangles": 11195,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -59.663978576660156,
+          0,
+          -41.978702545166016
+        ],
+        "max": [
+          69.46916198730469,
+          25.5,
+          115.98104858398438
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-royal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

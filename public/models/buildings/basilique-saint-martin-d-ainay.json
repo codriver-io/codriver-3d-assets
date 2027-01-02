@@ -1,0 +1,183 @@
+{
+  "id": "basilique-saint-martin-d-ainay",
+  "name": "Basilique Saint-Martin d’Ainay",
+  "kind": "building",
+  "origin": [
+    4.827259,
+    45.753713
+  ],
+  "height": 33.3,
+  "padM": 54,
+  "frontageBearing": 294.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.8269827,
+          45.7536385
+        ],
+        [
+          4.8270071,
+          45.7536887
+        ],
+        [
+          4.8270165,
+          45.7537046
+        ],
+        [
+          4.8270755,
+          45.7537791
+        ],
+        [
+          4.8271345,
+          45.7538537
+        ],
+        [
+          4.827208,
+          45.7539325
+        ],
+        [
+          4.8272536,
+          45.7539325
+        ],
+        [
+          4.8273725,
+          45.7538934
+        ],
+        [
+          4.8274914,
+          45.7538543
+        ],
+        [
+          4.8276104,
+          45.7538152
+        ],
+        [
+          4.8277084,
+          45.753782
+        ],
+        [
+          4.8278064,
+          45.7537489
+        ],
+        [
+          4.8278064,
+          45.7537171
+        ],
+        [
+          4.8277723,
+          45.7536681
+        ],
+        [
+          4.8277099,
+          45.7535998
+        ],
+        [
+          4.8276475,
+          45.7535314
+        ],
+        [
+          4.8275851,
+          45.753463
+        ],
+        [
+          4.8275227,
+          45.7533947
+        ],
+        [
+          4.8274604,
+          45.7533263
+        ],
+        [
+          4.8274148,
+          45.7533263
+        ],
+        [
+          4.8273129,
+          45.7533629
+        ],
+        [
+          4.827211,
+          45.7533994
+        ],
+        [
+          4.8271381,
+          45.7534738
+        ],
+        [
+          4.8270651,
+          45.7535482
+        ],
+        [
+          4.8269921,
+          45.7536226
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 20,
+    "refs": [
+      [
+        4.8270755,
+        45.7537791
+      ],
+      [
+        4.8272536,
+        45.7539325
+      ]
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Romanesque abbey church consecrated in 1107, the oldest in the centre of Lyon. The model shows its west front around the porch tower with the pyramid and four corner horns, the red and white stone patterns, the broad roof over nave and aisles, the square lantern tower with its arcades, the round apse, the tall Gothic chapel beside it, and the low chapels and parish rooms. The carved friezes and the mosaic of the tympanum are not modelled. The street wall of the garden is left out. The windows on the north side are assumed, since no photograph shows them. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-saint-martin-d-ainay-near.glb",
+      "bytes": 126676,
+      "triangles": 8727,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -17.328693389892578,
+          0,
+          -22.827674865722656
+        ],
+        "max": [
+          41.07664489746094,
+          33.29999923706055,
+          41.81643295288086
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-saint-martin-d-ainay-far.glb",
+      "bytes": 41468,
+      "triangles": 2473,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -17.328693389892578,
+          0,
+          -22.827674865722656
+        ],
+        "max": [
+          41.07664489746094,
+          33.29999923706055,
+          41.81643295288086
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-saint-martin-d-ainay/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

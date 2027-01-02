@@ -1,0 +1,66 @@
+{
+  "id": "coeur-defense",
+  "name": "Cœur Défense",
+  "kind": "building",
+  "origin": [
+    2.2435,
+    48.8906
+  ],
+  "height": 161,
+  "padM": 26,
+  "frontageBearing": 206,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The twin round-ended slabs of Cœur Défense, 161 m high and slipped past each other on a shared core, wrapped in white strips and scattered white panels, above lower rounded blocks gathered under one great sloping glass roof. The rooftop name, the restaurant pavilions on the esplanade, planting and neighbouring decks are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/coeur-defense-near.glb",
+      "bytes": 306932,
+      "triangles": 22543,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -31.61353874206543,
+          0,
+          -114.42677307128906
+        ],
+        "max": [
+          123.72390747070312,
+          166.60000610351562,
+          35.563289642333984
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/coeur-defense-far.glb",
+      "bytes": 71668,
+      "triangles": 4260,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -31.80417823791504,
+          0,
+          -114.30795288085938
+        ],
+        "max": [
+          124.12407684326172,
+          166.60000610351562,
+          35.660213470458984
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/coeur-defense/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

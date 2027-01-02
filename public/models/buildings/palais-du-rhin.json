@@ -1,0 +1,181 @@
+{
+  "id": "palais-du-rhin",
+  "name": "Palais du Rhin",
+  "kind": "building",
+  "origin": [
+    7.752559,
+    48.587636
+  ],
+  "height": 43.5,
+  "padM": 46,
+  "frontageBearing": 112,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.7520522,
+          48.5874136
+        ],
+        [
+          7.7520767,
+          48.5875105
+        ],
+        [
+          7.7521012,
+          48.5876073
+        ],
+        [
+          7.7521256,
+          48.5877042
+        ],
+        [
+          7.7521372,
+          48.5877396
+        ],
+        [
+          7.7521472,
+          48.5877555
+        ],
+        [
+          7.7521761,
+          48.5877864
+        ],
+        [
+          7.7522602,
+          48.5878673
+        ],
+        [
+          7.7523444,
+          48.5879482
+        ],
+        [
+          7.7524285,
+          48.5880291
+        ],
+        [
+          7.7524525,
+          48.5880357
+        ],
+        [
+          7.7525995,
+          48.5879964
+        ],
+        [
+          7.7527466,
+          48.5879571
+        ],
+        [
+          7.7528936,
+          48.5879178
+        ],
+        [
+          7.7530406,
+          48.5878786
+        ],
+        [
+          7.7530746,
+          48.5878561
+        ],
+        [
+          7.7530377,
+          48.5877274
+        ],
+        [
+          7.7530008,
+          48.5875987
+        ],
+        [
+          7.7529154,
+          48.5874588
+        ],
+        [
+          7.7529054,
+          48.5874429
+        ],
+        [
+          7.7528019,
+          48.5873417
+        ],
+        [
+          7.7526983,
+          48.5872405
+        ],
+        [
+          7.7526743,
+          48.5872339
+        ],
+        [
+          7.7525273,
+          48.5872732
+        ],
+        [
+          7.7523802,
+          48.5873125
+        ],
+        [
+          7.7522332,
+          48.5873518
+        ],
+        [
+          7.7520862,
+          48.5873911
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The palace only; its garden, coach house and railings stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-du-rhin-near.glb",
+      "bytes": 275884,
+      "triangles": 19672,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -35.888092041015625,
+          0,
+          -43.01633834838867
+        ],
+        "max": [
+          36.44440460205078,
+          43.5,
+          43.24110412597656
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-du-rhin-far.glb",
+      "bytes": 65336,
+      "triangles": 4061,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -35.888092041015625,
+          0,
+          -43.01633834838867
+        ],
+        "max": [
+          36.44440460205078,
+          43.5,
+          43.24110412597656
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-du-rhin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

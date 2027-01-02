@@ -1,0 +1,65 @@
+{
+  "id": "hotel-de-ville-roubaix",
+  "name": "Hôtel de ville de Roubaix",
+  "kind": "building",
+  "origin": [
+    3.174,
+    50.6912
+  ],
+  "height": 53,
+  "padM": 60,
+  "frontageBearing": 350.5,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Roubaix's town hall on the Grand-Place: the cream stone front with its great arched window, clock and carved gable, steep slate roof and slender lead campanile, between two long lower wings with pedimented fronts. Roofs were read from the IGN LiDAR surface; the storeys and the campanile's stages come from frontal photographs scaled on the mapped width. The carved friezes, statues and coats of arms are plain raised panels, the lettering over the door is left out, and the courtyard sides are simplified because no open photograph shows them. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-de-ville-roubaix-near.glb",
+      "bytes": 237908,
+      "triangles": 16951,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -44.24641418457031,
+          -1.899999976158142,
+          -4.391518592834473
+        ],
+        "max": [
+          59.02667999267578,
+          53.20000076293945,
+          75.87969207763672
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-de-ville-roubaix-far.glb",
+      "bytes": 54500,
+      "triangles": 3568,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -44.24641418457031,
+          -1.899999976158142,
+          -2.8790283203125
+        ],
+        "max": [
+          59.02667999267578,
+          53.20000076293945,
+          75.80974578857422
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-de-ville-roubaix/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

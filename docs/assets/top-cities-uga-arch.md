@@ -15,7 +15,7 @@ UGA’s 1850s cast-iron gateway: three fluted columns on square plinths, two ope
 
 Current completed exteriors by JJonahJackalope (CC BY-SA 4.0), Michael Rivera (CC BY-SA 3.0), Coxonian (CC BY-SA 4.0), and Chuck (CC BY-SA 2.0) were inspected. Historic postcard is context only; Clayton Street intersection is the wrong subject and rejected. No UGA Police image was downloaded or used: its possession/permission wording was not accepted.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/uga-arch/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/uga-arch/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

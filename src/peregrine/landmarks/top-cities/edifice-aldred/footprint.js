@@ -1,0 +1,8 @@
+// © 2026 Codriver. Shown for viewing only: no licence to copy or reuse this script or its model, see LICENSES.md.
+// Map and elevation data in it keep their own licences.
+// SPDX-License-Identifier: LicenseRef-Codriver-View-Only
+// © OpenStreetMap contributors, ODbL 1.0. Outer rings of the ways this model replaces, [lng, lat].
+export const OSM_WAYS = [102127875,1114785275,1114785276,1114785277,1114785278,1114785279,1114785280,1114785281,1114785282,1114785283,1114785284,1114785285,1114785286,1114785287,1114785288];
+export const FOOTPRINTS = [
+  [[-73.5566982,45.5055001],[-73.556484,45.5054121],[-73.5564192,45.5053854],[-73.5564499,45.5053458],[-73.5566696,45.5050416],[-73.5566963,45.5050141],[-73.5567511,45.5050036],[-73.5567907,45.5050168],[-73.55702,45.5050903],[-73.5569979,45.5051185],[-73.556966,45.5051592],[-73.5568932,45.5052518],[-73.5568206,45.5053442],[-73.5568048,45.5053644],[-73.5567311,45.5054583]],
+];

@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27. Mapped base way 108457145 and 
 
 Y=0 flat-map grade; compact supported plaza, no sea-level lift. Tower envelope 188.1 m; beacon reaches 191.1 m. Facade bays, skylights, crown and ring tube/clearance are visual estimates. Surrounding PVM towers remain untouched. Tesla hardware cost unmeasured.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

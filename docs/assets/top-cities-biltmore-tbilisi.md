@@ -28,7 +28,7 @@ Biltmore’s modern glass tower rises in four mapped strips: three sloping roof 
 - [Georgian Technical University: Construction of Tbilisi Skyscrapers](https://shromebi.gtu.ge/admin/uploads/shroma%20N1%28519%29/019-QVARAIA.pdf)
 - [Research account giving alternative 150 m figure](https://www.sichinava.ge/papers/harris-brandts_sichinava-2021a.pdf)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/biltmore-tbilisi/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/biltmore-tbilisi/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

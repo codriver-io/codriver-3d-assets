@@ -1,0 +1,245 @@
+{
+  "id": "velodrome-national-saint-quentin-en-yvelines",
+  "name": "Vélodrome national de Saint-Quentin-en-Yvelines",
+  "kind": "building",
+  "origin": [
+    2.0349,
+    48.788
+  ],
+  "height": 14,
+  "padM": 75,
+  "frontageBearing": 326,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.0349863,
+          48.787395
+        ],
+        [
+          2.035109,
+          48.787395
+        ],
+        [
+          2.0352113,
+          48.7874424
+        ],
+        [
+          2.0353033,
+          48.7874492
+        ],
+        [
+          2.035467,
+          48.7875035
+        ],
+        [
+          2.0355897,
+          48.7875781
+        ],
+        [
+          2.0356101,
+          48.7875781
+        ],
+        [
+          2.0357124,
+          48.7876663
+        ],
+        [
+          2.0357533,
+          48.7877341
+        ],
+        [
+          2.0358453,
+          48.7877951
+        ],
+        [
+          2.0358453,
+          48.7879376
+        ],
+        [
+          2.0357431,
+          48.7881546
+        ],
+        [
+          2.0356306,
+          48.7882903
+        ],
+        [
+          2.0355488,
+          48.7883513
+        ],
+        [
+          2.0355488,
+          48.7883649
+        ],
+        [
+          2.0354976,
+          48.788392
+        ],
+        [
+          2.0354976,
+          48.7884056
+        ],
+        [
+          2.0352318,
+          48.7885616
+        ],
+        [
+          2.0350477,
+          48.7886362
+        ],
+        [
+          2.0349148,
+          48.7886633
+        ],
+        [
+          2.0348023,
+          48.7886837
+        ],
+        [
+          2.0347307,
+          48.7886837
+        ],
+        [
+          2.0346489,
+          48.7886294
+        ],
+        [
+          2.0344137,
+          48.7885684
+        ],
+        [
+          2.0342501,
+          48.7884599
+        ],
+        [
+          2.0341478,
+          48.7884395
+        ],
+        [
+          2.0340967,
+          48.7883717
+        ],
+        [
+          2.0340865,
+          48.7881614
+        ],
+        [
+          2.0341171,
+          48.7880529
+        ],
+        [
+          2.0341989,
+          48.7878901
+        ],
+        [
+          2.0342398,
+          48.7878562
+        ],
+        [
+          2.034291,
+          48.7877748
+        ],
+        [
+          2.0343114,
+          48.787768
+        ],
+        [
+          2.0343728,
+          48.7876934
+        ],
+        [
+          2.0344035,
+          48.7876798
+        ],
+        [
+          2.0344035,
+          48.7876663
+        ],
+        [
+          2.0345875,
+          48.7875374
+        ],
+        [
+          2.034608,
+          48.7875374
+        ],
+        [
+          2.0346693,
+          48.7874967
+        ],
+        [
+          2.0348432,
+          48.7874289
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.0339456,
+        48.7884522
+      ],
+      [
+        2.0338638,
+        48.7883617
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "belowGradeM": 10,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Olympic cycling track of 2024: a copper-coloured oval drum 130 m long under a shallow curved roof, with a deep overhang sheltering its glazed entrance. Name, sponsor and Games lettering, the temporary coloured film on the glass, the BMX stadium and the parking are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/velodrome-national-saint-quentin-en-yvelines-near.glb",
+      "bytes": 45168,
+      "triangles": 2116,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -52.00262451171875,
+          -9.199999809265137,
+          -66.52620697021484
+        ],
+        "max": [
+          60.70454788208008,
+          14.19995403289795,
+          57.3944091796875
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/velodrome-national-saint-quentin-en-yvelines-far.glb",
+      "bytes": 18552,
+      "triangles": 424,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -52.02735137939453,
+          -9.199999809265137,
+          -66.37419891357422
+        ],
+        "max": [
+          60.60940933227539,
+          14.299749374389648,
+          57.13446044921875
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/velodrome-national-saint-quentin-en-yvelines/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

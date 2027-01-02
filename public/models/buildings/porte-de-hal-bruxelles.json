@@ -1,0 +1,100 @@
+{
+  "id": "porte-de-hal-bruxelles",
+  "name": "Halle Gate",
+  "kind": "building",
+  "origin": [
+    4.3449,
+    50.833018
+  ],
+  "height": 42,
+  "padM": 24,
+  "frontageBearing": 8.5,
+  "belowGradeM": 1,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.3447648,
+          50.8331761
+        ],
+        [
+          4.3451024,
+          50.8331442
+        ],
+        [
+          4.345073,
+          50.8330198
+        ],
+        [
+          4.3447354,
+          50.8330517
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.3448274,
+        50.8331974
+      ],
+      [
+        4.3450525,
+        50.8331762
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © Digitaal Vlaanderen",
+  "note": "The gate tower only. The park, the ditch and the footbridge on the south side stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-de-hal-bruxelles-near.glb",
+      "bytes": 87292,
+      "triangles": 5564,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -13.3536376953125,
+          -1,
+          -17.382291793823242
+        ],
+        "max": [
+          15.695693969726562,
+          45.599998474121094,
+          16.254640579223633
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-de-hal-bruxelles-far.glb",
+      "bytes": 30512,
+      "triangles": 1784,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -13.308273315429688,
+          -1,
+          -17.35951042175293
+        ],
+        "max": [
+          15.559126853942871,
+          45.599998474121094,
+          16.254640579223633
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-de-hal-bruxelles/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

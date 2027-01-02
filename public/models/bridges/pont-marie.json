@@ -1,0 +1,73 @@
+{
+  "id": "pont-marie",
+  "name": "Pont Marie",
+  "kind": "bridge",
+  "origin": [
+    2.3574,
+    48.8527
+  ],
+  "height": 7.9,
+  "padM": 30,
+  "nearM": 900,
+  "frontageBearing": 299.5,
+  "centre": [
+    0,
+    -17
+  ],
+  "axisDeg": -60.5,
+  "footprintless": true,
+  "belowGradeM": 9.8,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "One of the oldest bridges of Paris (1635), from the Marais to the Île Saint-Louis: five round stone arches, each a little different, pointed cutwaters with mossy caps and an empty niche over every pier. Single stones are not drawn. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-marie-near.glb",
+      "bytes": 155032,
+      "triangles": 3954,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -33.170406341552734,
+          -9.702427864074707,
+          -63.14426040649414
+        ],
+        "max": [
+          33.446407318115234,
+          7.855797290802002,
+          29.87489128112793
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-marie-far.glb",
+      "bytes": 39600,
+      "triangles": 768,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -33.170406341552734,
+          -9.702427864074707,
+          -63.14426040649414
+        ],
+        "max": [
+          33.446407318115234,
+          7.805797100067139,
+          29.87489128112793
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-marie/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

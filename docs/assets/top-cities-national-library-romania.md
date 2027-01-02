@@ -12,7 +12,7 @@ The National Library combines a long green-glass semicircular wing with a monume
 - [National Library annual report: 2012 new headquarters](https://bibnat.ro/wp-content/uploads/2024/03/RAPORT-anual-de-activitate-BNaR-2012.pdf)
 - [European National Librarians: remodeling by Eliodor Popa and 2009–2011 work](https://www.cenl.org/library/national-library-of-romania/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/national-library-romania/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/national-library-romania/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

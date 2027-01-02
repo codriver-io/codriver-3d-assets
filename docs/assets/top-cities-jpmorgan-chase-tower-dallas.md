@@ -13,7 +13,7 @@
 
 Nmajdan, JPMorganChaseTower.png, CC BY-SA 2.5: full exterior and keyhole. Connor Cunningham, JPMorgan Chase Tower (Dallas) from below 2017 3 and from Below 2017, CC BY-SA 4.0: street facades. Joe Mabel Museum Tower & JPMorgan Chase Tower, CC BY-SA 3.0: background context only, not the foreground Museum Tower. All comparison-only.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/jpmorgan-chase-tower-dallas/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/jpmorgan-chase-tower-dallas/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

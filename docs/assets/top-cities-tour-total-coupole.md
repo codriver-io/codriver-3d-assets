@@ -16,7 +16,7 @@ The 1985 completed glass office ensemble: three taller polygonal shafts and two 
 - [Reference photograph: File:La Défense depuis l'Arc de Triomphe Janvier 2023.jpg — Arthur Weidmann — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_depuis_l%27Arc_de_Triomphe_Janvier_2023.jpg)
 - [Reference photograph: File:Tour-Total.jpg — I Tangopaso (talk)) created this photograph. — PD](https://en.wikipedia.org/wiki/File:Tour-Total.jpg)
 
-The Tangopaso exterior is public domain (Commons metadata `PD`); the 2023 Arthur Weidmann skyline is CC BY-SA 4.0. Both show the completed structure and are comparison-only. OSM relation 3071549/full supplies the joined envelope and its exact seven outer ways. No photo, texture, logo or lettering is shipped. Original models CC BY 4.0, source/docs MIT; OSM credit ODbL 1.0.
+The Tangopaso exterior is public domain (Commons metadata `PD`); the 2023 Arthur Weidmann skyline is CC BY-SA 4.0. Both show the completed structure and are comparison-only. OSM relation 3071549/full supplies the joined envelope and its exact seven outer ways. No photo, texture, logo or lettering is shipped. Original models CC BY 4.0, source CC BY 4.0, docs MIT; OSM credit ODbL 1.0.
 
 ## Dimensions and frame
 

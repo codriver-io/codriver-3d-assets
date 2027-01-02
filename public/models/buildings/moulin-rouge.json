@@ -1,0 +1,65 @@
+{
+  "id": "moulin-rouge",
+  "name": "Moulin Rouge",
+  "kind": "building",
+  "origin": [
+    2.3323,
+    48.8841
+  ],
+  "height": 24.5,
+  "padM": 60,
+  "frontageBearing": 200,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The cabaret opened in 1889 on Boulevard de Clichy. Its red mill with four lattice sails stands on the roof of a low front, beside a rounded marquee and a striped lantern. All lettering and posters are left out: the signs are plain light strips and shapes. The theatre and the houses behind the front are plain volumes. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/moulin-rouge-near.glb",
+      "bytes": 211164,
+      "triangles": 15879,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -23.21462631225586,
+          0,
+          -78.06917572021484
+        ],
+        "max": [
+          63.092803955078125,
+          25,
+          9.24940299987793
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/moulin-rouge-far.glb",
+      "bytes": 56072,
+      "triangles": 4398,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -23.21462631225586,
+          0,
+          -78.06917572021484
+        ],
+        "max": [
+          63.092803955078125,
+          25,
+          9.154056549072266
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/moulin-rouge/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

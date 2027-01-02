@@ -1,0 +1,171 @@
+{
+  "id": "gare-de-roubaix",
+  "name": "Gare de Roubaix",
+  "kind": "building",
+  "origin": [
+    3.1631,
+    50.6957
+  ],
+  "height": 26.3,
+  "padM": 60,
+  "frontageBearing": 114,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.1623908,
+          50.695212
+        ],
+        [
+          3.1624988,
+          50.6953783
+        ],
+        [
+          3.1630859,
+          50.6961973
+        ],
+        [
+          3.1633466,
+          50.6962661
+        ],
+        [
+          3.1636073,
+          50.6961973
+        ],
+        [
+          3.1636655,
+          50.6961811
+        ],
+        [
+          3.1638423,
+          50.6961316
+        ],
+        [
+          3.1639503,
+          50.6959653
+        ],
+        [
+          3.1639907,
+          50.695826
+        ],
+        [
+          3.1638827,
+          50.6956597
+        ],
+        [
+          3.1637258,
+          50.69543
+        ],
+        [
+          3.1635856,
+          50.6952248
+        ],
+        [
+          3.1632601,
+          50.6949713
+        ],
+        [
+          3.1629994,
+          50.6949025
+        ],
+        [
+          3.1627387,
+          50.6949713
+        ],
+        [
+          3.1625703,
+          50.6950177
+        ],
+        [
+          3.1624988,
+          50.6950457
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.1637642,
+        50.6958425
+      ],
+      [
+        3.1636816,
+        50.6957241
+      ],
+      [
+        3.1635989,
+        50.6956057
+      ],
+      [
+        3.1635163,
+        50.6954873
+      ],
+      [
+        3.1634336,
+        50.695369
+      ],
+      [
+        3.163351,
+        50.6952506
+      ],
+      [
+        3.1632683,
+        50.6951322
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The station of 1888: a wide iron-and-glass gable under a small clock turret, between two brick-and-stone pavilions with French slate roofs. The station name, operator signs, tracks, overhead wires and the island platform are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-roubaix-near.glb",
+      "bytes": 287792,
+      "triangles": 21810,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -23.1799259185791,
+          0,
+          -36.847537994384766
+        ],
+        "max": [
+          38.17394256591797,
+          26.299999237060547,
+          62.975521087646484
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-roubaix-far.glb",
+      "bytes": 41820,
+      "triangles": 2895,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -23.1799259185791,
+          0,
+          -36.847537994384766
+        ],
+        "max": [
+          38.17394256591797,
+          26.299999237060547,
+          62.975521087646484
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-roubaix/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

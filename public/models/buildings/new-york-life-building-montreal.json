@@ -1,0 +1,179 @@
+{
+  "id": "new-york-life-building-montreal",
+  "name": "New York Life Building",
+  "kind": "building",
+  "origin": [
+    -73.5568,
+    45.5051
+  ],
+  "height": 49.8,
+  "padM": 45,
+  "frontageBearing": 208,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.557624,
+          45.505184
+        ],
+        [
+          -73.5575263,
+          45.5053492
+        ],
+        [
+          -73.557342,
+          45.5056118
+        ],
+        [
+          -73.5571064,
+          45.5056802
+        ],
+        [
+          -73.5568708,
+          45.5056118
+        ],
+        [
+          -73.556585,
+          45.5055094
+        ],
+        [
+          -73.5564873,
+          45.5053442
+        ],
+        [
+          -73.556585,
+          45.505179
+        ],
+        [
+          -73.5567844,
+          45.5049251
+        ],
+        [
+          -73.55702,
+          45.5048567
+        ],
+        [
+          -73.5572556,
+          45.5049251
+        ],
+        [
+          -73.5575111,
+          45.5050135
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -73.5567877,
+        45.5049224
+      ],
+      [
+        -73.5568309,
+        45.5049384
+      ],
+      [
+        -73.556874,
+        45.5049545
+      ],
+      [
+        -73.5569172,
+        45.5049706
+      ],
+      [
+        -73.5569603,
+        45.5049867
+      ],
+      [
+        -73.5570034,
+        45.5050027
+      ],
+      [
+        -73.5570466,
+        45.5050188
+      ],
+      [
+        -73.5570902,
+        45.5050279
+      ],
+      [
+        -73.5571284,
+        45.5050421
+      ],
+      [
+        -73.5571667,
+        45.5050564
+      ],
+      [
+        -73.5572049,
+        45.5050706
+      ],
+      [
+        -73.5572432,
+        45.5050849
+      ],
+      [
+        -73.5572815,
+        45.5050992
+      ],
+      [
+        -73.5573197,
+        45.5051134
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "The first tall office building of Montréal (1889) on Place d’Armes, by Babb, Cook & Willard: eight storeys of red Scottish sandstone with rows of windows that end in round arches, a deep entrance arch, and a clock tower with a small copper-capped turret at its corner. The carved ornament by Henry Beaumont is reduced to plain blocks and panels. The east and rear walls are partly hidden and drawn as plain brick with few windows. The clock has rings and hands but no numerals. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/new-york-life-building-montreal-near.glb",
+      "bytes": 141828,
+      "triangles": 9594,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -39.2764778137207,
+          0,
+          -39.36388397216797
+        ],
+        "max": [
+          -2.010859966278076,
+          49.79999923706055,
+          2.284153699874878
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/new-york-life-building-montreal-far.glb",
+      "bytes": 36120,
+      "triangles": 2110,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -39.2764778137207,
+          0,
+          -39.36388397216797
+        ],
+        "max": [
+          -2.010859966278076,
+          49.79999923706055,
+          2.284153699874878
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/new-york-life-building-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

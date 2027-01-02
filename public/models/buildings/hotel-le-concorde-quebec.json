@@ -1,0 +1,152 @@
+{
+  "id": "hotel-le-concorde-quebec",
+  "name": "Hôtel Le Concorde",
+  "kind": "building",
+  "origin": [
+    -71.2171,
+    46.8051
+  ],
+  "height": 92.2,
+  "padM": 55,
+  "frontageBearing": 320,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.2180622,
+          46.8055012
+        ],
+        [
+          -71.2179623,
+          46.8056664
+        ],
+        [
+          -71.2176156,
+          46.8058655
+        ],
+        [
+          -71.2173743,
+          46.8059339
+        ],
+        [
+          -71.217133,
+          46.8058655
+        ],
+        [
+          -71.2165273,
+          46.8053646
+        ],
+        [
+          -71.2164274,
+          46.8051994
+        ],
+        [
+          -71.2165273,
+          46.8050342
+        ],
+        [
+          -71.2168751,
+          46.8048342
+        ],
+        [
+          -71.2171164,
+          46.8047658
+        ],
+        [
+          -71.2173577,
+          46.8048342
+        ],
+        [
+          -71.2179623,
+          46.805336
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -71.2177637,
+        46.8055705
+      ],
+      [
+        -71.2177142,
+        46.8055989
+      ],
+      [
+        -71.2176647,
+        46.8056274
+      ],
+      [
+        -71.2176151,
+        46.8056558
+      ],
+      [
+        -71.2175656,
+        46.8056843
+      ],
+      [
+        -71.2175161,
+        46.8057127
+      ],
+      [
+        -71.2174666,
+        46.8057411
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Hotel tower of 1974 on Grande Allée: a beige concrete slab with rows of paired windows whose street end slopes down like a slide, dark ribbed cores at the other end, and a round revolving restaurant with a ring of glass near the top. The rib spacing, the struts of the lower floors and the podium openings are simplified. The hotel lettering is left out. The projecting bay on the north side is placed from one photograph. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-le-concorde-quebec-near.glb",
+      "bytes": 178140,
+      "triangles": 12989,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -47.5362434387207,
+          -2.25,
+          -66.83319091796875
+        ],
+        "max": [
+          26.237947463989258,
+          101.80000305175781,
+          11.855242729187012
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-le-concorde-quebec-far.glb",
+      "bytes": 46228,
+      "triangles": 3351,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -47.51127624511719,
+          -2.25,
+          -66.83319091796875
+        ],
+        "max": [
+          26.237947463989258,
+          101.80000305175781,
+          11.855242729187012
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-le-concorde-quebec/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

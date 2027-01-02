@@ -1,6 +1,6 @@
 # Institut de France · Paris
 
-Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code/docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Approximate placement uses OpenStreetMap geographic data, © contributors, ODbL 1.0.
+Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code CC BY 4.0, docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Approximate placement uses OpenStreetMap geographic data, © contributors, ODbL 1.0.
 
 The [Institut's palace history](https://www.institutdefrance.fr/decouvrir-le-palais/) describes Louis Le Vau's half-moon Seine frontage, terminal pavilions, chapel and double dome. Its [2026 brochure](https://www.institutdefrance.fr/wp-content/uploads/2026/01/Brochure-Institut-de-France.pdf) publishes a 44 m dome height. Exterior imagery on the [official palace page](https://www.institutdefrance.fr/decouvrir-le-palais/) informed the curved wing rhythm. Only the dome height is published here; wing span (~170 m), segmented curvature, depths, bay spacing and roof pitches are visual/map estimates. No source image or mesh is embedded.
 

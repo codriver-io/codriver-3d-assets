@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { track } from './analytics.js';
+import { VIEW_ONLY_NOTE, isViewOnly, modelUrl } from './view-only.js';
 import { createLandmarkGLTFLoader } from './peregrine/landmarks/landmark-loader.js';
 import { createVictoria, createJacquesCartier } from './peregrine/landmarks/montreal-bridges-geometry.js';
 import { createFiveRoses } from './peregrine/landmarks/five-roses-geometry.js';
@@ -253,16 +254,16 @@ function theme() {
 async function load() {
   const token = ++generation, variant = $('variant').value, asset = entry.model.assets[variant];
   // A changed export must bypass the browser's cached GLB at the stable asset path.
-  const modelUrl = asset.url + (asset.url.includes('?') ? '&' : '?') + 'v=' + asset.bytes + '-' + asset.triangles;
+  const url = modelUrl(entry, variant) + '?v=' + asset.bytes + '-' + asset.triangles;
   $('error').textContent = '';
   try {
-    const candidate = $('source').value === 'procedural' && creators[entry.id] ? creators[entry.id]({ detail: variant }) : (await createLandmarkGLTFLoader().loadAsync(modelUrl)).scene;
+    const candidate = $('source').value === 'procedural' && creators[entry.id] ? creators[entry.id]({ detail: variant }) : (await createLandmarkGLTFLoader().loadAsync(url)).scene;
     if (token !== generation) { dispose(candidate); return; }
     if (model) { scene.remove(model); dispose(model); }
     model = candidate; scene.add(model); fit(); theme();
     if ($('loading')) $('loading').hidden = true;
     $('metrics').textContent = `${asset.triangles.toLocaleString()} triangles · ${asset.drawCalls} draws · ${Math.round(asset.bytes / 1024)} KB`;
-    $('download').href = modelUrl;
+    if (!isViewOnly(entry)) $('download').href = url;
   } catch (error) { if (token === generation) {
     $('error').textContent = 'Could not load model: ' + error.message;
     if ($('loading')) { $('loading').hidden = false; $('loading').textContent = 'Preview unavailable. Please refresh to try again.'; }
@@ -273,7 +274,8 @@ $('front').onclick = () => { front = true; $('angle').value = 'overview'; fit();
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; fit(); });
 fetch('/asset-catalog.json').then((r) => { if (!r.ok) throw new Error('Catalog unavailable'); return r.json(); }).then((catalog) => {
   entry = catalog.assets.find((e) => e.id === params.get('asset'));
-  if (!entry?.model) throw new Error('No downloadable model for this asset');
+  if (!entry?.model) throw new Error('No model for this asset');
+  if (isViewOnly(entry)) { $('download').remove(); $('license').textContent = 'No licence granted'; $('license').href = '/licenses.html#viewing-only'; $('view-only').textContent = VIEW_ONLY_NOTE; $('view-only').hidden = false; }
   $('name').textContent = entry.name; document.title = `${entry.name} · GLB inspector`; $('description').textContent = entry.description;
   for (const name of Object.keys(entry.model.assets).filter(n => entry.id !== 'pont-honore-mercier' || ['near','far'].includes(n))) $('variant').add(new Option(name, name));
   if (entry.model.assets[params.get('detail')]) $('variant').value = params.get('detail');

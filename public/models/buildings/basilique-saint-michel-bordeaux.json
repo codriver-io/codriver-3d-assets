@@ -1,0 +1,142 @@
+{
+  "id": "basilique-saint-michel-bordeaux",
+  "name": "Basilique Saint-Michel",
+  "kind": "building",
+  "origin": [
+    -0.565003,
+    44.834378
+  ],
+  "height": 114,
+  "padM": 30,
+  "frontageBearing": 263.5,
+  "belowGradeM": 3.2,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -0.5655238,
+          44.834628
+        ],
+        [
+          -0.5645043,
+          44.8345457
+        ],
+        [
+          -0.5645689,
+          44.834144
+        ],
+        [
+          -0.5655883,
+          44.8342264
+        ]
+      ],
+      [
+        [
+          -0.5660462,
+          44.8344713
+        ],
+        [
+          -0.5657693,
+          44.834449
+        ],
+        [
+          -0.5658023,
+          44.8342437
+        ],
+        [
+          -0.5660792,
+          44.834266
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -0.5657467,
+        44.8345104
+      ],
+      [
+        -0.5657078,
+        44.8344349
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12,
+    "terraces": [
+      {
+        "ring": [
+          [
+            -0.5648693,
+            44.8345751
+          ],
+          [
+            -0.5644917,
+            44.8345446
+          ],
+          [
+            -0.5645563,
+            44.834143
+          ],
+          [
+            -0.5649339,
+            44.8341735
+          ]
+        ],
+        "offsetM": -2.8,
+        "featherM": 12
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Church and bell tower only. Sculpture is suggested by mouldings; the clock and all inscriptions are left out.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-saint-michel-bordeaux-near.glb",
+      "bytes": 258272,
+      "triangles": 19644,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -84.15583801269531,
+          -3.200000047683716,
+          -27.25201416015625
+        ],
+        "max": [
+          37.522911071777344,
+          114,
+          23.76179313659668
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-saint-michel-bordeaux-far.glb",
+      "bytes": 60456,
+      "triangles": 3956,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -83.95846557617188,
+          -3.200000047683716,
+          -26.84609603881836
+        ],
+        "max": [
+          37.522911071777344,
+          114,
+          23.421796798706055
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-saint-michel-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

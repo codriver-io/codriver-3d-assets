@@ -1,0 +1,65 @@
+{
+  "id": "chateau-vaux-le-vicomte",
+  "name": "Château de Vaux-le-Vicomte",
+  "kind": "building",
+  "origin": [
+    2.7141,
+    48.5659
+  ],
+  "height": 41.4,
+  "padM": 60,
+  "frontageBearing": 354,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Le Vau's château for Nicolas Fouquet on its moated platform: four steep slate pavilions, the columned entrance front with its clock, and the oval saloon under a great slate dome and open lantern on the garden side. Giant pilasters, urns, lucarnes and balustrades are modelled; statues and carved reliefs are only suggested. The stables and gardens stay with the map. The moat is the map's own water. The gardens, forecourt road and moat banks differ in level by about 2 m in reality; the model stands on the garden level. Cityscape light, dark and with lane details, and Full 3D world: checked in the app on 2026-12-31, the ground, the neighbours and the roads read correctly.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-vaux-le-vicomte-near.glb",
+      "bytes": 214624,
+      "triangles": 14695,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -37.914276123046875,
+          -2.200000047683716,
+          -87.957275390625
+        ],
+        "max": [
+          39.114173889160156,
+          41.400001525878906,
+          40.255374908447266
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-vaux-le-vicomte-far.glb",
+      "bytes": 34780,
+      "triangles": 1902,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -37.914276123046875,
+          -2.200000047683716,
+          -87.957275390625
+        ],
+        "max": [
+          39.114173889160156,
+          41.400001525878906,
+          40.255374908447266
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-vaux-le-vicomte/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

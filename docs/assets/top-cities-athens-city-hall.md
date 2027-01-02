@@ -16,7 +16,7 @@ Athens City Hall, Georgia: pale Renaissance Revival civic block with raised open
 
 Completed Georgia exteriors by JJonahJackalope (CC BY-SA 3.0), Jud McCranie (CC BY-SA 4.0), and Richardelainechambers (public domain) were inspected. The Greek city-hall and night-projection results are different buildings and rejected. Original procedural bird approximates the published span and photographed silhouette, with no seal or heraldic artwork copied.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/athens-city-hall/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/athens-city-hall/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

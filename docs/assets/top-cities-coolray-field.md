@@ -14,7 +14,7 @@ Gwinnett Field’s open baseball diamond, blue stepped infield grandstands, glaz
 
 choking sun, Coolray Field 2009.jpg, CC BY-SA 2.0: completed outdoor stand, suite ribbon and roof. Coolray sponsor gallery views behind home plate and from the side, credited jointly by the page to Karl Moore and Chris Roughgarden, all rights reserved and used by the site with permission: two completed outdoor architectural views, comparison only here. Joe Mock, BaseballParks.com, all rights reserved: published original exterior/roof study consulted for overlapping-roof and entry arrangement. Under-construction photo and John Rocker portrait rejected. No photo, texture, screen content or third-party model redistributed.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/coolray-field/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/coolray-field/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

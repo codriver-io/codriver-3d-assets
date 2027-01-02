@@ -10,7 +10,7 @@ The 61 m Tagblatt-Turm: narrow early-modern concrete tower, an irregular stepped
 - [File:Stuttgart - Tagblatt-Turm (1).jpg | Fred Romero from Paris, France | CC BY 2.0](https://commons.wikimedia.org/wiki/File:Stuttgart_-_Tagblatt-Turm_(1).jpg)
 - [File:Tagblatt-Turm in Stuttgart.jpg | BohunkaNika | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Tagblatt-Turm_in_Stuttgart.jpg)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/tagblatt-turm-stuttgart/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/tagblatt-turm-stuttgart/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

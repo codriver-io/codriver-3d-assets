@@ -1,0 +1,67 @@
+{
+  "id": "pont-gouin",
+  "name": "Pont Gouin",
+  "kind": "bridge",
+  "origin": [
+    -73.24662,
+    45.30611
+  ],
+  "height": 34.2,
+  "padM": 60,
+  "frontageBearing": 260,
+  "footprintless": true,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Road bridge of 2019 over the Richelieu between Saint-Jean and Iberville: a low steel girder bridge on six river piers, and at its west end a white drawbridge over the Chambly Canal, with two leaning masts, long overhead arms and a massive counterweight hanging over the road. The number and depth of the river girders are estimated, because no open picture shows the underside. The real town and river banks stand 3 to 4 m above the river; on the flat map the bridge is about 1.5 m lower at its west end and comes down to street level with two ramps. The operator’s cabin is a plain box and the wall painting beside it is left out. Cityscape: the road lies on the deck, with a ramp down to the flat street at each end. Full 3D world: each end takes the ground of its street, so the deck runs from one bank to the other, and the piers reach the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-gouin-near.glb",
+      "bytes": 653708,
+      "triangles": 22418,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -316.2913818359375,
+          -0.5,
+          -45.05155944824219
+        ],
+        "max": [
+          308.5342102050781,
+          34.09828567504883,
+          6.227097988128662
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-gouin-far.glb",
+      "bytes": 213500,
+      "triangles": 6266,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -315.3577575683594,
+          -0.5,
+          -45.05155944824219
+        ],
+        "max": [
+          308.2032775878906,
+          34.09828567504883,
+          5.125385761260986
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-gouin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

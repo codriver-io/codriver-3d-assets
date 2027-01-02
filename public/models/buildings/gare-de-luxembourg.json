@@ -1,0 +1,101 @@
+{
+  "id": "gare-de-luxembourg",
+  "name": "Luxembourg station",
+  "kind": "building",
+  "origin": [
+    6.134021,
+    49.599992
+  ],
+  "height": 48.5,
+  "padM": 78,
+  "frontageBearing": 289.8,
+  "belowGradeM": 0,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.1334174,
+          49.5994359
+        ],
+        [
+          6.1340466,
+          49.6005684
+        ],
+        [
+          6.1345682,
+          49.6004467
+        ],
+        [
+          6.1339391,
+          49.5993141
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        6.1336402,
+        49.5998899
+      ],
+      [
+        6.1339011,
+        49.6003064
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © ACT Luxembourg",
+  "note": "The station building, its clock tower and the glass hall on the square. Platforms, their roofs, the small domed pavilion to the north and the tram stop stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-luxembourg-near.glb",
+      "bytes": 153504,
+      "triangles": 10835,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -38.74698257446289,
+          0,
+          -54.840023040771484
+        ],
+        "max": [
+          39.113677978515625,
+          51.5,
+          69.05252838134766
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-luxembourg-far.glb",
+      "bytes": 48280,
+      "triangles": 3063,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -38.841068267822266,
+          0,
+          -54.840023040771484
+        ],
+        "max": [
+          39.113677978515625,
+          51.5,
+          69.1180648803711
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-luxembourg/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

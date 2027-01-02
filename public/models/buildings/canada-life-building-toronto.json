@@ -1,0 +1,168 @@
+{
+  "id": "canada-life-building-toronto",
+  "name": "Canada Life Building",
+  "kind": "building",
+  "origin": [
+    -79.3869,
+    43.6518
+  ],
+  "height": 97.5,
+  "padM": 75,
+  "frontageBearing": 73,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -79.3882804,
+          43.6520337
+        ],
+        [
+          -79.3881859,
+          43.6521989
+        ],
+        [
+          -79.3879576,
+          43.6522673
+        ],
+        [
+          -79.3875865,
+          43.6523487
+        ],
+        [
+          -79.3873582,
+          43.6522803
+        ],
+        [
+          -79.3872637,
+          43.6521151
+        ],
+        [
+          -79.387124,
+          43.6518639
+        ],
+        [
+          -79.3870782,
+          43.6517567
+        ],
+        [
+          -79.3870612,
+          43.6517169
+        ],
+        [
+          -79.3869975,
+          43.6515675
+        ],
+        [
+          -79.3869232,
+          43.6513096
+        ],
+        [
+          -79.3870177,
+          43.6511444
+        ],
+        [
+          -79.387246,
+          43.651076
+        ],
+        [
+          -79.387623,
+          43.650991
+        ],
+        [
+          -79.3878513,
+          43.6510594
+        ],
+        [
+          -79.3879458,
+          43.6512246
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -79.3874354,
+        43.6520856
+      ],
+      [
+        -79.3873867,
+        43.6519705
+      ],
+      [
+        -79.3873381,
+        43.6518555
+      ],
+      [
+        -79.3872895,
+        43.6517404
+      ],
+      [
+        -79.3872409,
+        43.6516253
+      ],
+      [
+        -79.3871922,
+        43.6515102
+      ],
+      [
+        -79.3871436,
+        43.6513952
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Beaux-Arts head office of 1931 on University Avenue at Queen Street: a long limestone block with a ten-column colonnade, two lower end wings, stepped stages and a square belfry that carries an open steel weather beacon. Carved ornament is reduced to plain mouldings, and the lettering on the tower is left out. Windows on the light courts and the lane side are estimated; the footbridge over the lane to the newer office block is left out. The beacon is shown white and does not change with the weather. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/canada-life-building-toronto-near.glb",
+      "bytes": 219460,
+      "triangles": 16628,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -85.03881072998047,
+          0,
+          -36.97297668457031
+        ],
+        "max": [
+          -24.440595626831055,
+          97.5,
+          64.58038330078125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/canada-life-building-toronto-far.glb",
+      "bytes": 50260,
+      "triangles": 4376,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -84.16231536865234,
+          0,
+          -36.09648132324219
+        ],
+        "max": [
+          -25.31709098815918,
+          97.5,
+          63.70388412475586
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/canada-life-building-toronto/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

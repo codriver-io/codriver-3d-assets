@@ -1,0 +1,67 @@
+{
+  "id": "tour-to-lyon",
+  "name": "Tour To-Lyon",
+  "kind": "building",
+  "origin": [
+    4.8588,
+    45.7592
+  ],
+  "height": 171,
+  "padM": 66,
+  "frontageBearing": 187,
+  "nearM": 700,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 171 m black glass office tower beside Lyon Part-Dieu station, completed in 2023. The model shows the slab with its floors of folded panes, the ribbed crown, the wider eight-storey base it rises from and the Pullman hotel round its court. The LiDAR predates the tower's completion, so its plan and setbacks are read from photographs. The window module is 1.57 m, slightly coarser than the real one. Signs of the owner and hotel are left out. The ground around falls from about +1 m on the boulevard to -2.6 m on the station side; the model stands on y = 0. The hotel court has no floor of its own. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/tour-to-lyon-near.glb",
+      "bytes": 535000,
+      "triangles": 40191,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -22.75565528869629,
+          0,
+          -58.93938064575195
+        ],
+        "max": [
+          37.913936614990234,
+          171,
+          34.29999923706055
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/tour-to-lyon-far.glb",
+      "bytes": 98220,
+      "triangles": 7615,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -22.75565528869629,
+          0,
+          -58.93938064575195
+        ],
+        "max": [
+          37.913936614990234,
+          171,
+          34.29999923706055
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/tour-to-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

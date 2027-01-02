@@ -1,0 +1,130 @@
+{
+  "id": "casino-de-monte-carlo",
+  "name": "Casino de Monte-Carlo",
+  "kind": "building",
+  "origin": [
+    7.428389,
+    43.739104
+  ],
+  "height": 43,
+  "belowGradeM": 1.5,
+  "padM": 135,
+  "nearM": 800,
+  "frontageBearing": 307,
+  "centre": [
+    -11,
+    12
+  ],
+  "axisDeg": 37,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.4281293,
+          43.739341
+        ],
+        [
+          7.4281888,
+          43.7393085
+        ],
+        [
+          7.4287821,
+          43.7398774
+        ],
+        [
+          7.4290813,
+          43.7401195
+        ],
+        [
+          7.4295182,
+          43.7398817
+        ],
+        [
+          7.4293482,
+          43.7395693
+        ],
+        [
+          7.4287548,
+          43.7390004
+        ],
+        [
+          7.4288342,
+          43.7389571
+        ],
+        [
+          7.4284676,
+          43.7386056
+        ],
+        [
+          7.4277626,
+          43.7389895
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.4278028,
+        43.7387847
+      ],
+      [
+        7.4278552,
+        43.7387344
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Belle Époque casino on its square: a cream front with two golden domes and a clock gable over an iron and glass canopy; towards the sea the opera hall with three great arches, a copper dome and two tall slender towers; and a long wing of gaming rooms with copper roofs. Statues, masks, mosaics and the painted tiles are plain silhouettes and flat colours. Lettering, flags, trees, the café terrace and the garden sculptures are left out. The ground falls almost 5 m towards the sea and along the wing; the storey below the square is left out and the ground is brought up to the walls in the 3D world. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/casino-de-monte-carlo-near.glb",
+      "bytes": 271480,
+      "triangles": 20235,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -51.180442810058594,
+          -4.199999809265137,
+          -104.98268127441406
+        ],
+        "max": [
+          74.5406265258789,
+          43,
+          48.016937255859375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/casino-de-monte-carlo-far.glb",
+      "bytes": 84852,
+      "triangles": 5929,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -51.180442810058594,
+          -4.199999809265137,
+          -104.98268127441406
+        ],
+        "max": [
+          74.5406265258789,
+          43,
+          48.016937255859375
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/casino-de-monte-carlo/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

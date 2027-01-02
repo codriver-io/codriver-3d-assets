@@ -1,0 +1,230 @@
+{
+  "id": "estacao-do-rossio",
+  "name": "Rossio Station",
+  "kind": "building",
+  "origin": [
+    -9.1407475,
+    38.7144437
+  ],
+  "height": 29.6,
+  "padM": 150,
+  "frontageBearing": 56,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -9.1415356,
+          38.7140263
+        ],
+        [
+          -9.1414368,
+          38.7140711
+        ],
+        [
+          -9.1409215,
+          38.7143047
+        ],
+        [
+          -9.1411009,
+          38.7145065
+        ],
+        [
+          -9.1410667,
+          38.7145247
+        ],
+        [
+          -9.1408964,
+          38.7146159
+        ],
+        [
+          -9.1407786,
+          38.714482
+        ],
+        [
+          -9.1407494,
+          38.7144488
+        ],
+        [
+          -9.1407197,
+          38.714415
+        ],
+        [
+          -9.1406376,
+          38.7143217
+        ],
+        [
+          -9.1406006,
+          38.7142796
+        ],
+        [
+          -9.1408019,
+          38.7141702
+        ],
+        [
+          -9.1408617,
+          38.7141433
+        ],
+        [
+          -9.1409822,
+          38.714089
+        ],
+        [
+          -9.1410915,
+          38.714033
+        ],
+        [
+          -9.1412039,
+          38.7139896
+        ],
+        [
+          -9.1414199,
+          38.7138953
+        ],
+        [
+          -9.1414933,
+          38.7139773
+        ]
+      ],
+      [
+        [
+          -9.1421451,
+          38.7151481
+        ],
+        [
+          -9.1421599,
+          38.7151572
+        ],
+        [
+          -9.1425054,
+          38.7148285
+        ],
+        [
+          -9.1426183,
+          38.7147233
+        ],
+        [
+          -9.1421666,
+          38.714433
+        ],
+        [
+          -9.1415356,
+          38.7140263
+        ],
+        [
+          -9.1414368,
+          38.7140711
+        ],
+        [
+          -9.1409215,
+          38.7143047
+        ],
+        [
+          -9.1411009,
+          38.7145065
+        ],
+        [
+          -9.141125,
+          38.7145273
+        ],
+        [
+          -9.1411605,
+          38.7145108
+        ],
+        [
+          -9.1415909,
+          38.7147884
+        ],
+        [
+          -9.1417089,
+          38.7148661
+        ],
+        [
+          -9.1419161,
+          38.7150024
+        ],
+        [
+          -9.1420074,
+          38.7150594
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -9.1409822,
+        38.714089
+      ],
+      [
+        -9.1406006,
+        38.7142796
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "front": 45.4,
+  "floors": [
+    7.2,
+    7.9,
+    19.6
+  ],
+  "cornice": 20.6,
+  "parapet": 22.1,
+  "shed": [
+    17,
+    24,
+    26.2
+  ],
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the entrance on Praça Dom João da Câmara; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Lisbon’s Rossio station of 1890: a Neo-Manueline limestone front with two interlaced horseshoe portals, triple round windows under rich mouldings, an openwork parapet with twisted pinnacles and a small clock turret; behind it the long wing along Calçada do Carmo and the wide train hall on the upper level. No open elevation model of Lisbon was available. The heights of the train hall and its far end are estimates, and the openings of the wing repeat one bay seen on photographs 4 and 5. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/estacao-do-rossio-near.glb",
+      "bytes": 445340,
+      "triangles": 33326,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -162.5157012939453,
+          0,
+          -78.9705810546875
+        ],
+        "max": [
+          13.679959297180176,
+          32.70000076293945,
+          61.90996551513672
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/estacao-do-rossio-far.glb",
+      "bytes": 54068,
+      "triangles": 3509,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -162.5157012939453,
+          0,
+          -78.96146392822266
+        ],
+        "max": [
+          13.679959297180176,
+          32.70000076293945,
+          61.90996551513672
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/estacao-do-rossio/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

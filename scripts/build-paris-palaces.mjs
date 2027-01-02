@@ -23,7 +23,7 @@ for(const [id,spec] of Object.entries(PARIS_PALACES)){
   await writeFile(new URL(`${id}.json`,out),JSON.stringify({id,name:spec.name,origin:spec.origin,authoringFrame:{rotationAboutY:spec.rotation,center:spec.authoringCenter,scaleXZ:spec.scaleXZ},units:'metres',axes:{x:'east',y:'up',z:'south'},
     elevationDatum:'Local y=0 is the entrance plaza plane; terrain placement belongs to the host.',
     orientation:'Geometry is east/up/south. Explicit volumes and open courtyards are fixed in geographic orientation.',
-    license:'CC-BY-4.0',codeLicense:'MIT',attribution:'Codriver / 9570-6198 Québec inc.; geographic placement © OpenStreetMap contributors',
+    license:'CC-BY-4.0',codeLicense:'CC-BY-4.0',attribution:'Codriver / 9570-6198 Québec inc.; geographic placement © OpenStreetMap contributors',
     geographicDataLicense:'ODbL-1.0',geographicDataUrl:'https://www.openstreetmap.org/copyright',...metadata,assets},null,2)+'\n');
   console.log(id,assets);
 }

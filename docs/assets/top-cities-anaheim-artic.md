@@ -15,7 +15,7 @@ Original ARTIC terminal: rising parabolic shell with inflated diamond ETFE panel
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:ARTIC front façade.jpg | EEJCC | CC0 | https://commons.wikimedia.org/wiki/File:ARTIC_front_fa%C3%A7ade.jpg; 2.jpg | File:ARTIC Front.JPG | Samuel Bernstein | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:ARTIC_Front.JPG; 3.jpg | File:New Anaheim Amtrak Station Outside At Night.JPG | ZhengZhou | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:New_Anaheim_Amtrak_Station_Outside_At_Night.JPG
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

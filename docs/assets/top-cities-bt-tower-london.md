@@ -26,7 +26,7 @@ BT Tower in its current bare-gallery configuration: slender glazed shaft, expose
 - [File:1350342 II BT COMMUNICATION TOWER, CLEVELAND MEWS Camden London 20250612 0003.jpg — Tilman2007; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:1350342_II_BT_COMMUNICATION_TOWER,_CLEVELAND_MEWS_Camden_London_20250612_0003.jpg)
 - [File:London - View from London Eye - BT Tower - panoramio.jpg — giggel; CC BY 3.0; comparison only](https://commons.wikimedia.org/wiki/File:London_-_View_from_London_Eye_-_BT_Tower_-_panoramio.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/bt-tower-london/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1409212,51.5202424,-0.1368788,51.5227576.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/bt-tower-london/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-0.1409212,51.5202424,-0.1368788,51.5227576.
 
 ## Dimensions and geographic frame
 

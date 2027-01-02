@@ -1,0 +1,65 @@
+{
+  "id": "gare-de-caen",
+  "name": "Gare de Caen",
+  "kind": "building",
+  "origin": [
+    -0.34789,
+    49.176677
+  ],
+  "height": 15,
+  "padM": 80,
+  "frontageBearing": 157,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 1934 station of Caen: a long pale two-storey bar under a flat roof, a porch of thin concrete piers along the square, and a tall hall whose bowed front is made of dark metal fins. The canopies over the platforms, the bus station to the east and the older offices to the west stay with the map. The lettering, the operator's sign and the clocks are left out. The heights are measured; the pier spacing and the fins are counted and estimated from photographs. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-caen-near.glb",
+      "bytes": 57552,
+      "triangles": 3007,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -42.141624450683594,
+          -0.6000000238418579,
+          -0.654883086681366
+        ],
+        "max": [
+          78.91173553466797,
+          15.149999618530273,
+          58.099918365478516
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-caen-far.glb",
+      "bytes": 23744,
+      "triangles": 961,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -42.141624450683594,
+          -0.6000000238418579,
+          -0.654883086681366
+        ],
+        "max": [
+          78.91173553466797,
+          15.149999618530273,
+          58.099918365478516
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-caen/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

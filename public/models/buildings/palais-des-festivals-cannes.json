@@ -1,0 +1,147 @@
+{
+  "id": "palais-des-festivals-cannes",
+  "name": "Palais des Festivals et des Congrès",
+  "kind": "building",
+  "origin": [
+    7.017,
+    43.5505
+  ],
+  "height": 25.9,
+  "padM": 75,
+  "nearM": 700,
+  "frontageBearing": 65,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.0168389,
+          43.551021
+        ],
+        [
+          7.0168761,
+          43.5512815
+        ],
+        [
+          7.0171735,
+          43.5512995
+        ],
+        [
+          7.0172479,
+          43.5512546
+        ],
+        [
+          7.0175825,
+          43.5512276
+        ],
+        [
+          7.01788,
+          43.5511558
+        ],
+        [
+          7.0179916,
+          43.5512276
+        ],
+        [
+          7.018289,
+          43.5511019
+        ],
+        [
+          7.0185369,
+          43.5509492
+        ],
+        [
+          7.01876,
+          43.550482
+        ],
+        [
+          7.0185121,
+          43.5503024
+        ],
+        [
+          7.0181651,
+          43.5501766
+        ],
+        [
+          7.0176693,
+          43.5501137
+        ],
+        [
+          7.0175206,
+          43.5500778
+        ],
+        [
+          7.0171239,
+          43.5500688
+        ],
+        [
+          7.0169628,
+          43.5502485
+        ],
+        [
+          7.0169504,
+          43.5505359
+        ],
+        [
+          7.0168389,
+          43.5507695
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The festival palace of Cannes, opened in 1982 and re-clad in white in the 2010s: a white auditorium wedge with a leaning panel over the red-carpet stairs and a tall blue glass box beside them, a second leaning slab over the wide steps on the boulevard, a leaning wing at the corner, and a block of deep white decks on splayed legs over the harbour. The posters that cover the front during events, all lettering, the plants on the terraces and the roof machinery in detail are left out. The footbridge to the Rotonde Lérins and the Rotonde itself are not part of the model. The ground floor of the harbour side is simplified. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-des-festivals-cannes-near.glb",
+      "bytes": 92560,
+      "triangles": 6016,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -6.800000190734863,
+          0,
+          -82.56043243408203
+        ],
+        "max": [
+          127.36448669433594,
+          26.100000381469727,
+          41.672054290771484
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-des-festivals-cannes-far.glb",
+      "bytes": 66640,
+      "triangles": 4208,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -6.800000190734863,
+          0,
+          -82.84064483642578
+        ],
+        "max": [
+          127.69833374023438,
+          25.850000381469727,
+          41.672054290771484
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-des-festivals-cannes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

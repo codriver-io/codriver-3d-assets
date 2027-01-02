@@ -10,7 +10,7 @@ Schickhardt’s Renaissance Protestant hall: long limestone rectangle, rhythm of
 - [7.jpg | File:Temple Saint-Martin 0007.jpg | Arnaud 25 | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Temple_Saint-Martin_0007.jpg)
 - [8.jpg | File:Porte latérale du temple saint Martin.jpg | Espirat | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Porte_lat%C3%A9rale_du_temple_saint_Martin.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

@@ -42,7 +42,7 @@ Origin 4.901222425,52.376375613; +X east/+Y up/+Z south, y=0 local exterior grad
 - [File:AMSTERDAM HOLLAND APRIL 2013 (8711705082).jpg — calflier001 — CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:AMSTERDAM_HOLLAND_APRIL_2013_(8711705082).jpg)
 - [File:OudezijdsKolkAmsterdam.jpg — Massimo Catarinella — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:OudezijdsKolkAmsterdam.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

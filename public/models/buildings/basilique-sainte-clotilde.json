@@ -1,0 +1,71 @@
+{
+  "id": "basilique-sainte-clotilde",
+  "name": "Basilique Sainte-Clotilde",
+  "kind": "building",
+  "origin": [
+    2.31925,
+    48.85845
+  ],
+  "height": 66.7,
+  "padM": 16,
+  "nearM": 800,
+  "frontageBearing": 27,
+  "centre": [
+    14.5,
+    -23
+  ],
+  "axisDeg": 27,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The first large neo-Gothic church of Paris (François-Christian Gau and Théodore Ballu, 1846–1857): three deep porches under steep gables, a rose, two openwork spires, flying-buttressed nave and a ring of chapels behind the choir. Tracery, crockets and the many statues are thinned to the ones that read from the square. The square and its trees stay with the base map. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-sainte-clotilde-near.glb",
+      "bytes": 155440,
+      "triangles": 11319,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -36.83775329589844,
+          0,
+          -31.046234130859375
+        ],
+        "max": [
+          26.300960540771484,
+          66.69999694824219,
+          58.14282989501953
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-sainte-clotilde-far.glb",
+      "bytes": 45496,
+      "triangles": 3285,
+      "drawCalls": 3,
+      "bounds": {
+        "min": [
+          -36.83775329589844,
+          0,
+          -30.755382537841797
+        ],
+        "max": [
+          26.05381202697754,
+          66.5999984741211,
+          58.14282989501953
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-sainte-clotilde/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

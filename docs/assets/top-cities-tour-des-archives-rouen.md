@@ -10,7 +10,7 @@ Archive tower on the left bank of Rouen: a slender rectangular concrete shaft, r
 - [3.jpg | File:Seine et tour des Archives nuit Rouen.JPG | Giogo | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Seine_et_tour_des_Archives_nuit_Rouen.JPG)
 - [4.jpg | File:Vue Tour des Archives.JPG | Giogo | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Vue_Tour_des_Archives.JPG)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

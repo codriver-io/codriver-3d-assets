@@ -1,0 +1,379 @@
+{
+  "id": "stade-marcel-michelin",
+  "name": "Stade Marcel-Michelin",
+  "kind": "building",
+  "origin": [
+    3.106133,
+    45.789363
+  ],
+  "height": 39,
+  "padM": 104,
+  "frontageBearing": 215,
+  "nearM": 700,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.1050814,
+          45.7897145
+        ],
+        [
+          3.1050908,
+          45.7897304
+        ],
+        [
+          3.105153,
+          45.7897946
+        ],
+        [
+          3.1052152,
+          45.7898588
+        ],
+        [
+          3.1052773,
+          45.7899231
+        ],
+        [
+          3.1053056,
+          45.7899426
+        ],
+        [
+          3.105312,
+          45.789947
+        ],
+        [
+          3.1053669,
+          45.7899788
+        ],
+        [
+          3.1054389,
+          45.7900148
+        ],
+        [
+          3.1055103,
+          45.7900447
+        ],
+        [
+          3.1055455,
+          45.7900574
+        ],
+        [
+          3.1056054,
+          45.7900765
+        ],
+        [
+          3.105649,
+          45.7900894
+        ],
+        [
+          3.1056768,
+          45.7900972
+        ],
+        [
+          3.1057432,
+          45.7901113
+        ],
+        [
+          3.1058091,
+          45.7901242
+        ],
+        [
+          3.1058282,
+          45.7901272
+        ],
+        [
+          3.1058766,
+          45.7901337
+        ],
+        [
+          3.1058965,
+          45.7901362
+        ],
+        [
+          3.1059692,
+          45.7901445
+        ],
+        [
+          3.1060392,
+          45.7901485
+        ],
+        [
+          3.1060844,
+          45.7901492
+        ],
+        [
+          3.1061378,
+          45.7901491
+        ],
+        [
+          3.1061698,
+          45.7901483
+        ],
+        [
+          3.1062344,
+          45.7901442
+        ],
+        [
+          3.1063078,
+          45.7901378
+        ],
+        [
+          3.1064277,
+          45.7901247
+        ],
+        [
+          3.1065475,
+          45.7901116
+        ],
+        [
+          3.1066674,
+          45.7900985
+        ],
+        [
+          3.1067873,
+          45.7900854
+        ],
+        [
+          3.1068195,
+          45.7900629
+        ],
+        [
+          3.1068497,
+          45.7899728
+        ],
+        [
+          3.1068799,
+          45.7898827
+        ],
+        [
+          3.1069101,
+          45.7897927
+        ],
+        [
+          3.1069403,
+          45.7897026
+        ],
+        [
+          3.1069706,
+          45.7896125
+        ],
+        [
+          3.1070008,
+          45.7895224
+        ],
+        [
+          3.107031,
+          45.7894323
+        ],
+        [
+          3.1070612,
+          45.7893423
+        ],
+        [
+          3.1070914,
+          45.7892522
+        ],
+        [
+          3.1071216,
+          45.7891621
+        ],
+        [
+          3.1071316,
+          45.7891322
+        ],
+        [
+          3.1071568,
+          45.789057
+        ],
+        [
+          3.1071819,
+          45.7889818
+        ],
+        [
+          3.1071725,
+          45.7889659
+        ],
+        [
+          3.1070807,
+          45.7888988
+        ],
+        [
+          3.1069889,
+          45.7888317
+        ],
+        [
+          3.1068734,
+          45.7887615
+        ],
+        [
+          3.1067579,
+          45.7886912
+        ],
+        [
+          3.1066809,
+          45.7886571
+        ],
+        [
+          3.1065912,
+          45.7886246
+        ],
+        [
+          3.1065684,
+          45.788618
+        ],
+        [
+          3.1064659,
+          45.7885893
+        ],
+        [
+          3.106404,
+          45.7885755
+        ],
+        [
+          3.1062794,
+          45.7885565
+        ],
+        [
+          3.1061699,
+          45.7885478
+        ],
+        [
+          3.1060501,
+          45.7885475
+        ],
+        [
+          3.1059588,
+          45.7885526
+        ],
+        [
+          3.1058668,
+          45.7885698
+        ],
+        [
+          3.1057501,
+          45.7885932
+        ],
+        [
+          3.1056466,
+          45.7886208
+        ],
+        [
+          3.1055431,
+          45.7886484
+        ],
+        [
+          3.1055203,
+          45.788655
+        ],
+        [
+          3.1054233,
+          45.7887445
+        ],
+        [
+          3.1054086,
+          45.7887753
+        ],
+        [
+          3.1053781,
+          45.7888628
+        ],
+        [
+          3.1053476,
+          45.7889503
+        ],
+        [
+          3.1053171,
+          45.7890378
+        ],
+        [
+          3.1052866,
+          45.7891253
+        ],
+        [
+          3.1052573,
+          45.7892094
+        ],
+        [
+          3.105228,
+          45.7892935
+        ],
+        [
+          3.1051986,
+          45.7893777
+        ],
+        [
+          3.1051693,
+          45.7894618
+        ],
+        [
+          3.10514,
+          45.7895459
+        ],
+        [
+          3.1051107,
+          45.78963
+        ],
+        [
+          3.105083,
+          45.7897096
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The home ground of the rugby club ASM Clermont Auvergne, opened in 1911 and rebuilt stand by stand. The model shows the straight east and west stands, the curved north stand and the curved south building with its glazed boxes, their roofs, rows of seats and stair bays, the white tubular frames outside, the pitch with its goals and four floodlight masts. The outside of the west stand and of the south building is in no photograph found, so their walls are guesses in the style of the rest. The architects of the stands were not found. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stade-marcel-michelin-near.glb",
+      "bytes": 199192,
+      "triangles": 13432,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -79.7280044555664,
+          -0.046495165675878525,
+          -88.23033905029297
+        ],
+        "max": [
+          80.21105194091797,
+          39,
+          89.66490936279297
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stade-marcel-michelin-far.glb",
+      "bytes": 76188,
+      "triangles": 4312,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -79.42009735107422,
+          -0.014186961576342583,
+          -88.3760757446289
+        ],
+        "max": [
+          80.34835815429688,
+          39,
+          89.66490936279297
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stade-marcel-michelin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

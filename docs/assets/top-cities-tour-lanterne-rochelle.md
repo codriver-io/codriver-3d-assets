@@ -15,7 +15,7 @@ Origin [-1.1571191, 46.15578515], real metres +X east/+Y up/+Z south. Local y=0 
 - [File:La Tour de la Lanterne (4).JPG — Jean-Pierre Bazard Jpbazard, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:La_Tour_de_la_Lanterne_(4).JPG)
 - [File:Tour Lanterne août 2015 La Rochelle Charente Maritime.jpg — Jebulon, CC0](https://commons.wikimedia.org/wiki/File:Tour_Lanterne_ao%C3%BBt_2015_La_Rochelle_Charente_Maritime.jpg)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

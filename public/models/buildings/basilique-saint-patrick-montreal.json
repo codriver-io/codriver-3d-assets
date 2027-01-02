@@ -1,0 +1,65 @@
+{
+  "id": "basilique-saint-patrick-montreal",
+  "name": "St. Patrick's Basilica",
+  "kind": "building",
+  "origin": [
+    -73.56483,
+    45.50354
+  ],
+  "height": 69,
+  "padM": 46,
+  "frontageBearing": 115,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Montréal's Irish Catholic basilica of 1843–1847 by Pierre-Louis Morin and Félix Martin: grey limestone Gothic Revival with a single front tower and copper spire, two slate-capped turrets, a rose window over a gabled portal, and buttressed walls with tall lancets under a long dark metal roof.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-saint-patrick-montreal-near.glb",
+      "bytes": 158724,
+      "triangles": 10694,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -36.178001403808594,
+          0,
+          -27.656509399414062
+        ],
+        "max": [
+          35.94697570800781,
+          69,
+          27.46946907043457
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-saint-patrick-montreal-far.glb",
+      "bytes": 61316,
+      "triangles": 3546,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -36.00380325317383,
+          0,
+          -27.469446182250977
+        ],
+        "max": [
+          35.78962707519531,
+          69,
+          27.282405853271484
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-saint-patrick-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

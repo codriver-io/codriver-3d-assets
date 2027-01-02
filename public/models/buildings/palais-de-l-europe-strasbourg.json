@@ -1,0 +1,265 @@
+{
+  "id": "palais-de-l-europe-strasbourg",
+  "name": "Palais de l’Europe",
+  "kind": "building",
+  "origin": [
+    7.771882,
+    48.594889
+  ],
+  "height": 30.2,
+  "padM": 86,
+  "frontageBearing": 222.5,
+  "belowGradeM": 1,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          7.7707304,
+          48.5948535
+        ],
+        [
+          7.7707404,
+          48.5948694
+        ],
+        [
+          7.7708473,
+          48.5949465
+        ],
+        [
+          7.7709542,
+          48.5950237
+        ],
+        [
+          7.7710611,
+          48.5951009
+        ],
+        [
+          7.771168,
+          48.595178
+        ],
+        [
+          7.7712749,
+          48.5952552
+        ],
+        [
+          7.7713818,
+          48.5953323
+        ],
+        [
+          7.7714887,
+          48.5954095
+        ],
+        [
+          7.7715956,
+          48.5954867
+        ],
+        [
+          7.7717025,
+          48.5955638
+        ],
+        [
+          7.7718094,
+          48.595641
+        ],
+        [
+          7.7718574,
+          48.595641
+        ],
+        [
+          7.7719736,
+          48.5955706
+        ],
+        [
+          7.7720897,
+          48.5955002
+        ],
+        [
+          7.7722059,
+          48.5954298
+        ],
+        [
+          7.7723221,
+          48.5953594
+        ],
+        [
+          7.7724382,
+          48.595289
+        ],
+        [
+          7.7725544,
+          48.5952186
+        ],
+        [
+          7.7726705,
+          48.5951482
+        ],
+        [
+          7.7727867,
+          48.5950778
+        ],
+        [
+          7.7729029,
+          48.5950074
+        ],
+        [
+          7.773019,
+          48.594937
+        ],
+        [
+          7.773019,
+          48.5949052
+        ],
+        [
+          7.7729093,
+          48.5948194
+        ],
+        [
+          7.7727996,
+          48.5947336
+        ],
+        [
+          7.7726899,
+          48.5946478
+        ],
+        [
+          7.7725803,
+          48.594562
+        ],
+        [
+          7.7724706,
+          48.5944762
+        ],
+        [
+          7.7723609,
+          48.5943903
+        ],
+        [
+          7.7722512,
+          48.5943045
+        ],
+        [
+          7.7721415,
+          48.5942187
+        ],
+        [
+          7.7720314,
+          48.5941392
+        ],
+        [
+          7.7720074,
+          48.5941326
+        ],
+        [
+          7.7718922,
+          48.5941293
+        ],
+        [
+          7.7718682,
+          48.5941359
+        ],
+        [
+          7.7717113,
+          48.5941822
+        ],
+        [
+          7.7715545,
+          48.5942285
+        ],
+        [
+          7.7714143,
+          48.5943135
+        ],
+        [
+          7.771302,
+          48.5944009
+        ],
+        [
+          7.7711897,
+          48.5944882
+        ],
+        [
+          7.7710773,
+          48.5945756
+        ],
+        [
+          7.770965,
+          48.5946629
+        ],
+        [
+          7.7708527,
+          48.5947503
+        ],
+        [
+          7.7707404,
+          48.5948376
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        7.7710577,
+        48.59456
+      ],
+      [
+        7.7715818,
+        48.5941937
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The square main building only; the forecourt, flags, lawns and neighbouring Council of Europe buildings stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/palais-de-l-europe-strasbourg-near.glb",
+      "bytes": 234776,
+      "triangles": 16581,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -82.79403686523438,
+          -0.800000011920929,
+          -82.79403686523438
+        ],
+        "max": [
+          82.79403686523438,
+          30.850000381469727,
+          82.20356750488281
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/palais-de-l-europe-strasbourg-far.glb",
+      "bytes": 66028,
+      "triangles": 4140,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -82.79403686523438,
+          -0.800000011920929,
+          -82.79403686523438
+        ],
+        "max": [
+          82.79403686523438,
+          30.200000762939453,
+          82.1085205078125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/palais-de-l-europe-strasbourg/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

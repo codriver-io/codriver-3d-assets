@@ -9,7 +9,7 @@ Reconstructed 1947 square stone watchtower, narrow slit openings, projecting cor
 - [2.jpg | Fichier:2016-04 Tour de la Miotte circumpolar 08.jpg | 0x010C | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:2016-04_Tour_de_la_Miotte_circumpolar_08.jpg)
 - [3.jpg | Fichier:2013-Fort de la Miotte 06.JPG | Bourgeois.A | CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:2013-Fort_de_la_Miotte_06.JPG)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

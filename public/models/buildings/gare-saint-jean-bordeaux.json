@@ -1,0 +1,66 @@
+{
+  "id": "gare-saint-jean-bordeaux",
+  "name": "Gare Saint-Jean",
+  "kind": "building",
+  "origin": [
+    -0.5565,
+    44.8259
+  ],
+  "height": 27.5,
+  "padM": 60,
+  "nearM": 750,
+  "frontageBearing": 285,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Bordeaux’s main station, opened in 1898: a long pale limestone front with a central departures hall of nine tall arched windows under a steep slate roof with a clock, a glass marquise, two hotel-like pavilions with mansard roofs, low wings, and behind them one iron and glass train shed 298 m long and 56 m wide. The carved figures, pilaster capitals, station lettering and the platforms inside the shed are left out. The low glass roof over the tram stop, the free-standing platform canopies and the Belcier hall across the tracks are not part of the model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-saint-jean-bordeaux-near.glb",
+      "bytes": 141832,
+      "triangles": 10024,
+      "drawCalls": 12,
+      "bounds": {
+        "min": [
+          -32.92885208129883,
+          0,
+          -150.33236694335938
+        ],
+        "max": [
+          123.11629486083984,
+          27.34000015258789,
+          165.76751708984375
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-saint-jean-bordeaux-far.glb",
+      "bytes": 57276,
+      "triangles": 3802,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -32.92885208129883,
+          0,
+          -150.33236694335938
+        ],
+        "max": [
+          123.11629486083984,
+          27.100000381469727,
+          165.76751708984375
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-saint-jean-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

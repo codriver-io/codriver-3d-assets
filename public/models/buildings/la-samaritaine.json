@@ -1,0 +1,66 @@
+{
+  "id": "la-samaritaine",
+  "name": "La Samaritaine",
+  "kind": "building",
+  "origin": [
+    2.34253,
+    48.85947
+  ],
+  "height": 39.5,
+  "padM": 100,
+  "frontageBearing": 196,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Paris department store by the Pont Neuf: Henri Sauvage’s cream Art Deco front of 1928 on the Seine with its stepped terraces and rounded corner pavilions, Frantz Jourdain’s steel-and-glass store of 1910 behind it with yellow mosaic piers, zinc mansard and glass hall roof, and across rue Baillet the rippled glass front on rue de Rivoli (SANAA, 2021). All lettering is left off: the name panels are blank mosaic and the river garland carries no letters. Art Nouveau foliage, enamel motifs, ironwork and balcony mouldings are reduced to flat colour and simple shapes. The interior, the hall’s frieze and the roof gardens are not modelled; the rue Baillet and rear faces of the Rivoli block are plain. The store’s west and north faces repeat the east front’s system, and the place of its raised central bay is estimated. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/la-samaritaine-near.glb",
+      "bytes": 355936,
+      "triangles": 27844,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -56.0733642578125,
+          0,
+          -89.18876647949219
+        ],
+        "max": [
+          53.89620590209961,
+          45,
+          86.88982391357422
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/la-samaritaine-far.glb",
+      "bytes": 122864,
+      "triangles": 9662,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -56.0733642578125,
+          0,
+          -89.49298858642578
+        ],
+        "max": [
+          54.222713470458984,
+          45,
+          86.88982391357422
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/la-samaritaine/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

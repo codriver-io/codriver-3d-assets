@@ -1,0 +1,127 @@
+{
+  "id": "chateau-de-pau",
+  "name": "Château de Pau",
+  "kind": "building",
+  "origin": [
+    -0.375555,
+    43.294792
+  ],
+  "height": 39,
+  "padM": 60,
+  "frontageBearing": 75,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -0.376096,
+          43.2949999
+        ],
+        [
+          -0.37588,
+          43.2950942
+        ],
+        [
+          -0.375787,
+          43.2951135
+        ],
+        [
+          -0.3751101,
+          43.2950679
+        ],
+        [
+          -0.3750154,
+          43.2950585
+        ],
+        [
+          -0.3749624,
+          43.2945759
+        ],
+        [
+          -0.3750318,
+          43.294496
+        ],
+        [
+          -0.3755016,
+          43.2945496
+        ],
+        [
+          -0.3756453,
+          43.2945891
+        ],
+        [
+          -0.3760526,
+          43.2947168
+        ],
+        [
+          -0.3761649,
+          43.2947602
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -0.375071,
+        43.294969
+      ],
+      [
+        -0.375007,
+        43.294796
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The castle proper; the moat bridge, terrace gardens and the Tour de la Monnaie below stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chateau-de-pau-near.glb",
+      "bytes": 264088,
+      "triangles": 19114,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -48.138763427734375,
+          -1,
+          -31.707164764404297
+        ],
+        "max": [
+          44.20772171020508,
+          39,
+          29.857019424438477
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chateau-de-pau-far.glb",
+      "bytes": 64892,
+      "triangles": 4558,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -48.138763427734375,
+          -1,
+          -31.707164764404297
+        ],
+        "max": [
+          44.19251251220703,
+          39,
+          29.857019424438477
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chateau-de-pau/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

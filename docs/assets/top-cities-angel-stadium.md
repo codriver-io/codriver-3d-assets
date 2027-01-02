@@ -16,7 +16,7 @@ Open asymmetrical baseball bowl, three stepped seating decks, pale outer concour
 
 Original editable procedural geometry created for Codriver, 2026-11-10. No scans, imported meshes, textures, logos or lettering. OSM main API extracts used as an explicit fallback after broad serialized Overpass queries timed out. Geographic data © OpenStreetMap contributors, ODbL-1.0. Photo references are comparison-only and remain in ignored tmp. 1.jpg | File:Angel Stadium, home of the Los Angeles Angels.jpg | Quintin Soloviev | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Angel_Stadium,_home_of_the_Los_Angeles_Angels.jpg; 2.jpg | File:Angelstadiumpano2019.jpg | CrispyCream27 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Angelstadiumpano2019.jpg; 3.jpg | File:Angelstadiumfront2021.jpg | Troutfarm27 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Angelstadiumfront2021.jpg; 4.jpg | File:Angelstadiumrockpile.jpg | Ken Lund | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Angelstadiumrockpile.jpg
 
-Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source/docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
+Photos are viewed only for comparison, never committed, traced or embedded in exports. Original procedural geometry uses real metres and no textures, logos, lettering, third-party meshes or surveyed terrain. Source CC BY 4.0, docs MIT; original models CC BY 4.0; geographic data ODbL 1.0. No contributor or license acceptance is made by this task.
 
 ## Dimensions and construction
 

@@ -1,0 +1,190 @@
+{
+  "id": "chapelle-bon-secours-montreal",
+  "name": "Chapelle Notre-Dame-de-Bon-Secours",
+  "kind": "building",
+  "origin": [
+    -73.55106,
+    45.50982
+  ],
+  "height": 37,
+  "padM": 30,
+  "frontageBearing": 286,
+  "axisDeg": 16.1,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -73.5512806,
+          45.5099454
+        ],
+        [
+          -73.5512965,
+          45.5098896
+        ],
+        [
+          -73.5513032,
+          45.509891
+        ],
+        [
+          -73.5513277,
+          45.5098285
+        ],
+        [
+          -73.5513182,
+          45.5098262
+        ],
+        [
+          -73.5513407,
+          45.5097767
+        ],
+        [
+          -73.5513018,
+          45.5097682
+        ],
+        [
+          -73.5513001,
+          45.5097729
+        ],
+        [
+          -73.5510302,
+          45.5097181
+        ],
+        [
+          -73.5510434,
+          45.5096929
+        ],
+        [
+          -73.5509179,
+          45.5096674
+        ],
+        [
+          -73.5508932,
+          45.5096693
+        ],
+        [
+          -73.5508507,
+          45.5097544
+        ],
+        [
+          -73.5508383,
+          45.509756
+        ],
+        [
+          -73.5508297,
+          45.5097624
+        ],
+        [
+          -73.5508254,
+          45.5097698
+        ],
+        [
+          -73.5508217,
+          45.5097808
+        ],
+        [
+          -73.5508245,
+          45.5097903
+        ],
+        [
+          -73.5508295,
+          45.5097971
+        ],
+        [
+          -73.5507838,
+          45.5098825
+        ],
+        [
+          -73.550799,
+          45.5098869
+        ],
+        [
+          -73.5507763,
+          45.5099108
+        ],
+        [
+          -73.550951,
+          45.5099547
+        ],
+        [
+          -73.5509618,
+          45.5099575
+        ],
+        [
+          -73.5509888,
+          45.5098973
+        ],
+        [
+          -73.5511845,
+          45.5099371
+        ],
+        [
+          -73.551187,
+          45.509953
+        ],
+        [
+          -73.55126,
+          45.5099659
+        ],
+        [
+          -73.5512806,
+          45.5099454
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Old Montréal’s sailors’ chapel of 1771, remodelled in 1885–1892: a stone front on rue Saint-Paul with a copper-green lantern spire and two turrets, and a harbour-side chevet with a wooden gallery, a tiered tower and the Virgin with outstretched arms.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/chapelle-bon-secours-montreal-near.glb",
+      "bytes": 149184,
+      "triangles": 10045,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -22.62710189819336,
+          0,
+          -15.383934020996094
+        ],
+        "max": [
+          22.330780029296875,
+          37,
+          17.256011962890625
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/chapelle-bon-secours-montreal-far.glb",
+      "bytes": 76036,
+      "triangles": 4973,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -22.62710189819336,
+          0,
+          -15.383934020996094
+        ],
+        "max": [
+          22.330780029296875,
+          37,
+          17.256011962890625
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/chapelle-bon-secours-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

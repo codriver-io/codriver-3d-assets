@@ -13,7 +13,7 @@
 
 Exterior photographs verified: Joe Mabel, Comerica Bank Tower 01, CC BY-SA 3.0; Justin Cozart, Comerica Bank Tower, CC BY 2.0; Michael Barera, View of Comerica Bank Tower from Reunion Tower August 2015 22, CC BY-SA 4.0. All show the present architectural exterior; older tenant naming is omitted.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/comerica-bank-tower/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/comerica-bank-tower/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

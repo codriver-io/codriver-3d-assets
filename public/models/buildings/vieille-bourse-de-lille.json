@@ -1,0 +1,65 @@
+{
+  "id": "vieille-bourse-de-lille",
+  "name": "Vieille Bourse de Lille",
+  "kind": "building",
+  "origin": [
+    3.06428,
+    50.63705
+  ],
+  "height": 29,
+  "padM": 28,
+  "frontageBearing": 233,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The old exchange of 1653 between the Grand-Place and the Place du Théâtre: a ring of merchants’ houses in red brick and golden carved stone round an arcaded court, with red dormers and a small brick and lead campanile. Garlands, masks, caryatids, shop signs and café terraces are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/vieille-bourse-de-lille-near.glb",
+      "bytes": 236224,
+      "triangles": 16643,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -27.17150115966797,
+          0,
+          -26.432479858398438
+        ],
+        "max": [
+          27.249427795410156,
+          29,
+          26.87285041809082
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/vieille-bourse-de-lille-far.glb",
+      "bytes": 51508,
+      "triangles": 3335,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -27.17150115966797,
+          0,
+          -26.432479858398438
+        ],
+        "max": [
+          27.249427795410156,
+          29,
+          26.87285041809082
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/vieille-bourse-de-lille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

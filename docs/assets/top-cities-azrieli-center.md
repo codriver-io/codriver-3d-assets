@@ -13,7 +13,7 @@ The original three Azrieli towers: a 187 m circular shaft, 169 m triangular pris
 - [File:Sarona CBD 01.jpg | Ynhockey | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Sarona_CBD_01.jpg)
 - [Azrieli Group operator: three heights and floor counts](https://azrieligroup.com/properties/azrieli-towers-tel-aviv/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/azrieli-center/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/azrieli-center/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

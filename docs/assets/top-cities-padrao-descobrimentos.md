@@ -15,7 +15,7 @@ Original procedural exterior of the Padrão dos Descobrimentos: a 52 m central s
 - [File:Pedro Nunes April 2009-1a.jpg — Alvesgaspar; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Pedro_Nunes_April_2009-1a.jpg)
 - [File:Padrão Descobrimentos May 2010-2.jpg — Alvesgaspar; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_Descobrimentos_May_2010-2.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

@@ -1,0 +1,168 @@
+{
+  "id": "gare-de-valenciennes",
+  "name": "Gare de Valenciennes",
+  "kind": "building",
+  "origin": [
+    3.5167,
+    50.3636
+  ],
+  "height": 38,
+  "padM": 80,
+  "frontageBearing": 107,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.5164189,
+          50.362868
+        ],
+        [
+          3.5165846,
+          50.3632123
+        ],
+        [
+          3.5168549,
+          50.363771
+        ],
+        [
+          3.5169621,
+          50.3639373
+        ],
+        [
+          3.517221,
+          50.3640061
+        ],
+        [
+          3.517493,
+          50.3639521
+        ],
+        [
+          3.5177519,
+          50.3638833
+        ],
+        [
+          3.5178591,
+          50.363717
+        ],
+        [
+          3.5176281,
+          50.362694
+        ],
+        [
+          3.5175209,
+          50.3625277
+        ],
+        [
+          3.517262,
+          50.3624589
+        ],
+        [
+          3.517168,
+          50.3624569
+        ],
+        [
+          3.517076,
+          50.3624779
+        ],
+        [
+          3.5168171,
+          50.3625467
+        ],
+        [
+          3.5165731,
+          50.3626427
+        ],
+        [
+          3.5165261,
+          50.3627017
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.517393,
+        50.3627217
+      ],
+      [
+        3.517388,
+        50.3627113
+      ],
+      [
+        3.5173831,
+        50.3627009
+      ],
+      [
+        3.5173781,
+        50.3626905
+      ],
+      [
+        3.5173732,
+        50.3626801
+      ],
+      [
+        3.5173682,
+        50.3626697
+      ],
+      [
+        3.5173633,
+        50.3626593
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The Flemish-revival station of 1909: a great arched hall in brick and pale stone under a high slate roof, round corner turrets, a clock gable with an open metal belfry behind it, glazed low wings and a tall-roofed house at either end. The station name, the buffet sign, operator signs, flags, tracks, platform canopies and wires are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-valenciennes-near.glb",
+      "bytes": 254428,
+      "triangles": 18382,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          5.543283462524414,
+          0,
+          -19.57295799255371
+        ],
+        "max": [
+          56.61708450317383,
+          38.04999923706055,
+          94.7456283569336
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-valenciennes-far.glb",
+      "bytes": 54384,
+      "triangles": 3456,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          5.543283462524414,
+          0,
+          -19.57295799255371
+        ],
+        "max": [
+          56.61708450317383,
+          38.04999923706055,
+          94.7456283569336
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-valenciennes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

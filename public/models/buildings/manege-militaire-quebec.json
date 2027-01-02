@@ -1,0 +1,164 @@
+{
+  "id": "manege-militaire-quebec",
+  "name": "Voltigeurs de Québec Armoury",
+  "kind": "building",
+  "origin": [
+    -71.214,
+    46.8063
+  ],
+  "height": 29.6,
+  "padM": 75,
+  "frontageBearing": 320,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.2150756,
+          46.8061049
+        ],
+        [
+          -71.2149757,
+          46.8062701
+        ],
+        [
+          -71.2136612,
+          46.8070352
+        ],
+        [
+          -71.2134199,
+          46.8071036
+        ],
+        [
+          -71.2131786,
+          46.8070352
+        ],
+        [
+          -71.2128251,
+          46.8067111
+        ],
+        [
+          -71.2127252,
+          46.8065459
+        ],
+        [
+          -71.2128251,
+          46.8063807
+        ],
+        [
+          -71.2129948,
+          46.8062806
+        ],
+        [
+          -71.2131861,
+          46.8061678
+        ],
+        [
+          -71.2140667,
+          46.805757
+        ],
+        [
+          -71.214308,
+          46.8056886
+        ],
+        [
+          -71.2145542,
+          46.8057303
+        ],
+        [
+          -71.2147955,
+          46.8057987
+        ],
+        [
+          -71.2149757,
+          46.8059397
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -71.2147148,
+        46.8062201
+      ],
+      [
+        -71.2145259,
+        46.8063286
+      ],
+      [
+        -71.2143371,
+        46.806437
+      ],
+      [
+        -71.2141483,
+        46.8065455
+      ],
+      [
+        -71.2139595,
+        46.8066539
+      ],
+      [
+        -71.2137706,
+        46.8067624
+      ],
+      [
+        -71.2135818,
+        46.8068708
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Drill hall of 1887 beside the Plains of Abraham, burnt in 2008 and rebuilt in 2018: a long front of dark and pale stone with white dormers, a steep dark roof with an iron cresting, and a gate between two round turrets with tall cone roofs. The mixed dark and pale stonework is one plain tone. The two outer wings are simplified from the laser survey and two building-site photographs. The new flat-roofed block at the west end is not on the map and is left out. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/manege-militaire-quebec-near.glb",
+      "bytes": 217240,
+      "triangles": 15080,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -56.26961898803711,
+          -1,
+          -63.34946060180664
+        ],
+        "max": [
+          74.81304931640625,
+          29.600000381469727,
+          51.270259857177734
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/manege-militaire-quebec-far.glb",
+      "bytes": 67828,
+      "triangles": 4180,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -56.26961898803711,
+          -1,
+          -63.34376525878906
+        ],
+        "max": [
+          74.8618392944336,
+          29.600000381469727,
+          51.05881118774414
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/manege-militaire-quebec/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

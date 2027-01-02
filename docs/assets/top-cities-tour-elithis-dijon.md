@@ -10,7 +10,7 @@ Rounded Dijon energy tower with a separate copper sun screen, horizontal glazed 
 - [8.jpg | © Olivier Dancy / Arte Charpentier; all rights reserved, comparison only](https://www.arte-charpentier.com/wp-content/uploads/2021/10/image-principale-Dijon-Elithis-%C2%A9-Olivier-Dancy-39.jpg)
 - [9.jpg | © Olivier Dancy / Arte Charpentier; all rights reserved, comparison only](https://www.arte-charpentier.com/wp-content/uploads/2021/10/Dijon-Elithis-%C2%A9-Olivier-Dancy-23.jpg)
 
-Photos are local comparison only, no images or textures ship. Original code/docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
+Photos are local comparison only, no images or textures ship. Original code CC BY 4.0, docs MIT, model CC BY 4.0, OSM-derived geography ODbL 1.0. No contributor agreement accepted or invented.
 
 ## Frame and dimensions
 

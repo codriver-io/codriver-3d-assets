@@ -12,7 +12,7 @@ Original procedural exterior of the restored Pyramid of Cestius: steep four-side
 - [File:Piramide Cestia.jpg — Livioandronico2013; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Piramide_Cestia.jpg)
 - [File:Piazzale Ostiense Piramide porta san Paolo.jpg — Blackcat; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Piazzale_Ostiense_Piramide_porta_san_Paolo.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

@@ -15,7 +15,7 @@ Aviva Stadium: asymmetric wavy polycarbonate/glass bowl, dramatically low north 
 - [File:Dublin aviva stadium.jpg — Arne Müseler; CC BY-SA 3.0 de; comparison only](https://commons.wikimedia.org/wiki/File:Dublin_aviva_stadium.jpg)
 - [File:Aviva Stadium and Dublin City at Dusk.jpg — David Kernan; CC BY 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Aviva_Stadium_and_Dublin_City_at_Dusk.jpg)
 
-References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/aviva-stadium/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code/docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-6.2320609,53.3329542,-6.2245391,53.3374458.
+References accessed 2026-11-10. Photos are retained only in ignored `tmp/uk-nordics/aviva-stadium/refs/` for visual comparison. Original geometry and materials; no image texture, third-party mesh, logo or lettering is shipped. Code CC BY 4.0, docs MIT, model CC BY 4.0, geographic data ODbL 1.0; no contributor declaration is signed or invented. OSM fallback request: https://api.openstreetmap.org/api/0.6/map?bbox=-6.2320609,53.3329542,-6.2245391,53.3374458.
 
 ## Dimensions and geographic frame
 

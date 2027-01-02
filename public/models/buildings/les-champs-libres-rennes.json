@@ -1,0 +1,176 @@
+{
+  "id": "les-champs-libres-rennes",
+  "name": "Les Champs Libres",
+  "kind": "building",
+  "origin": [
+    -1.67472,
+    48.10513
+  ],
+  "height": 32.9,
+  "padM": 70,
+  "frontageBearing": 347.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.6758868,
+          48.105012
+        ],
+        [
+          -1.6758188,
+          48.105265
+        ],
+        [
+          -1.6757163,
+          48.1054313
+        ],
+        [
+          -1.675469,
+          48.1055001
+        ],
+        [
+          -1.6753543,
+          48.1055168
+        ],
+        [
+          -1.6747491,
+          48.1056048
+        ],
+        [
+          -1.6743027,
+          48.1056697
+        ],
+        [
+          -1.674052,
+          48.1057061
+        ],
+        [
+          -1.6738047,
+          48.1056373
+        ],
+        [
+          -1.6737022,
+          48.105471
+        ],
+        [
+          -1.6735492,
+          48.105001
+        ],
+        [
+          -1.6736517,
+          48.1048347
+        ],
+        [
+          -1.673899,
+          48.1047659
+        ],
+        [
+          -1.6750919,
+          48.1045916
+        ],
+        [
+          -1.675316,
+          48.1045589
+        ],
+        [
+          -1.6755633,
+          48.1046277
+        ],
+        [
+          -1.6757576,
+          48.1047617
+        ],
+        [
+          -1.6758601,
+          48.104928
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.6753907,
+        48.1053505
+      ],
+      [
+        -1.6751884,
+        48.1053802
+      ],
+      [
+        -1.674986,
+        48.1054098
+      ],
+      [
+        -1.6747837,
+        48.1054395
+      ],
+      [
+        -1.6745813,
+        48.1054692
+      ],
+      [
+        -1.674379,
+        48.1054988
+      ],
+      [
+        -1.6741766,
+        48.1055285
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The library, museum and science centre in one: a long slab of pink granite lifted over a glazed ground floor, with a faceted glass library widening upwards under a white lid, a grey metal dome and a dark zinc museum wing breaking out of it. Lettering, banners, exhibition posters and the furniture seen through the glass are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/les-champs-libres-rennes-near.glb",
+      "bytes": 85264,
+      "triangles": 4657,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -60.91254425048828,
+          0,
+          -37.98654556274414
+        ],
+        "max": [
+          60.93359375,
+          32.849998474121094,
+          37.317501068115234
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/les-champs-libres-rennes-far.glb",
+      "bytes": 36460,
+      "triangles": 1573,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -60.91254425048828,
+          0,
+          -37.83021926879883
+        ],
+        "max": [
+          60.93359375,
+          32.849998474121094,
+          37.317501068115234
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/les-champs-libres-rennes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

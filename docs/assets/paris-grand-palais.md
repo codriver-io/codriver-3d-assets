@@ -2,7 +2,7 @@
 
 ## Provenance and geometry
 
-Original procedural geometry commissioned for Codriver on 2026-09-29, authored as MIT source; exported models are CC BY 4.0, © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap contributors’ data, ODbL 1.0 ([notice](https://www.openstreetmap.org/copyright)). Institutional pages and photographs informed visual interpretation; no third-party mesh, image or texture is in the output.
+Original procedural geometry commissioned for Codriver on 2026-09-29, authored as CC BY 4.0 source; exported models are CC BY 4.0, © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap contributors’ data, ODbL 1.0 ([notice](https://www.openstreetmap.org/copyright)). Institutional pages and photographs informed visual interpretation; no third-party mesh, image or texture is in the output.
 
 - Primary source: [Grand Palais institution](https://www.grandpalais.fr/sites/default/files/2025-02/BROCHURE-LOCATION-GRAND-PALAIS-24-25.pdf).
 - Visual comparison: [exterior / aerial reference](https://www.cegelec-tertiaireidf.com/references/le-grand-palais-paris/). The image is linked as reference only and is not redistributed.

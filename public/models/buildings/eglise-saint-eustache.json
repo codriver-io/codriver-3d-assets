@@ -1,0 +1,65 @@
+{
+  "id": "eglise-saint-eustache",
+  "name": "Église Saint-Eustache",
+  "kind": "building",
+  "origin": [
+    2.3451,
+    48.8633
+  ],
+  "height": 63,
+  "padM": 75,
+  "frontageBearing": 189,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The great parish church of Les Halles, built from 1532 to 1637 on a Gothic plan with Renaissance detail: a very long, tall nave under a steep slate roof held by two tiers of flying buttresses, transept fronts with rose windows between stair turrets, a slim lantern over the crossing, a ring of chapels ending in the Lady Chapel, and a classical west front of 1754-1788 of which only the north tower was finished. Carving, statues, tracery and capitals are simplified or left out; the double aisles are drawn as one flat-roofed storey; the sacristies and annexes against the east and north are plain ranges. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/eglise-saint-eustache-near.glb",
+      "bytes": 474468,
+      "triangles": 35945,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -49.413551330566406,
+          0,
+          -37.81954574584961
+        ],
+        "max": [
+          59.25538635253906,
+          62.599998474121094,
+          13.869794845581055
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/eglise-saint-eustache-far.glb",
+      "bytes": 162400,
+      "triangles": 11643,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -49.413551330566406,
+          0,
+          -37.81954574584961
+        ],
+        "max": [
+          59.25538635253906,
+          62.599998474121094,
+          13.869794845581055
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/eglise-saint-eustache/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

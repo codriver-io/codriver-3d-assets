@@ -16,7 +16,7 @@ Current post-2025 yellow ochre façade and five statues are confirmed in both co
 - [Cathédrale Saint-Denis restored yellow façade and five statues — Uncredited contributor; publisher Tripadvisor, All rights reserved; no reuse licence identified](https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/d3/c5/56/cathedrale-saint-denis.jpg?h=1200&s=1&w=1200)
 - [Restored cathedral portico and five statues — Uncredited activity-provider photographer; publisher Expedia, All rights reserved; no reuse licence identified](https://mediaim.expedia.com/localexpert/51917635/b615c93d-b70a-4bc5-84ec-cc3bbcea4f4d.jpg)
 
-All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code MIT; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
+All listed reference photographs were checked for identity in the dossier and remain comparison-only in ignored scratch. Original model © 2026 Codriver, CC BY 4.0; source code CC BY 4.0; OSM data ODbL. No external mesh, scan, texture, logo or lettering ships.
 
 Cityscape: **not tested**. Full 3D world: **not tested**. Inspector evidence does not establish terrain placement, provider masking or hardware performance.
 

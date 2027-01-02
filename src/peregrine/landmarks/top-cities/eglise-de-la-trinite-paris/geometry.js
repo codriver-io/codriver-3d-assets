@@ -1,0 +1,58 @@
+import { masonry, rect, circle, outward, bays } from '../paris-monuments-kit.js';
+import { SPEC, PALETTES } from './config.js';
+
+// Local frame: on the axis of the nave, 14 m behind the front line; the porch and belfry face -Z.
+export function create({ detail = 'near' } = {}) {
+  const k = masonry(SPEC, PALETTES.light, detail, { near: { hand: 'slate' }, far: { trim: 'stone', shade: 'glass', dial: 'figure', door: 'glass', hand: 'slate' } }), { near } = k;
+  k.within({ x: SPEC.centre[0], z: SPEC.centre[1], r: SPEC.axisDeg * Math.PI / 180 }, () => {
+    const F = -7, B = 9;
+    k.within({ z: F }, () => {
+      const a = [-13.2, 0], c = [13.2, 0], U = 13.2, arches = [-B, 0, B].map((x) => ({ u: U + x, w: 5.3, y0: 0, y1: 9.8, arch: true, depth: near ? 5.6 : 1.5, glass: 'shade', side: 'stone', keepDepth: true, steps: near ? 12 : 6 }));
+      // Open porch of three arches; the doors stand deep in the shade.
+      k.wall('stone', a, c, 0, 12, arches); for (const x of [-B, 0, B]) k.quad('door', [x - 1.4, 0, near ? 5.35 : 1.2], [x + 1.4, 0, near ? 5.35 : 1.2], [x + 1.4, 5, near ? 5.35 : 1.2], [x - 1.4, 5, near ? 5.35 : 1.2], [0, 0, -1]);
+      const xs = [-12.2, -B + 3.6, B - 3.6, 12.2], pairs = near ? xs.flatMap((x) => (Math.abs(x) > 10 ? [x] : [x - .7, x + .7])) : xs;
+      for (const o of arches) if (near) k.archivolt('trim', a, c, o.u, o.y1 - o.w / 2, o.w / 2, .55, .25, { steps: 12 });
+      for (const x of pairs) { k.column('trim', x, -.75, .42, 2.2, 10.6, { seg: 8, cap: .8, bell: true }); if (near) { k.block('stone', [x, 1.1, -.75], [1.2, 2.2, 1.5], { skip: 'bs' }); k.block('stone', [x, 11, -.65], [1.1, .8, 1.3], { skip: 's' }); } else k.block('stone', [x, 1.1, -.7], [1.3, 2.2, 1.4], { skip: 'bs' }); }
+      k.course('trim', 0, 27, 11.4, 12.4, 1.2); if (near) { k.wall('stone', [-13.2, -.95], [13.2, -.95], 12.4, 14.1, bays(21, .3, 26.1, { w: .72, y0: 12.6, y1: 13.9, arch: true, depth: .3, glass: 'shade', keepDepth: true, steps: 5 })); k.block('trim', [0, 14.2, -.75], [26.8, .25, .7], { skip: '' }); k.quad('stone', [-13.2, 12.4, -.5], [13.2, 12.4, -.5], [13.2, 14.1, -.5], [-13.2, 14.1, -.5], [0, 0, 1]); } else k.balustrade('trim', -13.2, 13.2, 12.4, -.8, { h: 1.6, t: .4, pitch: 4.4, gap: .75 });
+      // Upper storey: the rose between two pairs of tall windows, each under a round arch.
+      k.wall('stone', a, c, 12, 25, [-B, 0, B].map((x) => ({ u: U + x, w: 5.6, y0: 13.8, y1: 21.8, arch: true, depth: .7, glass: 'stone', keepDepth: true, steps: near ? 12 : 6 })));
+      { const z = near ? .55 : -.05, r = circle(2.2, near ? 20 : 10, 0, 18.4); k.poly('glass', r.map(([x, y]) => [x, y, z]), [0, 0, -1]); if (near) { for (let i = 0; i < 20; i++) { const p = r[i], q = r[(i + 1) % 20]; k.limb('trim', [...p, z - .1], [...q, z - .1], .16, .16, 4); } for (let i = 0; i < 8; i++) { const t = i * Math.PI / 4; k.limb('trim', [.5 * Math.cos(t), 18.4 + .5 * Math.sin(t), z - .1], [2.15 * Math.cos(t), 18.4 + 2.15 * Math.sin(t), z - .1], .1, .1, 4); } } }
+      for (const x of [-B, B]) for (const e of [-1, 1]) { const s = k.openingShape({ u: x + e * 1.2, w: 1.7, y0: 14.6, y1: 19.8, arch: true, steps: near ? 8 : 4 }); k.poly(e * x > 0 ? 'lit' : 'glass', s.map(([p, q]) => [p, q, near ? .55 : -.05]), [0, 0, -1]); }
+      if (near) for (const x of [-B, B]) { k.column('trim', x, .45, .2, 14.4, 18.8, { seg: 6 }); const c2 = circle(.65, 10, x, 20.6); k.poly('glass', c2.map(([p, q]) => [p, q, .55]), [0, 0, -1]); }
+      for (const x of pairs) { k.column('trim', x, -.45, .36, 13.6, 22.6, { seg: 8, cap: .7, bell: true }); k.block('stone', [x, 23.1, -.4], [.95, 1, .8], { skip: 's' }); }
+      if (near) for (const x of [-B, 0, B]) k.archivolt('trim', a, c, U + x, 19, 2.8, .4, .22, { steps: 12 });
+      k.course('trim', 0, 26.6, 23.6, 25, .95); if (near) for (let i = 0; i < 30; i++) k.block('trim', [-12.9 + i * .89, 23.4, -.3], [.4, .5, .6], { skip: 's' }); k.balustrade('trim', -13.2, 13.2, 25, -.6, { h: 1.3, t: .35, pitch: 4.4, gap: .75 });
+      for (const s of [-1, 1]) for (const [x, y] of [[4.6, 25], [11.8, 25]]) { k.block('trim', [s * x, y + .8, -.4], [1.3, 1.6, 1.1], { skip: 'b' }); k.figure('figure', s * x, y + 1.6, -.4, 2.6, 0, { arm: s * .5 }); }
+    });
+    k.flat('slate', rect(26.4, 14, 0, 0), 25); for (const s of [-1, 1]) k.wall('stone', s > 0 ? [13.2, F] : [-13.2, 4.5], s > 0 ? [13.2, 4.5] : [-13.2, F], 0, 25, [{ u: 5.75, w: 3.4, y0: 0, y1: 8.6, arch: true, depth: .6, glass: 'shade' }, { u: 5.75, w: 2.6, y0: 14, y1: 20.4, arch: true, depth: .5 }]);
+    // Stair towers with domed lanterns at the shoulders.
+    for (const s of [-1, 1]) k.within({ x: s * 15.2, z: 7.2 }, () => { const q = rect(5.2, 5.4); k.walls('stone', q, 0, 27, (i, L) => (i === 0 ? [{ u: L / 2, w: 1.7, y0: 14.6, y1: 19.6, arch: true, depth: .35 }, { u: L / 2, w: 2, y0: 2, y1: 6.6, arch: true, depth: .5, glass: 'shade' }] : [])); for (const y of [11.6, 23.8, 26.6]) k.band('trim', q, y, y + .8, .35, { under: true, lid: y > 26 }); const o = circle(1.95, 8, 0, 0, Math.PI / 8); k.walls('stone', o, 27.4, 33, (i, L) => [{ u: L / 2, w: .8, y0: 28.6, y1: 32, arch: true, depth: .3, glass: 'shade' }]); k.band('trim', o, 32.6, 33.2, .35, { under: true, lid: true }); k.dome('stone', 0, 0, 1.9, 33.2, 2.3, near ? 10 : 6, near ? 4 : 2); k.urn('trim', 0, 35.3, 0, 1.7); if (near) for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) k.pinnacle('trim', a * 2.2, b * 2.2, .6, 27.4, 29.2, 30.4); });
+    // Belfry: clock stage, open octagon, stone crown and lantern.
+    k.within({ z: -1.6 }, () => {
+      const W = 10.6, sq = rect(W, W), o = (r) => circle(r, 8, 0, 0, Math.PI / 8);
+      k.walls('stone', sq, 25, 36.6, (i, L) => [-1, 0, 1].map((e) => ({ u: L / 2 + e * 2.6, w: 1.7, y0: 26.6, y1: 31, arch: true, depth: near ? .6 : .3, glass: 'shade', keepDepth: true }))); k.band('trim', sq, 31.6, 32.2, .35, { under: true }); k.band('trim', sq, 36, 37, .7, { under: true, lid: true });
+      k.sides(W, W, (q, L) => { k.poly('dial', circle(1.25, near ? 16 : 8, 0, 34.1).map(([x, y]) => [x, y, near ? -.24 : -.32]), [0, 0, -1]); if (near) { k.limb('hand', [0, 34.1, -.34], [0, 35, -.34], .07, .05, 4); k.limb('hand', [0, 34.1, -.34], [.6, 33.9, -.34], .07, .05, 4); for (const s of [-1, 1]) k.column('trim', s * 1.9, -.3, .22, 32.3, 35.9, { seg: 6 }); k.pediment('trim', 0, 4.8, 37, 1.5, .5, .8, {}); } for (const s of [-1, 1]) k.block('stone', [s * (L / 2 - .7), 30.8, -.25], [1.5, 11.4, .5], { skip: 'sb' }); });
+      for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) { k.block('trim', [a * 4.7, 38, b * 4.7], [1.6, 2, 1.6], { skip: 'b' }); k.figure('figure', a * 4.7, 39, b * 4.7, 3, a * b > 0 ? .8 : -.8, { arm: 0 }); }
+      k.walls('stone', o(4.7), 37, 51, (i, L) => [{ u: L / 2, w: 1.9, y0: 39.6, y1: 48.6, arch: true, depth: near ? .8 : .3, glass: 'shade', keepDepth: true }]);
+      for (let i = 0; i < 8; i++) { const t = Math.PI / 8 + i * Math.PI / 4; k.within({ x: Math.sin(t) * 4.75, z: -Math.cos(t) * 4.75, r: t }, () => { k.block('stone', [0, 43.4, -.2], [1.1, 12.8, .9], { skip: 'sb' }); if (near) { k.lathe('trim', 0, -.85, [[.34, 39.4], [.3, 47.6], [.55, 48.4]], 6); k.block('trim', [0, 48.7, -.7], [1.2, .6, 1], { skip: 's' }); } k.pinnacle('trim', 0, -.25, .9, 51.6, 53.6, 55.2); }); const f = i * Math.PI / 4, ap = 4.7 * Math.cos(Math.PI / 8); if (near) k.within({ x: Math.sin(f) * ap, z: -Math.cos(f) * ap, r: f }, () => { k.archivolt('trim', [-1.8, 0], [1.8, 0], 1.8, 47.65, .95, .35, .2, {}); k.block('trim', [0, 43.6, .5], [1.9, .25, .3], { skip: 's' }); k.balustrade('trim', -1.2, 1.2, 39.5, -.05, { h: 1, t: .2, pitch: 3, gap: .5 }); }); }
+      k.band('trim', o(4.7), 38.6, 39.3, .4, { under: true }); k.band('trim', o(4.7), 50.4, 51.6, .7, { under: true, lid: true });
+      // Curved stone crown with small dormers.
+      const n = 8; k.lathe('stone', 0, 0, [[4.1, 51.6], [4, 53.2], [3.5, 54.9], [2.6, 56.3], [2.2, 56.9]], n, { facet: true, from: Math.PI / 8 }); for (let i = 0; i < 8; i++) { const t = i * Math.PI / 4; k.within({ x: Math.sin(t) * 3.6, z: -Math.cos(t) * 3.6, r: t }, () => { k.quad('shade', [-.45, 52.3, -.32], [.45, 52.3, -.32], [.45, 53.9, -.32], [-.45, 53.9, -.32], [0, 0, -1]); if (near) { for (const s of [-1, 1]) k.block('trim', [s * .62, 53.1, -.05], [.3, 1.9, .9], { skip: 's' }); k.pediment('trim', 0, 1.8, 54, .7, .5, .6, {}); } }); }
+      k.lathe('trim', 0, 0, [[2.5, 56.8], [2.5, 57.3], [1.6, 57.4]], 8, { facet: true, crisp: true, from: Math.PI / 8 }); k.walls('stone', o(1.6), 57.2, 61, (i, L) => [{ u: L / 2, w: .7, y0: 57.9, y1: 60.3, arch: true, depth: .25, glass: 'shade' }]); k.band('trim', o(1.6), 60.7, 61.2, .3, { under: true, lid: true }); k.dome('stone', 0, 0, 1.6, 61.2, 1.6, 8, near ? 4 : 2); k.block('trim', [0, 64, 0], [near ? .16 : .25, 2.6, near ? .16 : .25], { skip: 'b' }); k.block('trim', [0, 64.3, 0], [1.2, near ? .16 : .25, near ? .16 : .25], { skip: '' });
+    });
+    // Nave, clerestory, low aisles, the raised choir bays and the lobed chapel behind.
+    const Z0 = 4.5, Z1 = 73.6, L = Z1 - Z0, zc = (Z0 + Z1) / 2;
+    for (const s of [-1, 1]) {
+      k.within({ x: s * 11.2, z: zc, r: s * Math.PI / 2 }, () => { const list = bays(11, 2.5, L - 1, { w: 2.6, y0: 15.8, y1: 21.6, arch: true, depth: .4, glass: 'glass', mull: near ? 1 : 0 }).map((o, i) => (i % 4 === 1 ? { ...o, glass: 'lit' } : o)); k.wall('stone', [-L / 2, 0], [L / 2, 0], 13.6, 24, list); k.course('trim', 0, L, 23.2, 24.2, .5); if (near) for (const x of k.spread(11, L - 3.5)) k.block('stone', [x - 3, 18.6, -.3], [.9, 9.6, .6], { skip: 'sb' }); });
+      const A0 = 9.9, A1 = 56, La = A1 - A0; k.within({ x: s * 17.4, z: (A0 + A1) / 2, r: s * Math.PI / 2 }, () => { k.wall('stone', [-La / 2, 0], [La / 2, 0], 0, 11.8, bays(8, 1, La - 1, { w: 2.5, y0: 3.4, y1: 9, arch: true, depth: .45, glass: 'glass', mull: near ? 1 : 0 })); k.course('trim', 0, La, 11, 12, .45); k.course('trim', 0, La, 2.2, 2.7, .25); if (near) for (let i = 0; i <= 8; i++) k.block('stone', [-La / 2 + 1 + i * (La - 2) / 8, 5.8, -.35], [1, 10.4, .7], { skip: 'sb' }); k.quad('slate', [-La / 2, 12, -.4], [La / 2, 12, -.4], [La / 2, 14.2, 6.2], [-La / 2, 14.2, 6.2], [0, 1, -.2]); });
+      const Lb = Z1 - A1; k.within({ x: s * 17.4, z: (A1 + Z1) / 2, r: s * Math.PI / 2 }, () => { k.wall('stone', [-Lb / 2, 0], [Lb / 2, 0], 0, 23.2, bays(3, 1, Lb - 1, { w: 2.5, y0: 3.4, y1: 9, arch: true, depth: .45, glass: 'glass' }).flatMap((o) => [o, { ...o, y0: 14.4, y1: 20 }])); k.course('trim', 0, Lb, 22.4, 23.4, .45); k.course('trim', 0, Lb, 11, 12, .35); k.quad('slate', [-Lb / 2, 23.4, -.4], [Lb / 2, 23.4, -.4], [Lb / 2, 24.6, 6.2], [-Lb / 2, 24.6, 6.2], [0, 1, -.2]); });
+      for (const [z, n] of [[A1, -1], [Z1, 1]]) { const p = [s * 11.2, z], q = [s * 17.4, z]; k.wall('stone', n * s < 0 ? p : q, n * s < 0 ? q : p, n < 0 ? 12 : 0, 23.4); }
+    }
+    k.within({ x: 0, z: zc, r: Math.PI / 2 }, () => k.roof('slate', L, 23.4, 24.2, 8, { gable: 'stone' }));
+    if (near) for (const s of [-1, 1]) for (let i = 0; i < 9; i++) k.within({ x: s * 7, z: 15 + i * 6.4, r: s * Math.PI / 2 }, () => k.dormer('trim', 'slate', 0, 26.4, -1.6, 1.1, 1.1, 2.4, { rise: .5 }));
+    k.wall('stone', [11.2, Z1], [-11.2, Z1], 0, 24.2);
+    const lobe = (x, z, r, h, top) => { const o = circle(r, near ? 12 : 8, x, z, Math.PI / 12); k.walls('stone', o, 0, h, (i, l) => (l > 2 && i % 2 === 0 ? [{ u: l / 2, w: 1.4, y0: 13, y1: h - 3, arch: true, depth: .35 }] : [])); k.band('trim', o, h - .8, h, .4, { under: true }); k.spire('slate', o, h, top); };
+    k.prism('stone', rect(16, 6.6, 0, 76.8), 0, 23, { cap: 'slate' }); lobe(0, 79.6, 5.7, 23, 27.4); for (const s of [-1, 1]) lobe(s * 9, 76.4, 4.6, 19, 22);
+  });
+  return k.finish();
+}

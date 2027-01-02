@@ -12,7 +12,7 @@ Cartagena’s Puerta del Reloj: three true barrel-vault gate passages, exposed s
 - [File:Puerta del Reloj, Cartagena 02.jpg — Bernard Gagnon; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:Puerta_del_Reloj,_Cartagena_02.jpg)
 - [File:024 Torre del Reloj Cartagena Colombia.JPG — David Shankbone; CC BY-SA 3.0; comparison only](https://commons.wikimedia.org/wiki/File:024_Torre_del_Reloj_Cartagena_Colombia.JPG)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

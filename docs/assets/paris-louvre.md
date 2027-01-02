@@ -2,7 +2,7 @@
 
 ## Provenance and geometry
 
-Original procedural geometry commissioned for Codriver on 2026-09-29, authored as MIT source; exported models are CC BY 4.0, © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap contributors’ data, ODbL 1.0 ([notice](https://www.openstreetmap.org/copyright)). Institutional pages and photographs informed visual interpretation; no third-party mesh, image or texture is in the output.
+Original procedural geometry commissioned for Codriver on 2026-09-29, authored as CC BY 4.0 source; exported models are CC BY 4.0, © 2026 9570-6198 Québec inc. (Codriver). Geographic placement uses OpenStreetMap contributors’ data, ODbL 1.0 ([notice](https://www.openstreetmap.org/copyright)). Institutional pages and photographs informed visual interpretation; no third-party mesh, image or texture is in the output.
 
 - Primary source: [Palais du Louvre institution](https://presse.louvre.fr/le-musee-du-louvre-1063000201419/?lang=fr).
 - Visual comparison: [exterior / aerial reference](https://imagesdefense.gouv.fr/fr/paris-1er-le-palais-du-louvre-d-ouest-en-est.html). The image is linked as reference only and is not redistributed.

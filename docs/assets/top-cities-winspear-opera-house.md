@@ -32,7 +32,7 @@
 
 Andreas Praefcke, Winspear Opera House 01 and Winspear Opera House 22, CC BY 3.0: verified completed exterior and canopy connection detail. Joe Mabel under-construction 02, CC BY-SA 3.0, used only to understand original steel connections, not as evidence of the finished facade. No construction machinery modeled.
 
-OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/winspear-opera-house/`. Source and docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
+OSM API map fallback was used after three cached/queued Overpass endpoints returned fetch errors, 504 or timeout. Raw map and normalized dossier are kept under ignored `tmp/texas-georgia/winspear-opera-house/`. Source CC BY 4.0, docs MIT; original model CC BY 4.0. No contributor or license acceptance performed.
 
 ## Frame and dimensions
 

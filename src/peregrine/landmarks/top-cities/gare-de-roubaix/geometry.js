@@ -1,0 +1,29 @@
+import { masonry, classic, rect, circle, outward, offset } from './gare-de-roubaix-parts.js';
+import { SPEC, PALETTES } from './config.js';
+
+export function create({ detail = 'near' } = {}) {
+  const k = masonry(SPEC, PALETTES.light, detail, { far: { void: 'glass', white: 'stone' } }), { near } = k, q = classic(k, { wall: 'brickwall', trim: 'stone' });
+  // -Z is the square, X runs along the tracks from north to south.
+  k.within({ x: 26.6, z: 10.1, r: 113.7 * Math.PI / 180 }, () => {
+    const D = 22.6, X = 12.2, EAVE = 11.8, TOP = 16.6;
+    /** Iron and glass end wall of the hall: five tall arched lights stepping up to the ridge. */
+    const gable = (z, flip, sill) => k.within({ z, r: flip ? Math.PI : 0 }, () => { const at = [[-9.6, 2.1], [-5.3, 1.9], [0, 2.9], [5.3, 1.9], [9.6, 2.1]], lights = (near ? [[-10.4, 2.4], [-7.4, 2.7], [-4.2, 2.8], [0, 4.4], [4.2, 2.8], [7.4, 2.7], [10.4, 2.4]] : at.map(([c, w]) => [c, w * 1.7])).map(([c, w]) => ({ u: X + c, w, y0: sill + .5, y1: TOP - .75 - Math.max(0, Math.abs(c) + w * .28) * (TOP - EAVE) / X, arch: true, depth: .28 }));
+      k.wall('iron', [-X, 0], [X, 0], sill, EAVE, lights, { top: [[2 * X, EAVE], [X, TOP], [0, EAVE]] }); if (near) { for (const c of [-9, -5.8, -2.5, 2.5, 5.8, 9]) k.block('iron', [c, (sill + TOP - Math.abs(c) * .4) / 2, -.12], [.28, TOP - Math.abs(c) * .4 - sill - .3, .24], { skip: 'sb' }); for (let y = sill + 1.6; y < 12; y += 1.5) k.block('iron', [0, y, .16], [2 * X - 1, .07, .06], { skip: 'sew' }); }
+      for (const s of [-1, 1]) { k.quad('stone', [s * (X + .5), EAVE - .5, -.5], [0, TOP - .25, -.5], [0, TOP + .45, -.5], [s * (X + .5), EAVE + .2, -.5], [0, 0, -1]); k.quad('stone', [s * (X + .5), EAVE + .2, -.5], [0, TOP + .45, -.5], [0, TOP + .45, .5], [s * (X + .5), EAVE + .2, .5], [s, 2, 0]); k.quad('stone', [s * (X + .5), EAVE - .5, -.5], [0, TOP - .25, -.5], [0, TOP - .25, 0], [s * (X + .5), EAVE - .5, 0], [-s, -2, 0]); } });
+    // Hall: arcaded ground floor, the glass gable, a long pitched roof with a glazed strip.
+    q.front([-X, 0], [X, 0], 0, 6, { mat: 'stone', n: 7, rows: [{ y0: .1, y1: 4.7, w: 2.5, arch: .8, dress: 'full', depth: .5 }], belts: [[5.5, .5, .3, true]] }); gable(.2, false, 6); gable(D - .1, true, 6); q.front([X, D], [-X, D], 0, 6, { n: 7, rows: [{ y0: .1, y1: 4.5, w: 2.2, arch: .7, dress: 'full' }] });
+    for (const s of [-1, 1]) { q.front(s > 0 ? [X, 0] : [-X, D], s > 0 ? [X, D] : [-X, 0], 0, EAVE, { mat: 'stone' }); k.quad('zinc', [s * (X + .6), EAVE, 0], [s * (X + .6), EAVE, D], [0, TOP, D], [0, TOP, 0], [s, 2, 0]); const d = near ? .16 : .55; k.quad('glass', [s * 7.6, TOP - 7.6 * 4.8 / 12.8 + d, 2], [s * 7.6, TOP - 7.6 * 4.8 / 12.8 + d, D - 2], [s * 3.6, TOP - 3.6 * 4.8 / 12.8 + d, D - 2], [s * 3.6, TOP - 3.6 * 4.8 / 12.8 + d, 2], [s, 2, 0]); k.block('stone', [s * (X + .3), 6.4, -.2], [1.4, 12.8, 1.4], { skip: 'b' }); k.block('stone', [s * (X + .3), 13, -.2], [1.8, .5, 1.8], { skip: '' });
+      // Narrow glazed links to the pavilions.
+      k.within({ x: s * (X + 1.7) }, () => { q.front([-1.3, .5], [1.3, .5], 0, 10.4, { mat: 'stone', add: [{ c: 0, w: 1.7, y0: .1, y1: 4.6, arch: .7, dress: 'full' }, { c: 0, w: 2, y0: 6.4, y1: 9.7, arch: true, glass: 'glass', depth: .25 }], belts: [[5.5, .5, .3, true], [10, .4, .3, true]] }); }); k.block('zinc', [s * (X + 1.5), 8, D / 2 + .4], [3, .4, D - 1], { skip: 'b' }); k.wall('brickwall', s > 0 ? [15.2, D] : [-12.2, D], s > 0 ? [12.2, D] : [-15.2, D], 0, 8);
+      // Brick and stone pavilions with French roofs.
+      k.within({ x: s * 20.8, z: D / 2 }, () => { q.wing({ L: 11.4, D, h: 12.6, n: 3, m: 6, rows: [{ y0: 1, y1: 4.6, w: 1.5, arch: .4, dress: 'full', mull: 1 }, { y0: 7.2, y1: 10.8, w: 1.5, arch: .4, dress: 'full', mull: 1, hood: 'arc' }], belts: [[.8, .4, .2, true], [5.5, .6, .3, true], [6.9, .25, .15], ...(near ? [2.2, 3.2, 8.2, 9.2].map((y) => [y, .3, .08]) : [])], quoins: true, cornice: [1.1, .7], roof: { kind: 'trunc', in: 3.4, h: 5.9, cap: 'zinc' }, dor: { n: { n: 3, w: 1.7, h: 2.1, inset: .1, style: 'tri', mat: 'stone' }, s: { n: 3, w: 1.7, h: 2.1, inset: .1, style: 'tri', mat: 'stone' }, [s > 0 ? 'e' : 'w']: { n: 5, w: 1.6, h: 2, inset: .1, style: 'tri', mat: 'stone' } } }); q.balustrade(rect(4.6, D - 6.8), 18.5, .6, { mat: 'zinc', open: true, posts: 0, pitch: 1 }); }); }
+    // Clock turret on the ridge of the front gable.
+    k.within({ z: .3 }, () => { k.block('stone', [0, 17.4, 0], [4, 1.8, 2.4], { skip: 'b' }); k.block('stone', [0, 19.6, 0], [2.9, 2.8, 2.5], { skip: 'b' }); k.block('stone', [0, 18.5, 0], [3.5, .4, 2.9], { skip: '' }); k.block('stone', [0, 21.1, 0], [3.7, .45, 3.2], { skip: '' }); k.within({ z: -1.25 }, () => q.clock(0, 19.8, 1, .1, { rim: 'iron' })); k.within({ z: 1.25, r: Math.PI }, () => q.clock(0, 19.8, 1, .1, { rim: 'iron' })); k.lathe('zinc', 0, 0, [[1.75, 21.3], [1.6, 22.1], [.8, 22.8], [.75, 23.4], [.4, 23.9], [.1, 24.3], [.05, 26.2], [0, 26.3]], near ? 8 : 5); });
+    // Glass canopy on brackets over the forecourt.
+    k.prism('iron', outward(rect(30.6, 3.2, 0, -2)), 5.35, 5.6, { bottom: true }); if (near) for (let i = 0; i <= 8; i++) { const x = -13.6 + i * 3.4; q.beam('iron', [x, 5.35, -3.4], [x, 5.35, 0], .16, .25); q.beam('iron', [x, 5.2, -2.4], [x, 3.6, -.15], .14, .14); }
+    // Low side ranges and the platform canopy.
+    for (const [x0, x1] of [[-39.2, -26.5], [26.5, 61.5]]) { const L = x1 - x0; q.wing({ x: (x0 + x1) / 2, z: 16.2, L, D: 13, h: 5.2, n: Math.round(L / 3.6), m: 3, rows: [{ y0: .8, y1: 3.8, w: 1.7, arch: .4, dress: 'full' }], belts: [[.6, .3, .15]], cornice: [.5, .35], roof: { kind: 'hip', h: 2.9, hip: 5, mat: 'zinc' } }); }
+    k.prism('zinc', outward(rect(100.4, 4.4, 11, 25.3)), 5.1, 5.4, { bottom: true }); for (let x = -36; x <= 60; x += near ? 6 : 16) k.block('iron', [x, 2.55, 26.8], [near ? .22 : .5, 5.1, near ? .22 : .5], { skip: 'bt' });
+  });
+  return k.finish();
+}

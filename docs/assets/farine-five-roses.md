@@ -6,7 +6,7 @@ Original procedural geometry and original letter outlines, authored 2026-09-28. 
 
 Heights other than the 4.572m letters, internal silo arrangement and steel member sizes are estimates. Ground datum y=0, no surveyed terrain. Static restrained red night emission; no flash cycle.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

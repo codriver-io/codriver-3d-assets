@@ -1206,6 +1206,827 @@ import { SPEC as lm_maison_pfister_colmarSpec, PALETTES as lm_maison_pfister_col
 import { FOOTPRINTS as lm_maison_pfister_colmarFootprints } from './maison-pfister-colmar/footprint.js';
 import { SPEC as lm_stade_velodrome_marseilleSpec, PALETTES as lm_stade_velodrome_marseillePalettes } from './stade-velodrome-marseille/config.js';
 import { FOOTPRINTS as lm_stade_velodrome_marseilleFootprints } from './stade-velodrome-marseille/footprint.js';
+import { SPEC as lm_1250_rene_levesque_montrealSpec, PALETTES as lm_1250_rene_levesque_montrealPalettes } from './1250-rene-levesque-montreal/config.js';
+import { FOOTPRINTS as lm_1250_rene_levesque_montrealFootprints } from './1250-rene-levesque-montreal/footprint.js';
+import { SPEC as lm_abbaye_de_hautecombeSpec, PALETTES as lm_abbaye_de_hautecombePalettes } from './abbaye-de-hautecombe/config.js';
+import { FOOTPRINTS as lm_abbaye_de_hautecombeFootprints } from './abbaye-de-hautecombe/footprint.js';
+import { SPEC as lm_abbaye_saint_victor_marseilleSpec, PALETTES as lm_abbaye_saint_victor_marseillePalettes } from './abbaye-saint-victor-marseille/config.js';
+import { FOOTPRINTS as lm_abbaye_saint_victor_marseilleFootprints } from './abbaye-saint-victor-marseille/footprint.js';
+import { SPEC as lm_aerogare_du_bourgetSpec, PALETTES as lm_aerogare_du_bourgetPalettes } from './aerogare-du-bourget/config.js';
+import { FOOTPRINTS as lm_aerogare_du_bourgetFootprints } from './aerogare-du-bourget/footprint.js';
+import { SPEC as lm_aeroport_bordeaux_merignacSpec, PALETTES as lm_aeroport_bordeaux_merignacPalettes } from './aeroport-bordeaux-merignac/config.js';
+import { FOOTPRINTS as lm_aeroport_bordeaux_merignacFootprints } from './aeroport-bordeaux-merignac/footprint.js';
+import { SPEC as lm_aeroport_caen_carpiquetSpec, PALETTES as lm_aeroport_caen_carpiquetPalettes } from './aeroport-caen-carpiquet/config.js';
+import { FOOTPRINTS as lm_aeroport_caen_carpiquetFootprints } from './aeroport-caen-carpiquet/footprint.js';
+import { SPEC as lm_aeroport_chambery_savoieSpec, PALETTES as lm_aeroport_chambery_savoiePalettes } from './aeroport-chambery-savoie/config.js';
+import { FOOTPRINTS as lm_aeroport_chambery_savoieFootprints } from './aeroport-chambery-savoie/footprint.js';
+import { SPEC as lm_aeroport_de_perpignanSpec, PALETTES as lm_aeroport_de_perpignanPalettes } from './aeroport-de-perpignan/config.js';
+import { FOOTPRINTS as lm_aeroport_de_perpignanFootprints } from './aeroport-de-perpignan/footprint.js';
+import { SPEC as lm_aeroport_de_rennesSpec, PALETTES as lm_aeroport_de_rennesPalettes } from './aeroport-de-rennes/config.js';
+import { FOOTPRINTS as lm_aeroport_de_rennesFootprints } from './aeroport-de-rennes/footprint.js';
+import { SPEC as lm_aeroport_grenoble_alpes_isereSpec, PALETTES as lm_aeroport_grenoble_alpes_iserePalettes } from './aeroport-grenoble-alpes-isere/config.js';
+import { FOOTPRINTS as lm_aeroport_grenoble_alpes_isereFootprints } from './aeroport-grenoble-alpes-isere/footprint.js';
+import { SPEC as lm_aeroport_lille_lesquinSpec, PALETTES as lm_aeroport_lille_lesquinPalettes } from './aeroport-lille-lesquin/config.js';
+import { FOOTPRINTS as lm_aeroport_lille_lesquinFootprints } from './aeroport-lille-lesquin/footprint.js';
+import { SPEC as lm_aeroport_lyon_saint_exuperySpec, PALETTES as lm_aeroport_lyon_saint_exuperyPalettes } from './aeroport-lyon-saint-exupery/config.js';
+import { FOOTPRINTS as lm_aeroport_lyon_saint_exuperyFootprints } from './aeroport-lyon-saint-exupery/footprint.js';
+import { SPEC as lm_aeroport_marseille_provenceSpec, PALETTES as lm_aeroport_marseille_provencePalettes } from './aeroport-marseille-provence/config.js';
+import { FOOTPRINTS as lm_aeroport_marseille_provenceFootprints } from './aeroport-marseille-provence/footprint.js';
+import { SPEC as lm_aeroport_montpellierSpec, PALETTES as lm_aeroport_montpellierPalettes } from './aeroport-montpellier/config.js';
+import { FOOTPRINTS as lm_aeroport_montpellierFootprints } from './aeroport-montpellier/footprint.js';
+import { SPEC as lm_aeroport_nantes_atlantiqueSpec, PALETTES as lm_aeroport_nantes_atlantiquePalettes } from './aeroport-nantes-atlantique/config.js';
+import { FOOTPRINTS as lm_aeroport_nantes_atlantiqueFootprints } from './aeroport-nantes-atlantique/footprint.js';
+import { SPEC as lm_aeroport_nice_cote_d_azurSpec, PALETTES as lm_aeroport_nice_cote_d_azurPalettes } from './aeroport-nice-cote-d-azur/config.js';
+import { FOOTPRINTS as lm_aeroport_nice_cote_d_azurFootprints } from './aeroport-nice-cote-d-azur/footprint.js';
+import { SPEC as lm_aeroport_pau_pyreneesSpec, PALETTES as lm_aeroport_pau_pyreneesPalettes } from './aeroport-pau-pyrenees/config.js';
+import { FOOTPRINTS as lm_aeroport_pau_pyreneesFootprints } from './aeroport-pau-pyrenees/footprint.js';
+import { SPEC as lm_aeroport_quebec_jean_lesageSpec, PALETTES as lm_aeroport_quebec_jean_lesagePalettes } from './aeroport-quebec-jean-lesage/config.js';
+import { FOOTPRINTS as lm_aeroport_quebec_jean_lesageFootprints } from './aeroport-quebec-jean-lesage/footprint.js';
+import { SPEC as lm_aeroport_roland_garros_reunionSpec, PALETTES as lm_aeroport_roland_garros_reunionPalettes } from './aeroport-roland-garros-reunion/config.js';
+import { FOOTPRINTS as lm_aeroport_roland_garros_reunionFootprints } from './aeroport-roland-garros-reunion/footprint.js';
+import { SPEC as lm_aeroport_strasbourgSpec, PALETTES as lm_aeroport_strasbourgPalettes } from './aeroport-strasbourg/config.js';
+import { FOOTPRINTS as lm_aeroport_strasbourgFootprints } from './aeroport-strasbourg/footprint.js';
+import { SPEC as lm_aeroport_toulouse_blagnacSpec, PALETTES as lm_aeroport_toulouse_blagnacPalettes } from './aeroport-toulouse-blagnac/config.js';
+import { FOOTPRINTS as lm_aeroport_toulouse_blagnacFootprints } from './aeroport-toulouse-blagnac/footprint.js';
+import { SPEC as lm_aeroportul_henri_coandaSpec, PALETTES as lm_aeroportul_henri_coandaPalettes } from './aeroportul-henri-coanda/config.js';
+import { FOOTPRINTS as lm_aeroportul_henri_coandaFootprints } from './aeroportul-henri-coanda/footprint.js';
+import { SPEC as lm_aga_khan_museumSpec, PALETTES as lm_aga_khan_museumPalettes } from './aga-khan-museum/config.js';
+import { FOOTPRINTS as lm_aga_khan_museumFootprints } from './aga-khan-museum/footprint.js';
+import { SPEC as lm_allianz_rivieraSpec, PALETTES as lm_allianz_rivieraPalettes } from './allianz-riviera/config.js';
+import { FOOTPRINTS as lm_allianz_rivieraFootprints } from './allianz-riviera/footprint.js';
+import { SPEC as lm_american_cathedral_parisSpec, PALETTES as lm_american_cathedral_parisPalettes } from './american-cathedral-paris/config.js';
+import { FOOTPRINTS as lm_american_cathedral_parisFootprints } from './american-cathedral-paris/footprint.js';
+import { SPEC as lm_amphitheatre_de_frejusSpec, PALETTES as lm_amphitheatre_de_frejusPalettes } from './amphitheatre-de-frejus/config.js';
+import { FOOTPRINTS as lm_amphitheatre_de_frejusFootprints } from './amphitheatre-de-frejus/footprint.js';
+import { SPEC as lm_ancien_hotel_de_ville_saint_denisSpec, PALETTES as lm_ancien_hotel_de_ville_saint_denisPalettes } from './ancien-hotel-de-ville-saint-denis/config.js';
+import { FOOTPRINTS as lm_ancien_hotel_de_ville_saint_denisFootprints } from './ancien-hotel-de-ville-saint-denis/footprint.js';
+import { SPEC as lm_arco_da_rua_augustaSpec, PALETTES as lm_arco_da_rua_augustaPalettes } from './arco-da-rua-augusta/config.js';
+import { FOOTPRINTS as lm_arco_da_rua_augustaFootprints } from './arco-da-rua-augusta/footprint.js';
+import { SPEC as lm_arenes_d_arlesSpec, PALETTES as lm_arenes_d_arlesPalettes } from './arenes-d-arles/config.js';
+import { FOOTPRINTS as lm_arenes_d_arlesFootprints } from './arenes-d-arles/footprint.js';
+import { SPEC as lm_ascenseur_strepy_thieuSpec, PALETTES as lm_ascenseur_strepy_thieuPalettes } from './ascenseur-strepy-thieu/config.js';
+import { FOOTPRINTS as lm_ascenseur_strepy_thieuFootprints } from './ascenseur-strepy-thieu/footprint.js';
+import { SPEC as lm_bank_of_montreal_head_officeSpec, PALETTES as lm_bank_of_montreal_head_officePalettes } from './bank-of-montreal-head-office/config.js';
+import { FOOTPRINTS as lm_bank_of_montreal_head_officeFootprints } from './bank-of-montreal-head-office/footprint.js';
+import { SPEC as lm_barrage_vauban_strasbourgSpec, PALETTES as lm_barrage_vauban_strasbourgPalettes } from './barrage-vauban-strasbourg/config.js';
+import { FOOTPRINTS as lm_barrage_vauban_strasbourgFootprints } from './barrage-vauban-strasbourg/footprint.js';
+import { SPEC as lm_barriere_du_troneSpec, PALETTES as lm_barriere_du_tronePalettes } from './barriere-du-trone/config.js';
+import { FOOTPRINTS as lm_barriere_du_troneFootprints } from './barriere-du-trone/footprint.js';
+import { SPEC as lm_basilique_de_la_dauradeSpec, PALETTES as lm_basilique_de_la_dauradePalettes } from './basilique-de-la-daurade/config.js';
+import { FOOTPRINTS as lm_basilique_de_la_dauradeFootprints } from './basilique-de-la-daurade/footprint.js';
+import { SPEC as lm_basilique_notre_dame_de_la_victoire_saint_raphaelSpec, PALETTES as lm_basilique_notre_dame_de_la_victoire_saint_raphaelPalettes } from './basilique-notre-dame-de-la-victoire-saint-raphael/config.js';
+import { FOOTPRINTS as lm_basilique_notre_dame_de_la_victoire_saint_raphaelFootprints } from './basilique-notre-dame-de-la-victoire-saint-raphael/footprint.js';
+import { SPEC as lm_basilique_notre_dame_du_portSpec, PALETTES as lm_basilique_notre_dame_du_portPalettes } from './basilique-notre-dame-du-port/config.js';
+import { FOOTPRINTS as lm_basilique_notre_dame_du_portFootprints } from './basilique-notre-dame-du-port/footprint.js';
+import { SPEC as lm_basilique_saint_denisSpec, PALETTES as lm_basilique_saint_denisPalettes } from './basilique-saint-denis/config.js';
+import { FOOTPRINTS as lm_basilique_saint_denisFootprints } from './basilique-saint-denis/footprint.js';
+import { SPEC as lm_basilique_saint_epvre_nancySpec, PALETTES as lm_basilique_saint_epvre_nancyPalettes } from './basilique-saint-epvre-nancy/config.js';
+import { FOOTPRINTS as lm_basilique_saint_epvre_nancyFootprints } from './basilique-saint-epvre-nancy/footprint.js';
+import { SPEC as lm_basilique_saint_martin_d_ainaySpec, PALETTES as lm_basilique_saint_martin_d_ainayPalettes } from './basilique-saint-martin-d-ainay/config.js';
+import { FOOTPRINTS as lm_basilique_saint_martin_d_ainayFootprints } from './basilique-saint-martin-d-ainay/footprint.js';
+import { SPEC as lm_basilique_saint_michel_bordeauxSpec, PALETTES as lm_basilique_saint_michel_bordeauxPalettes } from './basilique-saint-michel-bordeaux/config.js';
+import { FOOTPRINTS as lm_basilique_saint_michel_bordeauxFootprints } from './basilique-saint-michel-bordeaux/footprint.js';
+import { SPEC as lm_basilique_saint_nicolas_de_nantesSpec, PALETTES as lm_basilique_saint_nicolas_de_nantesPalettes } from './basilique-saint-nicolas-de-nantes/config.js';
+import { FOOTPRINTS as lm_basilique_saint_nicolas_de_nantesFootprints } from './basilique-saint-nicolas-de-nantes/footprint.js';
+import { SPEC as lm_basilique_saint_patrick_montrealSpec, PALETTES as lm_basilique_saint_patrick_montrealPalettes } from './basilique-saint-patrick-montreal/config.js';
+import { FOOTPRINTS as lm_basilique_saint_patrick_montrealFootprints } from './basilique-saint-patrick-montreal/footprint.js';
+import { SPEC as lm_basilique_sainte_anne_varennesSpec, PALETTES as lm_basilique_sainte_anne_varennesPalettes } from './basilique-sainte-anne-varennes/config.js';
+import { FOOTPRINTS as lm_basilique_sainte_anne_varennesFootprints } from './basilique-sainte-anne-varennes/footprint.js';
+import { SPEC as lm_basilique_sainte_clotildeSpec, PALETTES as lm_basilique_sainte_clotildePalettes } from './basilique-sainte-clotilde/config.js';
+import { FOOTPRINTS as lm_basilique_sainte_clotildeFootprints } from './basilique-sainte-clotilde/footprint.js';
+import { SPEC as lm_basilique_sainte_therese_lisieuxSpec, PALETTES as lm_basilique_sainte_therese_lisieuxPalettes } from './basilique-sainte-therese-lisieux/config.js';
+import { FOOTPRINTS as lm_basilique_sainte_therese_lisieuxFootprints } from './basilique-sainte-therese-lisieux/footprint.js';
+import { SPEC as lm_bastille_grenobleSpec, PALETTES as lm_bastille_grenoblePalettes } from './bastille-grenoble/config.js';
+import { FOOTPRINTS as lm_bastille_grenobleFootprints } from './bastille-grenoble/footprint.js';
+import { SPEC as lm_beffroi_arrasSpec, PALETTES as lm_beffroi_arrasPalettes } from './beffroi-arras/config.js';
+import { FOOTPRINTS as lm_beffroi_arrasFootprints } from './beffroi-arras/footprint.js';
+import { SPEC as lm_beffroi_chambre_de_commerce_lilleSpec, PALETTES as lm_beffroi_chambre_de_commerce_lillePalettes } from './beffroi-chambre-de-commerce-lille/config.js';
+import { FOOTPRINTS as lm_beffroi_chambre_de_commerce_lilleFootprints } from './beffroi-chambre-de-commerce-lille/footprint.js';
+import { SPEC as lm_beffroi_de_bethuneSpec, PALETTES as lm_beffroi_de_bethunePalettes } from './beffroi-de-bethune/config.js';
+import { FOOTPRINTS as lm_beffroi_de_bethuneFootprints } from './beffroi-de-bethune/footprint.js';
+import { SPEC as lm_beffroi_de_charleroiSpec, PALETTES as lm_beffroi_de_charleroiPalettes } from './beffroi-de-charleroi/config.js';
+import { FOOTPRINTS as lm_beffroi_de_charleroiFootprints } from './beffroi-de-charleroi/footprint.js';
+import { SPEC as lm_beffroi_de_monsSpec, PALETTES as lm_beffroi_de_monsPalettes } from './beffroi-de-mons/config.js';
+import { FOOTPRINTS as lm_beffroi_de_monsFootprints } from './beffroi-de-mons/footprint.js';
+import { SPEC as lm_beffroi_douaiSpec, PALETTES as lm_beffroi_douaiPalettes } from './beffroi-douai/config.js';
+import { FOOTPRINTS as lm_beffroi_douaiFootprints } from './beffroi-douai/footprint.js';
+import { SPEC as lm_berlaymontSpec, PALETTES as lm_berlaymontPalettes } from './berlaymont/config.js';
+import { FOOTPRINTS as lm_berlaymontFootprints } from './berlaymont/footprint.js';
+import { SPEC as lm_biblioteca_centrala_universitara_bucurestiSpec, PALETTES as lm_biblioteca_centrala_universitara_bucurestiPalettes } from './biblioteca-centrala-universitara-bucuresti/config.js';
+import { FOOTPRINTS as lm_biblioteca_centrala_universitara_bucurestiFootprints } from './biblioteca-centrala-universitara-bucuresti/footprint.js';
+import { SPEC as lm_billy_bishop_airport_terminalSpec, PALETTES as lm_billy_bishop_airport_terminalPalettes } from './billy-bishop-airport-terminal/config.js';
+import { FOOTPRINTS as lm_billy_bishop_airport_terminalFootprints } from './billy-bishop-airport-terminal/footprint.js';
+import { SPEC as lm_biserica_kretzulescuSpec, PALETTES as lm_biserica_kretzulescuPalettes } from './biserica-kretzulescu/config.js';
+import { FOOTPRINTS as lm_biserica_kretzulescuFootprints } from './biserica-kretzulescu/footprint.js';
+import { SPEC as lm_bmo_fieldSpec, PALETTES as lm_bmo_fieldPalettes } from './bmo-field/config.js';
+import { FOOTPRINTS as lm_bmo_fieldFootprints } from './bmo-field/footprint.js';
+import { SPEC as lm_brussels_airportSpec, PALETTES as lm_brussels_airportPalettes } from './brussels-airport/config.js';
+import { FOOTPRINTS as lm_brussels_airportFootprints } from './brussels-airport/footprint.js';
+import { SPEC as lm_brussels_south_charleroi_airportSpec, PALETTES as lm_brussels_south_charleroi_airportPalettes } from './brussels-south-charleroi-airport/config.js';
+import { FOOTPRINTS as lm_brussels_south_charleroi_airportFootprints } from './brussels-south-charleroi-airport/footprint.js';
+import { SPEC as lm_butte_du_lion_waterlooSpec, PALETTES as lm_butte_du_lion_waterlooPalettes } from './butte-du-lion-waterloo/config.js';
+import { FOOTPRINTS as lm_butte_du_lion_waterlooFootprints } from './butte-du-lion-waterloo/footprint.js';
+import { SPEC as lm_canada_life_building_torontoSpec, PALETTES as lm_canada_life_building_torontoPalettes } from './canada-life-building-toronto/config.js';
+import { FOOTPRINTS as lm_canada_life_building_torontoFootprints } from './canada-life-building-toronto/footprint.js';
+import { SPEC as lm_carlton_cannesSpec, PALETTES as lm_carlton_cannesPalettes } from './carlton-cannes/config.js';
+import { FOOTPRINTS as lm_carlton_cannesFootprints } from './carlton-cannes/footprint.js';
+import { SPEC as lm_casino_de_deauvilleSpec, PALETTES as lm_casino_de_deauvillePalettes } from './casino-de-deauville/config.js';
+import { FOOTPRINTS as lm_casino_de_deauvilleFootprints } from './casino-de-deauville/footprint.js';
+import { SPEC as lm_casino_de_monte_carloSpec, PALETTES as lm_casino_de_monte_carloPalettes } from './casino-de-monte-carlo/config.js';
+import { FOOTPRINTS as lm_casino_de_monte_carloFootprints } from './casino-de-monte-carlo/footprint.js';
+import { SPEC as lm_casino_grand_cercleSpec, PALETTES as lm_casino_grand_cerclePalettes } from './casino-grand-cercle/config.js';
+import { FOOTPRINTS as lm_casino_grand_cercleFootprints } from './casino-grand-cercle/footprint.js';
+import { SPEC as lm_castillet_perpignanSpec, PALETTES as lm_castillet_perpignanPalettes } from './castillet-perpignan/config.js';
+import { FOOTPRINTS as lm_castillet_perpignanFootprints } from './castillet-perpignan/footprint.js';
+import { SPEC as lm_cathedrale_christ_church_montrealSpec, PALETTES as lm_cathedrale_christ_church_montrealPalettes } from './cathedrale-christ-church-montreal/config.js';
+import { FOOTPRINTS as lm_cathedrale_christ_church_montrealFootprints } from './cathedrale-christ-church-montreal/footprint.js';
+import { SPEC as lm_cathedrale_de_la_resurrection_evrySpec, PALETTES as lm_cathedrale_de_la_resurrection_evryPalettes } from './cathedrale-de-la-resurrection-evry/config.js';
+import { FOOTPRINTS as lm_cathedrale_de_la_resurrection_evryFootprints } from './cathedrale-de-la-resurrection-evry/footprint.js';
+import { SPEC as lm_cathedrale_de_nantesSpec, PALETTES as lm_cathedrale_de_nantesPalettes } from './cathedrale-de-nantes/config.js';
+import { FOOTPRINTS as lm_cathedrale_de_nantesFootprints } from './cathedrale-de-nantes/footprint.js';
+import { SPEC as lm_cathedrale_de_toulonSpec, PALETTES as lm_cathedrale_de_toulonPalettes } from './cathedrale-de-toulon/config.js';
+import { FOOTPRINTS as lm_cathedrale_de_toulonFootprints } from './cathedrale-de-toulon/footprint.js';
+import { SPEC as lm_cathedrale_notre_dame_et_saint_vaast_arrasSpec, PALETTES as lm_cathedrale_notre_dame_et_saint_vaast_arrasPalettes } from './cathedrale-notre-dame-et-saint-vaast-arras/config.js';
+import { FOOTPRINTS as lm_cathedrale_notre_dame_et_saint_vaast_arrasFootprints } from './cathedrale-notre-dame-et-saint-vaast-arras/footprint.js';
+import { SPEC as lm_cathedrale_notre_dame_grenobleSpec, PALETTES as lm_cathedrale_notre_dame_grenoblePalettes } from './cathedrale-notre-dame-grenoble/config.js';
+import { FOOTPRINTS as lm_cathedrale_notre_dame_grenobleFootprints } from './cathedrale-notre-dame-grenoble/footprint.js';
+import { SPEC as lm_cathedrale_saint_andre_bordeauxSpec, PALETTES as lm_cathedrale_saint_andre_bordeauxPalettes } from './cathedrale-saint-andre-bordeaux/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_andre_bordeauxFootprints } from './cathedrale-saint-andre-bordeaux/footprint.js';
+import { SPEC as lm_cathedrale_saint_etienne_de_meauxSpec, PALETTES as lm_cathedrale_saint_etienne_de_meauxPalettes } from './cathedrale-saint-etienne-de-meaux/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_etienne_de_meauxFootprints } from './cathedrale-saint-etienne-de-meaux/footprint.js';
+import { SPEC as lm_cathedrale_saint_etienne_toulouseSpec, PALETTES as lm_cathedrale_saint_etienne_toulousePalettes } from './cathedrale-saint-etienne-toulouse/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_etienne_toulouseFootprints } from './cathedrale-saint-etienne-toulouse/footprint.js';
+import { SPEC as lm_cathedrale_saint_francois_de_sales_chamberySpec, PALETTES as lm_cathedrale_saint_francois_de_sales_chamberyPalettes } from './cathedrale-saint-francois-de-sales-chambery/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_francois_de_sales_chamberyFootprints } from './cathedrale-saint-francois-de-sales-chambery/footprint.js';
+import { SPEC as lm_cathedrale_saint_hyacintheSpec, PALETTES as lm_cathedrale_saint_hyacinthePalettes } from './cathedrale-saint-hyacinthe/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_hyacintheFootprints } from './cathedrale-saint-hyacinthe/footprint.js';
+import { SPEC as lm_cathedrale_saint_jeromeSpec, PALETTES as lm_cathedrale_saint_jeromePalettes } from './cathedrale-saint-jerome/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_jeromeFootprints } from './cathedrale-saint-jerome/footprint.js';
+import { SPEC as lm_cathedrale_saint_louis_de_versaillesSpec, PALETTES as lm_cathedrale_saint_louis_de_versaillesPalettes } from './cathedrale-saint-louis-de-versailles/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_louis_de_versaillesFootprints } from './cathedrale-saint-louis-de-versailles/footprint.js';
+import { SPEC as lm_cathedrale_saint_maclou_de_pontoiseSpec, PALETTES as lm_cathedrale_saint_maclou_de_pontoisePalettes } from './cathedrale-saint-maclou-de-pontoise/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_maclou_de_pontoiseFootprints } from './cathedrale-saint-maclou-de-pontoise/footprint.js';
+import { SPEC as lm_cathedrale_saint_maurice_vienneSpec, PALETTES as lm_cathedrale_saint_maurice_viennePalettes } from './cathedrale-saint-maurice-vienne/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_maurice_vienneFootprints } from './cathedrale-saint-maurice-vienne/footprint.js';
+import { SPEC as lm_cathedrale_saint_nicolas_niceSpec, PALETTES as lm_cathedrale_saint_nicolas_nicePalettes } from './cathedrale-saint-nicolas-nice/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_nicolas_niceFootprints } from './cathedrale-saint-nicolas-nice/footprint.js';
+import { SPEC as lm_cathedrale_saint_pierre_de_lisieuxSpec, PALETTES as lm_cathedrale_saint_pierre_de_lisieuxPalettes } from './cathedrale-saint-pierre-de-lisieux/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_pierre_de_lisieuxFootprints } from './cathedrale-saint-pierre-de-lisieux/footprint.js';
+import { SPEC as lm_cathedrale_saint_pierre_de_rennesSpec, PALETTES as lm_cathedrale_saint_pierre_de_rennesPalettes } from './cathedrale-saint-pierre-de-rennes/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_pierre_de_rennesFootprints } from './cathedrale-saint-pierre-de-rennes/footprint.js';
+import { SPEC as lm_cathedrale_saint_pierre_montpellierSpec, PALETTES as lm_cathedrale_saint_pierre_montpellierPalettes } from './cathedrale-saint-pierre-montpellier/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_pierre_montpellierFootprints } from './cathedrale-saint-pierre-montpellier/footprint.js';
+import { SPEC as lm_cathedrale_saint_sauveur_aixSpec, PALETTES as lm_cathedrale_saint_sauveur_aixPalettes } from './cathedrale-saint-sauveur-aix/config.js';
+import { FOOTPRINTS as lm_cathedrale_saint_sauveur_aixFootprints } from './cathedrale-saint-sauveur-aix/footprint.js';
+import { SPEC as lm_cathedrale_saints_michel_et_guduleSpec, PALETTES as lm_cathedrale_saints_michel_et_gudulePalettes } from './cathedrale-saints-michel-et-gudule/config.js';
+import { FOOTPRINTS as lm_cathedrale_saints_michel_et_guduleFootprints } from './cathedrale-saints-michel-et-gudule/footprint.js';
+import { SPEC as lm_cathedrale_trois_rivieresSpec, PALETTES as lm_cathedrale_trois_rivieresPalettes } from './cathedrale-trois-rivieres/config.js';
+import { FOOTPRINTS as lm_cathedrale_trois_rivieresFootprints } from './cathedrale-trois-rivieres/footprint.js';
+import { SPEC as lm_cdg_terminal_1Spec, PALETTES as lm_cdg_terminal_1Palettes } from './cdg-terminal-1/config.js';
+import { FOOTPRINTS as lm_cdg_terminal_1Footprints } from './cdg-terminal-1/footprint.js';
+import { SPEC as lm_cdg_terminal_2Spec, PALETTES as lm_cdg_terminal_2Palettes } from './cdg-terminal-2/config.js';
+import { FOOTPRINTS as lm_cdg_terminal_2Footprints } from './cdg-terminal-2/footprint.js';
+import { SPEC as lm_centre_videotronSpec, PALETTES as lm_centre_videotronPalettes } from './centre-videotron/config.js';
+import { FOOTPRINTS as lm_centre_videotronFootprints } from './centre-videotron/footprint.js';
+import { SPEC as lm_chapelle_bon_secours_montrealSpec, PALETTES as lm_chapelle_bon_secours_montrealPalettes } from './chapelle-bon-secours-montreal/config.js';
+import { FOOTPRINTS as lm_chapelle_bon_secours_montrealFootprints } from './chapelle-bon-secours-montreal/footprint.js';
+import { SPEC as lm_chapelle_de_la_sorbonneSpec, PALETTES as lm_chapelle_de_la_sorbonnePalettes } from './chapelle-de-la-sorbonne/config.js';
+import { FOOTPRINTS as lm_chapelle_de_la_sorbonneFootprints } from './chapelle-de-la-sorbonne/footprint.js';
+import { SPEC as lm_chateau_borely_marseilleSpec, PALETTES as lm_chateau_borely_marseillePalettes } from './chateau-borely-marseille/config.js';
+import { FOOTPRINTS as lm_chateau_borely_marseilleFootprints } from './chateau-borely-marseille/footprint.js';
+import { SPEC as lm_chateau_d_annecySpec, PALETTES as lm_chateau_d_annecyPalettes } from './chateau-d-annecy/config.js';
+import { FOOTPRINTS as lm_chateau_d_annecyFootprints } from './chateau-d-annecy/footprint.js';
+import { SPEC as lm_chateau_d_eau_toulouseSpec, PALETTES as lm_chateau_d_eau_toulousePalettes } from './chateau-d-eau-toulouse/config.js';
+import { FOOTPRINTS as lm_chateau_d_eau_toulouseFootprints } from './chateau-d-eau-toulouse/footprint.js';
+import { SPEC as lm_chateau_d_ifSpec, PALETTES as lm_chateau_d_ifPalettes } from './chateau-d-if/config.js';
+import { FOOTPRINTS as lm_chateau_d_ifFootprints } from './chateau-d-if/footprint.js';
+import { SPEC as lm_chateau_de_beaucaireSpec, PALETTES as lm_chateau_de_beaucairePalettes } from './chateau-de-beaucaire/config.js';
+import { FOOTPRINTS as lm_chateau_de_beaucaireFootprints } from './chateau-de-beaucaire/footprint.js';
+import { SPEC as lm_chateau_de_chantillySpec, PALETTES as lm_chateau_de_chantillyPalettes } from './chateau-de-chantilly/config.js';
+import { FOOTPRINTS as lm_chateau_de_chantillyFootprints } from './chateau-de-chantilly/footprint.js';
+import { SPEC as lm_chateau_de_fontainebleauSpec, PALETTES as lm_chateau_de_fontainebleauPalettes } from './chateau-de-fontainebleau/config.js';
+import { FOOTPRINTS as lm_chateau_de_fontainebleauFootprints } from './chateau-de-fontainebleau/footprint.js';
+import { SPEC as lm_chateau_de_maisons_laffitteSpec, PALETTES as lm_chateau_de_maisons_laffittePalettes } from './chateau-de-maisons-laffitte/config.js';
+import { FOOTPRINTS as lm_chateau_de_maisons_laffitteFootprints } from './chateau-de-maisons-laffitte/footprint.js';
+import { SPEC as lm_chateau_de_pauSpec, PALETTES as lm_chateau_de_pauPalettes } from './chateau-de-pau/config.js';
+import { FOOTPRINTS as lm_chateau_de_pauFootprints } from './chateau-de-pau/footprint.js';
+import { SPEC as lm_chateau_de_rambouilletSpec, PALETTES as lm_chateau_de_rambouilletPalettes } from './chateau-de-rambouillet/config.js';
+import { FOOTPRINTS as lm_chateau_de_rambouilletFootprints } from './chateau-de-rambouillet/footprint.js';
+import { SPEC as lm_chateau_de_saint_germain_en_layeSpec, PALETTES as lm_chateau_de_saint_germain_en_layePalettes } from './chateau-de-saint-germain-en-laye/config.js';
+import { FOOTPRINTS as lm_chateau_de_saint_germain_en_layeFootprints } from './chateau-de-saint-germain-en-laye/footprint.js';
+import { SPEC as lm_chateau_de_sceauxSpec, PALETTES as lm_chateau_de_sceauxPalettes } from './chateau-de-sceaux/config.js';
+import { FOOTPRINTS as lm_chateau_de_sceauxFootprints } from './chateau-de-sceaux/footprint.js';
+import { SPEC as lm_chateau_de_tarasconSpec, PALETTES as lm_chateau_de_tarasconPalettes } from './chateau-de-tarascon/config.js';
+import { FOOTPRINTS as lm_chateau_de_tarasconFootprints } from './chateau-de-tarascon/footprint.js';
+import { SPEC as lm_chateau_de_vizilleSpec, PALETTES as lm_chateau_de_vizillePalettes } from './chateau-de-vizille/config.js';
+import { FOOTPRINTS as lm_chateau_de_vizilleFootprints } from './chateau-de-vizille/footprint.js';
+import { SPEC as lm_chateau_des_ducs_de_bretagneSpec, PALETTES as lm_chateau_des_ducs_de_bretagnePalettes } from './chateau-des-ducs-de-bretagne/config.js';
+import { FOOTPRINTS as lm_chateau_des_ducs_de_bretagneFootprints } from './chateau-des-ducs-de-bretagne/footprint.js';
+import { SPEC as lm_chateau_des_ducs_de_savoieSpec, PALETTES as lm_chateau_des_ducs_de_savoiePalettes } from './chateau-des-ducs-de-savoie/config.js';
+import { FOOTPRINTS as lm_chateau_des_ducs_de_savoieFootprints } from './chateau-des-ducs-de-savoie/footprint.js';
+import { SPEC as lm_chateau_montbeliardSpec, PALETTES as lm_chateau_montbeliardPalettes } from './chateau-montbeliard/config.js';
+import { FOOTPRINTS as lm_chateau_montbeliardFootprints } from './chateau-montbeliard/footprint.js';
+import { SPEC as lm_chateau_vaux_le_vicomteSpec, PALETTES as lm_chateau_vaux_le_vicomtePalettes } from './chateau-vaux-le-vicomte/config.js';
+import { FOOTPRINTS as lm_chateau_vaux_le_vicomteFootprints } from './chateau-vaux-le-vicomte/footprint.js';
+import { SPEC as lm_cinquantenaire_arcadeSpec, PALETTES as lm_cinquantenaire_arcadePalettes } from './cinquantenaire-arcade/config.js';
+import { FOOTPRINTS as lm_cinquantenaire_arcadeFootprints } from './cinquantenaire-arcade/footprint.js';
+import { SPEC as lm_cirque_d_hiverSpec, PALETTES as lm_cirque_d_hiverPalettes } from './cirque-d-hiver/config.js';
+import { FOOTPRINTS as lm_cirque_d_hiverFootprints } from './cirque-d-hiver/footprint.js';
+import { SPEC as lm_citadelle_de_quebecSpec, PALETTES as lm_citadelle_de_quebecPalettes } from './citadelle-de-quebec/config.js';
+import { FOOTPRINTS as lm_citadelle_de_quebecFootprints } from './citadelle-de-quebec/footprint.js';
+import { SPEC as lm_citadelle_lion_belfortSpec, PALETTES as lm_citadelle_lion_belfortPalettes } from './citadelle-lion-belfort/config.js';
+import { FOOTPRINTS as lm_citadelle_lion_belfortFootprints } from './citadelle-lion-belfort/footprint.js';
+import { SPEC as lm_cite_des_sciences_geodeSpec, PALETTES as lm_cite_des_sciences_geodePalettes } from './cite-des-sciences-geode/config.js';
+import { FOOTPRINTS as lm_cite_des_sciences_geodeFootprints } from './cite-des-sciences-geode/footprint.js';
+import { SPEC as lm_cite_radieuse_marseilleSpec, PALETTES as lm_cite_radieuse_marseillePalettes } from './cite-radieuse-marseille/config.js';
+import { FOOTPRINTS as lm_cite_radieuse_marseilleFootprints } from './cite-radieuse-marseille/footprint.js';
+import { SPEC as lm_cnit_la_defenseSpec, PALETTES as lm_cnit_la_defensePalettes } from './cnit-la-defense/config.js';
+import { FOOTPRINTS as lm_cnit_la_defenseFootprints } from './cnit-la-defense/footprint.js';
+import { SPEC as lm_coeur_defenseSpec, PALETTES as lm_coeur_defensePalettes } from './coeur-defense/config.js';
+import { FOOTPRINTS as lm_coeur_defenseFootprints } from './coeur-defense/footprint.js';
+import { SPEC as lm_collegiale_saint_martin_colmarSpec, PALETTES as lm_collegiale_saint_martin_colmarPalettes } from './collegiale-saint-martin-colmar/config.js';
+import { FOOTPRINTS as lm_collegiale_saint_martin_colmarFootprints } from './collegiale-saint-martin-colmar/footprint.js';
+import { SPEC as lm_collegiale_saint_thiebaut_thannSpec, PALETTES as lm_collegiale_saint_thiebaut_thannPalettes } from './collegiale-saint-thiebaut-thann/config.js';
+import { FOOTPRINTS as lm_collegiale_saint_thiebaut_thannFootprints } from './collegiale-saint-thiebaut-thann/footprint.js';
+import { SPEC as lm_colonne_vendomeSpec, PALETTES as lm_colonne_vendomePalettes } from './colonne-vendome/config.js';
+import { FOOTPRINTS as lm_colonne_vendomeFootprints } from './colonne-vendome/footprint.js';
+import { SPEC as lm_commerce_court_northSpec, PALETTES as lm_commerce_court_northPalettes } from './commerce-court-north/config.js';
+import { FOOTPRINTS as lm_commerce_court_northFootprints } from './commerce-court-north/footprint.js';
+import { SPEC as lm_court_philippe_chatrierSpec, PALETTES as lm_court_philippe_chatrierPalettes } from './court-philippe-chatrier/config.js';
+import { FOOTPRINTS as lm_court_philippe_chatrierFootprints } from './court-philippe-chatrier/footprint.js';
+import { SPEC as lm_croix_du_mont_royalSpec, PALETTES as lm_croix_du_mont_royalPalettes } from './croix-du-mont-royal/config.js';
+import { FOOTPRINTS as lm_croix_du_mont_royalFootprints } from './croix-du-mont-royal/footprint.js';
+import { SPEC as lm_ecole_militaire_parisSpec, PALETTES as lm_ecole_militaire_parisPalettes } from './ecole-militaire-paris/config.js';
+import { FOOTPRINTS as lm_ecole_militaire_parisFootprints } from './ecole-militaire-paris/footprint.js';
+import { SPEC as lm_edifice_aldredSpec, PALETTES as lm_edifice_aldredPalettes } from './edifice-aldred/config.js';
+import { FOOTPRINTS as lm_edifice_aldredFootprints } from './edifice-aldred/footprint.js';
+import { SPEC as lm_edifice_price_quebecSpec, PALETTES as lm_edifice_price_quebecPalettes } from './edifice-price-quebec/config.js';
+import { FOOTPRINTS as lm_edifice_price_quebecFootprints } from './edifice-price-quebec/footprint.js';
+import { SPEC as lm_eglise_de_la_trinite_parisSpec, PALETTES as lm_eglise_de_la_trinite_parisPalettes } from './eglise-de-la-trinite-paris/config.js';
+import { FOOTPRINTS as lm_eglise_de_la_trinite_parisFootprints } from './eglise-de-la-trinite-paris/footprint.js';
+import { SPEC as lm_eglise_du_val_de_graceSpec, PALETTES as lm_eglise_du_val_de_gracePalettes } from './eglise-du-val-de-grace/config.js';
+import { FOOTPRINTS as lm_eglise_du_val_de_graceFootprints } from './eglise-du-val-de-grace/footprint.js';
+import { SPEC as lm_eglise_saint_etienne_du_montSpec, PALETTES as lm_eglise_saint_etienne_du_montPalettes } from './eglise-saint-etienne-du-mont/config.js';
+import { FOOTPRINTS as lm_eglise_saint_etienne_du_montFootprints } from './eglise-saint-etienne-du-mont/footprint.js';
+import { SPEC as lm_eglise_saint_eustacheSpec, PALETTES as lm_eglise_saint_eustachePalettes } from './eglise-saint-eustache/config.js';
+import { FOOTPRINTS as lm_eglise_saint_eustacheFootprints } from './eglise-saint-eustache/footprint.js';
+import { SPEC as lm_eglise_saint_germain_des_presSpec, PALETTES as lm_eglise_saint_germain_des_presPalettes } from './eglise-saint-germain-des-pres/config.js';
+import { FOOTPRINTS as lm_eglise_saint_germain_des_presFootprints } from './eglise-saint-germain-des-pres/footprint.js';
+import { SPEC as lm_eglise_saint_nizier_lyonSpec, PALETTES as lm_eglise_saint_nizier_lyonPalettes } from './eglise-saint-nizier-lyon/config.js';
+import { FOOTPRINTS as lm_eglise_saint_nizier_lyonFootprints } from './eglise-saint-nizier-lyon/footprint.js';
+import { SPEC as lm_eglise_saint_paul_strasbourgSpec, PALETTES as lm_eglise_saint_paul_strasbourgPalettes } from './eglise-saint-paul-strasbourg/config.js';
+import { FOOTPRINTS as lm_eglise_saint_paul_strasbourgFootprints } from './eglise-saint-paul-strasbourg/footprint.js';
+import { SPEC as lm_eglise_saint_sulpiceSpec, PALETTES as lm_eglise_saint_sulpicePalettes } from './eglise-saint-sulpice/config.js';
+import { FOOTPRINTS as lm_eglise_saint_sulpiceFootprints } from './eglise-saint-sulpice/footprint.js';
+import { SPEC as lm_eglise_saint_vincent_de_paul_parisSpec, PALETTES as lm_eglise_saint_vincent_de_paul_parisPalettes } from './eglise-saint-vincent-de-paul-paris/config.js';
+import { FOOTPRINTS as lm_eglise_saint_vincent_de_paul_parisFootprints } from './eglise-saint-vincent-de-paul-paris/footprint.js';
+import { SPEC as lm_eglise_sainte_foy_selestatSpec, PALETTES as lm_eglise_sainte_foy_selestatPalettes } from './eglise-sainte-foy-selestat/config.js';
+import { FOOTPRINTS as lm_eglise_sainte_foy_selestatFootprints } from './eglise-sainte-foy-selestat/footprint.js';
+import { SPEC as lm_estacade_champlainSpec, PALETTES as lm_estacade_champlainPalettes } from './estacade-champlain/config.js';
+import { FOOTPRINTS as lm_estacade_champlainFootprints } from './estacade-champlain/footprint.js';
+import { SPEC as lm_estacao_do_rossioSpec, PALETTES as lm_estacao_do_rossioPalettes } from './estacao-do-rossio/config.js';
+import { FOOTPRINTS as lm_estacao_do_rossioFootprints } from './estacao-do-rossio/footprint.js';
+import { SPEC as lm_euroairport_basel_mulhouseSpec, PALETTES as lm_euroairport_basel_mulhousePalettes } from './euroairport-basel-mulhouse/config.js';
+import { FOOTPRINTS as lm_euroairport_basel_mulhouseFootprints } from './euroairport-basel-mulhouse/footprint.js';
+import { SPEC as lm_fontaine_de_la_rotonde_aixSpec, PALETTES as lm_fontaine_de_la_rotonde_aixPalettes } from './fontaine-de-la-rotonde-aix/config.js';
+import { FOOTPRINTS as lm_fontaine_de_la_rotonde_aixFootprints } from './fontaine-de-la-rotonde-aix/footprint.js';
+import { SPEC as lm_fontaine_des_elephantsSpec, PALETTES as lm_fontaine_des_elephantsPalettes } from './fontaine-des-elephants/config.js';
+import { FOOTPRINTS as lm_fontaine_des_elephantsFootprints } from './fontaine-des-elephants/footprint.js';
+import { SPEC as lm_fontaine_saint_michelSpec, PALETTES as lm_fontaine_saint_michelPalettes } from './fontaine-saint-michel/config.js';
+import { FOOTPRINTS as lm_fontaine_saint_michelFootprints } from './fontaine-saint-michel/footprint.js';
+import { SPEC as lm_fort_carre_antibesSpec, PALETTES as lm_fort_carre_antibesPalettes } from './fort-carre-antibes/config.js';
+import { FOOTPRINTS as lm_fort_carre_antibesFootprints } from './fort-carre-antibes/footprint.js';
+import { SPEC as lm_fort_saint_andre_villeneuveSpec, PALETTES as lm_fort_saint_andre_villeneuvePalettes } from './fort-saint-andre-villeneuve/config.js';
+import { FOOTPRINTS as lm_fort_saint_andre_villeneuveFootprints } from './fort-saint-andre-villeneuve/footprint.js';
+import { SPEC as lm_fort_saint_nicolas_marseilleSpec, PALETTES as lm_fort_saint_nicolas_marseillePalettes } from './fort-saint-nicolas-marseille/config.js';
+import { FOOTPRINTS as lm_fort_saint_nicolas_marseilleFootprints } from './fort-saint-nicolas-marseille/footprint.js';
+import { SPEC as lm_galeries_lafayette_haussmannSpec, PALETTES as lm_galeries_lafayette_haussmannPalettes } from './galeries-lafayette-haussmann/config.js';
+import { FOOTPRINTS as lm_galeries_lafayette_haussmannFootprints } from './galeries-lafayette-haussmann/footprint.js';
+import { SPEC as lm_gara_de_nord_bucurestiSpec, PALETTES as lm_gara_de_nord_bucurestiPalettes } from './gara-de-nord-bucuresti/config.js';
+import { FOOTPRINTS as lm_gara_de_nord_bucurestiFootprints } from './gara-de-nord-bucuresti/footprint.js';
+import { SPEC as lm_gare_aix_en_provence_tgvSpec, PALETTES as lm_gare_aix_en_provence_tgvPalettes } from './gare-aix-en-provence-tgv/config.js';
+import { FOOTPRINTS as lm_gare_aix_en_provence_tgvFootprints } from './gare-aix-en-provence-tgv/footprint.js';
+import { SPEC as lm_gare_avignon_tgvSpec, PALETTES as lm_gare_avignon_tgvPalettes } from './gare-avignon-tgv/config.js';
+import { FOOTPRINTS as lm_gare_avignon_tgvFootprints } from './gare-avignon-tgv/footprint.js';
+import { SPEC as lm_gare_belfort_montbeliard_tgvSpec, PALETTES as lm_gare_belfort_montbeliard_tgvPalettes } from './gare-belfort-montbeliard-tgv/config.js';
+import { FOOTPRINTS as lm_gare_belfort_montbeliard_tgvFootprints } from './gare-belfort-montbeliard-tgv/footprint.js';
+import { SPEC as lm_gare_d_aix_les_bainsSpec, PALETTES as lm_gare_d_aix_les_bainsPalettes } from './gare-d-aix-les-bains/config.js';
+import { FOOTPRINTS as lm_gare_d_aix_les_bainsFootprints } from './gare-d-aix-les-bains/footprint.js';
+import { SPEC as lm_gare_d_annecySpec, PALETTES as lm_gare_d_annecyPalettes } from './gare-d-annecy/config.js';
+import { FOOTPRINTS as lm_gare_d_annecyFootprints } from './gare-d-annecy/footprint.js';
+import { SPEC as lm_gare_d_arrasSpec, PALETTES as lm_gare_d_arrasPalettes } from './gare-d-arras/config.js';
+import { FOOTPRINTS as lm_gare_d_arrasFootprints } from './gare-d-arras/footprint.js';
+import { SPEC as lm_gare_d_austerlitzSpec, PALETTES as lm_gare_d_austerlitzPalettes } from './gare-d-austerlitz/config.js';
+import { FOOTPRINTS as lm_gare_d_austerlitzFootprints } from './gare-d-austerlitz/footprint.js';
+import { SPEC as lm_gare_de_bruxelles_midiSpec, PALETTES as lm_gare_de_bruxelles_midiPalettes } from './gare-de-bruxelles-midi/config.js';
+import { FOOTPRINTS as lm_gare_de_bruxelles_midiFootprints } from './gare-de-bruxelles-midi/footprint.js';
+import { SPEC as lm_gare_de_caenSpec, PALETTES as lm_gare_de_caenPalettes } from './gare-de-caen/config.js';
+import { FOOTPRINTS as lm_gare_de_caenFootprints } from './gare-de-caen/footprint.js';
+import { SPEC as lm_gare_de_cannesSpec, PALETTES as lm_gare_de_cannesPalettes } from './gare-de-cannes/config.js';
+import { FOOTPRINTS as lm_gare_de_cannesFootprints } from './gare-de-cannes/footprint.js';
+import { SPEC as lm_gare_de_chamberySpec, PALETTES as lm_gare_de_chamberyPalettes } from './gare-de-chambery/config.js';
+import { FOOTPRINTS as lm_gare_de_chamberyFootprints } from './gare-de-chambery/footprint.js';
+import { SPEC as lm_gare_de_charleroi_centralSpec, PALETTES as lm_gare_de_charleroi_centralPalettes } from './gare-de-charleroi-central/config.js';
+import { FOOTPRINTS as lm_gare_de_charleroi_centralFootprints } from './gare-de-charleroi-central/footprint.js';
+import { SPEC as lm_gare_de_colmarSpec, PALETTES as lm_gare_de_colmarPalettes } from './gare-de-colmar/config.js';
+import { FOOTPRINTS as lm_gare_de_colmarFootprints } from './gare-de-colmar/footprint.js';
+import { SPEC as lm_gare_de_douaiSpec, PALETTES as lm_gare_de_douaiPalettes } from './gare-de-douai/config.js';
+import { FOOTPRINTS as lm_gare_de_douaiFootprints } from './gare-de-douai/footprint.js';
+import { SPEC as lm_gare_de_grenobleSpec, PALETTES as lm_gare_de_grenoblePalettes } from './gare-de-grenoble/config.js';
+import { FOOTPRINTS as lm_gare_de_grenobleFootprints } from './gare-de-grenoble/footprint.js';
+import { SPEC as lm_gare_de_l_estSpec, PALETTES as lm_gare_de_l_estPalettes } from './gare-de-l-est/config.js';
+import { FOOTPRINTS as lm_gare_de_l_estFootprints } from './gare-de-l-est/footprint.js';
+import { SPEC as lm_gare_de_lensSpec, PALETTES as lm_gare_de_lensPalettes } from './gare-de-lens/config.js';
+import { FOOTPRINTS as lm_gare_de_lensFootprints } from './gare-de-lens/footprint.js';
+import { SPEC as lm_gare_de_luxembourgSpec, PALETTES as lm_gare_de_luxembourgPalettes } from './gare-de-luxembourg/config.js';
+import { FOOTPRINTS as lm_gare_de_luxembourgFootprints } from './gare-de-luxembourg/footprint.js';
+import { SPEC as lm_gare_de_lyon_part_dieuSpec, PALETTES as lm_gare_de_lyon_part_dieuPalettes } from './gare-de-lyon-part-dieu/config.js';
+import { FOOTPRINTS as lm_gare_de_lyon_part_dieuFootprints } from './gare-de-lyon-part-dieu/footprint.js';
+import { SPEC as lm_gare_de_lyon_perracheSpec, PALETTES as lm_gare_de_lyon_perrachePalettes } from './gare-de-lyon-perrache/config.js';
+import { FOOTPRINTS as lm_gare_de_lyon_perracheFootprints } from './gare-de-lyon-perrache/footprint.js';
+import { SPEC as lm_gare_de_marne_la_vallee_chessySpec, PALETTES as lm_gare_de_marne_la_vallee_chessyPalettes } from './gare-de-marne-la-vallee-chessy/config.js';
+import { FOOTPRINTS as lm_gare_de_marne_la_vallee_chessyFootprints } from './gare-de-marne-la-vallee-chessy/footprint.js';
+import { SPEC as lm_gare_de_monsSpec, PALETTES as lm_gare_de_monsPalettes } from './gare-de-mons/config.js';
+import { FOOTPRINTS as lm_gare_de_monsFootprints } from './gare-de-mons/footprint.js';
+import { SPEC as lm_gare_de_mulhouseSpec, PALETTES as lm_gare_de_mulhousePalettes } from './gare-de-mulhouse/config.js';
+import { FOOTPRINTS as lm_gare_de_mulhouseFootprints } from './gare-de-mulhouse/footprint.js';
+import { SPEC as lm_gare_de_namurSpec, PALETTES as lm_gare_de_namurPalettes } from './gare-de-namur/config.js';
+import { FOOTPRINTS as lm_gare_de_namurFootprints } from './gare-de-namur/footprint.js';
+import { SPEC as lm_gare_de_nancySpec, PALETTES as lm_gare_de_nancyPalettes } from './gare-de-nancy/config.js';
+import { FOOTPRINTS as lm_gare_de_nancyFootprints } from './gare-de-nancy/footprint.js';
+import { SPEC as lm_gare_de_nantesSpec, PALETTES as lm_gare_de_nantesPalettes } from './gare-de-nantes/config.js';
+import { FOOTPRINTS as lm_gare_de_nantesFootprints } from './gare-de-nantes/footprint.js';
+import { SPEC as lm_gare_de_nice_villeSpec, PALETTES as lm_gare_de_nice_villePalettes } from './gare-de-nice-ville/config.js';
+import { FOOTPRINTS as lm_gare_de_nice_villeFootprints } from './gare-de-nice-ville/footprint.js';
+import { SPEC as lm_gare_de_nimesSpec, PALETTES as lm_gare_de_nimesPalettes } from './gare-de-nimes/config.js';
+import { FOOTPRINTS as lm_gare_de_nimesFootprints } from './gare-de-nimes/footprint.js';
+import { SPEC as lm_gare_de_pauSpec, PALETTES as lm_gare_de_pauPalettes } from './gare-de-pau/config.js';
+import { FOOTPRINTS as lm_gare_de_pauFootprints } from './gare-de-pau/footprint.js';
+import { SPEC as lm_gare_de_perpignanSpec, PALETTES as lm_gare_de_perpignanPalettes } from './gare-de-perpignan/config.js';
+import { FOOTPRINTS as lm_gare_de_perpignanFootprints } from './gare-de-perpignan/footprint.js';
+import { SPEC as lm_gare_de_rennesSpec, PALETTES as lm_gare_de_rennesPalettes } from './gare-de-rennes/config.js';
+import { FOOTPRINTS as lm_gare_de_rennesFootprints } from './gare-de-rennes/footprint.js';
+import { SPEC as lm_gare_de_roubaixSpec, PALETTES as lm_gare_de_roubaixPalettes } from './gare-de-roubaix/config.js';
+import { FOOTPRINTS as lm_gare_de_roubaixFootprints } from './gare-de-roubaix/footprint.js';
+import { SPEC as lm_gare_de_saint_etienne_chateaucreuxSpec, PALETTES as lm_gare_de_saint_etienne_chateaucreuxPalettes } from './gare-de-saint-etienne-chateaucreux/config.js';
+import { FOOTPRINTS as lm_gare_de_saint_etienne_chateaucreuxFootprints } from './gare-de-saint-etienne-chateaucreux/footprint.js';
+import { SPEC as lm_gare_de_strasbourgSpec, PALETTES as lm_gare_de_strasbourgPalettes } from './gare-de-strasbourg/config.js';
+import { FOOTPRINTS as lm_gare_de_strasbourgFootprints } from './gare-de-strasbourg/footprint.js';
+import { SPEC as lm_gare_de_toulonSpec, PALETTES as lm_gare_de_toulonPalettes } from './gare-de-toulon/config.js';
+import { FOOTPRINTS as lm_gare_de_toulonFootprints } from './gare-de-toulon/footprint.js';
+import { SPEC as lm_gare_de_tourcoingSpec, PALETTES as lm_gare_de_tourcoingPalettes } from './gare-de-tourcoing/config.js';
+import { FOOTPRINTS as lm_gare_de_tourcoingFootprints } from './gare-de-tourcoing/footprint.js';
+import { SPEC as lm_gare_de_trouville_deauvilleSpec, PALETTES as lm_gare_de_trouville_deauvillePalettes } from './gare-de-trouville-deauville/config.js';
+import { FOOTPRINTS as lm_gare_de_trouville_deauvilleFootprints } from './gare-de-trouville-deauville/footprint.js';
+import { SPEC as lm_gare_de_valenciennesSpec, PALETTES as lm_gare_de_valenciennesPalettes } from './gare-de-valenciennes/config.js';
+import { FOOTPRINTS as lm_gare_de_valenciennesFootprints } from './gare-de-valenciennes/footprint.js';
+import { SPEC as lm_gare_de_versailles_chantiersSpec, PALETTES as lm_gare_de_versailles_chantiersPalettes } from './gare-de-versailles-chantiers/config.js';
+import { FOOTPRINTS as lm_gare_de_versailles_chantiersFootprints } from './gare-de-versailles-chantiers/footprint.js';
+import { SPEC as lm_gare_de_versailles_chateau_rive_gaucheSpec, PALETTES as lm_gare_de_versailles_chateau_rive_gauchePalettes } from './gare-de-versailles-chateau-rive-gauche/config.js';
+import { FOOTPRINTS as lm_gare_de_versailles_chateau_rive_gaucheFootprints } from './gare-de-versailles-chateau-rive-gauche/footprint.js';
+import { SPEC as lm_gare_du_nordSpec, PALETTES as lm_gare_du_nordPalettes } from './gare-du-nord/config.js';
+import { FOOTPRINTS as lm_gare_du_nordFootprints } from './gare-du-nord/footprint.js';
+import { SPEC as lm_gare_jean_talon_montrealSpec, PALETTES as lm_gare_jean_talon_montrealPalettes } from './gare-jean-talon-montreal/config.js';
+import { FOOTPRINTS as lm_gare_jean_talon_montrealFootprints } from './gare-jean-talon-montreal/footprint.js';
+import { SPEC as lm_gare_lille_europeSpec, PALETTES as lm_gare_lille_europePalettes } from './gare-lille-europe/config.js';
+import { FOOTPRINTS as lm_gare_lille_europeFootprints } from './gare-lille-europe/footprint.js';
+import { SPEC as lm_gare_lille_flandresSpec, PALETTES as lm_gare_lille_flandresPalettes } from './gare-lille-flandres/config.js';
+import { FOOTPRINTS as lm_gare_lille_flandresFootprints } from './gare-lille-flandres/footprint.js';
+import { SPEC as lm_gare_lyon_saint_exupery_tgvSpec, PALETTES as lm_gare_lyon_saint_exupery_tgvPalettes } from './gare-lyon-saint-exupery-tgv/config.js';
+import { FOOTPRINTS as lm_gare_lyon_saint_exupery_tgvFootprints } from './gare-lyon-saint-exupery-tgv/footprint.js';
+import { SPEC as lm_gare_matabiau_toulouseSpec, PALETTES as lm_gare_matabiau_toulousePalettes } from './gare-matabiau-toulouse/config.js';
+import { FOOTPRINTS as lm_gare_matabiau_toulouseFootprints } from './gare-matabiau-toulouse/footprint.js';
+import { SPEC as lm_gare_montparnasseSpec, PALETTES as lm_gare_montparnassePalettes } from './gare-montparnasse/config.js';
+import { FOOTPRINTS as lm_gare_montparnasseFootprints } from './gare-montparnasse/footprint.js';
+import { SPEC as lm_gare_montpellier_saint_rochSpec, PALETTES as lm_gare_montpellier_saint_rochPalettes } from './gare-montpellier-saint-roch/config.js';
+import { FOOTPRINTS as lm_gare_montpellier_saint_rochFootprints } from './gare-montpellier-saint-roch/footprint.js';
+import { SPEC as lm_gare_montpellier_sud_de_franceSpec, PALETTES as lm_gare_montpellier_sud_de_francePalettes } from './gare-montpellier-sud-de-france/config.js';
+import { FOOTPRINTS as lm_gare_montpellier_sud_de_franceFootprints } from './gare-montpellier-sud-de-france/footprint.js';
+import { SPEC as lm_gare_saint_charles_marseilleSpec, PALETTES as lm_gare_saint_charles_marseillePalettes } from './gare-saint-charles-marseille/config.js';
+import { FOOTPRINTS as lm_gare_saint_charles_marseilleFootprints } from './gare-saint-charles-marseille/footprint.js';
+import { SPEC as lm_gare_saint_jean_bordeauxSpec, PALETTES as lm_gare_saint_jean_bordeauxPalettes } from './gare-saint-jean-bordeaux/config.js';
+import { FOOTPRINTS as lm_gare_saint_jean_bordeauxFootprints } from './gare-saint-jean-bordeaux/footprint.js';
+import { SPEC as lm_gare_saint_lazareSpec, PALETTES as lm_gare_saint_lazarePalettes } from './gare-saint-lazare/config.js';
+import { FOOTPRINTS as lm_gare_saint_lazareFootprints } from './gare-saint-lazare/footprint.js';
+import { SPEC as lm_gare_windsor_montrealSpec, PALETTES as lm_gare_windsor_montrealPalettes } from './gare-windsor-montreal/config.js';
+import { FOOTPRINTS as lm_gare_windsor_montrealFootprints } from './gare-windsor-montreal/footprint.js';
+import { SPEC as lm_grand_theatre_bordeauxSpec, PALETTES as lm_grand_theatre_bordeauxPalettes } from './grand-theatre-bordeaux/config.js';
+import { FOOTPRINTS as lm_grand_theatre_bordeauxFootprints } from './grand-theatre-bordeaux/footprint.js';
+import { SPEC as lm_grand_theatre_de_quebecSpec, PALETTES as lm_grand_theatre_de_quebecPalettes } from './grand-theatre-de-quebec/config.js';
+import { FOOTPRINTS as lm_grand_theatre_de_quebecFootprints } from './grand-theatre-de-quebec/footprint.js';
+import { SPEC as lm_grand_trianonSpec, PALETTES as lm_grand_trianonPalettes } from './grand-trianon/config.js';
+import { FOOTPRINTS as lm_grand_trianonFootprints } from './grand-trianon/footprint.js';
+import { SPEC as lm_grande_bibliotheque_montrealSpec, PALETTES as lm_grande_bibliotheque_montrealPalettes } from './grande-bibliotheque-montreal/config.js';
+import { FOOTPRINTS as lm_grande_bibliotheque_montrealFootprints } from './grande-bibliotheque-montreal/footprint.js';
+import { SPEC as lm_grande_galerie_de_l_evolutionSpec, PALETTES as lm_grande_galerie_de_l_evolutionPalettes } from './grande-galerie-de-l-evolution/config.js';
+import { FOOTPRINTS as lm_grande_galerie_de_l_evolutionFootprints } from './grande-galerie-de-l-evolution/footprint.js';
+import { SPEC as lm_grande_halle_de_la_villetteSpec, PALETTES as lm_grande_halle_de_la_villettePalettes } from './grande-halle-de-la-villette/config.js';
+import { FOOTPRINTS as lm_grande_halle_de_la_villetteFootprints } from './grande-halle-de-la-villette/footprint.js';
+import { SPEC as lm_grande_mosquee_de_parisSpec, PALETTES as lm_grande_mosquee_de_parisPalettes } from './grande-mosquee-de-paris/config.js';
+import { FOOTPRINTS as lm_grande_mosquee_de_parisFootprints } from './grande-mosquee-de-paris/footprint.js';
+import { SPEC as lm_grande_pyramide_la_grande_motteSpec, PALETTES as lm_grande_pyramide_la_grande_mottePalettes } from './grande-pyramide-la-grande-motte/config.js';
+import { FOOTPRINTS as lm_grande_pyramide_la_grande_motteFootprints } from './grande-pyramide-la-grande-motte/footprint.js';
+import { SPEC as lm_groupama_stadiumSpec, PALETTES as lm_groupama_stadiumPalettes } from './groupama-stadium/config.js';
+import { FOOTPRINTS as lm_groupama_stadiumFootprints } from './groupama-stadium/footprint.js';
+import { SPEC as lm_grue_titan_jauneSpec, PALETTES as lm_grue_titan_jaunePalettes } from './grue-titan-jaune/config.js';
+import { FOOTPRINTS as lm_grue_titan_jauneFootprints } from './grue-titan-jaune/footprint.js';
+import { SPEC as lm_halle_aux_grains_toulouseSpec, PALETTES as lm_halle_aux_grains_toulousePalettes } from './halle-aux-grains-toulouse/config.js';
+import { FOOTPRINTS as lm_halle_aux_grains_toulouseFootprints } from './halle-aux-grains-toulouse/footprint.js';
+import { SPEC as lm_halle_olympique_albertvilleSpec, PALETTES as lm_halle_olympique_albertvillePalettes } from './halle-olympique-albertville/config.js';
+import { FOOTPRINTS as lm_halle_olympique_albertvilleFootprints } from './halle-olympique-albertville/footprint.js';
+import { SPEC as lm_halle_tony_garnierSpec, PALETTES as lm_halle_tony_garnierPalettes } from './halle-tony-garnier/config.js';
+import { FOOTPRINTS as lm_halle_tony_garnierFootprints } from './halle-tony-garnier/footprint.js';
+import { SPEC as lm_hamilton_go_centreSpec, PALETTES as lm_hamilton_go_centrePalettes } from './hamilton-go-centre/config.js';
+import { FOOTPRINTS as lm_hamilton_go_centreFootprints } from './hamilton-go-centre/footprint.js';
+import { SPEC as lm_hotel_d_assezatSpec, PALETTES as lm_hotel_d_assezatPalettes } from './hotel-d-assezat/config.js';
+import { FOOTPRINTS as lm_hotel_d_assezatFootprints } from './hotel-d-assezat/footprint.js';
+import { SPEC as lm_hotel_de_la_marineSpec, PALETTES as lm_hotel_de_la_marinePalettes } from './hotel-de-la-marine/config.js';
+import { FOOTPRINTS as lm_hotel_de_la_marineFootprints } from './hotel-de-la-marine/footprint.js';
+import { SPEC as lm_hotel_de_region_montpellierSpec, PALETTES as lm_hotel_de_region_montpellierPalettes } from './hotel-de-region-montpellier/config.js';
+import { FOOTPRINTS as lm_hotel_de_region_montpellierFootprints } from './hotel-de-region-montpellier/footprint.js';
+import { SPEC as lm_hotel_de_ville_de_bruxellesSpec, PALETTES as lm_hotel_de_ville_de_bruxellesPalettes } from './hotel-de-ville-de-bruxelles/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_de_bruxellesFootprints } from './hotel-de-ville-de-bruxelles/footprint.js';
+import { SPEC as lm_hotel_de_ville_de_rennesSpec, PALETTES as lm_hotel_de_ville_de_rennesPalettes } from './hotel-de-ville-de-rennes/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_de_rennesFootprints } from './hotel-de-ville-de-rennes/footprint.js';
+import { SPEC as lm_hotel_de_ville_lyonSpec, PALETTES as lm_hotel_de_ville_lyonPalettes } from './hotel-de-ville-lyon/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_lyonFootprints } from './hotel-de-ville-lyon/footprint.js';
+import { SPEC as lm_hotel_de_ville_marseilleSpec, PALETTES as lm_hotel_de_ville_marseillePalettes } from './hotel-de-ville-marseille/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_marseilleFootprints } from './hotel-de-ville-marseille/footprint.js';
+import { SPEC as lm_hotel_de_ville_montpellierSpec, PALETTES as lm_hotel_de_ville_montpellierPalettes } from './hotel-de-ville-montpellier/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_montpellierFootprints } from './hotel-de-ville-montpellier/footprint.js';
+import { SPEC as lm_hotel_de_ville_roubaixSpec, PALETTES as lm_hotel_de_ville_roubaixPalettes } from './hotel-de-ville-roubaix/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_roubaixFootprints } from './hotel-de-ville-roubaix/footprint.js';
+import { SPEC as lm_hotel_de_ville_saint_etienneSpec, PALETTES as lm_hotel_de_ville_saint_etiennePalettes } from './hotel-de-ville-saint-etienne/config.js';
+import { FOOTPRINTS as lm_hotel_de_ville_saint_etienneFootprints } from './hotel-de-ville-saint-etienne/footprint.js';
+import { SPEC as lm_hotel_dieu_saint_jacques_toulouseSpec, PALETTES as lm_hotel_dieu_saint_jacques_toulousePalettes } from './hotel-dieu-saint-jacques-toulouse/config.js';
+import { FOOTPRINTS as lm_hotel_dieu_saint_jacques_toulouseFootprints } from './hotel-dieu-saint-jacques-toulouse/footprint.js';
+import { SPEC as lm_hotel_le_concorde_quebecSpec, PALETTES as lm_hotel_le_concorde_quebecPalettes } from './hotel-le-concorde-quebec/config.js';
+import { FOOTPRINTS as lm_hotel_le_concorde_quebecFootprints } from './hotel-le-concorde-quebec/footprint.js';
+import { SPEC as lm_hotel_lutetiaSpec, PALETTES as lm_hotel_lutetiaPalettes } from './hotel-lutetia/config.js';
+import { FOOTPRINTS as lm_hotel_lutetiaFootprints } from './hotel-lutetia/footprint.js';
+import { SPEC as lm_l_tower_torontoSpec, PALETTES as lm_l_tower_torontoPalettes } from './l-tower-toronto/config.js';
+import { FOOTPRINTS as lm_l_tower_torontoFootprints } from './l-tower-toronto/footprint.js';
+import { SPEC as lm_la_piscine_roubaixSpec, PALETTES as lm_la_piscine_roubaixPalettes } from './la-piscine-roubaix/config.js';
+import { FOOTPRINTS as lm_la_piscine_roubaixFootprints } from './la-piscine-roubaix/footprint.js';
+import { SPEC as lm_la_samaritaineSpec, PALETTES as lm_la_samaritainePalettes } from './la-samaritaine/config.js';
+import { FOOTPRINTS as lm_la_samaritaineFootprints } from './la-samaritaine/footprint.js';
+import { SPEC as lm_la_seine_musicaleSpec, PALETTES as lm_la_seine_musicalePalettes } from './la-seine-musicale/config.js';
+import { FOOTPRINTS as lm_la_seine_musicaleFootprints } from './la-seine-musicale/footprint.js';
+import { SPEC as lm_la_station_ile_des_soeursSpec, PALETTES as lm_la_station_ile_des_soeursPalettes } from './la-station-ile-des-soeurs/config.js';
+import { FOOTPRINTS as lm_la_station_ile_des_soeursFootprints } from './la-station-ile-des-soeurs/footprint.js';
+import { SPEC as lm_ldlc_arenaSpec, PALETTES as lm_ldlc_arenaPalettes } from './ldlc-arena/config.js';
+import { FOOTPRINTS as lm_ldlc_arenaFootprints } from './ldlc-arena/footprint.js';
+import { SPEC as lm_le_bon_marcheSpec, PALETTES as lm_le_bon_marchePalettes } from './le-bon-marche/config.js';
+import { FOOTPRINTS as lm_le_bon_marcheFootprints } from './le-bon-marche/footprint.js';
+import { SPEC as lm_le_silo_marseilleSpec, PALETTES as lm_le_silo_marseillePalettes } from './le-silo-marseille/config.js';
+import { FOOTPRINTS as lm_le_silo_marseilleFootprints } from './le-silo-marseille/footprint.js';
+import { SPEC as lm_les_champs_libres_rennesSpec, PALETTES as lm_les_champs_libres_rennesPalettes } from './les-champs-libres-rennes/config.js';
+import { FOOTPRINTS as lm_les_champs_libres_rennesFootprints } from './les-champs-libres-rennes/footprint.js';
+import { SPEC as lm_les_horizons_rennesSpec, PALETTES as lm_les_horizons_rennesPalettes } from './les-horizons-rennes/config.js';
+import { FOOTPRINTS as lm_les_horizons_rennesFootprints } from './les-horizons-rennes/footprint.js';
+import { SPEC as lm_lisbon_airport_terminal_1Spec, PALETTES as lm_lisbon_airport_terminal_1Palettes } from './lisbon-airport-terminal-1/config.js';
+import { FOOTPRINTS as lm_lisbon_airport_terminal_1Footprints } from './lisbon-airport-terminal-1/footprint.js';
+import { SPEC as lm_louvre_lensSpec, PALETTES as lm_louvre_lensPalettes } from './louvre-lens/config.js';
+import { FOOTPRINTS as lm_louvre_lensFootprints } from './louvre-lens/footprint.js';
+import { SPEC as lm_manege_militaire_quebecSpec, PALETTES as lm_manege_militaire_quebecPalettes } from './manege-militaire-quebec/config.js';
+import { FOOTPRINTS as lm_manege_militaire_quebecFootprints } from './manege-militaire-quebec/footprint.js';
+import { SPEC as lm_matmut_atlantiqueSpec, PALETTES as lm_matmut_atlantiquePalettes } from './matmut-atlantique/config.js';
+import { FOOTPRINTS as lm_matmut_atlantiqueFootprints } from './matmut-atlantique/footprint.js';
+import { SPEC as lm_mc2_grenobleSpec, PALETTES as lm_mc2_grenoblePalettes } from './mc2-grenoble/config.js';
+import { FOOTPRINTS as lm_mc2_grenobleFootprints } from './mc2-grenoble/footprint.js';
+import { SPEC as lm_mcgill_arts_buildingSpec, PALETTES as lm_mcgill_arts_buildingPalettes } from './mcgill-arts-building/config.js';
+import { FOOTPRINTS as lm_mcgill_arts_buildingFootprints } from './mcgill-arts-building/footprint.js';
+import { SPEC as lm_meca_bordeauxSpec, PALETTES as lm_meca_bordeauxPalettes } from './meca-bordeaux/config.js';
+import { FOOTPRINTS as lm_meca_bordeauxFootprints } from './meca-bordeaux/footprint.js';
+import { SPEC as lm_mediatheque_jose_cabanisSpec, PALETTES as lm_mediatheque_jose_cabanisPalettes } from './mediatheque-jose-cabanis/config.js';
+import { FOOTPRINTS as lm_mediatheque_jose_cabanisFootprints } from './mediatheque-jose-cabanis/footprint.js';
+import { SPEC as lm_memorial_de_vimySpec, PALETTES as lm_memorial_de_vimyPalettes } from './memorial-de-vimy/config.js';
+import { FOOTPRINTS as lm_memorial_de_vimyFootprints } from './memorial-de-vimy/footprint.js';
+import { SPEC as lm_mont_sainte_odileSpec, PALETTES as lm_mont_sainte_odilePalettes } from './mont-sainte-odile/config.js';
+import { FOOTPRINTS as lm_mont_sainte_odileFootprints } from './mont-sainte-odile/footprint.js';
+import { SPEC as lm_montreal_trudeau_airportSpec, PALETTES as lm_montreal_trudeau_airportPalettes } from './montreal-trudeau-airport/config.js';
+import { FOOTPRINTS as lm_montreal_trudeau_airportFootprints } from './montreal-trudeau-airport/footprint.js';
+import { SPEC as lm_monument_a_la_republique_parisSpec, PALETTES as lm_monument_a_la_republique_parisPalettes } from './monument-a-la-republique-paris/config.js';
+import { FOOTPRINTS as lm_monument_a_la_republique_parisFootprints } from './monument-a-la-republique-paris/footprint.js';
+import { SPEC as lm_mosteiro_dos_jeronimosSpec, PALETTES as lm_mosteiro_dos_jeronimosPalettes } from './mosteiro-dos-jeronimos/config.js';
+import { FOOTPRINTS as lm_mosteiro_dos_jeronimosFootprints } from './mosteiro-dos-jeronimos/footprint.js';
+import { SPEC as lm_moulin_rougeSpec, PALETTES as lm_moulin_rougePalettes } from './moulin-rouge/config.js';
+import { FOOTPRINTS as lm_moulin_rougeFootprints } from './moulin-rouge/footprint.js';
+import { SPEC as lm_musee_de_grenobleSpec, PALETTES as lm_musee_de_grenoblePalettes } from './musee-de-grenoble/config.js';
+import { FOOTPRINTS as lm_musee_de_grenobleFootprints } from './musee-de-grenoble/footprint.js';
+import { SPEC as lm_musee_de_la_civilisationSpec, PALETTES as lm_musee_de_la_civilisationPalettes } from './musee-de-la-civilisation/config.js';
+import { FOOTPRINTS as lm_musee_de_la_civilisationFootprints } from './musee-de-la-civilisation/footprint.js';
+import { SPEC as lm_musee_de_la_romanite_nimesSpec, PALETTES as lm_musee_de_la_romanite_nimesPalettes } from './musee-de-la-romanite-nimes/config.js';
+import { FOOTPRINTS as lm_musee_de_la_romanite_nimesFootprints } from './musee-de-la-romanite-nimes/footprint.js';
+import { SPEC as lm_musee_unterlinden_colmarSpec, PALETTES as lm_musee_unterlinden_colmarPalettes } from './musee-unterlinden-colmar/config.js';
+import { FOOTPRINTS as lm_musee_unterlinden_colmarFootprints } from './musee-unterlinden-colmar/footprint.js';
+import { SPEC as lm_new_york_life_building_montrealSpec, PALETTES as lm_new_york_life_building_montrealPalettes } from './new-york-life-building-montreal/config.js';
+import { FOOTPRINTS as lm_new_york_life_building_montrealFootprints } from './new-york-life-building-montreal/footprint.js';
+import { SPEC as lm_notre_dame_de_la_treilleSpec, PALETTES as lm_notre_dame_de_la_treillePalettes } from './notre-dame-de-la-treille/config.js';
+import { FOOTPRINTS as lm_notre_dame_de_la_treilleFootprints } from './notre-dame-de-la-treille/footprint.js';
+import { SPEC as lm_nouvelle_route_littoral_reunionSpec, PALETTES as lm_nouvelle_route_littoral_reunionPalettes } from './nouvelle-route-littoral-reunion/config.js';
+import { FOOTPRINTS as lm_nouvelle_route_littoral_reunionFootprints } from './nouvelle-route-littoral-reunion/footprint.js';
+import { ROAD_LAYER as lm_nouvelle_route_littoral_reunionRoad } from './nouvelle-route-littoral-reunion/layer.js';
+import { SPEC as lm_observatoire_de_parisSpec, PALETTES as lm_observatoire_de_parisPalettes } from './observatoire-de-paris/config.js';
+import { FOOTPRINTS as lm_observatoire_de_parisFootprints } from './observatoire-de-paris/footprint.js';
+import { SPEC as lm_opera_comedie_montpellierSpec, PALETTES as lm_opera_comedie_montpellierPalettes } from './opera-comedie-montpellier/config.js';
+import { FOOTPRINTS as lm_opera_comedie_montpellierFootprints } from './opera-comedie-montpellier/footprint.js';
+import { SPEC as lm_opera_de_lilleSpec, PALETTES as lm_opera_de_lillePalettes } from './opera-de-lille/config.js';
+import { FOOTPRINTS as lm_opera_de_lilleFootprints } from './opera-de-lille/footprint.js';
+import { SPEC as lm_opera_de_marseilleSpec, PALETTES as lm_opera_de_marseillePalettes } from './opera-de-marseille/config.js';
+import { FOOTPRINTS as lm_opera_de_marseilleFootprints } from './opera-de-marseille/footprint.js';
+import { SPEC as lm_opera_de_niceSpec, PALETTES as lm_opera_de_nicePalettes } from './opera-de-nice/config.js';
+import { FOOTPRINTS as lm_opera_de_niceFootprints } from './opera-de-nice/footprint.js';
+import { SPEC as lm_opera_de_rennesSpec, PALETTES as lm_opera_de_rennesPalettes } from './opera-de-rennes/config.js';
+import { FOOTPRINTS as lm_opera_de_rennesFootprints } from './opera-de-rennes/footprint.js';
+import { SPEC as lm_opera_de_toulonSpec, PALETTES as lm_opera_de_toulonPalettes } from './opera-de-toulon/config.js';
+import { FOOTPRINTS as lm_opera_de_toulonFootprints } from './opera-de-toulon/footprint.js';
+import { SPEC as lm_orly_terminal_4Spec, PALETTES as lm_orly_terminal_4Palettes } from './orly-terminal-4/config.js';
+import { FOOTPRINTS as lm_orly_terminal_4Footprints } from './orly-terminal-4/footprint.js';
+import { SPEC as lm_osgoode_hall_torontoSpec, PALETTES as lm_osgoode_hall_torontoPalettes } from './osgoode-hall-toronto/config.js';
+import { FOOTPRINTS as lm_osgoode_hall_torontoFootprints } from './osgoode-hall-toronto/footprint.js';
+import { SPEC as lm_palais_brongniartSpec, PALETTES as lm_palais_brongniartPalettes } from './palais-brongniart/config.js';
+import { FOOTPRINTS as lm_palais_brongniartFootprints } from './palais-brongniart/footprint.js';
+import { SPEC as lm_palais_d_ienaSpec, PALETTES as lm_palais_d_ienaPalettes } from './palais-d-iena/config.js';
+import { FOOTPRINTS as lm_palais_d_ienaFootprints } from './palais-d-iena/footprint.js';
+import { SPEC as lm_palais_de_justice_bruxellesSpec, PALETTES as lm_palais_de_justice_bruxellesPalettes } from './palais-de-justice-bruxelles/config.js';
+import { FOOTPRINTS as lm_palais_de_justice_bruxellesFootprints } from './palais-de-justice-bruxelles/footprint.js';
+import { SPEC as lm_palais_de_justice_historique_lyonSpec, PALETTES as lm_palais_de_justice_historique_lyonPalettes } from './palais-de-justice-historique-lyon/config.js';
+import { FOOTPRINTS as lm_palais_de_justice_historique_lyonFootprints } from './palais-de-justice-historique-lyon/footprint.js';
+import { SPEC as lm_palais_de_l_europe_strasbourgSpec, PALETTES as lm_palais_de_l_europe_strasbourgPalettes } from './palais-de-l-europe-strasbourg/config.js';
+import { FOOTPRINTS as lm_palais_de_l_europe_strasbourgFootprints } from './palais-de-l-europe-strasbourg/footprint.js';
+import { SPEC as lm_palais_de_la_bourse_lyonSpec, PALETTES as lm_palais_de_la_bourse_lyonPalettes } from './palais-de-la-bourse-lyon/config.js';
+import { FOOTPRINTS as lm_palais_de_la_bourse_lyonFootprints } from './palais-de-la-bourse-lyon/footprint.js';
+import { SPEC as lm_palais_de_la_bourse_marseilleSpec, PALETTES as lm_palais_de_la_bourse_marseillePalettes } from './palais-de-la-bourse-marseille/config.js';
+import { FOOTPRINTS as lm_palais_de_la_bourse_marseilleFootprints } from './palais-de-la-bourse-marseille/footprint.js';
+import { SPEC as lm_palais_de_la_mediterranee_niceSpec, PALETTES as lm_palais_de_la_mediterranee_nicePalettes } from './palais-de-la-mediterranee-nice/config.js';
+import { FOOTPRINTS as lm_palais_de_la_mediterranee_niceFootprints } from './palais-de-la-mediterranee-nice/footprint.js';
+import { SPEC as lm_palais_de_tokyoSpec, PALETTES as lm_palais_de_tokyoPalettes } from './palais-de-tokyo/config.js';
+import { FOOTPRINTS as lm_palais_de_tokyoFootprints } from './palais-de-tokyo/footprint.js';
+import { SPEC as lm_palais_des_beaux_arts_de_lilleSpec, PALETTES as lm_palais_des_beaux_arts_de_lillePalettes } from './palais-des-beaux-arts-de-lille/config.js';
+import { FOOTPRINTS as lm_palais_des_beaux_arts_de_lilleFootprints } from './palais-des-beaux-arts-de-lille/footprint.js';
+import { SPEC as lm_palais_des_festivals_cannesSpec, PALETTES as lm_palais_des_festivals_cannesPalettes } from './palais-des-festivals-cannes/config.js';
+import { FOOTPRINTS as lm_palais_des_festivals_cannesFootprints } from './palais-des-festivals-cannes/footprint.js';
+import { SPEC as lm_palais_des_rois_de_majorqueSpec, PALETTES as lm_palais_des_rois_de_majorquePalettes } from './palais-des-rois-de-majorque/config.js';
+import { FOOTPRINTS as lm_palais_des_rois_de_majorqueFootprints } from './palais-des-rois-de-majorque/footprint.js';
+import { SPEC as lm_palais_des_sports_grenobleSpec, PALETTES as lm_palais_des_sports_grenoblePalettes } from './palais-des-sports-grenoble/config.js';
+import { FOOTPRINTS as lm_palais_des_sports_grenobleFootprints } from './palais-des-sports-grenoble/footprint.js';
+import { SPEC as lm_palais_du_pharoSpec, PALETTES as lm_palais_du_pharoPalettes } from './palais-du-pharo/config.js';
+import { FOOTPRINTS as lm_palais_du_pharoFootprints } from './palais-du-pharo/footprint.js';
+import { SPEC as lm_palais_du_rhinSpec, PALETTES as lm_palais_du_rhinPalettes } from './palais-du-rhin/config.js';
+import { FOOTPRINTS as lm_palais_du_rhinFootprints } from './palais-du-rhin/footprint.js';
+import { SPEC as lm_palais_longchampSpec, PALETTES as lm_palais_longchampPalettes } from './palais-longchamp/config.js';
+import { FOOTPRINTS as lm_palais_longchampFootprints } from './palais-longchamp/footprint.js';
+import { SPEC as lm_palais_parlement_dauphineSpec, PALETTES as lm_palais_parlement_dauphinePalettes } from './palais-parlement-dauphine/config.js';
+import { FOOTPRINTS as lm_palais_parlement_dauphineFootprints } from './palais-parlement-dauphine/footprint.js';
+import { SPEC as lm_palais_rohan_bordeauxSpec, PALETTES as lm_palais_rohan_bordeauxPalettes } from './palais-rohan-bordeaux/config.js';
+import { FOOTPRINTS as lm_palais_rohan_bordeauxFootprints } from './palais-rohan-bordeaux/footprint.js';
+import { SPEC as lm_palais_rohan_strasbourgSpec, PALETTES as lm_palais_rohan_strasbourgPalettes } from './palais-rohan-strasbourg/config.js';
+import { FOOTPRINTS as lm_palais_rohan_strasbourgFootprints } from './palais-rohan-strasbourg/footprint.js';
+import { SPEC as lm_palais_royalSpec, PALETTES as lm_palais_royalPalettes } from './palais-royal/config.js';
+import { FOOTPRINTS as lm_palais_royalFootprints } from './palais-royal/footprint.js';
+import { SPEC as lm_palais_royal_de_bruxellesSpec, PALETTES as lm_palais_royal_de_bruxellesPalettes } from './palais-royal-de-bruxelles/config.js';
+import { FOOTPRINTS as lm_palais_royal_de_bruxellesFootprints } from './palais-royal-de-bruxelles/footprint.js';
+import { SPEC as lm_palais_saint_georges_rennesSpec, PALETTES as lm_palais_saint_georges_rennesPalettes } from './palais-saint-georges-rennes/config.js';
+import { FOOTPRINTS as lm_palais_saint_georges_rennesFootprints } from './palais-saint-georges-rennes/footprint.js';
+import { SPEC as lm_paris_la_defense_arenaSpec, PALETTES as lm_paris_la_defense_arenaPalettes } from './paris-la-defense-arena/config.js';
+import { FOOTPRINTS as lm_paris_la_defense_arenaFootprints } from './paris-la-defense-arena/footprint.js';
+import { SPEC as lm_parlement_de_bretagne_rennesSpec, PALETTES as lm_parlement_de_bretagne_rennesPalettes } from './parlement-de-bretagne-rennes/config.js';
+import { FOOTPRINTS as lm_parlement_de_bretagne_rennesFootprints } from './parlement-de-bretagne-rennes/footprint.js';
+import { SPEC as lm_passerelle_debillySpec, PALETTES as lm_passerelle_debillyPalettes } from './passerelle-debilly/config.js';
+import { FOOTPRINTS as lm_passerelle_debillyFootprints } from './passerelle-debilly/footprint.js';
+import { SPEC as lm_passerelle_deux_rives_strasbourgSpec, PALETTES as lm_passerelle_deux_rives_strasbourgPalettes } from './passerelle-deux-rives-strasbourg/config.js';
+import { FOOTPRINTS as lm_passerelle_deux_rives_strasbourgFootprints } from './passerelle-deux-rives-strasbourg/footprint.js';
+import { SPEC as lm_passerelle_palais_de_justice_lyonSpec, PALETTES as lm_passerelle_palais_de_justice_lyonPalettes } from './passerelle-palais-de-justice-lyon/config.js';
+import { FOOTPRINTS as lm_passerelle_palais_de_justice_lyonFootprints } from './passerelle-palais-de-justice-lyon/footprint.js';
+import { SPEC as lm_passerelle_simone_de_beauvoirSpec, PALETTES as lm_passerelle_simone_de_beauvoirPalettes } from './passerelle-simone-de-beauvoir/config.js';
+import { FOOTPRINTS as lm_passerelle_simone_de_beauvoirFootprints } from './passerelle-simone-de-beauvoir/footprint.js';
+import { SPEC as lm_philharmonie_de_parisSpec, PALETTES as lm_philharmonie_de_parisPalettes } from './philharmonie-de-paris/config.js';
+import { FOOTPRINTS as lm_philharmonie_de_parisFootprints } from './philharmonie-de-paris/footprint.js';
+import { SPEC as lm_place_de_la_bourse_bordeauxSpec, PALETTES as lm_place_de_la_bourse_bordeauxPalettes } from './place-de-la-bourse-bordeaux/config.js';
+import { FOOTPRINTS as lm_place_de_la_bourse_bordeauxFootprints } from './place-de-la-bourse-bordeaux/footprint.js';
+import { SPEC as lm_place_des_arts_montrealSpec, PALETTES as lm_place_des_arts_montrealPalettes } from './place-des-arts-montreal/config.js';
+import { FOOTPRINTS as lm_place_des_arts_montrealFootprints } from './place-des-arts-montreal/footprint.js';
+import { SPEC as lm_place_des_vosgesSpec, PALETTES as lm_place_des_vosgesPalettes } from './place-des-vosges/config.js';
+import { FOOTPRINTS as lm_place_des_vosgesFootprints } from './place-des-vosges/footprint.js';
+import { SPEC as lm_place_stanislas_nancySpec, PALETTES as lm_place_stanislas_nancyPalettes } from './place-stanislas-nancy/config.js';
+import { FOOTPRINTS as lm_place_stanislas_nancyFootprints } from './place-stanislas-nancy/footprint.js';
+import { SPEC as lm_plan_incline_de_ronquieresSpec, PALETTES as lm_plan_incline_de_ronquieresPalettes } from './plan-incline-de-ronquieres/config.js';
+import { FOOTPRINTS as lm_plan_incline_de_ronquieresFootprints } from './plan-incline-de-ronquieres/footprint.js';
+import { SPEC as lm_pont_au_changeSpec, PALETTES as lm_pont_au_changePalettes } from './pont-au-change/config.js';
+import { FOOTPRINTS as lm_pont_au_changeFootprints } from './pont-au-change/footprint.js';
+import { ROAD_LAYER as lm_pont_au_changeRoad } from './pont-au-change/layer.js';
+import { SPEC as lm_pont_bonaparte_lyonSpec, PALETTES as lm_pont_bonaparte_lyonPalettes } from './pont-bonaparte-lyon/config.js';
+import { FOOTPRINTS as lm_pont_bonaparte_lyonFootprints } from './pont-bonaparte-lyon/footprint.js';
+import { ROAD_LAYER as lm_pont_bonaparte_lyonRoad } from './pont-bonaparte-lyon/layer.js';
+import { SPEC as lm_pont_charles_de_gaulle_montrealSpec, PALETTES as lm_pont_charles_de_gaulle_montrealPalettes } from './pont-charles-de-gaulle-montreal/config.js';
+import { FOOTPRINTS as lm_pont_charles_de_gaulle_montrealFootprints } from './pont-charles-de-gaulle-montreal/footprint.js';
+import { ROAD_LAYER as lm_pont_charles_de_gaulle_montrealRoad } from './pont-charles-de-gaulle-montreal/layer.js';
+import { SPEC as lm_pont_d_austerlitzSpec, PALETTES as lm_pont_d_austerlitzPalettes } from './pont-d-austerlitz/config.js';
+import { FOOTPRINTS as lm_pont_d_austerlitzFootprints } from './pont-d-austerlitz/footprint.js';
+import { ROAD_LAYER as lm_pont_d_austerlitzRoad } from './pont-d-austerlitz/layer.js';
+import { SPEC as lm_pont_de_chevireSpec, PALETTES as lm_pont_de_chevirePalettes } from './pont-de-chevire/config.js';
+import { FOOTPRINTS as lm_pont_de_chevireFootprints } from './pont-de-chevire/footprint.js';
+import { ROAD_LAYER as lm_pont_de_chevireRoad } from './pont-de-chevire/layer.js';
+import { SPEC as lm_pont_de_la_cailleSpec, PALETTES as lm_pont_de_la_caillePalettes } from './pont-de-la-caille/config.js';
+import { FOOTPRINTS as lm_pont_de_la_cailleFootprints } from './pont-de-la-caille/footprint.js';
+import { SPEC as lm_pont_de_la_concorde_montrealSpec, PALETTES as lm_pont_de_la_concorde_montrealPalettes } from './pont-de-la-concorde-montreal/config.js';
+import { FOOTPRINTS as lm_pont_de_la_concorde_montrealFootprints } from './pont-de-la-concorde-montreal/footprint.js';
+import { ROAD_LAYER as lm_pont_de_la_concorde_montrealRoad } from './pont-de-la-concorde-montreal/layer.js';
+import { SPEC as lm_pont_de_la_guillotiereSpec, PALETTES as lm_pont_de_la_guillotierePalettes } from './pont-de-la-guillotiere/config.js';
+import { FOOTPRINTS as lm_pont_de_la_guillotiereFootprints } from './pont-de-la-guillotiere/footprint.js';
+import { ROAD_LAYER as lm_pont_de_la_guillotiereRoad } from './pont-de-la-guillotiere/layer.js';
+import { SPEC as lm_pont_de_leurope_strasbourgSpec, PALETTES as lm_pont_de_leurope_strasbourgPalettes } from './pont-de-leurope-strasbourg/config.js';
+import { FOOTPRINTS as lm_pont_de_leurope_strasbourgFootprints } from './pont-de-leurope-strasbourg/footprint.js';
+import { ROAD_LAYER as lm_pont_de_leurope_strasbourgRoad } from './pont-de-leurope-strasbourg/layer.js';
+import { SPEC as lm_pont_de_neuillySpec, PALETTES as lm_pont_de_neuillyPalettes } from './pont-de-neuilly/config.js';
+import { FOOTPRINTS as lm_pont_de_neuillyFootprints } from './pont-de-neuilly/footprint.js';
+import { ROAD_LAYER as lm_pont_de_neuillyRoad } from './pont-de-neuilly/layer.js';
+import { SPEC as lm_pont_de_pierre_bordeauxSpec, PALETTES as lm_pont_de_pierre_bordeauxPalettes } from './pont-de-pierre-bordeaux/config.js';
+import { FOOTPRINTS as lm_pont_de_pierre_bordeauxFootprints } from './pont-de-pierre-bordeaux/footprint.js';
+import { ROAD_LAYER as lm_pont_de_pierre_bordeauxRoad } from './pont-de-pierre-bordeaux/layer.js';
+import { SPEC as lm_pont_de_saint_nazaireSpec, PALETTES as lm_pont_de_saint_nazairePalettes } from './pont-de-saint-nazaire/config.js';
+import { FOOTPRINTS as lm_pont_de_saint_nazaireFootprints } from './pont-de-saint-nazaire/footprint.js';
+import { ROAD_LAYER as lm_pont_de_saint_nazaireRoad } from './pont-de-saint-nazaire/layer.js';
+import { SPEC as lm_pont_de_sullySpec, PALETTES as lm_pont_de_sullyPalettes } from './pont-de-sully/config.js';
+import { FOOTPRINTS as lm_pont_de_sullyFootprints } from './pont-de-sully/footprint.js';
+import { ROAD_LAYER as lm_pont_de_sullyRoad } from './pont-de-sully/layer.js';
+import { SPEC as lm_pont_de_tolbiacSpec, PALETTES as lm_pont_de_tolbiacPalettes } from './pont-de-tolbiac/config.js';
+import { FOOTPRINTS as lm_pont_de_tolbiacFootprints } from './pont-de-tolbiac/footprint.js';
+import { ROAD_LAYER as lm_pont_de_tolbiacRoad } from './pont-de-tolbiac/layer.js';
+import { SPEC as lm_pont_des_amours_annecySpec, PALETTES as lm_pont_des_amours_annecyPalettes } from './pont-des-amours-annecy/config.js';
+import { FOOTPRINTS as lm_pont_des_amours_annecyFootprints } from './pont-des-amours-annecy/footprint.js';
+import { SPEC as lm_pont_des_artsSpec, PALETTES as lm_pont_des_artsPalettes } from './pont-des-arts/config.js';
+import { FOOTPRINTS as lm_pont_des_artsFootprints } from './pont-des-arts/footprint.js';
+import { SPEC as lm_pont_du_gardSpec, PALETTES as lm_pont_du_gardPalettes } from './pont-du-gard/config.js';
+import { FOOTPRINTS as lm_pont_du_gardFootprints } from './pont-du-gard/footprint.js';
+import { SPEC as lm_pont_du_gariglianoSpec, PALETTES as lm_pont_du_gariglianoPalettes } from './pont-du-garigliano/config.js';
+import { FOOTPRINTS as lm_pont_du_gariglianoFootprints } from './pont-du-garigliano/footprint.js';
+import { ROAD_LAYER as lm_pont_du_gariglianoRoad } from './pont-du-garigliano/layer.js';
+import { SPEC as lm_pont_francois_mitterrand_bordeauxSpec, PALETTES as lm_pont_francois_mitterrand_bordeauxPalettes } from './pont-francois-mitterrand-bordeaux/config.js';
+import { FOOTPRINTS as lm_pont_francois_mitterrand_bordeauxFootprints } from './pont-francois-mitterrand-bordeaux/footprint.js';
+import { ROAD_LAYER as lm_pont_francois_mitterrand_bordeauxRoad } from './pont-francois-mitterrand-bordeaux/layer.js';
+import { SPEC as lm_pont_gouinSpec, PALETTES as lm_pont_gouinPalettes } from './pont-gouin/config.js';
+import { FOOTPRINTS as lm_pont_gouinFootprints } from './pont-gouin/footprint.js';
+import { ROAD_LAYER as lm_pont_gouinRoad } from './pont-gouin/layer.js';
+import { SPEC as lm_pont_ile_d_orleansSpec, PALETTES as lm_pont_ile_d_orleansPalettes } from './pont-ile-d-orleans/config.js';
+import { FOOTPRINTS as lm_pont_ile_d_orleansFootprints } from './pont-ile-d-orleans/footprint.js';
+import { ROAD_LAYER as lm_pont_ile_d_orleansRoad } from './pont-ile-d-orleans/layer.js';
+import { SPEC as lm_pont_jacques_chaban_delmasSpec, PALETTES as lm_pont_jacques_chaban_delmasPalettes } from './pont-jacques-chaban-delmas/config.js';
+import { FOOTPRINTS as lm_pont_jacques_chaban_delmasFootprints } from './pont-jacques-chaban-delmas/footprint.js';
+import { ROAD_LAYER as lm_pont_jacques_chaban_delmasRoad } from './pont-jacques-chaban-delmas/layer.js';
+import { SPEC as lm_pont_lachapelleSpec, PALETTES as lm_pont_lachapellePalettes } from './pont-lachapelle/config.js';
+import { FOOTPRINTS as lm_pont_lachapelleFootprints } from './pont-lachapelle/footprint.js';
+import { ROAD_LAYER as lm_pont_lachapelleRoad } from './pont-lachapelle/layer.js';
+import { SPEC as lm_pont_lafayette_lyonSpec, PALETTES as lm_pont_lafayette_lyonPalettes } from './pont-lafayette-lyon/config.js';
+import { FOOTPRINTS as lm_pont_lafayette_lyonFootprints } from './pont-lafayette-lyon/footprint.js';
+import { ROAD_LAYER as lm_pont_lafayette_lyonRoad } from './pont-lafayette-lyon/layer.js';
+import { SPEC as lm_pont_marieSpec, PALETTES as lm_pont_mariePalettes } from './pont-marie/config.js';
+import { FOOTPRINTS as lm_pont_marieFootprints } from './pont-marie/footprint.js';
+import { ROAD_LAYER as lm_pont_marieRoad } from './pont-marie/layer.js';
+import { SPEC as lm_pont_mederic_martinSpec, PALETTES as lm_pont_mederic_martinPalettes } from './pont-mederic-martin/config.js';
+import { FOOTPRINTS as lm_pont_mederic_martinFootprints } from './pont-mederic-martin/footprint.js';
+import { ROAD_LAYER as lm_pont_mederic_martinRoad } from './pont-mederic-martin/layer.js';
+import { SPEC as lm_pont_olivier_charbonneauSpec, PALETTES as lm_pont_olivier_charbonneauPalettes } from './pont-olivier-charbonneau/config.js';
+import { FOOTPRINTS as lm_pont_olivier_charbonneauFootprints } from './pont-olivier-charbonneau/footprint.js';
+import { ROAD_LAYER as lm_pont_olivier_charbonneauRoad } from './pont-olivier-charbonneau/layer.js';
+import { SPEC as lm_pont_saint_benezetSpec, PALETTES as lm_pont_saint_benezetPalettes } from './pont-saint-benezet/config.js';
+import { FOOTPRINTS as lm_pont_saint_benezetFootprints } from './pont-saint-benezet/footprint.js';
+import { SPEC as lm_pont_saint_jean_bordeauxSpec, PALETTES as lm_pont_saint_jean_bordeauxPalettes } from './pont-saint-jean-bordeaux/config.js';
+import { FOOTPRINTS as lm_pont_saint_jean_bordeauxFootprints } from './pont-saint-jean-bordeaux/footprint.js';
+import { ROAD_LAYER as lm_pont_saint_jean_bordeauxRoad } from './pont-saint-jean-bordeaux/layer.js';
+import { SPEC as lm_pont_viauSpec, PALETTES as lm_pont_viauPalettes } from './pont-viau/config.js';
+import { FOOTPRINTS as lm_pont_viauFootprints } from './pont-viau/footprint.js';
+import { ROAD_LAYER as lm_pont_viauRoad } from './pont-viau/layer.js';
+import { SPEC as lm_pont_wilson_lyonSpec, PALETTES as lm_pont_wilson_lyonPalettes } from './pont-wilson-lyon/config.js';
+import { FOOTPRINTS as lm_pont_wilson_lyonFootprints } from './pont-wilson-lyon/footprint.js';
+import { ROAD_LAYER as lm_pont_wilson_lyonRoad } from './pont-wilson-lyon/layer.js';
+import { SPEC as lm_ponts_couverts_strasbourgSpec, PALETTES as lm_ponts_couverts_strasbourgPalettes } from './ponts-couverts-strasbourg/config.js';
+import { FOOTPRINTS as lm_ponts_couverts_strasbourgFootprints } from './ponts-couverts-strasbourg/footprint.js';
+import { SPEC as lm_porte_d_aix_marseilleSpec, PALETTES as lm_porte_d_aix_marseillePalettes } from './porte-d-aix-marseille/config.js';
+import { FOOTPRINTS as lm_porte_d_aix_marseilleFootprints } from './porte-d-aix-marseille/footprint.js';
+import { SPEC as lm_porte_d_auguste_nimesSpec, PALETTES as lm_porte_d_auguste_nimesPalettes } from './porte-d-auguste-nimes/config.js';
+import { FOOTPRINTS as lm_porte_d_auguste_nimesFootprints } from './porte-d-auguste-nimes/footprint.js';
+import { SPEC as lm_porte_de_bourgogne_bordeauxSpec, PALETTES as lm_porte_de_bourgogne_bordeauxPalettes } from './porte-de-bourgogne-bordeaux/config.js';
+import { FOOTPRINTS as lm_porte_de_bourgogne_bordeauxFootprints } from './porte-de-bourgogne-bordeaux/footprint.js';
+import { SPEC as lm_porte_de_hal_bruxellesSpec, PALETTES as lm_porte_de_hal_bruxellesPalettes } from './porte-de-hal-bruxelles/config.js';
+import { FOOTPRINTS as lm_porte_de_hal_bruxellesFootprints } from './porte-de-hal-bruxelles/footprint.js';
+import { SPEC as lm_porte_de_paris_lilleSpec, PALETTES as lm_porte_de_paris_lillePalettes } from './porte-de-paris-lille/config.js';
+import { FOOTPRINTS as lm_porte_de_paris_lilleFootprints } from './porte-de-paris-lille/footprint.js';
+import { SPEC as lm_porte_royale_citadelle_de_lilleSpec, PALETTES as lm_porte_royale_citadelle_de_lillePalettes } from './porte-royale-citadelle-de-lille/config.js';
+import { FOOTPRINTS as lm_porte_royale_citadelle_de_lilleFootprints } from './porte-royale-citadelle-de-lille/footprint.js';
+import { SPEC as lm_porte_saint_denisSpec, PALETTES as lm_porte_saint_denisPalettes } from './porte-saint-denis/config.js';
+import { FOOTPRINTS as lm_porte_saint_denisFootprints } from './porte-saint-denis/footprint.js';
+import { SPEC as lm_porte_saint_louis_quebecSpec, PALETTES as lm_porte_saint_louis_quebecPalettes } from './porte-saint-louis-quebec/config.js';
+import { FOOTPRINTS as lm_porte_saint_louis_quebecFootprints } from './porte-saint-louis-quebec/footprint.js';
+import { SPEC as lm_porte_saint_martinSpec, PALETTES as lm_porte_saint_martinPalettes } from './porte-saint-martin/config.js';
+import { FOOTPRINTS as lm_porte_saint_martinFootprints } from './porte-saint-martin/footprint.js';
+import { SPEC as lm_portes_mordelaisesSpec, PALETTES as lm_portes_mordelaisesPalettes } from './portes-mordelaises/config.js';
+import { FOOTPRINTS as lm_portes_mordelaisesFootprints } from './portes-mordelaises/footprint.js';
+import { SPEC as lm_prefecture_de_l_isereSpec, PALETTES as lm_prefecture_de_l_iserePalettes } from './prefecture-de-l-isere/config.js';
+import { FOOTPRINTS as lm_prefecture_de_l_isereFootprints } from './prefecture-de-l-isere/footprint.js';
+import { SPEC as lm_princes_gatesSpec, PALETTES as lm_princes_gatesPalettes } from './princes-gates/config.js';
+import { FOOTPRINTS as lm_princes_gatesFootprints } from './princes-gates/footprint.js';
+import { SPEC as lm_printemps_haussmannSpec, PALETTES as lm_printemps_haussmannPalettes } from './printemps-haussmann/config.js';
+import { FOOTPRINTS as lm_printemps_haussmannFootprints } from './printemps-haussmann/footprint.js';
+import { SPEC as lm_rc_harris_water_treatment_plantSpec, PALETTES as lm_rc_harris_water_treatment_plantPalettes } from './rc-harris-water-treatment-plant/config.js';
+import { FOOTPRINTS as lm_rc_harris_water_treatment_plantFootprints } from './rc-harris-water-treatment-plant/footprint.js';
+import { SPEC as lm_roazhon_parkSpec, PALETTES as lm_roazhon_parkPalettes } from './roazhon-park/config.js';
+import { FOOTPRINTS as lm_roazhon_parkFootprints } from './roazhon-park/footprint.js';
+import { SPEC as lm_rotonde_de_la_villetteSpec, PALETTES as lm_rotonde_de_la_villettePalettes } from './rotonde-de-la-villette/config.js';
+import { FOOTPRINTS as lm_rotonde_de_la_villetteFootprints } from './rotonde-de-la-villette/footprint.js';
+import { SPEC as lm_roy_thomson_hallSpec, PALETTES as lm_roy_thomson_hallPalettes } from './roy-thomson-hall/config.js';
+import { FOOTPRINTS as lm_roy_thomson_hallFootprints } from './roy-thomson-hall/footprint.js';
+import { SPEC as lm_royal_bank_building_montrealSpec, PALETTES as lm_royal_bank_building_montrealPalettes } from './royal-bank-building-montreal/config.js';
+import { FOOTPRINTS as lm_royal_bank_building_montrealFootprints } from './royal-bank-building-montreal/footprint.js';
+import { SPEC as lm_silo_no_5_montrealSpec, PALETTES as lm_silo_no_5_montrealPalettes } from './silo-no-5-montreal/config.js';
+import { FOOTPRINTS as lm_silo_no_5_montrealFootprints } from './silo-no-5-montreal/footprint.js';
+import { SPEC as lm_st_james_cathedral_torontoSpec, PALETTES as lm_st_james_cathedral_torontoPalettes } from './st-james-cathedral-toronto/config.js';
+import { FOOTPRINTS as lm_st_james_cathedral_torontoFootprints } from './st-james-cathedral-toronto/footprint.js';
+import { SPEC as lm_st_michaels_cathedral_torontoSpec, PALETTES as lm_st_michaels_cathedral_torontoPalettes } from './st-michaels-cathedral-toronto/config.js';
+import { FOOTPRINTS as lm_st_michaels_cathedral_torontoFootprints } from './st-michaels-cathedral-toronto/footprint.js';
+import { SPEC as lm_stade_bollaert_delelisSpec, PALETTES as lm_stade_bollaert_delelisPalettes } from './stade-bollaert-delelis/config.js';
+import { FOOTPRINTS as lm_stade_bollaert_delelisFootprints } from './stade-bollaert-delelis/footprint.js';
+import { SPEC as lm_stade_de_la_beaujoireSpec, PALETTES as lm_stade_de_la_beaujoirePalettes } from './stade-de-la-beaujoire/config.js';
+import { FOOTPRINTS as lm_stade_de_la_beaujoireFootprints } from './stade-de-la-beaujoire/footprint.js';
+import { SPEC as lm_stade_de_la_meinauSpec, PALETTES as lm_stade_de_la_meinauPalettes } from './stade-de-la-meinau/config.js';
+import { FOOTPRINTS as lm_stade_de_la_meinauFootprints } from './stade-de-la-meinau/footprint.js';
+import { SPEC as lm_stade_ernest_wallonSpec, PALETTES as lm_stade_ernest_wallonPalettes } from './stade-ernest-wallon/config.js';
+import { FOOTPRINTS as lm_stade_ernest_wallonFootprints } from './stade-ernest-wallon/footprint.js';
+import { SPEC as lm_stade_geoffroy_guichardSpec, PALETTES as lm_stade_geoffroy_guichardPalettes } from './stade-geoffroy-guichard/config.js';
+import { FOOTPRINTS as lm_stade_geoffroy_guichardFootprints } from './stade-geoffroy-guichard/footprint.js';
+import { SPEC as lm_stade_marcel_michelinSpec, PALETTES as lm_stade_marcel_michelinPalettes } from './stade-marcel-michelin/config.js';
+import { FOOTPRINTS as lm_stade_marcel_michelinFootprints } from './stade-marcel-michelin/footprint.js';
+import { SPEC as lm_stade_michel_d_ornanoSpec, PALETTES as lm_stade_michel_d_ornanoPalettes } from './stade-michel-d-ornano/config.js';
+import { FOOTPRINTS as lm_stade_michel_d_ornanoFootprints } from './stade-michel-d-ornano/footprint.js';
+import { SPEC as lm_stade_percival_molson_montrealSpec, PALETTES as lm_stade_percival_molson_montrealPalettes } from './stade-percival-molson-montreal/config.js';
+import { FOOTPRINTS as lm_stade_percival_molson_montrealFootprints } from './stade-percival-molson-montreal/footprint.js';
+import { SPEC as lm_stade_saputo_montrealSpec, PALETTES as lm_stade_saputo_montrealPalettes } from './stade-saputo-montreal/config.js';
+import { FOOTPRINTS as lm_stade_saputo_montrealFootprints } from './stade-saputo-montreal/footprint.js';
+import { SPEC as lm_stadium_de_toulouseSpec, PALETTES as lm_stadium_de_toulousePalettes } from './stadium-de-toulouse/config.js';
+import { FOOTPRINTS as lm_stadium_de_toulouseFootprints } from './stadium-de-toulouse/footprint.js';
+import { SPEC as lm_station_brossard_remSpec, PALETTES as lm_station_brossard_remPalettes } from './station-brossard-rem/config.js';
+import { FOOTPRINTS as lm_station_brossard_remFootprints } from './station-brossard-rem/footprint.js';
+import { SPEC as lm_sun_life_building_montrealSpec, PALETTES as lm_sun_life_building_montrealPalettes } from './sun-life-building-montreal/config.js';
+import { FOOTPRINTS as lm_sun_life_building_montrealFootprints } from './sun-life-building-montreal/footprint.js';
+import { SPEC as lm_temple_auguste_et_livie_vienneSpec, PALETTES as lm_temple_auguste_et_livie_viennePalettes } from './temple-auguste-et-livie-vienne/config.js';
+import { FOOTPRINTS as lm_temple_auguste_et_livie_vienneFootprints } from './temple-auguste-et-livie-vienne/footprint.js';
+import { SPEC as lm_temple_saint_etienne_mulhouseSpec, PALETTES as lm_temple_saint_etienne_mulhousePalettes } from './temple-saint-etienne-mulhouse/config.js';
+import { FOOTPRINTS as lm_temple_saint_etienne_mulhouseFootprints } from './temple-saint-etienne-mulhouse/footprint.js';
+import { SPEC as lm_terminal_yhu_saint_hubertSpec, PALETTES as lm_terminal_yhu_saint_hubertPalettes } from './terminal-yhu-saint-hubert/config.js';
+import { FOOTPRINTS as lm_terminal_yhu_saint_hubertFootprints } from './terminal-yhu-saint-hubert/footprint.js';
+import { SPEC as lm_theatre_antique_d_orangeSpec, PALETTES as lm_theatre_antique_d_orangePalettes } from './theatre-antique-d-orange/config.js';
+import { FOOTPRINTS as lm_theatre_antique_d_orangeFootprints } from './theatre-antique-d-orange/footprint.js';
+import { SPEC as lm_theatre_des_celestinsSpec, PALETTES as lm_theatre_des_celestinsPalettes } from './theatre-des-celestins/config.js';
+import { FOOTPRINTS as lm_theatre_des_celestinsFootprints } from './theatre-des-celestins/footprint.js';
+import { SPEC as lm_theatre_graslinSpec, PALETTES as lm_theatre_graslinPalettes } from './theatre-graslin/config.js';
+import { FOOTPRINTS as lm_theatre_graslinFootprints } from './theatre-graslin/footprint.js';
+import { SPEC as lm_toronto_pearson_terminal_1Spec, PALETTES as lm_toronto_pearson_terminal_1Palettes } from './toronto-pearson-terminal-1/config.js';
+import { FOOTPRINTS as lm_toronto_pearson_terminal_1Footprints } from './toronto-pearson-terminal-1/footprint.js';
+import { SPEC as lm_toronto_pearson_terminal_3Spec, PALETTES as lm_toronto_pearson_terminal_3Palettes } from './toronto-pearson-terminal-3/config.js';
+import { FOOTPRINTS as lm_toronto_pearson_terminal_3Footprints } from './toronto-pearson-terminal-3/footprint.js';
+import { SPEC as lm_tour_cibc_montrealSpec, PALETTES as lm_tour_cibc_montrealPalettes } from './tour-cibc-montreal/config.js';
+import { FOOTPRINTS as lm_tour_cibc_montrealFootprints } from './tour-cibc-montreal/footprint.js';
+import { SPEC as lm_tour_de_constance_aigues_mortesSpec, PALETTES as lm_tour_de_constance_aigues_mortesPalettes } from './tour-de-constance-aigues-mortes/config.js';
+import { FOOTPRINTS as lm_tour_de_constance_aigues_mortesFootprints } from './tour-de-constance-aigues-mortes/footprint.js';
+import { SPEC as lm_tour_de_l_horloge_aixSpec, PALETTES as lm_tour_de_l_horloge_aixPalettes } from './tour-de-l-horloge-aix/config.js';
+import { FOOTPRINTS as lm_tour_de_l_horloge_aixFootprints } from './tour-de-l-horloge-aix/footprint.js';
+import { SPEC as lm_tour_de_la_bourse_montrealSpec, PALETTES as lm_tour_de_la_bourse_montrealPalettes } from './tour-de-la-bourse-montreal/config.js';
+import { FOOTPRINTS as lm_tour_de_la_bourse_montrealFootprints } from './tour-de-la-bourse-montreal/footprint.js';
+import { SPEC as lm_tour_heklaSpec, PALETTES as lm_tour_heklaPalettes } from './tour-hekla/config.js';
+import { FOOTPRINTS as lm_tour_heklaFootprints } from './tour-hekla/footprint.js';
+import { SPEC as lm_tour_magne_nimesSpec, PALETTES as lm_tour_magne_nimesPalettes } from './tour-magne-nimes/config.js';
+import { FOOTPRINTS as lm_tour_magne_nimesFootprints } from './tour-magne-nimes/footprint.js';
+import { SPEC as lm_tour_majungaSpec, PALETTES as lm_tour_majungaPalettes } from './tour-majunga/config.js';
+import { FOOTPRINTS as lm_tour_majungaFootprints } from './tour-majunga/footprint.js';
+import { SPEC as lm_tour_saint_jacquesSpec, PALETTES as lm_tour_saint_jacquesPalettes } from './tour-saint-jacques/config.js';
+import { FOOTPRINTS as lm_tour_saint_jacquesFootprints } from './tour-saint-jacques/footprint.js';
+import { SPEC as lm_tour_swiss_life_lyonSpec, PALETTES as lm_tour_swiss_life_lyonPalettes } from './tour-swiss-life-lyon/config.js';
+import { FOOTPRINTS as lm_tour_swiss_life_lyonFootprints } from './tour-swiss-life-lyon/footprint.js';
+import { SPEC as lm_tour_thiers_nancySpec, PALETTES as lm_tour_thiers_nancyPalettes } from './tour-thiers-nancy/config.js';
+import { FOOTPRINTS as lm_tour_thiers_nancyFootprints } from './tour-thiers-nancy/footprint.js';
+import { SPEC as lm_tour_to_lyonSpec, PALETTES as lm_tour_to_lyonPalettes } from './tour-to-lyon/config.js';
+import { FOOTPRINTS as lm_tour_to_lyonFootprints } from './tour-to-lyon/footprint.js';
+import { SPEC as lm_tour_zamanskySpec, PALETTES as lm_tour_zamanskyPalettes } from './tour-zamansky/config.js';
+import { FOOTPRINTS as lm_tour_zamanskyFootprints } from './tour-zamansky/footprint.js';
+import { SPEC as lm_tours_duoSpec, PALETTES as lm_tours_duoPalettes } from './tours-duo/config.js';
+import { FOOTPRINTS as lm_tours_duoFootprints } from './tours-duo/footprint.js';
+import { SPEC as lm_tours_ile_verte_grenobleSpec, PALETTES as lm_tours_ile_verte_grenoblePalettes } from './tours-ile-verte-grenoble/config.js';
+import { FOOTPRINTS as lm_tours_ile_verte_grenobleFootprints } from './tours-ile-verte-grenoble/footprint.js';
+import { SPEC as lm_unionville_stationSpec, PALETTES as lm_unionville_stationPalettes } from './unionville-station/config.js';
+import { FOOTPRINTS as lm_unionville_stationFootprints } from './unionville-station/footprint.js';
+import { SPEC as lm_velodrome_national_saint_quentin_en_yvelinesSpec, PALETTES as lm_velodrome_national_saint_quentin_en_yvelinesPalettes } from './velodrome-national-saint-quentin-en-yvelines/config.js';
+import { FOOTPRINTS as lm_velodrome_national_saint_quentin_en_yvelinesFootprints } from './velodrome-national-saint-quentin-en-yvelines/footprint.js';
+import { SPEC as lm_viaduc_d_austerlitzSpec, PALETTES as lm_viaduc_d_austerlitzPalettes } from './viaduc-d-austerlitz/config.js';
+import { FOOTPRINTS as lm_viaduc_d_austerlitzFootprints } from './viaduc-d-austerlitz/footprint.js';
+import { SPEC as lm_viaduc_de_caronteSpec, PALETTES as lm_viaduc_de_carontePalettes } from './viaduc-de-caronte/config.js';
+import { FOOTPRINTS as lm_viaduc_de_caronteFootprints } from './viaduc-de-caronte/footprint.js';
+import { SPEC as lm_viaduc_de_nogent_sur_marneSpec, PALETTES as lm_viaduc_de_nogent_sur_marnePalettes } from './viaduc-de-nogent-sur-marne/config.js';
+import { FOOTPRINTS as lm_viaduc_de_nogent_sur_marneFootprints } from './viaduc-de-nogent-sur-marne/footprint.js';
+import { SPEC as lm_vieille_bourse_de_lilleSpec, PALETTES as lm_vieille_bourse_de_lillePalettes } from './vieille-bourse-de-lille/config.js';
+import { FOOTPRINTS as lm_vieille_bourse_de_lilleFootprints } from './vieille-bourse-de-lille/footprint.js';
+import { SPEC as lm_vieille_charite_marseilleSpec, PALETTES as lm_vieille_charite_marseillePalettes } from './vieille-charite-marseille/config.js';
+import { FOOTPRINTS as lm_vieille_charite_marseilleFootprints } from './vieille-charite-marseille/footprint.js';
 
 const entry = (spec, palettes, footprints, roadLayer = null) => Object.freeze({
   id: spec.id, spec, palettes, footprints, roadLayer,
@@ -1783,6 +2604,403 @@ export const TOP_CITIES_LANDMARKS = Object.freeze([
   entry(lm_koifhus_colmarSpec, lm_koifhus_colmarPalettes, lm_koifhus_colmarFootprints),
   entry(lm_maison_pfister_colmarSpec, lm_maison_pfister_colmarPalettes, lm_maison_pfister_colmarFootprints),
   entry(lm_stade_velodrome_marseilleSpec, lm_stade_velodrome_marseillePalettes, lm_stade_velodrome_marseilleFootprints),
+  entry(lm_1250_rene_levesque_montrealSpec, lm_1250_rene_levesque_montrealPalettes, lm_1250_rene_levesque_montrealFootprints),
+  entry(lm_abbaye_de_hautecombeSpec, lm_abbaye_de_hautecombePalettes, lm_abbaye_de_hautecombeFootprints),
+  entry(lm_abbaye_saint_victor_marseilleSpec, lm_abbaye_saint_victor_marseillePalettes, lm_abbaye_saint_victor_marseilleFootprints),
+  entry(lm_aerogare_du_bourgetSpec, lm_aerogare_du_bourgetPalettes, lm_aerogare_du_bourgetFootprints),
+  entry(lm_aeroport_bordeaux_merignacSpec, lm_aeroport_bordeaux_merignacPalettes, lm_aeroport_bordeaux_merignacFootprints),
+  entry(lm_aeroport_caen_carpiquetSpec, lm_aeroport_caen_carpiquetPalettes, lm_aeroport_caen_carpiquetFootprints),
+  entry(lm_aeroport_chambery_savoieSpec, lm_aeroport_chambery_savoiePalettes, lm_aeroport_chambery_savoieFootprints),
+  entry(lm_aeroport_de_perpignanSpec, lm_aeroport_de_perpignanPalettes, lm_aeroport_de_perpignanFootprints),
+  entry(lm_aeroport_de_rennesSpec, lm_aeroport_de_rennesPalettes, lm_aeroport_de_rennesFootprints),
+  entry(lm_aeroport_grenoble_alpes_isereSpec, lm_aeroport_grenoble_alpes_iserePalettes, lm_aeroport_grenoble_alpes_isereFootprints),
+  entry(lm_aeroport_lille_lesquinSpec, lm_aeroport_lille_lesquinPalettes, lm_aeroport_lille_lesquinFootprints),
+  entry(lm_aeroport_lyon_saint_exuperySpec, lm_aeroport_lyon_saint_exuperyPalettes, lm_aeroport_lyon_saint_exuperyFootprints),
+  entry(lm_aeroport_marseille_provenceSpec, lm_aeroport_marseille_provencePalettes, lm_aeroport_marseille_provenceFootprints),
+  entry(lm_aeroport_montpellierSpec, lm_aeroport_montpellierPalettes, lm_aeroport_montpellierFootprints),
+  entry(lm_aeroport_nantes_atlantiqueSpec, lm_aeroport_nantes_atlantiquePalettes, lm_aeroport_nantes_atlantiqueFootprints),
+  entry(lm_aeroport_nice_cote_d_azurSpec, lm_aeroport_nice_cote_d_azurPalettes, lm_aeroport_nice_cote_d_azurFootprints),
+  entry(lm_aeroport_pau_pyreneesSpec, lm_aeroport_pau_pyreneesPalettes, lm_aeroport_pau_pyreneesFootprints),
+  entry(lm_aeroport_quebec_jean_lesageSpec, lm_aeroport_quebec_jean_lesagePalettes, lm_aeroport_quebec_jean_lesageFootprints),
+  entry(lm_aeroport_roland_garros_reunionSpec, lm_aeroport_roland_garros_reunionPalettes, lm_aeroport_roland_garros_reunionFootprints),
+  entry(lm_aeroport_strasbourgSpec, lm_aeroport_strasbourgPalettes, lm_aeroport_strasbourgFootprints),
+  entry(lm_aeroport_toulouse_blagnacSpec, lm_aeroport_toulouse_blagnacPalettes, lm_aeroport_toulouse_blagnacFootprints),
+  entry(lm_aeroportul_henri_coandaSpec, lm_aeroportul_henri_coandaPalettes, lm_aeroportul_henri_coandaFootprints),
+  entry(lm_aga_khan_museumSpec, lm_aga_khan_museumPalettes, lm_aga_khan_museumFootprints),
+  entry(lm_allianz_rivieraSpec, lm_allianz_rivieraPalettes, lm_allianz_rivieraFootprints),
+  entry(lm_american_cathedral_parisSpec, lm_american_cathedral_parisPalettes, lm_american_cathedral_parisFootprints),
+  entry(lm_amphitheatre_de_frejusSpec, lm_amphitheatre_de_frejusPalettes, lm_amphitheatre_de_frejusFootprints),
+  entry(lm_ancien_hotel_de_ville_saint_denisSpec, lm_ancien_hotel_de_ville_saint_denisPalettes, lm_ancien_hotel_de_ville_saint_denisFootprints),
+  entry(lm_arco_da_rua_augustaSpec, lm_arco_da_rua_augustaPalettes, lm_arco_da_rua_augustaFootprints),
+  entry(lm_arenes_d_arlesSpec, lm_arenes_d_arlesPalettes, lm_arenes_d_arlesFootprints),
+  entry(lm_ascenseur_strepy_thieuSpec, lm_ascenseur_strepy_thieuPalettes, lm_ascenseur_strepy_thieuFootprints),
+  entry(lm_bank_of_montreal_head_officeSpec, lm_bank_of_montreal_head_officePalettes, lm_bank_of_montreal_head_officeFootprints),
+  entry(lm_barrage_vauban_strasbourgSpec, lm_barrage_vauban_strasbourgPalettes, lm_barrage_vauban_strasbourgFootprints),
+  entry(lm_barriere_du_troneSpec, lm_barriere_du_tronePalettes, lm_barriere_du_troneFootprints),
+  entry(lm_basilique_de_la_dauradeSpec, lm_basilique_de_la_dauradePalettes, lm_basilique_de_la_dauradeFootprints),
+  entry(lm_basilique_notre_dame_de_la_victoire_saint_raphaelSpec, lm_basilique_notre_dame_de_la_victoire_saint_raphaelPalettes, lm_basilique_notre_dame_de_la_victoire_saint_raphaelFootprints),
+  entry(lm_basilique_notre_dame_du_portSpec, lm_basilique_notre_dame_du_portPalettes, lm_basilique_notre_dame_du_portFootprints),
+  entry(lm_basilique_saint_denisSpec, lm_basilique_saint_denisPalettes, lm_basilique_saint_denisFootprints),
+  entry(lm_basilique_saint_epvre_nancySpec, lm_basilique_saint_epvre_nancyPalettes, lm_basilique_saint_epvre_nancyFootprints),
+  entry(lm_basilique_saint_martin_d_ainaySpec, lm_basilique_saint_martin_d_ainayPalettes, lm_basilique_saint_martin_d_ainayFootprints),
+  entry(lm_basilique_saint_michel_bordeauxSpec, lm_basilique_saint_michel_bordeauxPalettes, lm_basilique_saint_michel_bordeauxFootprints),
+  entry(lm_basilique_saint_nicolas_de_nantesSpec, lm_basilique_saint_nicolas_de_nantesPalettes, lm_basilique_saint_nicolas_de_nantesFootprints),
+  entry(lm_basilique_saint_patrick_montrealSpec, lm_basilique_saint_patrick_montrealPalettes, lm_basilique_saint_patrick_montrealFootprints),
+  entry(lm_basilique_sainte_anne_varennesSpec, lm_basilique_sainte_anne_varennesPalettes, lm_basilique_sainte_anne_varennesFootprints),
+  entry(lm_basilique_sainte_clotildeSpec, lm_basilique_sainte_clotildePalettes, lm_basilique_sainte_clotildeFootprints),
+  entry(lm_basilique_sainte_therese_lisieuxSpec, lm_basilique_sainte_therese_lisieuxPalettes, lm_basilique_sainte_therese_lisieuxFootprints),
+  entry(lm_bastille_grenobleSpec, lm_bastille_grenoblePalettes, lm_bastille_grenobleFootprints),
+  entry(lm_beffroi_arrasSpec, lm_beffroi_arrasPalettes, lm_beffroi_arrasFootprints),
+  entry(lm_beffroi_chambre_de_commerce_lilleSpec, lm_beffroi_chambre_de_commerce_lillePalettes, lm_beffroi_chambre_de_commerce_lilleFootprints),
+  entry(lm_beffroi_de_bethuneSpec, lm_beffroi_de_bethunePalettes, lm_beffroi_de_bethuneFootprints),
+  entry(lm_beffroi_de_charleroiSpec, lm_beffroi_de_charleroiPalettes, lm_beffroi_de_charleroiFootprints),
+  entry(lm_beffroi_de_monsSpec, lm_beffroi_de_monsPalettes, lm_beffroi_de_monsFootprints),
+  entry(lm_beffroi_douaiSpec, lm_beffroi_douaiPalettes, lm_beffroi_douaiFootprints),
+  entry(lm_berlaymontSpec, lm_berlaymontPalettes, lm_berlaymontFootprints),
+  entry(lm_biblioteca_centrala_universitara_bucurestiSpec, lm_biblioteca_centrala_universitara_bucurestiPalettes, lm_biblioteca_centrala_universitara_bucurestiFootprints),
+  entry(lm_billy_bishop_airport_terminalSpec, lm_billy_bishop_airport_terminalPalettes, lm_billy_bishop_airport_terminalFootprints),
+  entry(lm_biserica_kretzulescuSpec, lm_biserica_kretzulescuPalettes, lm_biserica_kretzulescuFootprints),
+  entry(lm_bmo_fieldSpec, lm_bmo_fieldPalettes, lm_bmo_fieldFootprints),
+  entry(lm_brussels_airportSpec, lm_brussels_airportPalettes, lm_brussels_airportFootprints),
+  entry(lm_brussels_south_charleroi_airportSpec, lm_brussels_south_charleroi_airportPalettes, lm_brussels_south_charleroi_airportFootprints),
+  entry(lm_butte_du_lion_waterlooSpec, lm_butte_du_lion_waterlooPalettes, lm_butte_du_lion_waterlooFootprints),
+  entry(lm_canada_life_building_torontoSpec, lm_canada_life_building_torontoPalettes, lm_canada_life_building_torontoFootprints),
+  entry(lm_carlton_cannesSpec, lm_carlton_cannesPalettes, lm_carlton_cannesFootprints),
+  entry(lm_casino_de_deauvilleSpec, lm_casino_de_deauvillePalettes, lm_casino_de_deauvilleFootprints),
+  entry(lm_casino_de_monte_carloSpec, lm_casino_de_monte_carloPalettes, lm_casino_de_monte_carloFootprints),
+  entry(lm_casino_grand_cercleSpec, lm_casino_grand_cerclePalettes, lm_casino_grand_cercleFootprints),
+  entry(lm_castillet_perpignanSpec, lm_castillet_perpignanPalettes, lm_castillet_perpignanFootprints),
+  entry(lm_cathedrale_christ_church_montrealSpec, lm_cathedrale_christ_church_montrealPalettes, lm_cathedrale_christ_church_montrealFootprints),
+  entry(lm_cathedrale_de_la_resurrection_evrySpec, lm_cathedrale_de_la_resurrection_evryPalettes, lm_cathedrale_de_la_resurrection_evryFootprints),
+  entry(lm_cathedrale_de_nantesSpec, lm_cathedrale_de_nantesPalettes, lm_cathedrale_de_nantesFootprints),
+  entry(lm_cathedrale_de_toulonSpec, lm_cathedrale_de_toulonPalettes, lm_cathedrale_de_toulonFootprints),
+  entry(lm_cathedrale_notre_dame_et_saint_vaast_arrasSpec, lm_cathedrale_notre_dame_et_saint_vaast_arrasPalettes, lm_cathedrale_notre_dame_et_saint_vaast_arrasFootprints),
+  entry(lm_cathedrale_notre_dame_grenobleSpec, lm_cathedrale_notre_dame_grenoblePalettes, lm_cathedrale_notre_dame_grenobleFootprints),
+  entry(lm_cathedrale_saint_andre_bordeauxSpec, lm_cathedrale_saint_andre_bordeauxPalettes, lm_cathedrale_saint_andre_bordeauxFootprints),
+  entry(lm_cathedrale_saint_etienne_de_meauxSpec, lm_cathedrale_saint_etienne_de_meauxPalettes, lm_cathedrale_saint_etienne_de_meauxFootprints),
+  entry(lm_cathedrale_saint_etienne_toulouseSpec, lm_cathedrale_saint_etienne_toulousePalettes, lm_cathedrale_saint_etienne_toulouseFootprints),
+  entry(lm_cathedrale_saint_francois_de_sales_chamberySpec, lm_cathedrale_saint_francois_de_sales_chamberyPalettes, lm_cathedrale_saint_francois_de_sales_chamberyFootprints),
+  entry(lm_cathedrale_saint_hyacintheSpec, lm_cathedrale_saint_hyacinthePalettes, lm_cathedrale_saint_hyacintheFootprints),
+  entry(lm_cathedrale_saint_jeromeSpec, lm_cathedrale_saint_jeromePalettes, lm_cathedrale_saint_jeromeFootprints),
+  entry(lm_cathedrale_saint_louis_de_versaillesSpec, lm_cathedrale_saint_louis_de_versaillesPalettes, lm_cathedrale_saint_louis_de_versaillesFootprints),
+  entry(lm_cathedrale_saint_maclou_de_pontoiseSpec, lm_cathedrale_saint_maclou_de_pontoisePalettes, lm_cathedrale_saint_maclou_de_pontoiseFootprints),
+  entry(lm_cathedrale_saint_maurice_vienneSpec, lm_cathedrale_saint_maurice_viennePalettes, lm_cathedrale_saint_maurice_vienneFootprints),
+  entry(lm_cathedrale_saint_nicolas_niceSpec, lm_cathedrale_saint_nicolas_nicePalettes, lm_cathedrale_saint_nicolas_niceFootprints),
+  entry(lm_cathedrale_saint_pierre_de_lisieuxSpec, lm_cathedrale_saint_pierre_de_lisieuxPalettes, lm_cathedrale_saint_pierre_de_lisieuxFootprints),
+  entry(lm_cathedrale_saint_pierre_de_rennesSpec, lm_cathedrale_saint_pierre_de_rennesPalettes, lm_cathedrale_saint_pierre_de_rennesFootprints),
+  entry(lm_cathedrale_saint_pierre_montpellierSpec, lm_cathedrale_saint_pierre_montpellierPalettes, lm_cathedrale_saint_pierre_montpellierFootprints),
+  entry(lm_cathedrale_saint_sauveur_aixSpec, lm_cathedrale_saint_sauveur_aixPalettes, lm_cathedrale_saint_sauveur_aixFootprints),
+  entry(lm_cathedrale_saints_michel_et_guduleSpec, lm_cathedrale_saints_michel_et_gudulePalettes, lm_cathedrale_saints_michel_et_guduleFootprints),
+  entry(lm_cathedrale_trois_rivieresSpec, lm_cathedrale_trois_rivieresPalettes, lm_cathedrale_trois_rivieresFootprints),
+  entry(lm_cdg_terminal_1Spec, lm_cdg_terminal_1Palettes, lm_cdg_terminal_1Footprints),
+  entry(lm_cdg_terminal_2Spec, lm_cdg_terminal_2Palettes, lm_cdg_terminal_2Footprints),
+  entry(lm_centre_videotronSpec, lm_centre_videotronPalettes, lm_centre_videotronFootprints),
+  entry(lm_chapelle_bon_secours_montrealSpec, lm_chapelle_bon_secours_montrealPalettes, lm_chapelle_bon_secours_montrealFootprints),
+  entry(lm_chapelle_de_la_sorbonneSpec, lm_chapelle_de_la_sorbonnePalettes, lm_chapelle_de_la_sorbonneFootprints),
+  entry(lm_chateau_borely_marseilleSpec, lm_chateau_borely_marseillePalettes, lm_chateau_borely_marseilleFootprints),
+  entry(lm_chateau_d_annecySpec, lm_chateau_d_annecyPalettes, lm_chateau_d_annecyFootprints),
+  entry(lm_chateau_d_eau_toulouseSpec, lm_chateau_d_eau_toulousePalettes, lm_chateau_d_eau_toulouseFootprints),
+  entry(lm_chateau_d_ifSpec, lm_chateau_d_ifPalettes, lm_chateau_d_ifFootprints),
+  entry(lm_chateau_de_beaucaireSpec, lm_chateau_de_beaucairePalettes, lm_chateau_de_beaucaireFootprints),
+  entry(lm_chateau_de_chantillySpec, lm_chateau_de_chantillyPalettes, lm_chateau_de_chantillyFootprints),
+  entry(lm_chateau_de_fontainebleauSpec, lm_chateau_de_fontainebleauPalettes, lm_chateau_de_fontainebleauFootprints),
+  entry(lm_chateau_de_maisons_laffitteSpec, lm_chateau_de_maisons_laffittePalettes, lm_chateau_de_maisons_laffitteFootprints),
+  entry(lm_chateau_de_pauSpec, lm_chateau_de_pauPalettes, lm_chateau_de_pauFootprints),
+  entry(lm_chateau_de_rambouilletSpec, lm_chateau_de_rambouilletPalettes, lm_chateau_de_rambouilletFootprints),
+  entry(lm_chateau_de_saint_germain_en_layeSpec, lm_chateau_de_saint_germain_en_layePalettes, lm_chateau_de_saint_germain_en_layeFootprints),
+  entry(lm_chateau_de_sceauxSpec, lm_chateau_de_sceauxPalettes, lm_chateau_de_sceauxFootprints),
+  entry(lm_chateau_de_tarasconSpec, lm_chateau_de_tarasconPalettes, lm_chateau_de_tarasconFootprints),
+  entry(lm_chateau_de_vizilleSpec, lm_chateau_de_vizillePalettes, lm_chateau_de_vizilleFootprints),
+  entry(lm_chateau_des_ducs_de_bretagneSpec, lm_chateau_des_ducs_de_bretagnePalettes, lm_chateau_des_ducs_de_bretagneFootprints),
+  entry(lm_chateau_des_ducs_de_savoieSpec, lm_chateau_des_ducs_de_savoiePalettes, lm_chateau_des_ducs_de_savoieFootprints),
+  entry(lm_chateau_montbeliardSpec, lm_chateau_montbeliardPalettes, lm_chateau_montbeliardFootprints),
+  entry(lm_chateau_vaux_le_vicomteSpec, lm_chateau_vaux_le_vicomtePalettes, lm_chateau_vaux_le_vicomteFootprints),
+  entry(lm_cinquantenaire_arcadeSpec, lm_cinquantenaire_arcadePalettes, lm_cinquantenaire_arcadeFootprints),
+  entry(lm_cirque_d_hiverSpec, lm_cirque_d_hiverPalettes, lm_cirque_d_hiverFootprints),
+  entry(lm_citadelle_de_quebecSpec, lm_citadelle_de_quebecPalettes, lm_citadelle_de_quebecFootprints),
+  entry(lm_citadelle_lion_belfortSpec, lm_citadelle_lion_belfortPalettes, lm_citadelle_lion_belfortFootprints),
+  entry(lm_cite_des_sciences_geodeSpec, lm_cite_des_sciences_geodePalettes, lm_cite_des_sciences_geodeFootprints),
+  entry(lm_cite_radieuse_marseilleSpec, lm_cite_radieuse_marseillePalettes, lm_cite_radieuse_marseilleFootprints),
+  entry(lm_cnit_la_defenseSpec, lm_cnit_la_defensePalettes, lm_cnit_la_defenseFootprints),
+  entry(lm_coeur_defenseSpec, lm_coeur_defensePalettes, lm_coeur_defenseFootprints),
+  entry(lm_collegiale_saint_martin_colmarSpec, lm_collegiale_saint_martin_colmarPalettes, lm_collegiale_saint_martin_colmarFootprints),
+  entry(lm_collegiale_saint_thiebaut_thannSpec, lm_collegiale_saint_thiebaut_thannPalettes, lm_collegiale_saint_thiebaut_thannFootprints),
+  entry(lm_colonne_vendomeSpec, lm_colonne_vendomePalettes, lm_colonne_vendomeFootprints),
+  entry(lm_commerce_court_northSpec, lm_commerce_court_northPalettes, lm_commerce_court_northFootprints),
+  entry(lm_court_philippe_chatrierSpec, lm_court_philippe_chatrierPalettes, lm_court_philippe_chatrierFootprints),
+  entry(lm_croix_du_mont_royalSpec, lm_croix_du_mont_royalPalettes, lm_croix_du_mont_royalFootprints),
+  entry(lm_ecole_militaire_parisSpec, lm_ecole_militaire_parisPalettes, lm_ecole_militaire_parisFootprints),
+  entry(lm_edifice_aldredSpec, lm_edifice_aldredPalettes, lm_edifice_aldredFootprints),
+  entry(lm_edifice_price_quebecSpec, lm_edifice_price_quebecPalettes, lm_edifice_price_quebecFootprints),
+  entry(lm_eglise_de_la_trinite_parisSpec, lm_eglise_de_la_trinite_parisPalettes, lm_eglise_de_la_trinite_parisFootprints),
+  entry(lm_eglise_du_val_de_graceSpec, lm_eglise_du_val_de_gracePalettes, lm_eglise_du_val_de_graceFootprints),
+  entry(lm_eglise_saint_etienne_du_montSpec, lm_eglise_saint_etienne_du_montPalettes, lm_eglise_saint_etienne_du_montFootprints),
+  entry(lm_eglise_saint_eustacheSpec, lm_eglise_saint_eustachePalettes, lm_eglise_saint_eustacheFootprints),
+  entry(lm_eglise_saint_germain_des_presSpec, lm_eglise_saint_germain_des_presPalettes, lm_eglise_saint_germain_des_presFootprints),
+  entry(lm_eglise_saint_nizier_lyonSpec, lm_eglise_saint_nizier_lyonPalettes, lm_eglise_saint_nizier_lyonFootprints),
+  entry(lm_eglise_saint_paul_strasbourgSpec, lm_eglise_saint_paul_strasbourgPalettes, lm_eglise_saint_paul_strasbourgFootprints),
+  entry(lm_eglise_saint_sulpiceSpec, lm_eglise_saint_sulpicePalettes, lm_eglise_saint_sulpiceFootprints),
+  entry(lm_eglise_saint_vincent_de_paul_parisSpec, lm_eglise_saint_vincent_de_paul_parisPalettes, lm_eglise_saint_vincent_de_paul_parisFootprints),
+  entry(lm_eglise_sainte_foy_selestatSpec, lm_eglise_sainte_foy_selestatPalettes, lm_eglise_sainte_foy_selestatFootprints),
+  entry(lm_estacade_champlainSpec, lm_estacade_champlainPalettes, lm_estacade_champlainFootprints),
+  entry(lm_estacao_do_rossioSpec, lm_estacao_do_rossioPalettes, lm_estacao_do_rossioFootprints),
+  entry(lm_euroairport_basel_mulhouseSpec, lm_euroairport_basel_mulhousePalettes, lm_euroairport_basel_mulhouseFootprints),
+  entry(lm_fontaine_de_la_rotonde_aixSpec, lm_fontaine_de_la_rotonde_aixPalettes, lm_fontaine_de_la_rotonde_aixFootprints),
+  entry(lm_fontaine_des_elephantsSpec, lm_fontaine_des_elephantsPalettes, lm_fontaine_des_elephantsFootprints),
+  entry(lm_fontaine_saint_michelSpec, lm_fontaine_saint_michelPalettes, lm_fontaine_saint_michelFootprints),
+  entry(lm_fort_carre_antibesSpec, lm_fort_carre_antibesPalettes, lm_fort_carre_antibesFootprints),
+  entry(lm_fort_saint_andre_villeneuveSpec, lm_fort_saint_andre_villeneuvePalettes, lm_fort_saint_andre_villeneuveFootprints),
+  entry(lm_fort_saint_nicolas_marseilleSpec, lm_fort_saint_nicolas_marseillePalettes, lm_fort_saint_nicolas_marseilleFootprints),
+  entry(lm_galeries_lafayette_haussmannSpec, lm_galeries_lafayette_haussmannPalettes, lm_galeries_lafayette_haussmannFootprints),
+  entry(lm_gara_de_nord_bucurestiSpec, lm_gara_de_nord_bucurestiPalettes, lm_gara_de_nord_bucurestiFootprints),
+  entry(lm_gare_aix_en_provence_tgvSpec, lm_gare_aix_en_provence_tgvPalettes, lm_gare_aix_en_provence_tgvFootprints),
+  entry(lm_gare_avignon_tgvSpec, lm_gare_avignon_tgvPalettes, lm_gare_avignon_tgvFootprints),
+  entry(lm_gare_belfort_montbeliard_tgvSpec, lm_gare_belfort_montbeliard_tgvPalettes, lm_gare_belfort_montbeliard_tgvFootprints),
+  entry(lm_gare_d_aix_les_bainsSpec, lm_gare_d_aix_les_bainsPalettes, lm_gare_d_aix_les_bainsFootprints),
+  entry(lm_gare_d_annecySpec, lm_gare_d_annecyPalettes, lm_gare_d_annecyFootprints),
+  entry(lm_gare_d_arrasSpec, lm_gare_d_arrasPalettes, lm_gare_d_arrasFootprints),
+  entry(lm_gare_d_austerlitzSpec, lm_gare_d_austerlitzPalettes, lm_gare_d_austerlitzFootprints),
+  entry(lm_gare_de_bruxelles_midiSpec, lm_gare_de_bruxelles_midiPalettes, lm_gare_de_bruxelles_midiFootprints),
+  entry(lm_gare_de_caenSpec, lm_gare_de_caenPalettes, lm_gare_de_caenFootprints),
+  entry(lm_gare_de_cannesSpec, lm_gare_de_cannesPalettes, lm_gare_de_cannesFootprints),
+  entry(lm_gare_de_chamberySpec, lm_gare_de_chamberyPalettes, lm_gare_de_chamberyFootprints),
+  entry(lm_gare_de_charleroi_centralSpec, lm_gare_de_charleroi_centralPalettes, lm_gare_de_charleroi_centralFootprints),
+  entry(lm_gare_de_colmarSpec, lm_gare_de_colmarPalettes, lm_gare_de_colmarFootprints),
+  entry(lm_gare_de_douaiSpec, lm_gare_de_douaiPalettes, lm_gare_de_douaiFootprints),
+  entry(lm_gare_de_grenobleSpec, lm_gare_de_grenoblePalettes, lm_gare_de_grenobleFootprints),
+  entry(lm_gare_de_l_estSpec, lm_gare_de_l_estPalettes, lm_gare_de_l_estFootprints),
+  entry(lm_gare_de_lensSpec, lm_gare_de_lensPalettes, lm_gare_de_lensFootprints),
+  entry(lm_gare_de_luxembourgSpec, lm_gare_de_luxembourgPalettes, lm_gare_de_luxembourgFootprints),
+  entry(lm_gare_de_lyon_part_dieuSpec, lm_gare_de_lyon_part_dieuPalettes, lm_gare_de_lyon_part_dieuFootprints),
+  entry(lm_gare_de_lyon_perracheSpec, lm_gare_de_lyon_perrachePalettes, lm_gare_de_lyon_perracheFootprints),
+  entry(lm_gare_de_marne_la_vallee_chessySpec, lm_gare_de_marne_la_vallee_chessyPalettes, lm_gare_de_marne_la_vallee_chessyFootprints),
+  entry(lm_gare_de_monsSpec, lm_gare_de_monsPalettes, lm_gare_de_monsFootprints),
+  entry(lm_gare_de_mulhouseSpec, lm_gare_de_mulhousePalettes, lm_gare_de_mulhouseFootprints),
+  entry(lm_gare_de_namurSpec, lm_gare_de_namurPalettes, lm_gare_de_namurFootprints),
+  entry(lm_gare_de_nancySpec, lm_gare_de_nancyPalettes, lm_gare_de_nancyFootprints),
+  entry(lm_gare_de_nantesSpec, lm_gare_de_nantesPalettes, lm_gare_de_nantesFootprints),
+  entry(lm_gare_de_nice_villeSpec, lm_gare_de_nice_villePalettes, lm_gare_de_nice_villeFootprints),
+  entry(lm_gare_de_nimesSpec, lm_gare_de_nimesPalettes, lm_gare_de_nimesFootprints),
+  entry(lm_gare_de_pauSpec, lm_gare_de_pauPalettes, lm_gare_de_pauFootprints),
+  entry(lm_gare_de_perpignanSpec, lm_gare_de_perpignanPalettes, lm_gare_de_perpignanFootprints),
+  entry(lm_gare_de_rennesSpec, lm_gare_de_rennesPalettes, lm_gare_de_rennesFootprints),
+  entry(lm_gare_de_roubaixSpec, lm_gare_de_roubaixPalettes, lm_gare_de_roubaixFootprints),
+  entry(lm_gare_de_saint_etienne_chateaucreuxSpec, lm_gare_de_saint_etienne_chateaucreuxPalettes, lm_gare_de_saint_etienne_chateaucreuxFootprints),
+  entry(lm_gare_de_strasbourgSpec, lm_gare_de_strasbourgPalettes, lm_gare_de_strasbourgFootprints),
+  entry(lm_gare_de_toulonSpec, lm_gare_de_toulonPalettes, lm_gare_de_toulonFootprints),
+  entry(lm_gare_de_tourcoingSpec, lm_gare_de_tourcoingPalettes, lm_gare_de_tourcoingFootprints),
+  entry(lm_gare_de_trouville_deauvilleSpec, lm_gare_de_trouville_deauvillePalettes, lm_gare_de_trouville_deauvilleFootprints),
+  entry(lm_gare_de_valenciennesSpec, lm_gare_de_valenciennesPalettes, lm_gare_de_valenciennesFootprints),
+  entry(lm_gare_de_versailles_chantiersSpec, lm_gare_de_versailles_chantiersPalettes, lm_gare_de_versailles_chantiersFootprints),
+  entry(lm_gare_de_versailles_chateau_rive_gaucheSpec, lm_gare_de_versailles_chateau_rive_gauchePalettes, lm_gare_de_versailles_chateau_rive_gaucheFootprints),
+  entry(lm_gare_du_nordSpec, lm_gare_du_nordPalettes, lm_gare_du_nordFootprints),
+  entry(lm_gare_jean_talon_montrealSpec, lm_gare_jean_talon_montrealPalettes, lm_gare_jean_talon_montrealFootprints),
+  entry(lm_gare_lille_europeSpec, lm_gare_lille_europePalettes, lm_gare_lille_europeFootprints),
+  entry(lm_gare_lille_flandresSpec, lm_gare_lille_flandresPalettes, lm_gare_lille_flandresFootprints),
+  entry(lm_gare_lyon_saint_exupery_tgvSpec, lm_gare_lyon_saint_exupery_tgvPalettes, lm_gare_lyon_saint_exupery_tgvFootprints),
+  entry(lm_gare_matabiau_toulouseSpec, lm_gare_matabiau_toulousePalettes, lm_gare_matabiau_toulouseFootprints),
+  entry(lm_gare_montparnasseSpec, lm_gare_montparnassePalettes, lm_gare_montparnasseFootprints),
+  entry(lm_gare_montpellier_saint_rochSpec, lm_gare_montpellier_saint_rochPalettes, lm_gare_montpellier_saint_rochFootprints),
+  entry(lm_gare_montpellier_sud_de_franceSpec, lm_gare_montpellier_sud_de_francePalettes, lm_gare_montpellier_sud_de_franceFootprints),
+  entry(lm_gare_saint_charles_marseilleSpec, lm_gare_saint_charles_marseillePalettes, lm_gare_saint_charles_marseilleFootprints),
+  entry(lm_gare_saint_jean_bordeauxSpec, lm_gare_saint_jean_bordeauxPalettes, lm_gare_saint_jean_bordeauxFootprints),
+  entry(lm_gare_saint_lazareSpec, lm_gare_saint_lazarePalettes, lm_gare_saint_lazareFootprints),
+  entry(lm_gare_windsor_montrealSpec, lm_gare_windsor_montrealPalettes, lm_gare_windsor_montrealFootprints),
+  entry(lm_grand_theatre_bordeauxSpec, lm_grand_theatre_bordeauxPalettes, lm_grand_theatre_bordeauxFootprints),
+  entry(lm_grand_theatre_de_quebecSpec, lm_grand_theatre_de_quebecPalettes, lm_grand_theatre_de_quebecFootprints),
+  entry(lm_grand_trianonSpec, lm_grand_trianonPalettes, lm_grand_trianonFootprints),
+  entry(lm_grande_bibliotheque_montrealSpec, lm_grande_bibliotheque_montrealPalettes, lm_grande_bibliotheque_montrealFootprints),
+  entry(lm_grande_galerie_de_l_evolutionSpec, lm_grande_galerie_de_l_evolutionPalettes, lm_grande_galerie_de_l_evolutionFootprints),
+  entry(lm_grande_halle_de_la_villetteSpec, lm_grande_halle_de_la_villettePalettes, lm_grande_halle_de_la_villetteFootprints),
+  entry(lm_grande_mosquee_de_parisSpec, lm_grande_mosquee_de_parisPalettes, lm_grande_mosquee_de_parisFootprints),
+  entry(lm_grande_pyramide_la_grande_motteSpec, lm_grande_pyramide_la_grande_mottePalettes, lm_grande_pyramide_la_grande_motteFootprints),
+  entry(lm_groupama_stadiumSpec, lm_groupama_stadiumPalettes, lm_groupama_stadiumFootprints),
+  entry(lm_grue_titan_jauneSpec, lm_grue_titan_jaunePalettes, lm_grue_titan_jauneFootprints),
+  entry(lm_halle_aux_grains_toulouseSpec, lm_halle_aux_grains_toulousePalettes, lm_halle_aux_grains_toulouseFootprints),
+  entry(lm_halle_olympique_albertvilleSpec, lm_halle_olympique_albertvillePalettes, lm_halle_olympique_albertvilleFootprints),
+  entry(lm_halle_tony_garnierSpec, lm_halle_tony_garnierPalettes, lm_halle_tony_garnierFootprints),
+  entry(lm_hamilton_go_centreSpec, lm_hamilton_go_centrePalettes, lm_hamilton_go_centreFootprints),
+  entry(lm_hotel_d_assezatSpec, lm_hotel_d_assezatPalettes, lm_hotel_d_assezatFootprints),
+  entry(lm_hotel_de_la_marineSpec, lm_hotel_de_la_marinePalettes, lm_hotel_de_la_marineFootprints),
+  entry(lm_hotel_de_region_montpellierSpec, lm_hotel_de_region_montpellierPalettes, lm_hotel_de_region_montpellierFootprints),
+  entry(lm_hotel_de_ville_de_bruxellesSpec, lm_hotel_de_ville_de_bruxellesPalettes, lm_hotel_de_ville_de_bruxellesFootprints),
+  entry(lm_hotel_de_ville_de_rennesSpec, lm_hotel_de_ville_de_rennesPalettes, lm_hotel_de_ville_de_rennesFootprints),
+  entry(lm_hotel_de_ville_lyonSpec, lm_hotel_de_ville_lyonPalettes, lm_hotel_de_ville_lyonFootprints),
+  entry(lm_hotel_de_ville_marseilleSpec, lm_hotel_de_ville_marseillePalettes, lm_hotel_de_ville_marseilleFootprints),
+  entry(lm_hotel_de_ville_montpellierSpec, lm_hotel_de_ville_montpellierPalettes, lm_hotel_de_ville_montpellierFootprints),
+  entry(lm_hotel_de_ville_roubaixSpec, lm_hotel_de_ville_roubaixPalettes, lm_hotel_de_ville_roubaixFootprints),
+  entry(lm_hotel_de_ville_saint_etienneSpec, lm_hotel_de_ville_saint_etiennePalettes, lm_hotel_de_ville_saint_etienneFootprints),
+  entry(lm_hotel_dieu_saint_jacques_toulouseSpec, lm_hotel_dieu_saint_jacques_toulousePalettes, lm_hotel_dieu_saint_jacques_toulouseFootprints),
+  entry(lm_hotel_le_concorde_quebecSpec, lm_hotel_le_concorde_quebecPalettes, lm_hotel_le_concorde_quebecFootprints),
+  entry(lm_hotel_lutetiaSpec, lm_hotel_lutetiaPalettes, lm_hotel_lutetiaFootprints),
+  entry(lm_l_tower_torontoSpec, lm_l_tower_torontoPalettes, lm_l_tower_torontoFootprints),
+  entry(lm_la_piscine_roubaixSpec, lm_la_piscine_roubaixPalettes, lm_la_piscine_roubaixFootprints),
+  entry(lm_la_samaritaineSpec, lm_la_samaritainePalettes, lm_la_samaritaineFootprints),
+  entry(lm_la_seine_musicaleSpec, lm_la_seine_musicalePalettes, lm_la_seine_musicaleFootprints),
+  entry(lm_la_station_ile_des_soeursSpec, lm_la_station_ile_des_soeursPalettes, lm_la_station_ile_des_soeursFootprints),
+  entry(lm_ldlc_arenaSpec, lm_ldlc_arenaPalettes, lm_ldlc_arenaFootprints),
+  entry(lm_le_bon_marcheSpec, lm_le_bon_marchePalettes, lm_le_bon_marcheFootprints),
+  entry(lm_le_silo_marseilleSpec, lm_le_silo_marseillePalettes, lm_le_silo_marseilleFootprints),
+  entry(lm_les_champs_libres_rennesSpec, lm_les_champs_libres_rennesPalettes, lm_les_champs_libres_rennesFootprints),
+  entry(lm_les_horizons_rennesSpec, lm_les_horizons_rennesPalettes, lm_les_horizons_rennesFootprints),
+  entry(lm_lisbon_airport_terminal_1Spec, lm_lisbon_airport_terminal_1Palettes, lm_lisbon_airport_terminal_1Footprints),
+  entry(lm_louvre_lensSpec, lm_louvre_lensPalettes, lm_louvre_lensFootprints),
+  entry(lm_manege_militaire_quebecSpec, lm_manege_militaire_quebecPalettes, lm_manege_militaire_quebecFootprints),
+  entry(lm_matmut_atlantiqueSpec, lm_matmut_atlantiquePalettes, lm_matmut_atlantiqueFootprints),
+  entry(lm_mc2_grenobleSpec, lm_mc2_grenoblePalettes, lm_mc2_grenobleFootprints),
+  entry(lm_mcgill_arts_buildingSpec, lm_mcgill_arts_buildingPalettes, lm_mcgill_arts_buildingFootprints),
+  entry(lm_meca_bordeauxSpec, lm_meca_bordeauxPalettes, lm_meca_bordeauxFootprints),
+  entry(lm_mediatheque_jose_cabanisSpec, lm_mediatheque_jose_cabanisPalettes, lm_mediatheque_jose_cabanisFootprints),
+  entry(lm_memorial_de_vimySpec, lm_memorial_de_vimyPalettes, lm_memorial_de_vimyFootprints),
+  entry(lm_mont_sainte_odileSpec, lm_mont_sainte_odilePalettes, lm_mont_sainte_odileFootprints),
+  entry(lm_montreal_trudeau_airportSpec, lm_montreal_trudeau_airportPalettes, lm_montreal_trudeau_airportFootprints),
+  entry(lm_monument_a_la_republique_parisSpec, lm_monument_a_la_republique_parisPalettes, lm_monument_a_la_republique_parisFootprints),
+  entry(lm_mosteiro_dos_jeronimosSpec, lm_mosteiro_dos_jeronimosPalettes, lm_mosteiro_dos_jeronimosFootprints),
+  entry(lm_moulin_rougeSpec, lm_moulin_rougePalettes, lm_moulin_rougeFootprints),
+  entry(lm_musee_de_grenobleSpec, lm_musee_de_grenoblePalettes, lm_musee_de_grenobleFootprints),
+  entry(lm_musee_de_la_civilisationSpec, lm_musee_de_la_civilisationPalettes, lm_musee_de_la_civilisationFootprints),
+  entry(lm_musee_de_la_romanite_nimesSpec, lm_musee_de_la_romanite_nimesPalettes, lm_musee_de_la_romanite_nimesFootprints),
+  entry(lm_musee_unterlinden_colmarSpec, lm_musee_unterlinden_colmarPalettes, lm_musee_unterlinden_colmarFootprints),
+  entry(lm_new_york_life_building_montrealSpec, lm_new_york_life_building_montrealPalettes, lm_new_york_life_building_montrealFootprints),
+  entry(lm_notre_dame_de_la_treilleSpec, lm_notre_dame_de_la_treillePalettes, lm_notre_dame_de_la_treilleFootprints),
+  entry(lm_nouvelle_route_littoral_reunionSpec, lm_nouvelle_route_littoral_reunionPalettes, lm_nouvelle_route_littoral_reunionFootprints, lm_nouvelle_route_littoral_reunionRoad),
+  entry(lm_observatoire_de_parisSpec, lm_observatoire_de_parisPalettes, lm_observatoire_de_parisFootprints),
+  entry(lm_opera_comedie_montpellierSpec, lm_opera_comedie_montpellierPalettes, lm_opera_comedie_montpellierFootprints),
+  entry(lm_opera_de_lilleSpec, lm_opera_de_lillePalettes, lm_opera_de_lilleFootprints),
+  entry(lm_opera_de_marseilleSpec, lm_opera_de_marseillePalettes, lm_opera_de_marseilleFootprints),
+  entry(lm_opera_de_niceSpec, lm_opera_de_nicePalettes, lm_opera_de_niceFootprints),
+  entry(lm_opera_de_rennesSpec, lm_opera_de_rennesPalettes, lm_opera_de_rennesFootprints),
+  entry(lm_opera_de_toulonSpec, lm_opera_de_toulonPalettes, lm_opera_de_toulonFootprints),
+  entry(lm_orly_terminal_4Spec, lm_orly_terminal_4Palettes, lm_orly_terminal_4Footprints),
+  entry(lm_osgoode_hall_torontoSpec, lm_osgoode_hall_torontoPalettes, lm_osgoode_hall_torontoFootprints),
+  entry(lm_palais_brongniartSpec, lm_palais_brongniartPalettes, lm_palais_brongniartFootprints),
+  entry(lm_palais_d_ienaSpec, lm_palais_d_ienaPalettes, lm_palais_d_ienaFootprints),
+  entry(lm_palais_de_justice_bruxellesSpec, lm_palais_de_justice_bruxellesPalettes, lm_palais_de_justice_bruxellesFootprints),
+  entry(lm_palais_de_justice_historique_lyonSpec, lm_palais_de_justice_historique_lyonPalettes, lm_palais_de_justice_historique_lyonFootprints),
+  entry(lm_palais_de_l_europe_strasbourgSpec, lm_palais_de_l_europe_strasbourgPalettes, lm_palais_de_l_europe_strasbourgFootprints),
+  entry(lm_palais_de_la_bourse_lyonSpec, lm_palais_de_la_bourse_lyonPalettes, lm_palais_de_la_bourse_lyonFootprints),
+  entry(lm_palais_de_la_bourse_marseilleSpec, lm_palais_de_la_bourse_marseillePalettes, lm_palais_de_la_bourse_marseilleFootprints),
+  entry(lm_palais_de_la_mediterranee_niceSpec, lm_palais_de_la_mediterranee_nicePalettes, lm_palais_de_la_mediterranee_niceFootprints),
+  entry(lm_palais_de_tokyoSpec, lm_palais_de_tokyoPalettes, lm_palais_de_tokyoFootprints),
+  entry(lm_palais_des_beaux_arts_de_lilleSpec, lm_palais_des_beaux_arts_de_lillePalettes, lm_palais_des_beaux_arts_de_lilleFootprints),
+  entry(lm_palais_des_festivals_cannesSpec, lm_palais_des_festivals_cannesPalettes, lm_palais_des_festivals_cannesFootprints),
+  entry(lm_palais_des_rois_de_majorqueSpec, lm_palais_des_rois_de_majorquePalettes, lm_palais_des_rois_de_majorqueFootprints),
+  entry(lm_palais_des_sports_grenobleSpec, lm_palais_des_sports_grenoblePalettes, lm_palais_des_sports_grenobleFootprints),
+  entry(lm_palais_du_pharoSpec, lm_palais_du_pharoPalettes, lm_palais_du_pharoFootprints),
+  entry(lm_palais_du_rhinSpec, lm_palais_du_rhinPalettes, lm_palais_du_rhinFootprints),
+  entry(lm_palais_longchampSpec, lm_palais_longchampPalettes, lm_palais_longchampFootprints),
+  entry(lm_palais_parlement_dauphineSpec, lm_palais_parlement_dauphinePalettes, lm_palais_parlement_dauphineFootprints),
+  entry(lm_palais_rohan_bordeauxSpec, lm_palais_rohan_bordeauxPalettes, lm_palais_rohan_bordeauxFootprints),
+  entry(lm_palais_rohan_strasbourgSpec, lm_palais_rohan_strasbourgPalettes, lm_palais_rohan_strasbourgFootprints),
+  entry(lm_palais_royalSpec, lm_palais_royalPalettes, lm_palais_royalFootprints),
+  entry(lm_palais_royal_de_bruxellesSpec, lm_palais_royal_de_bruxellesPalettes, lm_palais_royal_de_bruxellesFootprints),
+  entry(lm_palais_saint_georges_rennesSpec, lm_palais_saint_georges_rennesPalettes, lm_palais_saint_georges_rennesFootprints),
+  entry(lm_paris_la_defense_arenaSpec, lm_paris_la_defense_arenaPalettes, lm_paris_la_defense_arenaFootprints),
+  entry(lm_parlement_de_bretagne_rennesSpec, lm_parlement_de_bretagne_rennesPalettes, lm_parlement_de_bretagne_rennesFootprints),
+  entry(lm_passerelle_debillySpec, lm_passerelle_debillyPalettes, lm_passerelle_debillyFootprints),
+  entry(lm_passerelle_deux_rives_strasbourgSpec, lm_passerelle_deux_rives_strasbourgPalettes, lm_passerelle_deux_rives_strasbourgFootprints),
+  entry(lm_passerelle_palais_de_justice_lyonSpec, lm_passerelle_palais_de_justice_lyonPalettes, lm_passerelle_palais_de_justice_lyonFootprints),
+  entry(lm_passerelle_simone_de_beauvoirSpec, lm_passerelle_simone_de_beauvoirPalettes, lm_passerelle_simone_de_beauvoirFootprints),
+  entry(lm_philharmonie_de_parisSpec, lm_philharmonie_de_parisPalettes, lm_philharmonie_de_parisFootprints),
+  entry(lm_place_de_la_bourse_bordeauxSpec, lm_place_de_la_bourse_bordeauxPalettes, lm_place_de_la_bourse_bordeauxFootprints),
+  entry(lm_place_des_arts_montrealSpec, lm_place_des_arts_montrealPalettes, lm_place_des_arts_montrealFootprints),
+  entry(lm_place_des_vosgesSpec, lm_place_des_vosgesPalettes, lm_place_des_vosgesFootprints),
+  entry(lm_place_stanislas_nancySpec, lm_place_stanislas_nancyPalettes, lm_place_stanislas_nancyFootprints),
+  entry(lm_plan_incline_de_ronquieresSpec, lm_plan_incline_de_ronquieresPalettes, lm_plan_incline_de_ronquieresFootprints),
+  entry(lm_pont_au_changeSpec, lm_pont_au_changePalettes, lm_pont_au_changeFootprints, lm_pont_au_changeRoad),
+  entry(lm_pont_bonaparte_lyonSpec, lm_pont_bonaparte_lyonPalettes, lm_pont_bonaparte_lyonFootprints, lm_pont_bonaparte_lyonRoad),
+  entry(lm_pont_charles_de_gaulle_montrealSpec, lm_pont_charles_de_gaulle_montrealPalettes, lm_pont_charles_de_gaulle_montrealFootprints, lm_pont_charles_de_gaulle_montrealRoad),
+  entry(lm_pont_d_austerlitzSpec, lm_pont_d_austerlitzPalettes, lm_pont_d_austerlitzFootprints, lm_pont_d_austerlitzRoad),
+  entry(lm_pont_de_chevireSpec, lm_pont_de_chevirePalettes, lm_pont_de_chevireFootprints, lm_pont_de_chevireRoad),
+  entry(lm_pont_de_la_cailleSpec, lm_pont_de_la_caillePalettes, lm_pont_de_la_cailleFootprints),
+  entry(lm_pont_de_la_concorde_montrealSpec, lm_pont_de_la_concorde_montrealPalettes, lm_pont_de_la_concorde_montrealFootprints, lm_pont_de_la_concorde_montrealRoad),
+  entry(lm_pont_de_la_guillotiereSpec, lm_pont_de_la_guillotierePalettes, lm_pont_de_la_guillotiereFootprints, lm_pont_de_la_guillotiereRoad),
+  entry(lm_pont_de_leurope_strasbourgSpec, lm_pont_de_leurope_strasbourgPalettes, lm_pont_de_leurope_strasbourgFootprints, lm_pont_de_leurope_strasbourgRoad),
+  entry(lm_pont_de_neuillySpec, lm_pont_de_neuillyPalettes, lm_pont_de_neuillyFootprints, lm_pont_de_neuillyRoad),
+  entry(lm_pont_de_pierre_bordeauxSpec, lm_pont_de_pierre_bordeauxPalettes, lm_pont_de_pierre_bordeauxFootprints, lm_pont_de_pierre_bordeauxRoad),
+  entry(lm_pont_de_saint_nazaireSpec, lm_pont_de_saint_nazairePalettes, lm_pont_de_saint_nazaireFootprints, lm_pont_de_saint_nazaireRoad),
+  entry(lm_pont_de_sullySpec, lm_pont_de_sullyPalettes, lm_pont_de_sullyFootprints, lm_pont_de_sullyRoad),
+  entry(lm_pont_de_tolbiacSpec, lm_pont_de_tolbiacPalettes, lm_pont_de_tolbiacFootprints, lm_pont_de_tolbiacRoad),
+  entry(lm_pont_des_amours_annecySpec, lm_pont_des_amours_annecyPalettes, lm_pont_des_amours_annecyFootprints),
+  entry(lm_pont_des_artsSpec, lm_pont_des_artsPalettes, lm_pont_des_artsFootprints),
+  entry(lm_pont_du_gardSpec, lm_pont_du_gardPalettes, lm_pont_du_gardFootprints),
+  entry(lm_pont_du_gariglianoSpec, lm_pont_du_gariglianoPalettes, lm_pont_du_gariglianoFootprints, lm_pont_du_gariglianoRoad),
+  entry(lm_pont_francois_mitterrand_bordeauxSpec, lm_pont_francois_mitterrand_bordeauxPalettes, lm_pont_francois_mitterrand_bordeauxFootprints, lm_pont_francois_mitterrand_bordeauxRoad),
+  entry(lm_pont_gouinSpec, lm_pont_gouinPalettes, lm_pont_gouinFootprints, lm_pont_gouinRoad),
+  entry(lm_pont_ile_d_orleansSpec, lm_pont_ile_d_orleansPalettes, lm_pont_ile_d_orleansFootprints, lm_pont_ile_d_orleansRoad),
+  entry(lm_pont_jacques_chaban_delmasSpec, lm_pont_jacques_chaban_delmasPalettes, lm_pont_jacques_chaban_delmasFootprints, lm_pont_jacques_chaban_delmasRoad),
+  entry(lm_pont_lachapelleSpec, lm_pont_lachapellePalettes, lm_pont_lachapelleFootprints, lm_pont_lachapelleRoad),
+  entry(lm_pont_lafayette_lyonSpec, lm_pont_lafayette_lyonPalettes, lm_pont_lafayette_lyonFootprints, lm_pont_lafayette_lyonRoad),
+  entry(lm_pont_marieSpec, lm_pont_mariePalettes, lm_pont_marieFootprints, lm_pont_marieRoad),
+  entry(lm_pont_mederic_martinSpec, lm_pont_mederic_martinPalettes, lm_pont_mederic_martinFootprints, lm_pont_mederic_martinRoad),
+  entry(lm_pont_olivier_charbonneauSpec, lm_pont_olivier_charbonneauPalettes, lm_pont_olivier_charbonneauFootprints, lm_pont_olivier_charbonneauRoad),
+  entry(lm_pont_saint_benezetSpec, lm_pont_saint_benezetPalettes, lm_pont_saint_benezetFootprints),
+  entry(lm_pont_saint_jean_bordeauxSpec, lm_pont_saint_jean_bordeauxPalettes, lm_pont_saint_jean_bordeauxFootprints, lm_pont_saint_jean_bordeauxRoad),
+  entry(lm_pont_viauSpec, lm_pont_viauPalettes, lm_pont_viauFootprints, lm_pont_viauRoad),
+  entry(lm_pont_wilson_lyonSpec, lm_pont_wilson_lyonPalettes, lm_pont_wilson_lyonFootprints, lm_pont_wilson_lyonRoad),
+  entry(lm_ponts_couverts_strasbourgSpec, lm_ponts_couverts_strasbourgPalettes, lm_ponts_couverts_strasbourgFootprints),
+  entry(lm_porte_d_aix_marseilleSpec, lm_porte_d_aix_marseillePalettes, lm_porte_d_aix_marseilleFootprints),
+  entry(lm_porte_d_auguste_nimesSpec, lm_porte_d_auguste_nimesPalettes, lm_porte_d_auguste_nimesFootprints),
+  entry(lm_porte_de_bourgogne_bordeauxSpec, lm_porte_de_bourgogne_bordeauxPalettes, lm_porte_de_bourgogne_bordeauxFootprints),
+  entry(lm_porte_de_hal_bruxellesSpec, lm_porte_de_hal_bruxellesPalettes, lm_porte_de_hal_bruxellesFootprints),
+  entry(lm_porte_de_paris_lilleSpec, lm_porte_de_paris_lillePalettes, lm_porte_de_paris_lilleFootprints),
+  entry(lm_porte_royale_citadelle_de_lilleSpec, lm_porte_royale_citadelle_de_lillePalettes, lm_porte_royale_citadelle_de_lilleFootprints),
+  entry(lm_porte_saint_denisSpec, lm_porte_saint_denisPalettes, lm_porte_saint_denisFootprints),
+  entry(lm_porte_saint_louis_quebecSpec, lm_porte_saint_louis_quebecPalettes, lm_porte_saint_louis_quebecFootprints),
+  entry(lm_porte_saint_martinSpec, lm_porte_saint_martinPalettes, lm_porte_saint_martinFootprints),
+  entry(lm_portes_mordelaisesSpec, lm_portes_mordelaisesPalettes, lm_portes_mordelaisesFootprints),
+  entry(lm_prefecture_de_l_isereSpec, lm_prefecture_de_l_iserePalettes, lm_prefecture_de_l_isereFootprints),
+  entry(lm_princes_gatesSpec, lm_princes_gatesPalettes, lm_princes_gatesFootprints),
+  entry(lm_printemps_haussmannSpec, lm_printemps_haussmannPalettes, lm_printemps_haussmannFootprints),
+  entry(lm_rc_harris_water_treatment_plantSpec, lm_rc_harris_water_treatment_plantPalettes, lm_rc_harris_water_treatment_plantFootprints),
+  entry(lm_roazhon_parkSpec, lm_roazhon_parkPalettes, lm_roazhon_parkFootprints),
+  entry(lm_rotonde_de_la_villetteSpec, lm_rotonde_de_la_villettePalettes, lm_rotonde_de_la_villetteFootprints),
+  entry(lm_roy_thomson_hallSpec, lm_roy_thomson_hallPalettes, lm_roy_thomson_hallFootprints),
+  entry(lm_royal_bank_building_montrealSpec, lm_royal_bank_building_montrealPalettes, lm_royal_bank_building_montrealFootprints),
+  entry(lm_silo_no_5_montrealSpec, lm_silo_no_5_montrealPalettes, lm_silo_no_5_montrealFootprints),
+  entry(lm_st_james_cathedral_torontoSpec, lm_st_james_cathedral_torontoPalettes, lm_st_james_cathedral_torontoFootprints),
+  entry(lm_st_michaels_cathedral_torontoSpec, lm_st_michaels_cathedral_torontoPalettes, lm_st_michaels_cathedral_torontoFootprints),
+  entry(lm_stade_bollaert_delelisSpec, lm_stade_bollaert_delelisPalettes, lm_stade_bollaert_delelisFootprints),
+  entry(lm_stade_de_la_beaujoireSpec, lm_stade_de_la_beaujoirePalettes, lm_stade_de_la_beaujoireFootprints),
+  entry(lm_stade_de_la_meinauSpec, lm_stade_de_la_meinauPalettes, lm_stade_de_la_meinauFootprints),
+  entry(lm_stade_ernest_wallonSpec, lm_stade_ernest_wallonPalettes, lm_stade_ernest_wallonFootprints),
+  entry(lm_stade_geoffroy_guichardSpec, lm_stade_geoffroy_guichardPalettes, lm_stade_geoffroy_guichardFootprints),
+  entry(lm_stade_marcel_michelinSpec, lm_stade_marcel_michelinPalettes, lm_stade_marcel_michelinFootprints),
+  entry(lm_stade_michel_d_ornanoSpec, lm_stade_michel_d_ornanoPalettes, lm_stade_michel_d_ornanoFootprints),
+  entry(lm_stade_percival_molson_montrealSpec, lm_stade_percival_molson_montrealPalettes, lm_stade_percival_molson_montrealFootprints),
+  entry(lm_stade_saputo_montrealSpec, lm_stade_saputo_montrealPalettes, lm_stade_saputo_montrealFootprints),
+  entry(lm_stadium_de_toulouseSpec, lm_stadium_de_toulousePalettes, lm_stadium_de_toulouseFootprints),
+  entry(lm_station_brossard_remSpec, lm_station_brossard_remPalettes, lm_station_brossard_remFootprints),
+  entry(lm_sun_life_building_montrealSpec, lm_sun_life_building_montrealPalettes, lm_sun_life_building_montrealFootprints),
+  entry(lm_temple_auguste_et_livie_vienneSpec, lm_temple_auguste_et_livie_viennePalettes, lm_temple_auguste_et_livie_vienneFootprints),
+  entry(lm_temple_saint_etienne_mulhouseSpec, lm_temple_saint_etienne_mulhousePalettes, lm_temple_saint_etienne_mulhouseFootprints),
+  entry(lm_terminal_yhu_saint_hubertSpec, lm_terminal_yhu_saint_hubertPalettes, lm_terminal_yhu_saint_hubertFootprints),
+  entry(lm_theatre_antique_d_orangeSpec, lm_theatre_antique_d_orangePalettes, lm_theatre_antique_d_orangeFootprints),
+  entry(lm_theatre_des_celestinsSpec, lm_theatre_des_celestinsPalettes, lm_theatre_des_celestinsFootprints),
+  entry(lm_theatre_graslinSpec, lm_theatre_graslinPalettes, lm_theatre_graslinFootprints),
+  entry(lm_toronto_pearson_terminal_1Spec, lm_toronto_pearson_terminal_1Palettes, lm_toronto_pearson_terminal_1Footprints),
+  entry(lm_toronto_pearson_terminal_3Spec, lm_toronto_pearson_terminal_3Palettes, lm_toronto_pearson_terminal_3Footprints),
+  entry(lm_tour_cibc_montrealSpec, lm_tour_cibc_montrealPalettes, lm_tour_cibc_montrealFootprints),
+  entry(lm_tour_de_constance_aigues_mortesSpec, lm_tour_de_constance_aigues_mortesPalettes, lm_tour_de_constance_aigues_mortesFootprints),
+  entry(lm_tour_de_l_horloge_aixSpec, lm_tour_de_l_horloge_aixPalettes, lm_tour_de_l_horloge_aixFootprints),
+  entry(lm_tour_de_la_bourse_montrealSpec, lm_tour_de_la_bourse_montrealPalettes, lm_tour_de_la_bourse_montrealFootprints),
+  entry(lm_tour_heklaSpec, lm_tour_heklaPalettes, lm_tour_heklaFootprints),
+  entry(lm_tour_magne_nimesSpec, lm_tour_magne_nimesPalettes, lm_tour_magne_nimesFootprints),
+  entry(lm_tour_majungaSpec, lm_tour_majungaPalettes, lm_tour_majungaFootprints),
+  entry(lm_tour_saint_jacquesSpec, lm_tour_saint_jacquesPalettes, lm_tour_saint_jacquesFootprints),
+  entry(lm_tour_swiss_life_lyonSpec, lm_tour_swiss_life_lyonPalettes, lm_tour_swiss_life_lyonFootprints),
+  entry(lm_tour_thiers_nancySpec, lm_tour_thiers_nancyPalettes, lm_tour_thiers_nancyFootprints),
+  entry(lm_tour_to_lyonSpec, lm_tour_to_lyonPalettes, lm_tour_to_lyonFootprints),
+  entry(lm_tour_zamanskySpec, lm_tour_zamanskyPalettes, lm_tour_zamanskyFootprints),
+  entry(lm_tours_duoSpec, lm_tours_duoPalettes, lm_tours_duoFootprints),
+  entry(lm_tours_ile_verte_grenobleSpec, lm_tours_ile_verte_grenoblePalettes, lm_tours_ile_verte_grenobleFootprints),
+  entry(lm_unionville_stationSpec, lm_unionville_stationPalettes, lm_unionville_stationFootprints),
+  entry(lm_velodrome_national_saint_quentin_en_yvelinesSpec, lm_velodrome_national_saint_quentin_en_yvelinesPalettes, lm_velodrome_national_saint_quentin_en_yvelinesFootprints),
+  entry(lm_viaduc_d_austerlitzSpec, lm_viaduc_d_austerlitzPalettes, lm_viaduc_d_austerlitzFootprints),
+  entry(lm_viaduc_de_caronteSpec, lm_viaduc_de_carontePalettes, lm_viaduc_de_caronteFootprints),
+  entry(lm_viaduc_de_nogent_sur_marneSpec, lm_viaduc_de_nogent_sur_marnePalettes, lm_viaduc_de_nogent_sur_marneFootprints),
+  entry(lm_vieille_bourse_de_lilleSpec, lm_vieille_bourse_de_lillePalettes, lm_vieille_bourse_de_lilleFootprints),
+  entry(lm_vieille_charite_marseilleSpec, lm_vieille_charite_marseillePalettes, lm_vieille_charite_marseilleFootprints),
 ]);
 
 export const topCitiesLandmark = (id) => TOP_CITIES_LANDMARKS.find((l) => l.id === id) || null;

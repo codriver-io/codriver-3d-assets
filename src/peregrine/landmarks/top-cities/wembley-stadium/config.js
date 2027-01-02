@@ -10,6 +10,6 @@ export const PALETTES = {
 };
 export const MANIFEST = {
  elevationDatum: 'Local flat grade y=0, rigid bowl and arch foundations; no terrain or altitude baked in.',
- attribution: 'Original procedural model © Codriver 2026, CC BY 4.0; source MIT. Mapped footprint © OpenStreetMap contributors, ODbL 1.0; https://www.openstreetmap.org/copyright',
+ attribution: 'Original procedural model © Codriver 2026, CC BY 4.0; source CC BY 4.0. Mapped footprint © OpenStreetMap contributors, ODbL 1.0; https://www.openstreetmap.org/copyright',
  note: '2007 Wembley: 133 m crown, 315 m arch span, 7.4 m lattice diameter, 52 m roof. Near keeps the six-chord tubular lattice; far uses four 1.5 m diameter white chords and coarse hoops/diagonals for distant legibility. Hangers, roof opening and facade bays are photo-based simplifications. Arch feet slightly outside stadium provider ring; no unrelated provider buildings owned. App appearance is checked separately from export and lifecycle certification.',
 };

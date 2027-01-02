@@ -1,0 +1,117 @@
+{
+  "id": "gare-belfort-montbeliard-tgv",
+  "name": "Gare de Belfort - Montbéliard TGV",
+  "kind": "building",
+  "origin": [
+    6.89772,
+    47.58558
+  ],
+  "height": 9,
+  "padM": 50,
+  "frontageBearing": 158,
+  "turnDeg": -112,
+  "belowGradeM": 3,
+  "nearM": 550,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          6.8979719,
+          47.5849306
+        ],
+        [
+          6.8976167,
+          47.5854645
+        ],
+        [
+          6.897981,
+          47.5855639
+        ],
+        [
+          6.8982436,
+          47.5850047
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4,
+    "terraces": [
+      {
+        "ring": [
+          [
+            6.8976167,
+            47.5854645
+          ],
+          [
+            6.8972891,
+            47.5859282
+          ],
+          [
+            6.8977645,
+            47.586058
+          ],
+          [
+            6.897981,
+            47.5855639
+          ]
+        ],
+        "offsetM": -3,
+        "featherM": 6
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The hall behind the glass is not modelled; the platforms, their canopy and the tracks are left to the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-belfort-montbeliard-tgv-near.glb",
+      "bytes": 88272,
+      "triangles": 4830,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -29.721097946166992,
+          -2.950000047683716,
+          -48.736656188964844
+        ],
+        "max": [
+          36.87287902832031,
+          9.270000457763672,
+          69.36355590820312
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-belfort-montbeliard-tgv-far.glb",
+      "bytes": 30100,
+      "triangles": 1108,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -29.721097946166992,
+          -2.950000047683716,
+          -48.751983642578125
+        ],
+        "max": [
+          36.87287902832031,
+          9.270000457763672,
+          69.36355590820312
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-belfort-montbeliard-tgv/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

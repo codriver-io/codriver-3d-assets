@@ -1,0 +1,137 @@
+{
+  "id": "hotel-de-ville-marseille",
+  "name": "Hôtel de Ville de Marseille",
+  "kind": "building",
+  "origin": [
+    5.37,
+    43.29625
+  ],
+  "height": 26.6,
+  "padM": 40,
+  "nearM": 600,
+  "frontageBearing": 170,
+  "centre": [
+    -7.39,
+    -9.57
+  ],
+  "axisDeg": -9.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3696717,
+          43.2963873
+        ],
+        [
+          5.3698544,
+          43.2964095
+        ],
+        [
+          5.3698378,
+          43.2964812
+        ],
+        [
+          5.3699377,
+          43.2964934
+        ],
+        [
+          5.3699542,
+          43.2964217
+        ],
+        [
+          5.37011,
+          43.2964406
+        ],
+        [
+          5.3701489,
+          43.2962714
+        ],
+        [
+          5.3700296,
+          43.2962568
+        ],
+        [
+          5.3700322,
+          43.2962453
+        ],
+        [
+          5.3698326,
+          43.2962211
+        ],
+        [
+          5.3698299,
+          43.2962326
+        ],
+        [
+          5.3697107,
+          43.296218
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3696816,
+        43.2962354
+      ],
+      [
+        5.3701686,
+        43.2962947
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The seventeenth-century town hall on the north quay of the Vieux-Port: a pinkish stone block with two pedimented wings, a middle with a columned door and a long balcony, and a bridge room over the street behind that joins it to the pavilion next door. The royal bust, the coat of arms and the trophies of flags over the balcony are plain faceted relief, not copies. Flags, bollards and lettering are left out. The pavilion behind the street, which the map draws in one outline with the town hall, is a plain volume with regular windows. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/hotel-de-ville-marseille-near.glb",
+      "bytes": 117944,
+      "triangles": 8730,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -32.21317672729492,
+          0,
+          -62.60315704345703
+        ],
+        "max": [
+          12.4826021194458,
+          26.600000381469727,
+          4.151569843292236
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/hotel-de-ville-marseille-far.glb",
+      "bytes": 43872,
+      "triangles": 3276,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -32.21317672729492,
+          0,
+          -62.60315704345703
+        ],
+        "max": [
+          12.4826021194458,
+          26.600000381469727,
+          4.151569843292236
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/hotel-de-ville-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

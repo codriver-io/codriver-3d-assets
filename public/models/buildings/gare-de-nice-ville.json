@@ -1,0 +1,66 @@
+{
+  "id": "gare-de-nice-ville",
+  "name": "Gare de Nice-Ville",
+  "kind": "building",
+  "origin": [
+    7.262,
+    43.7046
+  ],
+  "height": 17.5,
+  "padM": 45,
+  "nearM": 750,
+  "frontageBearing": 148.4,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Nice’s main station, opened in 1867 in a Louis XIII manner: a brick and pale stone front with a taller central pavilion of three great arches, a clock gable, a balustrade and a curved slate roof, a green iron and glass marquise, low slate-roofed links and corner blocks, and behind it an iron train shed of two parallel vaults, 187 m long, white on top and glazed on the flanks. Carving is reduced to plain bosses. The station lettering, the flag, the footbridge and lifts, tracks and platforms inside the shed, and the two small kiosks on the forecourt are left out. The glass and steel Iconic building east of the station (2019) is a separate building and is not part of the model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-nice-ville-near.glb",
+      "bytes": 277816,
+      "triangles": 19844,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -121.3255844116211,
+          0,
+          -96.42889404296875
+        ],
+        "max": [
+          82.91291809082031,
+          17.950000762939453,
+          87.45292663574219
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-nice-ville-far.glb",
+      "bytes": 66704,
+      "triangles": 4184,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -121.1126480102539,
+          0,
+          -96.21273040771484
+        ],
+        "max": [
+          82.91291809082031,
+          17.950000762939453,
+          87.45292663574219
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-nice-ville/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

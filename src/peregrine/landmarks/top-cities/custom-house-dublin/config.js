@@ -9,6 +9,6 @@ export const PALETTES = {
 };
 export const MANIFEST = {
   elevationDatum: 'Rigid local flat-map grade y=0; no terrain or absolute altitude baked in.',
-  attribution: 'Original procedural model for Codriver; source MIT, model CC BY 4.0. Mapped geography © OpenStreetMap contributors, ODbL 1.0; https://www.openstreetmap.org/copyright',
+  attribution: 'Original procedural model for Codriver; source CC BY 4.0, model CC BY 4.0. Mapped geography © OpenStreetMap contributors, ODbL 1.0; https://www.openstreetmap.org/copyright',
   note: 'James Gandon, completed 1791. Mapped envelope approximately 115 by 63 m, dome top 40 m from OSM. Two principal facade storeys; drum tiers, roof and sculptural detail photo-estimated. Modern courtyard and rear details simplified. Cityscape and Full 3D world integration not tested.',
 };

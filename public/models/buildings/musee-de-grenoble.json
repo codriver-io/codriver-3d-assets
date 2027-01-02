@@ -1,0 +1,420 @@
+{
+  "id": "musee-de-grenoble",
+  "name": "Musée de Grenoble",
+  "kind": "building",
+  "origin": [
+    5.7324,
+    45.1945
+  ],
+  "height": 23.4,
+  "padM": 140,
+  "frontageBearing": 235.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.7312679,
+          45.1951071
+        ],
+        [
+          5.7312773,
+          45.195123
+        ],
+        [
+          5.7313823,
+          45.1951978
+        ],
+        [
+          5.7318146,
+          45.19546
+        ],
+        [
+          5.7319232,
+          45.1955257
+        ],
+        [
+          5.7320358,
+          45.1955908
+        ],
+        [
+          5.7321148,
+          45.1956159
+        ],
+        [
+          5.7321373,
+          45.1956225
+        ],
+        [
+          5.7321821,
+          45.1956356
+        ],
+        [
+          5.7322299,
+          45.1956466
+        ],
+        [
+          5.7322693,
+          45.1956554
+        ],
+        [
+          5.7323172,
+          45.1956649
+        ],
+        [
+          5.732398,
+          45.1956771
+        ],
+        [
+          5.7326629,
+          45.1956555
+        ],
+        [
+          5.7326854,
+          45.1956489
+        ],
+        [
+          5.7332097,
+          45.1953822
+        ],
+        [
+          5.733629,
+          45.1951688
+        ],
+        [
+          5.7336861,
+          45.1951119
+        ],
+        [
+          5.7336949,
+          45.1950954
+        ],
+        [
+          5.7336861,
+          45.1950801
+        ],
+        [
+          5.7332147,
+          45.1946869
+        ],
+        [
+          5.7327073,
+          45.1943365
+        ],
+        [
+          5.7326092,
+          45.1942737
+        ],
+        [
+          5.7324768,
+          45.1942096
+        ],
+        [
+          5.7324543,
+          45.194203
+        ],
+        [
+          5.7323129,
+          45.1941656
+        ],
+        [
+          5.7322904,
+          45.1941722
+        ],
+        [
+          5.7312773,
+          45.1950912
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.7312679,
+        45.1951071
+      ],
+      [
+        5.7312773,
+        45.195123
+      ],
+      [
+        5.7313849,
+        45.1951979
+      ],
+      [
+        5.7314923,
+        45.1952634
+      ],
+      [
+        5.7315997,
+        45.1953289
+      ],
+      [
+        5.7317071,
+        45.1953945
+      ],
+      [
+        5.7318146,
+        45.19546
+      ],
+      [
+        5.7319232,
+        45.1955257
+      ],
+      [
+        5.7320358,
+        45.1955908
+      ],
+      [
+        5.7321148,
+        45.1956159
+      ],
+      [
+        5.7321373,
+        45.1956225
+      ],
+      [
+        5.7321821,
+        45.1956351
+      ],
+      [
+        5.7322299,
+        45.1956466
+      ],
+      [
+        5.7322693,
+        45.1956554
+      ],
+      [
+        5.7323172,
+        45.1956649
+      ],
+      [
+        5.732398,
+        45.1956771
+      ],
+      [
+        5.7325304,
+        45.1956663
+      ],
+      [
+        5.7326629,
+        45.1956555
+      ],
+      [
+        5.7326854,
+        45.1956489
+      ],
+      [
+        5.7327903,
+        45.1955955
+      ],
+      [
+        5.7328951,
+        45.1955422
+      ],
+      [
+        5.733,
+        45.1954888
+      ],
+      [
+        5.7331048,
+        45.1954355
+      ],
+      [
+        5.7332097,
+        45.1953822
+      ],
+      [
+        5.7333145,
+        45.1953288
+      ],
+      [
+        5.7334193,
+        45.1952755
+      ],
+      [
+        5.7335242,
+        45.1952221
+      ],
+      [
+        5.733629,
+        45.1951688
+      ],
+      [
+        5.7336861,
+        45.1951119
+      ],
+      [
+        5.7336861,
+        45.1950801
+      ],
+      [
+        5.7336023,
+        45.1950163
+      ],
+      [
+        5.7335184,
+        45.1949526
+      ],
+      [
+        5.7334345,
+        45.1948888
+      ],
+      [
+        5.7333506,
+        45.194825
+      ],
+      [
+        5.7332668,
+        45.1947612
+      ],
+      [
+        5.7331829,
+        45.1946975
+      ],
+      [
+        5.733099,
+        45.1946337
+      ],
+      [
+        5.7330151,
+        45.1945699
+      ],
+      [
+        5.7329382,
+        45.1945116
+      ],
+      [
+        5.7328612,
+        45.1944532
+      ],
+      [
+        5.7327843,
+        45.1943949
+      ],
+      [
+        5.7327073,
+        45.1943365
+      ],
+      [
+        5.732604,
+        45.1942797
+      ],
+      [
+        5.7325815,
+        45.1942731
+      ],
+      [
+        5.7324104,
+        45.1943198
+      ],
+      [
+        5.7323879,
+        45.1943264
+      ],
+      [
+        5.7322637,
+        45.1943741
+      ],
+      [
+        5.7321396,
+        45.1944217
+      ],
+      [
+        5.7320533,
+        45.1944887
+      ],
+      [
+        5.7319671,
+        45.1945556
+      ],
+      [
+        5.7318809,
+        45.1946226
+      ],
+      [
+        5.7317946,
+        45.1946895
+      ],
+      [
+        5.7317084,
+        45.1947565
+      ],
+      [
+        5.7316222,
+        45.1948234
+      ],
+      [
+        5.731536,
+        45.1948904
+      ],
+      [
+        5.7314497,
+        45.1949573
+      ],
+      [
+        5.7313635,
+        45.1950243
+      ],
+      [
+        5.7312773,
+        45.1950912
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The art museum of Grenoble, opened in 1994. The model shows its white stone galleries under rows of glass rooflights, the tall glazed hall that runs through the building, the long curved wall along the Isère, the entrance front with its thin projecting roof, the glazed restaurant above the steps, and the medieval Tour de l'Isle on the quay. The sides towards the park and the sports ground appear in no photograph, so their windows are plain strips. The Calder sculpture on the square, banners and lettering are left out. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/musee-de-grenoble-near.glb",
+      "bytes": 223132,
+      "triangles": 15323,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -88.02239227294922,
+          -2.220446049250313e-16,
+          -126.70960235595703
+        ],
+        "max": [
+          99.15300750732422,
+          23.399999618530273,
+          34.72719955444336
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/musee-de-grenoble-far.glb",
+      "bytes": 34792,
+      "triangles": 1513,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -88.02239227294922,
+          0,
+          -126.59403991699219
+        ],
+        "max": [
+          99.08544921875,
+          23.399999618530273,
+          34.72719955444336
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/musee-de-grenoble/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

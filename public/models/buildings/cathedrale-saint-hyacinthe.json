@@ -1,0 +1,175 @@
+{
+  "id": "cathedrale-saint-hyacinthe",
+  "name": "Saint-Hyacinthe Cathedral",
+  "kind": "building",
+  "origin": [
+    -72.949,
+    45.6247
+  ],
+  "height": 50.4,
+  "padM": 50,
+  "frontageBearing": 136,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -72.9500521,
+          45.6251123
+        ],
+        [
+          -72.9499542,
+          45.6252775
+        ],
+        [
+          -72.9498051,
+          45.6253777
+        ],
+        [
+          -72.949569,
+          45.6254461
+        ],
+        [
+          -72.9493329,
+          45.6253777
+        ],
+        [
+          -72.9490779,
+          45.625277
+        ],
+        [
+          -72.94889,
+          45.6251766
+        ],
+        [
+          -72.9487417,
+          45.6250687
+        ],
+        [
+          -72.9485171,
+          45.6248039
+        ],
+        [
+          -72.9484192,
+          45.6246387
+        ],
+        [
+          -72.9485171,
+          45.6244735
+        ],
+        [
+          -72.9486777,
+          45.6243657
+        ],
+        [
+          -72.9489138,
+          45.6242973
+        ],
+        [
+          -72.9491499,
+          45.6243657
+        ],
+        [
+          -72.9495242,
+          45.6245078
+        ],
+        [
+          -72.9497817,
+          45.6246259
+        ],
+        [
+          -72.9499065,
+          45.6247167
+        ],
+        [
+          -72.9500044,
+          45.6248819
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -72.9486933,
+        45.6245793
+      ],
+      [
+        -72.9487161,
+        45.6245638
+      ],
+      [
+        -72.948739,
+        45.6245484
+      ],
+      [
+        -72.9487619,
+        45.6245329
+      ],
+      [
+        -72.9487848,
+        45.6245175
+      ],
+      [
+        -72.9488076,
+        45.624502
+      ],
+      [
+        -72.9488305,
+        45.6244866
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Cathedral finished in 1880 with a front of 1906 by Napoléon Bourassa: rough grey stone, two square towers with green copper spires and corner pinnacles, a gable with a round window between them, and three deep entrance arches on paired columns. Carved capitals and tympana are plain. The side walls stand behind trees in every open photograph, so their windows are estimated. The bishop’s house and its link are not part of the model. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-hyacinthe-near.glb",
+      "bytes": 235996,
+      "triangles": 17312,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -56.96382141113281,
+          0,
+          -57.13025665283203
+        ],
+        "max": [
+          25.382314682006836,
+          50.5,
+          27.293516159057617
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-hyacinthe-far.glb",
+      "bytes": 50040,
+      "triangles": 3254,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -56.96382141113281,
+          0,
+          -57.13025665283203
+        ],
+        "max": [
+          25.382314682006836,
+          50.5,
+          27.293516159057617
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-hyacinthe/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

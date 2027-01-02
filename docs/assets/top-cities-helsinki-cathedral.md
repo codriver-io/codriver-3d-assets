@@ -9,7 +9,7 @@ Original procedural present-day exterior of Helsingin tuomiokirkko, the Lutheran
 - [Lutheran Cathedral Helsinki edit](https://commons.wikimedia.org/wiki/File:Lutheran_Cathedral_Helsinki_edit.jpg), Hans Hillewaert, exposure edit Purpy Pupple, CC BY-SA 4.0: front/side, materials, columns and steps.
 - [Christmas market evening, November 2024](https://commons.wikimedia.org/wiki/File:Helsinki_Cathedral_seen_from_a_closed_Christmas_market_on_an_evening_in_November_2024.jpg), JIP, CC BY-SA 4.0: floodlit white facade and dark green dome. Both Commons licences checked on their file pages. Additional dossier photos [01](https://commons.wikimedia.org/wiki/File:Helsingin_tuomiokirkko_Helsinki_2026-01-04_01.jpg), [02](https://commons.wikimedia.org/wiki/File:Helsingin_tuomiokirkko_Helsinki_2026-01-04_02.jpg) and [03](https://commons.wikimedia.org/wiki/File:Helsingin_tuomiokirkko_Helsinki_2026-01-04_03.jpg), Leonhard Lenz, CC0 1.0, provide winter front views; used only in the comparison sheet.
 
-Photos are references only and remain in ignored scratch; no mesh, raster image or texture is distributed. The dossier sheet's snow church is a different structure and was excluded. Procedural source is original Codriver authoring; code/docs MIT, model CC BY 4.0 under the repository asset policy, independent OSM attribution preserved.
+Photos are references only and remain in ignored scratch; no mesh, raster image or texture is distributed. The dossier sheet's snow church is a different structure and was excluded. Procedural source is original Codriver authoring; code CC BY 4.0, docs MIT, model CC BY 4.0 under the repository asset policy, independent OSM attribution preserved.
 
 ## Dimensions and frame
 

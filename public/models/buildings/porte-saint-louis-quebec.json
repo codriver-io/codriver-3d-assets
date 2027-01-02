@@ -1,0 +1,147 @@
+{
+  "id": "porte-saint-louis-quebec",
+  "name": "Porte Saint-Louis",
+  "kind": "building",
+  "origin": [
+    -71.2113,
+    46.8094
+  ],
+  "height": 24.2,
+  "padM": 35,
+  "frontageBearing": 230,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -71.2117696,
+          46.8094686
+        ],
+        [
+          -71.2116696,
+          46.8096338
+        ],
+        [
+          -71.2113653,
+          46.809733
+        ],
+        [
+          -71.2111046,
+          46.8096686
+        ],
+        [
+          -71.2109296,
+          46.809554
+        ],
+        [
+          -71.210824,
+          46.8093821
+        ],
+        [
+          -71.2109312,
+          46.8091619
+        ],
+        [
+          -71.2109909,
+          46.809127
+        ],
+        [
+          -71.2112322,
+          46.8090586
+        ],
+        [
+          -71.2115169,
+          46.8091323
+        ],
+        [
+          -71.2116696,
+          46.8093034
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -71.2113515,
+        46.8092442
+      ],
+      [
+        -71.2113812,
+        46.8092684
+      ],
+      [
+        -71.211411,
+        46.8092926
+      ],
+      [
+        -71.2114407,
+        46.8093169
+      ],
+      [
+        -71.2114704,
+        46.8093411
+      ],
+      [
+        -71.2115001,
+        46.8093654
+      ],
+      [
+        -71.2115298,
+        46.8093896
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "City gate of 1880 in the ramparts of Old Québec: a wide flat arch over the street with battlements, a tall square tower with a green copper roof on one side, and a round turret with a pointed roof towards the old town. Only short lengths of the ramparts are modelled. The slope of the street (0.8 m through the gate) is left out, so the arch stands on level ground. The rough stone is one plain tone with dressed corners. Cityscape: passed in the local app, reviewed independently. Full 3D world: passed in the local app, reviewed independently.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/porte-saint-louis-quebec-near.glb",
+      "bytes": 55564,
+      "triangles": 3041,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -20.8521728515625,
+          -0.8999999761581421,
+          -25.734695434570312
+        ],
+        "max": [
+          20.80252456665039,
+          24.200000762939453,
+          14.764287948608398
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/porte-saint-louis-quebec-far.glb",
+      "bytes": 22892,
+      "triangles": 1014,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -20.8521728515625,
+          -0.8999999761581421,
+          -25.734695434570312
+        ],
+        "max": [
+          20.80252456665039,
+          24.200000762939453,
+          14.764287948608398
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/porte-saint-louis-quebec/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

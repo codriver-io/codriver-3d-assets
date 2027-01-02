@@ -1,0 +1,99 @@
+{
+  "id": "pont-francois-mitterrand-bordeaux",
+  "name": "Pont François-Mitterrand",
+  "kind": "bridge",
+  "origin": [
+    -0.527684,
+    44.807489
+  ],
+  "height": 21.1,
+  "padM": 350,
+  "frontageBearing": 317,
+  "rangeM": 3000,
+  "nearM": 1000,
+  "belowGradeM": 19.9,
+  "laneMaterials": [
+    "mark"
+  ],
+  "road": {
+    "axisM": [
+      -0.51,
+      -0.55
+    ],
+    "turnDeg": -43.18,
+    "endsXM": [
+      -317,
+      325
+    ],
+    "deckWidthM": 15,
+    "gapM": 1,
+    "crownM": 10.8,
+    "crownXM": -22,
+    "curve": 0.000032,
+    "depthMidM": 2.5,
+    "depthPierM": 5.4,
+    "piersXM": [
+      -256,
+      -152,
+      -48,
+      56,
+      160,
+      264
+    ],
+    "profile": "y = 10.8 - 0.000032 (x + 22)^2"
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Two girders, piers and railings of the ring-road bridge. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-francois-mitterrand-bordeaux-near.glb",
+      "bytes": 490740,
+      "triangles": 15834,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -245.19215393066406,
+          -19.888961791992188,
+          -236.9849853515625
+        ],
+        "max": [
+          250.0058135986328,
+          21.05000114440918,
+          230.41064453125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-francois-mitterrand-bordeaux-far.glb",
+      "bytes": 179908,
+      "triangles": 5372,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -245.19215393066406,
+          -19.886775970458984,
+          -236.9849853515625
+        ],
+        "max": [
+          250.0058135986328,
+          21.05000114440918,
+          230.41064453125
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-francois-mitterrand-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

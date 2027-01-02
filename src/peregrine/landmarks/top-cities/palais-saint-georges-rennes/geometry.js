@@ -1,0 +1,38 @@
+import { masonry, classic, outward, offset } from './palais-saint-georges-rennes-parts.js';
+import { SPEC, PALETTES } from './config.js';
+
+const DEG = Math.PI / 180, FLOOR = 2.4, EAVE = 16.5;
+export function create({ detail = 'near' } = {}) {
+  const k = masonry(SPEC, PALETTES.light, detail, { near: {}, far: { trim: 'stone', lead: 'slate', iron: 'shade' } }), { near } = k, q = classic(k);
+  const small = { w: 1.3, arch: .15, dress: 'full', mull: 1 }, one = { ...small, y0: 9.5, y1: 11.3 }, two = { ...small, y0: 13, y1: 14.8 }, belts = [[8.6, .18, .12], [12.2, .16, .1], [EAVE - .2, .4, .45, true]];
+  k.within({ r: -2.8 * DEG }, () => {
+    const W = -45, E = 16.6, S = 15.25, N = 1.4, P = (E - W) / 19;
+    // Garden front: nineteen open arches on a granite base, two rows of small windows above.
+    k.wall('granite', [E, S], [W, S], 0, FLOOR, near ? Array.from({ length: 19 }, (_, i) => ({ u: (i + .5) * P, w: 1.1, y0: .7, y1: 1.7, glass: 'shade', depth: .25 })).filter((_, i) => i < 7 || i > 11) : []); q.along([E, S], [W, S], (L) => k.block('granite', [L / 2, FLOOR, -.12], [L, .3, .24], { skip: 'sew' }));
+    k.wall('granite', [E, S], [W, S], FLOOR, 8.3, Array.from({ length: 19 }, (_, i) => ({ u: (i + .5) * P, w: 2.4, y0: FLOOR + .15, y1: 7.6, arch: true, glass: near ? null : 'shade', depth: near ? .75 : .5, keepDepth: true })), { side: 'granite' });
+    if (near) { k.wall('recess', [W, S - 3.6], [W, S - .7], FLOOR, 8.3); k.wall('recess', [E, S - .7], [E, S - 3.6], FLOOR, 8.3); k.wall('recess', [E, S - 3.6], [W, S - 3.6], FLOOR, 8.3, Array.from({ length: 19 }, (_, i) => ({ u: (i + .5) * P, w: 1.35, y0: i === 9 ? FLOOR + .1 : 3.4, y1: 7, arch: .3, glass: 'glass', depth: .15 }))); k.flat('granite', outward([[W, S - 3.6], [E, S - 3.6], [E, S - .7], [W, S - .7]]), FLOOR + .15); k.flat('recess', outward([[W, S - 3.6], [E, S - 3.6], [E, S - .7], [W, S - .7]]), 8.25, false); q.along([E, S], [W, S], (L) => { for (let i = 0; i <= 19; i++) k.block('granite', [i * P, 5.4, -.12], [.5, 5.8, .24], { skip: 'sb' }); for (let i = 0; i < 19; i++) k.archivolt('trim', [0, 0], [L, 0], (i + .5) * P, 6.4, 1.2, .22, .1); }); }
+    q.front([E, S], [W, S], 8.3, EAVE, { n: 19, e: 0, rows: [one, two], mat: 'plaster', belts: [[8.45, .3, .2, true], ...belts.slice(1)] }); if (near) q.along([E, S], [W, S], () => { for (let i = 0; i < 19; i++) k.block('iron', [(i + .5) * P, 15.55, -.06], [.5, .7, .12], { skip: 's' }); k.block('trim', [9.5 * P, 12.1, -.12], [1, 1.3, .24], { skip: 's' }); });
+    // Pavilions at both ends; the western one follows the skewed street.
+    const west = [[-60.4, 1.3], [-57.4, 11], [-55.1, 17.4], [W, 17.3], [W, 1.3]], east = [[E, -1.9], [26.7, -1.9], [26.7, 17.5], [E, 17.5]], pav = { quoins: true, belts, mat: 'plaster', dressMat: 'trim' }, tri = [{ ...small, y0: 3.4, y1: 5.2 }, { ...small, y0: 6.5, y1: 8.1 }, one, two];
+    const face = (a, c, n, o = {}) => { k.wall('granite', a, c, 0, FLOOR); q.front(a, c, FLOOR, EAVE, { n, e: 1, rows: n ? tri : [], ...pav, ...o }); };
+    face([W, 17.3], [-55.1, 17.4], 2); face([-55.1, 17.4], [-60.4, 1.3], 4); face([-60.4, 1.3], [W, 1.3], 0); face([W, S], [W, 17.3], 0, { quoins: false }); face([26.7, 17.5], [E, 17.5], 2); face([26.7, -1.9], [26.7, 17.5], 4); face([E, -1.9], [26.7, -1.9], 2); face([E, 17.5], [E, S], 0, { quoins: false }); face([E, N], [E, -1.9], 0, { quoins: false });
+    for (const [ring, top] of [[west, 26.8], [east, 26.4]]) { const r = outward(ring), e = offset(r, .5), m = offset(r, -2.6), t = offset(r, -4.3); k.loft('slate', e, EAVE, m, top - 1.2); k.loft('slate', m, top - 1.2, t, top); k.flat('lead', t, top); }
+    // Long mansard with alternating dormers and the carved central gable carrying a cross.
+    face([W, N], [E, N], 14, { rows: tri.map((v) => ({ ...v, dress: 'head' })) }); const roof = (z0, z1, zr) => { for (const [a, b, d] of [[z1, z1 - 2, 1], [z0, z0 + 2, -1]]) { k.quad('slate', [W - .5, EAVE, a + d * .5], [E + .5, EAVE, a + d * .5], [E + 4, 22.3, b], [W - 4, 22.3, b], [0, .4, d]); k.quad('slate', [W - 4, 22.3, b], [E + 4, 22.3, b], [E + 4, 25.4, zr], [W - 4, 25.4, zr], [0, 1, d * .4]); } }; roof(N, S, 8.3); k.block('lead', [(W + E) / 2, 25.45, 8.3], [E - W, .3, .4], { skip: 'bew' });
+    q.along([E, S], [W, S], (L) => {
+      for (let i = 0; i < 19; i++) if (Math.abs(i - 9) > 1) q.dormer((i + .5) * P, EAVE + .3, -.4, 1.5, 1.85, 2.2, { style: i % 2 ? 'arc' : 'tri', g: .65, open: .62 });
+      k.block('trim', [L / 2, 18, .5], [3 * P - .4, 2.8, 1.5], { skip: 'sb' }); for (const i of [8, 9, 10]) { k.block('glass', [(i + .5) * P, 17.8, -.25], [1.05, 1.5, .46], { skip: 's' }); if (near) for (const s of [-1, 1]) k.block('trim', [(i + .5) * P + s * .75, 17.9, -.56], [.24, 2.3, .24], { skip: 's' }); }
+      k.block('trim', [L / 2, 19.35, .45], [3 * P + .2, .35, 1.9], { skip: '' }); q.hood('arc', L / 2, 19.5, 3 * P, 2.5); k.poly('trim', Array.from({ length: 11 }, (_, i) => { const t = Math.PI * i / 10; return [L / 2 + Math.cos(t) * 4.6, 19.5 + Math.sin(t) * 2.2, -.05]; }), [0, 0, -1]); k.quad('slate', [L / 2 - 4.4, 19.6, .6], [L / 2 + 4.4, 19.6, .6], [L / 2 + 1.5, 22, 1.6], [L / 2 - 1.5, 22, 1.6], [0, .4, 1]); if (near) { k.boss('trim', L / 2, 20.5, -.08, 1, .8, .3); for (const s of [-1, 1]) k.boss('trim', L / 2 + s * 2.1, 20.2, -.08, .8, .45, .25, s); }
+      k.block('trim', [L / 2, 23.4, 0], [.35, 2.8, .3], { skip: 'b' }); k.block('trim', [L / 2, 23.7, 0], [1.5, .35, .3], { skip: '' });
+    });
+    if (near) for (let i = 0; i < 9; i++) q.along([W, N], [E, N], (L) => q.dormer((i + .5) * L / 9, EAVE + .3, -.4, 1.4, 1.8, 2.2, { style: 'tri', g: .6, open: .62 }));
+    for (const [a, c, m] of [[[W, 17.3], [-55.1, 17.4], 2], [[26.7, 17.5], [E, 17.5], 2], [[26.7, -1.9], [26.7, 17.5], 3], [[-55.1, 17.4], [-60.4, 1.3], 3]]) q.along(a, c, (L) => { for (let i = 0; i < m; i++) q.dormer((i + .5) * L / m, EAVE + .3, -.35, 1.5, 1.85, 2.2, { style: 'tri', g: .65, open: .62 }); });
+    q.chimney(W + .6, 11.4, 1.3, 2.6, 21, 28.4, 'granite'); q.chimney(E - .6, 11.4, 1.3, 2.6, 21, 28.4, 'granite'); q.chimney(25.2, 4, 1.2, 2.2, 20, 27.6, 'granite');
+    // Rear ranges and the low eastern wing.
+    const wing = (x0, x1, z0, z1, e, h, along, o) => { const small = { w: 1.3, dress: 'head', mull: 1 }; const at = [[x0, z0], [x1, z0], [x1, z1], [x0, z1]], rows = [{ ...small, y0: 3.4, y1: 5.2 }, { ...small, y0: 6.8, y1: 8.4 }, ...(e > 11.5 ? [{ ...small, y0: 9.6, y1: 11 }] : [])]; at.forEach((p, i) => { if (o.includes(i)) return; const c = at[(i + 1) % 4], L = Math.hypot(c[0] - p[0], c[1] - p[1]); q.front(p, c, 0, e, { n: Math.max(2, Math.round(L / 3.6)), e: .8, rows, mat: 'plaster', belts: [[e - .15, .3, .3, true]] }); }); k.within({ x: (x0 + x1) / 2, z: (z0 + z1) / 2, r: along ? 0 : Math.PI / 2 }, () => { const l = along ? x1 - x0 : z1 - z0, d = along ? z1 - z0 : x1 - x0; k.roof('slate', l + .8, d + .8, e, h - e, along ? { hipW: 0, hipE: d / 2 } : { hip: 3 }); }); };
+    wing(-52.4, -40, -21.6, 1.3, 12, 17, false, [2]); wing(-12.7, -1, -17.5, 1.4, 13.4, 19.6, false, [2]); wing(26.7, 59.8, 2.2, 13.6, 8.8, 13.6, true, [3]);
+    // Perron: a balustraded landing with a flight either side.
+    const c = (W + E) / 2; k.prism('granite', outward([[c - 5, S], [c + 5, S], [c + 5, 19.6], [c - 5, 19.6]]), 0, FLOOR); for (const s of [-1, 1]) { const m = near ? 8 : 4; for (let i = 0; i < m; i++) { const h = FLOOR * (1 - (i + 1) / (m + 1)); k.block('granite', [c + s * (5 + (i + .5) * 4 / m), h / 2, 18.4], [4 / m, h, 2.4], { skip: 'b' }); } } q.balustrade([[c + 5, 19.5], [c - 5, 19.5]], FLOOR, 1, { posts: 3, mat: 'granite' });
+  });
+  return k.finish();
+}

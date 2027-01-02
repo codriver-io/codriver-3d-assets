@@ -1,0 +1,175 @@
+{
+  "id": "basilique-saint-nicolas-de-nantes",
+  "name": "Basilique Saint-Nicolas de Nantes",
+  "kind": "building",
+  "origin": [
+    -1.55778,
+    47.21553
+  ],
+  "height": 87,
+  "padM": 52,
+  "frontageBearing": 178.5,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.5583433,
+          47.2157386
+        ],
+        [
+          -1.5582425,
+          47.2159049
+        ],
+        [
+          -1.5580942,
+          47.2160489
+        ],
+        [
+          -1.5578182,
+          47.2161412
+        ],
+        [
+          -1.5575235,
+          47.2160698
+        ],
+        [
+          -1.5573568,
+          47.2159318
+        ],
+        [
+          -1.5572359,
+          47.2157451
+        ],
+        [
+          -1.5572199,
+          47.2155772
+        ],
+        [
+          -1.5572153,
+          47.2154816
+        ],
+        [
+          -1.5572088,
+          47.2152128
+        ],
+        [
+          -1.5573096,
+          47.2150465
+        ],
+        [
+          -1.5574482,
+          47.214994
+        ],
+        [
+          -1.5576913,
+          47.2149252
+        ],
+        [
+          -1.5578022,
+          47.2149222
+        ],
+        [
+          -1.5579569,
+          47.2149559
+        ],
+        [
+          -1.5582,
+          47.2150247
+        ],
+        [
+          -1.558313,
+          47.2151993
+        ],
+        [
+          -1.5583397,
+          47.215555
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.5575775,
+        47.2150889
+      ],
+      [
+        -1.5576371,
+        47.2150879
+      ],
+      [
+        -1.5576966,
+        47.2150868
+      ],
+      [
+        -1.5577562,
+        47.2150857
+      ],
+      [
+        -1.5578157,
+        47.2150847
+      ],
+      [
+        -1.5578753,
+        47.2150836
+      ],
+      [
+        -1.5579348,
+        47.2150826
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The neo-Gothic church of white stone: one tall tower over the south door, an octagonal lantern with corner turrets and an 85 m stone spire, a buttressed nave and transept, a slim blue flèche and a ring of chapels under pointed slate roofs. Statues, crockets, gargoyles, the clock of the portal and lamps are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/basilique-saint-nicolas-de-nantes-near.glb",
+      "bytes": 208160,
+      "triangles": 14942,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -16.321407318115234,
+          0,
+          -41.80339813232422
+        ],
+        "max": [
+          17.277774810791016,
+          86.9000015258789,
+          44.09649658203125
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/basilique-saint-nicolas-de-nantes-far.glb",
+      "bytes": 80924,
+      "triangles": 5146,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -16.321407318115234,
+          0,
+          -41.80339813232422
+        ],
+        "max": [
+          17.277774810791016,
+          85,
+          44.09649658203125
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/basilique-saint-nicolas-de-nantes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "ascenseur-strepy-thieu",
+  "name": "Strépy-Thieu boat lift",
+  "kind": "building",
+  "origin": [
+    4.110245,
+    50.479018
+  ],
+  "height": 105,
+  "padM": 172,
+  "frontageBearing": 212.2,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.1096221,
+          50.4776805
+        ],
+        [
+          4.1092829,
+          50.4778165
+        ],
+        [
+          4.109234,
+          50.4777671
+        ],
+        [
+          4.109083,
+          50.4777426
+        ],
+        [
+          4.1089397,
+          50.4778001
+        ],
+        [
+          4.1089091,
+          50.4778973
+        ],
+        [
+          4.108958,
+          50.4779467
+        ],
+        [
+          4.1086187,
+          50.4780826
+        ],
+        [
+          4.1096079,
+          50.4790822
+        ],
+        [
+          4.1097423,
+          50.4790326
+        ],
+        [
+          4.1104264,
+          50.4797239
+        ],
+        [
+          4.1107089,
+          50.4796587
+        ],
+        [
+          4.110063,
+          50.479006
+        ],
+        [
+          4.1103067,
+          50.4789084
+        ],
+        [
+          4.1109526,
+          50.479561
+        ],
+        [
+          4.111167,
+          50.4794271
+        ],
+        [
+          4.1104829,
+          50.4787358
+        ],
+        [
+          4.1106113,
+          50.4786801
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.1084,
+        50.4772
+      ],
+      [
+        4.10835,
+        50.477
+      ]
+    ],
+    "datum": "median",
+    "featherM": 30,
+    "terraces": [
+      {
+        "ring": [
+          [
+            4.111686,
+            50.4798
+          ],
+          [
+            4.11073,
+            50.480184
+          ],
+          [
+            4.111738,
+            50.481204
+          ],
+          [
+            4.112694,
+            50.48082
+          ]
+        ],
+        "offsetM": 69,
+        "featherM": 30
+      }
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © SPW",
+  "note": "The lift, its machine hall and the two channels as far as the hillside; the canal basins, the road bridge in front and the control room stay with the base map.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/ascenseur-strepy-thieu-near.glb",
+      "bytes": 143216,
+      "triangles": 8904,
+      "drawCalls": 13,
+      "bounds": {
+        "min": [
+          -115.64470672607422,
+          0,
+          -146.55709838867188
+        ],
+        "max": [
+          108.01911926269531,
+          105,
+          153.96336364746094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/ascenseur-strepy-thieu-far.glb",
+      "bytes": 32484,
+      "triangles": 1306,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -115.64470672607422,
+          0,
+          -146.55709838867188
+        ],
+        "max": [
+          108.01911926269531,
+          105,
+          153.96336364746094
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/ascenseur-strepy-thieu/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

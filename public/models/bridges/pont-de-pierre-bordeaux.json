@@ -1,0 +1,67 @@
+{
+  "id": "pont-de-pierre-bordeaux",
+  "name": "Pont de pierre",
+  "kind": "bridge",
+  "origin": [
+    -0.563,
+    44.8385
+  ],
+  "height": 18.5,
+  "padM": 260,
+  "nearM": 900,
+  "rangeM": 3500,
+  "frontageBearing": 50,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the flat map and, on terrain, sea level (absolute-deck policy): deck crown 9.6 m on the flat map, 12.8 m on terrain. Metres, +X east, +Y up, +Z south.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The first bridge of Bordeaux, opened in 1822: seventeen pale stone arches with brick spandrels and white medallions on sixteen round-nosed piers, 487 m long, with black iron parapets and tall candelabra. On the flat map the quays lie at river level, so the deck climbs over the first arches and those stand lower than in reality; on terrain both ends take the height of the quay. The four mooring dolphins of 2004, the inner galleries, the wreath carving and the tram stops are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-de-pierre-bordeaux-near.glb",
+      "bytes": 1238080,
+      "triangles": 41718,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -187.30657958984375,
+          -0.10000000149011612,
+          -158.8170623779297
+        ],
+        "max": [
+          203.84693908691406,
+          18.64869499206543,
+          184.32473754882812
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-de-pierre-bordeaux-far.glb",
+      "bytes": 307784,
+      "triangles": 9272,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -187.30657958984375,
+          -0.10000000149011612,
+          -158.6901092529297
+        ],
+        "max": [
+          203.72000122070312,
+          18.64869499206543,
+          184.32473754882812
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-de-pierre-bordeaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

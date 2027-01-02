@@ -28,7 +28,7 @@ Origin 4.88977496,52.34131054; +X east/+Y up/+Z south, y=0 local exterior grade.
 - [File:RAI Elicium - A brighter place - panoramio.jpg — Hänsel und Gretel — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:RAI_Elicium_-_A_brighter_place_-_panoramio.jpg)
 - [File:RAI Elicium.jpg — Choinowski — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:RAI_Elicium.jpg)
 
-Original code/docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
+Original code CC BY 4.0, docs MIT; original commissioned model CC BY 4.0; OSM geographic data ODbL 1.0. Photographs retain their listed independent rights and are never shipped.
 
 ## Verification
 

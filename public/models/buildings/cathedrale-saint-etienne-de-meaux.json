@@ -1,0 +1,179 @@
+{
+  "id": "cathedrale-saint-etienne-de-meaux",
+  "name": "Cathédrale Saint-Étienne de Meaux",
+  "kind": "building",
+  "origin": [
+    2.8787,
+    48.9603
+  ],
+  "height": 54.4,
+  "padM": 70,
+  "frontageBearing": 270,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.8780025,
+          48.9605253
+        ],
+        [
+          2.8780565,
+          48.9605533
+        ],
+        [
+          2.878308,
+          48.9606221
+        ],
+        [
+          2.879495,
+          48.9608481
+        ],
+        [
+          2.879673,
+          48.9608051
+        ],
+        [
+          2.8799245,
+          48.9607363
+        ],
+        [
+          2.8800287,
+          48.96057
+        ],
+        [
+          2.8798787,
+          48.960166
+        ],
+        [
+          2.8798287,
+          48.960084
+        ],
+        [
+          2.8797245,
+          48.9599177
+        ],
+        [
+          2.8795965,
+          48.9598497
+        ],
+        [
+          2.879345,
+          48.9597809
+        ],
+        [
+          2.879251,
+          48.9597589
+        ],
+        [
+          2.878946,
+          48.9597399
+        ],
+        [
+          2.878494,
+          48.9597479
+        ],
+        [
+          2.878297,
+          48.9597559
+        ],
+        [
+          2.8780455,
+          48.9598247
+        ],
+        [
+          2.8779043,
+          48.960014
+        ],
+        [
+          2.8778983,
+          48.960334
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.8781445,
+        48.9600184
+      ],
+      [
+        2.8781445,
+        48.9600751
+      ],
+      [
+        2.8781445,
+        48.9601318
+      ],
+      [
+        2.8781445,
+        48.9601885
+      ],
+      [
+        2.8781445,
+        48.9602452
+      ],
+      [
+        2.8781445,
+        48.9603019
+      ],
+      [
+        2.8781445,
+        48.9603586
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "The Gothic cathedral of Bossuet (12th to 16th centuries): a flamboyant west front with three gabled portals and a great rose, the finished north tower with its pinnacled crown beside the low slate-hung “black tower” that was never replaced in stone, a short tall nave, a wide transept and a choir ringed with flying buttresses, with the old chapter house next to it. Portal sculpture, gargoyles and the tracery of the gables are reduced to plain shapes. Heights are photographic estimates, because the open LiDAR survey has no data here. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/cathedrale-saint-etienne-de-meaux-near.glb",
+      "bytes": 209500,
+      "triangles": 16743,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -36,
+          0,
+          -36.4902229309082
+        ],
+        "max": [
+          72.45259857177734,
+          54.400001525878906,
+          34.900001525878906
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/cathedrale-saint-etienne-de-meaux-far.glb",
+      "bytes": 60888,
+      "triangles": 3934,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -36,
+          0,
+          -36.50505447387695
+        ],
+        "max": [
+          72.4203872680664,
+          54.400001525878906,
+          34.900001525878906
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/cathedrale-saint-etienne-de-meaux/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

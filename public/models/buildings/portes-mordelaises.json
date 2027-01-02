@@ -1,0 +1,179 @@
+{
+  "id": "portes-mordelaises",
+  "name": "Portes Mordelaises",
+  "kind": "building",
+  "origin": [
+    -1.6848,
+    48.112
+  ],
+  "height": 19.9,
+  "padM": 32,
+  "frontageBearing": 318.7,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.6852769,
+          48.1118745
+        ],
+        [
+          -1.6852583,
+          48.1119095
+        ],
+        [
+          -1.6851559,
+          48.1120758
+        ],
+        [
+          -1.6849704,
+          48.1121806
+        ],
+        [
+          -1.6849145,
+          48.1122063
+        ],
+        [
+          -1.6846671,
+          48.1122751
+        ],
+        [
+          -1.6846013,
+          48.1122658
+        ],
+        [
+          -1.6843539,
+          48.112197
+        ],
+        [
+          -1.6843234,
+          48.1121669
+        ],
+        [
+          -1.684221,
+          48.1120006
+        ],
+        [
+          -1.6842333,
+          48.111962
+        ],
+        [
+          -1.684256,
+          48.1119246
+        ],
+        [
+          -1.6843584,
+          48.1117583
+        ],
+        [
+          -1.6845201,
+          48.1116628
+        ],
+        [
+          -1.6847675,
+          48.111594
+        ],
+        [
+          -1.684831,
+          48.1115878
+        ],
+        [
+          -1.6848868,
+          48.111603
+        ],
+        [
+          -1.6851342,
+          48.1116718
+        ],
+        [
+          -1.6851745,
+          48.1117082
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.6849983,
+        48.1119528
+      ],
+      [
+        -1.684955,
+        48.1119784
+      ],
+      [
+        -1.6849117,
+        48.1120039
+      ],
+      [
+        -1.6848684,
+        48.1120295
+      ],
+      [
+        -1.684825,
+        48.1120551
+      ],
+      [
+        -1.6847817,
+        48.1120807
+      ],
+      [
+        -1.6847384,
+        48.1121062
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The fifteenth-century town gate: two round rubble towers with corbelled parapets either side of an open passage with its drawbridge slots, slate roofs with red dormers, and a red-clad storey on the southern tower. The excavated ditch, the ruined outworks and the houses built against the gate are left out: the ground here is level with the street. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/portes-mordelaises-near.glb",
+      "bytes": 59968,
+      "triangles": 3330,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -8.638550758361816,
+          0,
+          -5.639993190765381
+        ],
+        "max": [
+          17.127059936523438,
+          20.18000030517578,
+          19.096452713012695
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/portes-mordelaises-far.glb",
+      "bytes": 26668,
+      "triangles": 1002,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -8.560622215270996,
+          0,
+          -5.639993190765381
+        ],
+        "max": [
+          17.049129486083984,
+          20.18000030517578,
+          19.106138229370117
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/portes-mordelaises/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

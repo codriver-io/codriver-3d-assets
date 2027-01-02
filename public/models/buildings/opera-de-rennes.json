@@ -1,0 +1,171 @@
+{
+  "id": "opera-de-rennes",
+  "name": "Opéra de Rennes",
+  "kind": "building",
+  "origin": [
+    -1.67859,
+    48.11136
+  ],
+  "height": 30.9,
+  "padM": 55,
+  "frontageBearing": 270,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          -1.6792656,
+          48.1113836
+        ],
+        [
+          -1.6792431,
+          48.1114274
+        ],
+        [
+          -1.6791407,
+          48.1115937
+        ],
+        [
+          -1.6789481,
+          48.1118749
+        ],
+        [
+          -1.6787007,
+          48.1119437
+        ],
+        [
+          -1.6782698,
+          48.1119334
+        ],
+        [
+          -1.6780224,
+          48.1118646
+        ],
+        [
+          -1.67792,
+          48.1116983
+        ],
+        [
+          -1.6779277,
+          48.1110232
+        ],
+        [
+          -1.6780301,
+          48.1108569
+        ],
+        [
+          -1.6782775,
+          48.1107881
+        ],
+        [
+          -1.6784821,
+          48.1107841
+        ],
+        [
+          -1.6787053,
+          48.1107803
+        ],
+        [
+          -1.6789527,
+          48.1108491
+        ],
+        [
+          -1.6791447,
+          48.1111309
+        ],
+        [
+          -1.6792471,
+          48.1112972
+        ],
+        [
+          -1.6792652,
+          48.1113424
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        -1.6790234,
+        48.1112442
+      ],
+      [
+        -1.6790234,
+        48.1112844
+      ],
+      [
+        -1.6790234,
+        48.1113245
+      ],
+      [
+        -1.6790234,
+        48.1113647
+      ],
+      [
+        -1.6790234,
+        48.1114049
+      ],
+      [
+        -1.6790234,
+        48.111445
+      ],
+      [
+        -1.6790234,
+        48.1114852
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The opera house of 1836: a half-round front of two superimposed arcades with engaged columns and a statue-topped attic, a copper-roofed auditorium behind it, and two arcaded wings under slate. The word OPÉRA, flags, posters, terraces and parasols are left out. The neighbouring houses at the back of the block are not part of the model. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/opera-de-rennes-near.glb",
+      "bytes": 196292,
+      "triangles": 15427,
+      "drawCalls": 10,
+      "bounds": {
+        "min": [
+          -27.042585372924805,
+          0,
+          -38.755001068115234
+        ],
+        "max": [
+          24.299999237060547,
+          30.899999618530273,
+          38.55500030517578
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/opera-de-rennes-far.glb",
+      "bytes": 55092,
+      "triangles": 3815,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -27.042585372924805,
+          0,
+          -38.70000076293945
+        ],
+        "max": [
+          24.299999237060547,
+          30.899999618530273,
+          38.5
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/opera-de-rennes/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

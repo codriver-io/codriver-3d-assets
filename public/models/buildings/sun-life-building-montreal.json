@@ -1,0 +1,66 @@
+{
+  "id": "sun-life-building-montreal",
+  "name": "Sun Life Building",
+  "kind": "building",
+  "origin": [
+    -73.5702,
+    45.5002
+  ],
+  "height": 122,
+  "padM": 82,
+  "frontageBearing": 214,
+  "axisDeg": 33.5,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights contain information licensed under the Open Government Licence – Canada",
+  "note": "Sun Life's former head office on Dorchester Square, a wedding cake of pale Stanstead granite stepping from a colonnaded base to a tower crowned by a second great colonnade.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/sun-life-building-montreal-near.glb",
+      "bytes": 216200,
+      "triangles": 16174,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -71.7223892211914,
+          0,
+          -63.2579460144043
+        ],
+        "max": [
+          73.16580200195312,
+          122,
+          63.61371612548828
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/sun-life-building-montreal-far.glb",
+      "bytes": 66908,
+      "triangles": 4802,
+      "drawCalls": 4,
+      "bounds": {
+        "min": [
+          -71.7223892211914,
+          0,
+          -63.2579460144043
+        ],
+        "max": [
+          73.16580200195312,
+          122,
+          63.61371612548828
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/sun-life-building-montreal/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

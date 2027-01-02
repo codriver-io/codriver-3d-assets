@@ -13,7 +13,7 @@ Berlin’s Fernsehturm: long tapered concrete needle, a 32 m faceted silver sphe
 - [Operator banquet brochure via official Berlin convention bureau: 368 m, sphere diameter 32 m](https://convention.visitberlin.de/sites/default/files/2021-10/BANKETTMAPPE-2021-BERLINER-FERNSEHTURM_7.pdf)
 - [Berlin government heritage walk: 368 m and 32 m spherical head](https://www.berlin.de/ost-west-ost-kulturbahnhoefe/en/history-walk/artikel.1603657.en.php)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/berlin-fernsehturm/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/berlin-fernsehturm/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

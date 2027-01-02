@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27 from primary historical and pho
 
 45 m main and 12.8 m turret heights are published. Clock size, tier heights and wall are estimates. Grounded at flat quay y=0; seawall relief is omitted. Clock hands static; no interiors or Tesla hardware benchmark.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

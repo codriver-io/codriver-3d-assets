@@ -10,7 +10,7 @@ Use this checklist for a bridge or building. [CONTRIBUTING.md](../CONTRIBUTING.m
 - [ ] Manifest: `id`, `[longitude, latitude]` origin, `units: "metres"`, `axes: { x: "east", y: "up", z: "south" }`, named variants and measured `bytes`, `triangles`, `drawCalls`.
 - [ ] Local `y=0` datum, rotation/orientation, footprint and support/abutment attachment assumptions documented.
 - [ ] Catalog: `name`, `kind`, `location`, `status: "ready"`, description, notes, source path/provenance/reference links/source URL, manifest, documentation, inspector URL/views.
-- [ ] Credit: `license: "CC-BY-4.0"`, `codeLicense: "MIT"`, contributor `copyright`, `attribution`, `geographicDataLicense` and `geographicDataUrl`. Use `"none"` and omit the geographic URL only when no separately licensed geographic dataset was used; explain that in provenance. OSM-derived data uses `"ODbL-1.0"` and `https://www.openstreetmap.org/copyright`.
+- [ ] Credit: `license: "CC-BY-4.0"`, `codeLicense: "MIT"` for an outside contributor's script and `"CC-BY-4.0"` for Codriver's own, contributor `copyright`, `attribution`, `geographicDataLicense` and `geographicDataUrl`. Use `"none"` and omit the geographic URL only when no separately licensed geographic dataset was used; explain that in provenance. OSM-derived data uses `"ODbL-1.0"` and `https://www.openstreetmap.org/copyright`.
 - [ ] The source URL uses this repository’s `blob/main/` path, including before the PR merges; reference links point to the external evidence.
 - [ ] Two or more screenshots showing source/export, near/far and relevant structural views. Record day/night checks.
 - [ ] Measured size/draw/triangle costs; no unsupported device performance claims.

@@ -1,0 +1,282 @@
+{
+  "id": "aeroport-lille-lesquin",
+  "name": "Lille-Lesquin airport terminal",
+  "kind": "building",
+  "origin": [
+    3.106,
+    50.571
+  ],
+  "height": 27.5,
+  "padM": 180,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.107108,
+          50.571962
+        ],
+        [
+          3.1069286,
+          50.5718025
+        ],
+        [
+          3.1072104,
+          50.5718184
+        ],
+        [
+          3.1071698,
+          50.5716589
+        ],
+        [
+          3.106907,
+          50.571621
+        ],
+        [
+          3.1067863,
+          50.5716039
+        ],
+        [
+          3.105626,
+          50.571439
+        ],
+        [
+          3.1055812,
+          50.5714327
+        ],
+        [
+          3.1055867,
+          50.571415
+        ],
+        [
+          3.1055547,
+          50.5714098
+        ],
+        [
+          3.1055475,
+          50.5714283
+        ],
+        [
+          3.1055058,
+          50.5714223
+        ],
+        [
+          3.1051481,
+          50.5713708
+        ],
+        [
+          3.1051881,
+          50.5715101
+        ],
+        [
+          3.105174,
+          50.57155
+        ],
+        [
+          3.1051999,
+          50.5715549
+        ],
+        [
+          3.1052794,
+          50.5718307
+        ],
+        [
+          3.1052349,
+          50.5718292
+        ],
+        [
+          3.1052316,
+          50.5719373
+        ],
+        [
+          3.1055783,
+          50.5719419
+        ],
+        [
+          3.1060423,
+          50.5719481
+        ],
+        [
+          3.1061214,
+          50.5719491
+        ],
+        [
+          3.1061207,
+          50.5719618
+        ],
+        [
+          3.1061491,
+          50.571962
+        ],
+        [
+          3.1061484,
+          50.571978
+        ],
+        [
+          3.1062288,
+          50.571979
+        ],
+        [
+          3.1062295,
+          50.5719632
+        ],
+        [
+          3.1062574,
+          50.5719636
+        ],
+        [
+          3.1062579,
+          50.5719491
+        ],
+        [
+          3.1063092,
+          50.5719499
+        ],
+        [
+          3.1067926,
+          50.5719572
+        ]
+      ],
+      [
+        [
+          3.105063,
+          50.571371
+        ],
+        [
+          3.105088,
+          50.571333
+        ],
+        [
+          3.105528,
+          50.571145
+        ],
+        [
+          3.105588,
+          50.571129
+        ],
+        [
+          3.106867,
+          50.571311
+        ],
+        [
+          3.10699,
+          50.57133
+        ],
+        [
+          3.10705,
+          50.571346
+        ],
+        [
+          3.108132,
+          50.571841
+        ],
+        [
+          3.108157,
+          50.571879
+        ],
+        [
+          3.108132,
+          50.571917
+        ],
+        [
+          3.107983,
+          50.572014
+        ],
+        [
+          3.107923,
+          50.57203
+        ],
+        [
+          3.106229,
+          50.572033
+        ],
+        [
+          3.106148,
+          50.572032
+        ],
+        [
+          3.105232,
+          50.571991
+        ],
+        [
+          3.105172,
+          50.571975
+        ],
+        [
+          3.105147,
+          50.571937
+        ],
+        [
+          3.105089,
+          50.57155
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.107183,
+        50.571712
+      ],
+      [
+        3.107048,
+        50.571909
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "frontageBearing": 355,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "Lille-Lesquin airport terminal: a long glass hall under a tilted metal roof with a round rooflight, a blade-like ridge and pointed west wing, a raked louvred east wing, and boarding walkways on the apron side. No aircraft and no airline or company names. The control tower stands away from the terminal (no tower in the 270 m LiDAR tile) and is not modelled; the departures road deck is left to the map so a car there is not hidden; car parks are left out. Struts and glazing rhythm are approximate. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aeroport-lille-lesquin-near.glb",
+      "bytes": 58280,
+      "triangles": 3710,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -84,
+          -0.15772007405757904,
+          -113.4000015258789
+        ],
+        "max": [
+          146.62904357910156,
+          27.100000381469727,
+          -1.3408738374710083
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aeroport-lille-lesquin-far.glb",
+      "bytes": 30392,
+      "triangles": 1580,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -84,
+          -0.15772007405757904,
+          -113.4000015258789
+        ],
+        "max": [
+          146.62904357910156,
+          26.979999542236328,
+          -1.3408738374710083
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aeroport-lille-lesquin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

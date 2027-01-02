@@ -1,0 +1,308 @@
+{
+  "id": "casino-grand-cercle",
+  "name": "Casino Grand Cercle",
+  "kind": "building",
+  "origin": [
+    5.91388889,
+    45.68888889
+  ],
+  "height": 20.8,
+  "padM": 143,
+  "frontageBearing": 82,
+  "belowGradeM": 3,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.9122485,
+          45.6885289
+        ],
+        [
+          5.9122683,
+          45.6886095
+        ],
+        [
+          5.9122882,
+          45.6886901
+        ],
+        [
+          5.9123081,
+          45.6887707
+        ],
+        [
+          5.912348,
+          45.6888939
+        ],
+        [
+          5.9123574,
+          45.6889098
+        ],
+        [
+          5.9124167,
+          45.6890008
+        ],
+        [
+          5.9124761,
+          45.6890918
+        ],
+        [
+          5.9125355,
+          45.6891829
+        ],
+        [
+          5.9125582,
+          45.6891895
+        ],
+        [
+          5.9126336,
+          45.6892021
+        ],
+        [
+          5.9127732,
+          45.6892168
+        ],
+        [
+          5.9129128,
+          45.6892316
+        ],
+        [
+          5.9129355,
+          45.689225
+        ],
+        [
+          5.9130527,
+          45.6891854
+        ],
+        [
+          5.9131699,
+          45.6891458
+        ],
+        [
+          5.9132871,
+          45.6891062
+        ],
+        [
+          5.9134043,
+          45.6890666
+        ],
+        [
+          5.9134137,
+          45.6890507
+        ],
+        [
+          5.9134423,
+          45.6889589
+        ],
+        [
+          5.9134709,
+          45.6888671
+        ],
+        [
+          5.9134995,
+          45.6887753
+        ],
+        [
+          5.913528,
+          45.6886835
+        ],
+        [
+          5.9135566,
+          45.6885917
+        ],
+        [
+          5.9135852,
+          45.6884999
+        ],
+        [
+          5.9136137,
+          45.6884081
+        ],
+        [
+          5.9136291,
+          45.6883444
+        ],
+        [
+          5.9135967,
+          45.6882756
+        ],
+        [
+          5.9135646,
+          45.6882531
+        ],
+        [
+          5.9135098,
+          45.6882463
+        ],
+        [
+          5.9133784,
+          45.6882438
+        ],
+        [
+          5.913247,
+          45.6882412
+        ],
+        [
+          5.9131156,
+          45.6882386
+        ],
+        [
+          5.9129843,
+          45.688236
+        ],
+        [
+          5.9128529,
+          45.6882334
+        ],
+        [
+          5.9127215,
+          45.6882308
+        ],
+        [
+          5.9125901,
+          45.6882282
+        ],
+        [
+          5.9124587,
+          45.6882256
+        ],
+        [
+          5.912436,
+          45.6882322
+        ],
+        [
+          5.9123789,
+          45.688316
+        ],
+        [
+          5.9123218,
+          45.6883997
+        ],
+        [
+          5.9122648,
+          45.6884834
+        ],
+        [
+          5.9122554,
+          45.6884993
+        ]
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10,
+    "refs": [
+      [
+        5.9132918,
+        45.6889825
+      ],
+      [
+        5.9132165,
+        45.6889943
+      ],
+      [
+        5.9129355,
+        45.689225
+      ],
+      [
+        5.9130527,
+        45.6891854
+      ],
+      [
+        5.9130815,
+        45.6891804
+      ],
+      [
+        5.9134043,
+        45.6890666
+      ],
+      [
+        5.9135851,
+        45.6883581
+      ],
+      [
+        5.9134616,
+        45.6885067
+      ],
+      [
+        5.9134141,
+        45.6884643
+      ],
+      [
+        5.9134682,
+        45.6886495
+      ],
+      [
+        5.9134084,
+        45.6886154
+      ],
+      [
+        5.9133486,
+        45.6885814
+      ],
+      [
+        5.9134283,
+        45.6887545
+      ],
+      [
+        5.9133571,
+        45.6887338
+      ],
+      [
+        5.9132859,
+        45.688713
+      ]
+    ]
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The casino of the spa town of Aix-les-Bains, opened in 1850. The model shows the open porch with its three great arches, engaged columns and urns, the long two-storey front with its balustrade, the south pavilion with round windows, wreathed medallions and an iron veranda, the north pavilion with its roof lantern, and behind them the slate dome of the middle hall between two glazed domes, and the theatre wing. Only the street side is well photographed: windows on the west, on the north and on the theatre wing are simple guesses under measured roofs. The rounded bay on the west lies outside the LiDAR tile, so its height is an estimate. Lettering, flags, trees in the urns and garden sculptures are left out. Cityscape: tested in the local app by day and night, good. Full 3D world: tested in the local app by day, good.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/casino-grand-cercle-near.glb",
+      "bytes": 306952,
+      "triangles": 21646,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -124.800537109375,
+          -2.9000000953674316,
+          -35.6746826171875
+        ],
+        "max": [
+          -22.004274368286133,
+          20.485000610351562,
+          73.53134155273438
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/casino-grand-cercle-far.glb",
+      "bytes": 77432,
+      "triangles": 5005,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -124.76449584960938,
+          -2.9000000953674316,
+          -35.6746826171875
+        ],
+        "max": [
+          -22.004274368286133,
+          19.799999237060547,
+          73.53134155273438
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/casino-grand-cercle/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

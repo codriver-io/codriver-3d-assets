@@ -1,6 +1,6 @@
 # Église de la Madeleine · Paris
 
-Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code/docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Placement uses [OSM way 54180046](https://www.openstreetmap.org/way/54180046), © OpenStreetMap contributors, ODbL 1.0.
+Original procedural model commissioned for Codriver in September 2026. Source: `src/peregrine/landmarks/paris-historic-geometry.js`; export with `pnpm build:paris-historic`, then `pnpm models:license`. Code CC BY 4.0, docs MIT; GLBs CC BY 4.0. Model copyright © 2026 9570-6198 Québec inc. (Codriver). Placement uses [OSM way 54180046](https://www.openstreetmap.org/way/54180046), © OpenStreetMap contributors, ODbL 1.0.
 
 [Ville de Paris](https://www.paris.fr/pages/la-madeleine-n-a-ni-croix-ni-clocher-25919) publishes 108 m length, 43 m width, 30 m height and 52 Corinthian columns of 20 m. Its [restoration page](https://www.paris.fr/pages/debut-des-travaux-pour-l-eglise-de-la-madeleine-18409) shows the continuous peristyle, cella and two monumental stairs. The actual [south facade photograph on the City page](https://www.paris.fr/pages/la-madeleine-n-a-ni-croix-ni-clocher-25919) informed the open portico and pediment. Body and column dimensions are published; cella setback, step rise, capitals and roof geometry are estimates. No photographed texture is used.
 

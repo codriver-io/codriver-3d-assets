@@ -10,7 +10,7 @@ The 137 m oval SkyTower: slender rounded glass shaft, fine pale curtain-wall gri
 - [File:Sky Tower Bucharest - panoramio.jpg | Marius-Ionut | CC-BY-SA-3.0](https://en.wikipedia.org/wiki/File:Sky_Tower_Bucharest_-_panoramio.jpg)
 - [Operator SkyTower](https://www.skytower.ro/)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/skytower-bucharest/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/skytower-bucharest/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

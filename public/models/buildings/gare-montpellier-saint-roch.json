@@ -1,0 +1,142 @@
+{
+  "id": "gare-montpellier-saint-roch",
+  "name": "Gare de Montpellier-Saint-Roch",
+  "kind": "building",
+  "origin": [
+    3.880985,
+    43.604642
+  ],
+  "height": 19.2,
+  "padM": 60,
+  "nearM": 800,
+  "frontageBearing": 315,
+  "centre": [
+    -38,
+    40
+  ],
+  "axisDeg": -44.6,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          3.8792349,
+          43.6037695
+        ],
+        [
+          3.8798774,
+          43.6042637
+        ],
+        [
+          3.8802749,
+          43.6045475
+        ],
+        [
+          3.8802139,
+          43.6045923
+        ],
+        [
+          3.8809912,
+          43.6051473
+        ],
+        [
+          3.8810313,
+          43.6051179
+        ],
+        [
+          3.8816355,
+          43.6055493
+        ],
+        [
+          3.8817618,
+          43.6054566
+        ],
+        [
+          3.8813246,
+          43.6051444
+        ],
+        [
+          3.8816085,
+          43.6049359
+        ],
+        [
+          3.8815114,
+          43.6048665
+        ],
+        [
+          3.8816202,
+          43.6047865
+        ],
+        [
+          3.8797088,
+          43.6034216
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        3.8796177,
+        43.6041729
+      ],
+      [
+        3.8802721,
+        43.6047158
+      ]
+    ],
+    "datum": "median",
+    "featherM": 12
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The main station of Montpellier: a pale stone front of 1844 with a Doric portico of eight columns and a sculpted clock, set below a modern station deck over the tracks, with planted low pavilions on both sides of a 200 m long pointed vault in blue-grey metal and glass. Lettering, operator signs, escalators, café terraces and tracks are left out. The sculpture round the clock is reduced to a plinth, scrolls and swags. The rear side of the deck was not covered by the photographs: its openings are regular and assumed. The ground behind the station is about 1.6 m higher than the square; the model stands on the level of the square. Cityscape: position, direction, ground contact and hidden map buildings checked in the app on 2026-12-31. Full 3D world: ground contact on the terrain checked in the app on 2026-12-31.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-montpellier-saint-roch-near.glb",
+      "bytes": 173092,
+      "triangles": 11666,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -136.2135467529297,
+          0,
+          -98.74288177490234
+        ],
+        "max": [
+          60.35414123535156,
+          19.31999969482422,
+          133.45127868652344
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-montpellier-saint-roch-far.glb",
+      "bytes": 52596,
+      "triangles": 3042,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -136.2135467529297,
+          0,
+          -98.74288177490234
+        ],
+        "max": [
+          60.35414123535156,
+          19.200000762939453,
+          133.45127868652344
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-montpellier-saint-roch/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "stadium-de-toulouse",
+  "name": "Stadium de Toulouse",
+  "kind": "building",
+  "origin": [
+    1.4341,
+    43.5831
+  ],
+  "height": 35.4,
+  "padM": 70,
+  "nearM": 750,
+  "rangeM": 3000,
+  "frontageBearing": 0,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Stadium de Toulouse on the Île du Ramier: an oval white concrete wall ringed by slender columns, a floating roof ring of small white membrane vaults over a single bowl of dark violet seats, a flat-roofed main stand that breaks the oval, a long grey screened building on the side of the training pitches, and lighting frames that lean in over the pitch. Seats are drawn as rows with aisles, not one by one. Advertising, club letters, screens, goals and fences are left out. No close photograph of the forecourt side of the main stand was found, so its windows, canopy and front bay are approximate inside measured limits. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/stadium-de-toulouse-near.glb",
+      "bytes": 300088,
+      "triangles": 20136,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -109.1729736328125,
+          0,
+          -112.62057495117188
+        ],
+        "max": [
+          100.3678970336914,
+          35.15999984741211,
+          83.25859069824219
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/stadium-de-toulouse-far.glb",
+      "bytes": 101548,
+      "triangles": 6432,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -109.32294464111328,
+          0,
+          -112.62057495117188
+        ],
+        "max": [
+          100.51786041259766,
+          35.47999954223633,
+          83.25859069824219
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/stadium-de-toulouse/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

@@ -1,0 +1,180 @@
+{
+  "id": "gare-de-marne-la-vallee-chessy",
+  "name": "Gare de Marne-la-Vallée – Chessy",
+  "kind": "building",
+  "origin": [
+    2.7828,
+    48.8703
+  ],
+  "height": 12.5,
+  "padM": 30,
+  "frontageBearing": 186,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.7813304,
+          48.8698809
+        ],
+        [
+          2.7813749,
+          48.870152
+        ],
+        [
+          2.7814789,
+          48.8703183
+        ],
+        [
+          2.7820811,
+          48.8711477
+        ],
+        [
+          2.7823322,
+          48.8712165
+        ],
+        [
+          2.7825913,
+          48.8712693
+        ],
+        [
+          2.7828427,
+          48.871252
+        ],
+        [
+          2.7832261,
+          48.8712256
+        ],
+        [
+          2.7835189,
+          48.8711539
+        ],
+        [
+          2.7836229,
+          48.8709876
+        ],
+        [
+          2.783434,
+          48.8698617
+        ],
+        [
+          2.78333,
+          48.8696954
+        ],
+        [
+          2.7832476,
+          48.8696179
+        ],
+        [
+          2.7825846,
+          48.8693572
+        ],
+        [
+          2.7823335,
+          48.8692884
+        ],
+        [
+          2.7821936,
+          48.8692989
+        ],
+        [
+          2.7819507,
+          48.8693172
+        ],
+        [
+          2.7816996,
+          48.869386
+        ],
+        [
+          2.7814344,
+          48.8697146
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.7822947,
+        48.8694535
+      ],
+      [
+        2.78224,
+        48.8694573
+      ],
+      [
+        2.7821852,
+        48.8694611
+      ],
+      [
+        2.7821305,
+        48.8694649
+      ],
+      [
+        2.7820758,
+        48.8694687
+      ],
+      [
+        2.782021,
+        48.8694725
+      ],
+      [
+        2.7819663,
+        48.8694763
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The rail gateway to the Disneyland parks: a long metal-roofed hall over the high-speed tracks, a low rounded concourse on granite columns, and an arched glass entrance vault between two pink towers with pointed caps. Station and brand lettering, tracks, platforms, bus shelters and the planted car park over the northern tracks are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-marne-la-vallee-chessy-near.glb",
+      "bytes": 74912,
+      "triangles": 4455,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -81.64225769042969,
+          0,
+          -82.26055145263672
+        ],
+        "max": [
+          35.05365753173828,
+          12.5,
+          86.37041473388672
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-marne-la-vallee-chessy-far.glb",
+      "bytes": 30372,
+      "triangles": 1363,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -81.64225769042969,
+          0,
+          -82.26055145263672
+        ],
+        "max": [
+          35.05365753173828,
+          12.5,
+          86.37041473388672
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-marne-la-vallee-chessy/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

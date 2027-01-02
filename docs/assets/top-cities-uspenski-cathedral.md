@@ -12,7 +12,7 @@ Original procedural present-day exterior of the Orthodox cathedral at Kanavakatu
 - [Uspenskin katedraali kesäiltana](https://commons.wikimedia.org/wiki/File:Uspenskin_katedraali_kes%C3%A4iltana.jpg), Jari Kolehmainen, CC BY-SA 4.0: brick/copper colors and distant silhouette.
 - [Catedral Uspenski, DD 06](https://commons.wikimedia.org/wiki/File:Catedral_Uspenski,_Helsinki,_Finlandia,_2012-08-14,_DD_06.JPG), Diego Delso, CC BY-SA 3.0: bell stage and green roof with small gold cap.
 
-Commons licences were checked on file pages. Reference photos are retained only in ignored scratch; no external mesh, photo or texture enters source or GLB. Code/docs are original Codriver authoring, MIT; original models CC BY 4.0, with independent OSM credit retained. Dossier interiors and plaque images were excluded from exterior modeling.
+Commons licences were checked on file pages. Reference photos are retained only in ignored scratch; no external mesh, photo or texture enters source or GLB. Code/docs are original Codriver authoring, code CC BY 4.0, docs MIT; original models CC BY 4.0, with independent OSM credit retained. Dossier interiors and plaque images were excluded from exterior modeling.
 
 ## Dimensions and frame
 

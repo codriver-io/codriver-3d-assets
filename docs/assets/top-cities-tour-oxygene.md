@@ -11,7 +11,7 @@
 - [Reference photograph: File:TourOxygène.jpg — Axtoche2002 — CC0](https://en.wikipedia.org/wiki/File:TourOxyg%C3%A8ne.jpg)
 - [Reference photograph: File:Tour Oxygène Février 2026.jpg — Ezéchiel Péquay — CC0](https://commons.wikimedia.org/wiki/File:Tour_Oxyg%C3%A8ne_F%C3%A9vrier_2026.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-oxygene/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/tour-oxygene/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

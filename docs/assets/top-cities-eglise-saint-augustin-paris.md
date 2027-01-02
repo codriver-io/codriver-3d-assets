@@ -50,7 +50,7 @@ Baltard church with large ribbed slate dome, copper open lantern, four drum turr
 - [Reference photograph: File:Saint Augustin façade Paris.jpg — Jebulon — CC0](https://commons.wikimedia.org/wiki/File:Saint_Augustin_fa%C3%A7ade_Paris.jpg)
 - [Reference photograph: File:Saint Augustin Church Paris.jpg — Saffron Blaze — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Saint_Augustin_Church_Paris.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/eglise-saint-augustin-paris/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/eglise-saint-augustin-paris/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

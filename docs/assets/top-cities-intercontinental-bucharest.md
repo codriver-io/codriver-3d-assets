@@ -11,7 +11,7 @@ Grand Hotel Bucharest, the former InterContinental: three concave balcony facade
 - [File:Grand Hotel Bucharest (24th May 2024) 001.jpg | Mtaylor848 | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Grand_Hotel_Bucharest_(24th_May_2024)_001.jpg)
 - [File:Bucuresti Hotel Intercontinental.jpg | Andrzej Otrębski | CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bucuresti_Hotel_Intercontinental.jpg)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/intercontinental-bucharest/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/intercontinental-bucharest/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

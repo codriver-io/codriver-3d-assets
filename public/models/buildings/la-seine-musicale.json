@@ -1,0 +1,206 @@
+{
+  "id": "la-seine-musicale",
+  "name": "La Seine Musicale",
+  "kind": "building",
+  "origin": [
+    2.2300262,
+    48.8258271
+  ],
+  "height": 43.4,
+  "padM": 215,
+  "frontageBearing": 125,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.2307637,
+          48.8246243
+        ],
+        [
+          2.2308697,
+          48.8247261
+        ],
+        [
+          2.2310239,
+          48.8248732
+        ],
+        [
+          2.2307503,
+          48.825011
+        ],
+        [
+          2.2311087,
+          48.8253325
+        ],
+        [
+          2.231209,
+          48.8254224
+        ],
+        [
+          2.2316046,
+          48.8252335
+        ],
+        [
+          2.2316918,
+          48.8253191
+        ],
+        [
+          2.2298022,
+          48.8262638
+        ],
+        [
+          2.2293884,
+          48.8264683
+        ],
+        [
+          2.2292429,
+          48.8265402
+        ],
+        [
+          2.2286402,
+          48.8270329
+        ],
+        [
+          2.2286099,
+          48.8270576
+        ],
+        [
+          2.2285074,
+          48.8271398
+        ],
+        [
+          2.2284261,
+          48.827205
+        ],
+        [
+          2.2283953,
+          48.8272297
+        ],
+        [
+          2.2282999,
+          48.8272041
+        ],
+        [
+          2.2282176,
+          48.8271819
+        ],
+        [
+          2.2283292,
+          48.8270492
+        ],
+        [
+          2.2287507,
+          48.8265208
+        ],
+        [
+          2.2290453,
+          48.8261964
+        ],
+        [
+          2.2291705,
+          48.8260687
+        ],
+        [
+          2.229361,
+          48.8258662
+        ],
+        [
+          2.2297227,
+          48.8255114
+        ],
+        [
+          2.2298062,
+          48.8254277
+        ],
+        [
+          2.2303347,
+          48.8249599
+        ]
+      ],
+      [
+        [
+          2.2304083,
+          48.8251534
+        ],
+        [
+          2.2308108,
+          48.8254857
+        ],
+        [
+          2.2311383,
+          48.8253016
+        ],
+        [
+          2.2307494,
+          48.8249917
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.231186,
+        48.825019
+      ],
+      [
+        2.231022,
+        48.825126
+      ]
+    ],
+    "datum": "median",
+    "featherM": 10
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The 2017 music centre on the point of the Île Seguin: a white podium shaped like a ship with a garden mound on its roof, the glass and timber egg of the auditorium and the travelling sail of solar cells beside it. The sail moves with the sun; it stands here where the aerial survey caught it, on the south side. The timber lattice of the egg is a diamond grid with level rings, simpler than the real pattern of hexagons and triangles. Quays, footbridges, the pools round the egg and the furniture of the terraces stay with the map or are left out. The programme shown on the giant screen is left out. Cityscape light, dark and with lane details, and Full 3D world: checked in the app on 2026-12-31, the ground, the neighbours and the roads read correctly.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/la-seine-musicale-near.glb",
+      "bytes": 122616,
+      "triangles": 6724,
+      "drawCalls": 14,
+      "bounds": {
+        "min": [
+          -132.5,
+          -2.9000000953674316,
+          -156.10000610351562
+        ],
+        "max": [
+          122.0999984741211,
+          43.74848175048828,
+          133.89999389648438
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/la-seine-musicale-far.glb",
+      "bytes": 46916,
+      "triangles": 2174,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -132.5,
+          -2.9000000953674316,
+          -156.10000610351562
+        ],
+        "max": [
+          122.0999984741211,
+          43.70567321777344,
+          133.89999389648438
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/la-seine-musicale/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

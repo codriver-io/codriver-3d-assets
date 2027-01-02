@@ -23,7 +23,7 @@ Original procedural exterior of the completed 2011 tower, excluding the pre-reno
 - [Reference photograph: File:La Défense depuis l'Arc de Triomphe Janvier 2023 (cropped).jpg — Arthur Weidmann — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:La_D%C3%A9fense_depuis_l%27Arc_de_Triomphe_Janvier_2023_(cropped).jpg)
 - [Reference photograph: File:Tours First et Saint-Gobain (42975144462).jpg — Arthur Weidmann — CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Tours_First_et_Saint-Gobain_(42975144462).jpg)
 
-Two construction-era photos (`Axa-octobre08`, `Tourfirst240309`) were rejected. The 2011 inauguration photo, the 2023 skyline and the completed First/Saint-Gobain exterior are comparison-only; no photos are committed or traced. Original geometry is texture-free, models CC BY 4.0, source/docs MIT; mapped outlines keep ODbL credit. No contributor declaration is signed or inferred.
+Two construction-era photos (`Axa-octobre08`, `Tourfirst240309`) were rejected. The 2011 inauguration photo, the 2023 skyline and the completed First/Saint-Gobain exterior are comparison-only; no photos are committed or traced. Original geometry is texture-free, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines keep ODbL credit. No contributor declaration is signed or inferred.
 
 ## Dimensions and frame
 

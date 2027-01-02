@@ -1,0 +1,312 @@
+{
+  "id": "passerelle-palais-de-justice-lyon",
+  "name": "Passerelle du Palais de Justice",
+  "kind": "bridge",
+  "origin": [
+    4.83,
+    45.7615
+  ],
+  "height": 28.6,
+  "padM": 112,
+  "frontageBearing": 195,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          4.829246736125359,
+          45.76166547506632
+        ],
+        [
+          4.829239358658754,
+          45.761649616837474
+        ],
+        [
+          4.829220044200429,
+          45.76163981591304
+        ],
+        [
+          4.829196170216992,
+          45.76163981591304
+        ],
+        [
+          4.829176855758668,
+          45.761649616837474
+        ],
+        [
+          4.829169478292062,
+          45.76166547506632
+        ],
+        [
+          4.829176855758668,
+          45.76168133329517
+        ],
+        [
+          4.829196170216992,
+          45.7616911342196
+        ],
+        [
+          4.829220044200429,
+          45.7616911342196
+        ],
+        [
+          4.829239358658754,
+          45.76168133329517
+        ],
+        [
+          4.829246736125359,
+          45.76166547506632
+        ]
+      ],
+      [
+        [
+          4.831023666291179,
+          45.76137409505823
+        ],
+        [
+          4.831016288824573,
+          45.76135823682938
+        ],
+        [
+          4.83099697436625,
+          45.76134843590495
+        ],
+        [
+          4.8309731003828125,
+          45.76134843590495
+        ],
+        [
+          4.830953785924488,
+          45.76135823682938
+        ],
+        [
+          4.830946408457883,
+          45.76137409505823
+        ],
+        [
+          4.830953785924488,
+          45.76138995328708
+        ],
+        [
+          4.8309731003828125,
+          45.76139975421151
+        ],
+        [
+          4.83099697436625,
+          45.76139975421151
+        ],
+        [
+          4.831016288824573,
+          45.76138995328708
+        ],
+        [
+          4.831023666291179,
+          45.76137409505823
+        ]
+      ],
+      [
+        [
+          4.830999201310635,
+          45.76128776024102
+        ],
+        [
+          4.8309918238440295,
+          45.76127190201217
+        ],
+        [
+          4.830972509385705,
+          45.76126210108774
+        ],
+        [
+          4.830948635402268,
+          45.76126210108774
+        ],
+        [
+          4.830929320943945,
+          45.76127190201217
+        ],
+        [
+          4.830921943477339,
+          45.76128776024102
+        ],
+        [
+          4.830929320943945,
+          45.76130361846987
+        ],
+        [
+          4.830948635402268,
+          45.7613134193943
+        ],
+        [
+          4.830972509385705,
+          45.7613134193943
+        ],
+        [
+          4.8309918238440295,
+          45.76130361846987
+        ],
+        [
+          4.830999201310635,
+          45.76128776024102
+        ]
+      ],
+      [
+        [
+          4.830836959860712,
+          45.76137409505823
+        ],
+        [
+          4.830823434505269,
+          45.761345021638675
+        ],
+        [
+          4.830788024665008,
+          45.76132705327722
+        ],
+        [
+          4.8307442556953735,
+          45.76132705327722
+        ],
+        [
+          4.830708845855113,
+          45.761345021638675
+        ],
+        [
+          4.830695320499669,
+          45.76137409505823
+        ],
+        [
+          4.830708845855113,
+          45.761403168477784
+        ],
+        [
+          4.8307442556953735,
+          45.76142113683924
+        ],
+        [
+          4.830788024665008,
+          45.76142113683924
+        ],
+        [
+          4.830823434505269,
+          45.761403168477784
+        ],
+        [
+          4.830836959860712,
+          45.76137409505823
+        ]
+      ],
+      [
+        [
+          4.831306945013266,
+          45.76128596159899
+        ],
+        [
+          4.831295878813358,
+          45.76126217425572
+        ],
+        [
+          4.831266907125872,
+          45.76124747286907
+        ],
+        [
+          4.831231096150716,
+          45.76124747286907
+        ],
+        [
+          4.83120212446323,
+          45.76126217425572
+        ],
+        [
+          4.831191058263322,
+          45.76128596159899
+        ],
+        [
+          4.83120212446323,
+          45.76130974894227
+        ],
+        [
+          4.831231096150716,
+          45.76132445032891
+        ],
+        [
+          4.831266907125872,
+          45.76132445032891
+        ],
+        [
+          4.831295878813358,
+          45.76130974894227
+        ],
+        [
+          4.831306945013266,
+          45.76128596159899
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        4.830985037374531,
+        45.76137409505823
+      ],
+      [
+        4.830985037374531,
+        45.76137409505823
+      ]
+    ],
+    "datum": "median",
+    "featherM": 4
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The cable-stayed footbridge of 1983 between quai Saint-Antoine and the old law courts of Lyon, officially passerelle Pierre Truche since 2024. The model shows its single red mast, an inverted Y on two concrete feet near the east bank, the fan of stays, the gently cambered red deck and the sculpted anchorage on the quay. Only the top of the mast's concrete feet shows, since the map has no lower water level. In the Full 3D world the river lies 6.3 m lower: a small pad of ground is raised under the mast's feet. The east stairs are drawn as a slope. The anchorage lies outside the mapped outline. Lamp posts are left out. Seen in the app on 2026-12-31. Cityscape: near, street and far by day, near at night. Full 3D world: near by day, on a public elevation set and not production's own. Not checked: a real car, MCU2 frame rate.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/passerelle-palais-de-justice-lyon-near.glb",
+      "bytes": 123628,
+      "triangles": 8672,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -63.667083740234375,
+          -0.8999999761581421,
+          -22.08118438720703
+        ],
+        "max": [
+          100.10005187988281,
+          28.600000381469727,
+          26.822280883789062
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/passerelle-palais-de-justice-lyon-far.glb",
+      "bytes": 31168,
+      "triangles": 1324,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -63.667083740234375,
+          -0.8999999761581421,
+          -22.08118438720703
+        ],
+        "max": [
+          100.10005187988281,
+          28.600000381469727,
+          26.489429473876953
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/passerelle-palais-de-justice-lyon/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

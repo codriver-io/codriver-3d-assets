@@ -1,0 +1,106 @@
+{
+  "id": "opera-de-marseille",
+  "name": "Opéra de Marseille",
+  "kind": "building",
+  "origin": [
+    5.375873,
+    43.293374
+  ],
+  "height": 29.1,
+  "padM": 45,
+  "nearM": 600,
+  "frontageBearing": 341,
+  "centre": [
+    0.45,
+    2.03
+  ],
+  "axisDeg": -19,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          5.3755251,
+          43.2935731
+        ],
+        [
+          5.3759732,
+          43.2936854
+        ],
+        [
+          5.3762115,
+          43.2931818
+        ],
+        [
+          5.3757634,
+          43.2930695
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        5.3755669,
+        43.2936006
+      ],
+      [
+        5.376204,
+        43.2932473
+      ]
+    ],
+    "datum": "median",
+    "featherM": 8
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The municipal opera house of Marseille: a tall stone box behind a portico of six giant Ionic columns, which survived the fire of 1919, under the carved attic and iron grilles of the rebuilding of 1924, with the curved zinc roofs of the auditorium and the stage behind. The carved frieze and the attic reliefs are plain human silhouettes, not copies of the sculptures. Lettering, posters, lamps and flags are left out. The window grid of the side walls is regular where the real one varies. Cityscape: tested, pass: level on the ground, no map building through it. Full 3D world: tested, pass: level on its terrain pad, no map building through it.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/opera-de-marseille-near.glb",
+      "bytes": 76300,
+      "triangles": 4768,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -26.488059997558594,
+          0,
+          -33.29922103881836
+        ],
+        "max": [
+          27.744625091552734,
+          29.200000762939453,
+          34.222232818603516
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/opera-de-marseille-far.glb",
+      "bytes": 33708,
+      "triangles": 1818,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -26.488059997558594,
+          0,
+          -33.29922103881836
+        ],
+        "max": [
+          27.744625091552734,
+          29.100000381469727,
+          34.222232818603516
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/opera-de-marseille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

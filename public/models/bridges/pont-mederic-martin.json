@@ -1,0 +1,66 @@
+{
+  "id": "pont-mederic-martin",
+  "name": "Pont Médéric-Martin",
+  "kind": "bridge",
+  "origin": [
+    -73.7122,
+    45.5402
+  ],
+  "height": 27.2,
+  "padM": 60,
+  "frontageBearing": 41,
+  "footprintless": true,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; heights: Natural Resources Canada",
+  "note": "Eight-lane motorway bridge of autoroute 15 between Laval and Montréal (1958, doubled on its west side in 1976): long blue-grey steel plate girders with close stiffeners, carried over the Rivière des Prairies by broad concrete piers that open into pairs of V-shaped legs. Only one freely licensed photograph shows the bridge from the side. The river piers stand at an even 78 m, read from one visible pier foot, the deck joints and that photograph; the piers on land follow the joints and keep clear of the riverside streets, and their shape is estimated. In reality both ends stand on banks 13 m above the river. On the flat map the deck comes down over its land spans and continues in ramps, so it stands lower than the real one near the ends. Cityscape: the road lies on the deck, with a ramp down to the flat street at each end. Full 3D world: each end takes the ground of its street, so the deck runs from one bank to the other, and the piers reach the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-mederic-martin-near.glb",
+      "bytes": 745472,
+      "triangles": 23744,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -272.3844909667969,
+          -0.6000000238418579,
+          -323.1192321777344
+        ],
+        "max": [
+          326.2935485839844,
+          27.32752799987793,
+          260.1394348144531
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-mederic-martin-far.glb",
+      "bytes": 232316,
+      "triangles": 6792,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -272.3844909667969,
+          -0.6000000238418579,
+          -323.1192321777344
+        ],
+        "max": [
+          326.2935485839844,
+          27.337614059448242,
+          260.1394348144531
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-mederic-martin/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

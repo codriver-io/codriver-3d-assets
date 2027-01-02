@@ -2,7 +2,7 @@
 
 Original procedural landmark `arena-nationala`, depicting the 2011 gmp stadium at Bulevardul Basarabia 37–39 with the central membrane **retracted**. The white scalloped grandstand roof, exposed elliptical compression ring, alternating tall concrete columns, bright white vertical facade rhythm, red concourse fascia and red/yellow/blue seating distinguish it from a generic stadium. A folded central fabric package and video cube remain in the open aperture. No moving/closed roof variant is delivered.
 
-Source: `src/peregrine/landmarks/top-cities/arena-nationala/`. Export: `pnpm build:top-cities-landmarks arena-nationala --no-check`. Original code/docs MIT; original model CC BY 4.0; mapped geography retains OpenStreetMap ODbL attribution. No photographs, textures or external meshes ship.
+Source: `src/peregrine/landmarks/top-cities/arena-nationala/`. Export: `pnpm build:top-cities-landmarks arena-nationala --no-check`. Original code CC BY 4.0, docs MIT; original model CC BY 4.0; mapped geography retains OpenStreetMap ODbL attribution. No photographs, textures or external meshes ship.
 
 ## Sources and dimensions
 

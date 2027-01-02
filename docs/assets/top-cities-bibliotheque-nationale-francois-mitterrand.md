@@ -14,7 +14,7 @@ Four79 m L-shaped glass book towers facing one another,with silver grid and mute
 - [Reference photograph: File:Paris 13e BNF Site François-Mitterrand 746.jpg — GFreihalter — CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Paris_13e_BNF_Site_Fran%C3%A7ois-Mitterrand_746.jpg)
 - [Reference photograph: File:Bibliothèque Mitterrand Mai 2022.jpg — Arthur Weidmann — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_Mitterrand_Mai_2022.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/bibliotheque-nationale-francois-mitterrand/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/bibliotheque-nationale-francois-mitterrand/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

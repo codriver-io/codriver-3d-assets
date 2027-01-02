@@ -6,7 +6,7 @@ Original procedural geometry authored 2026-09-27 from public structural/photo re
 
 Visual approximation, not surveyed. Deck heights are adapted to the flat map; fine fabrication details are simplified. Lift span shown lowered; the separate rail diversion is outside this road bridge model.
 
-Models: CC BY 4.0. Procedural code: MIT. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
+Models: CC BY 4.0. Procedural code: CC BY 4.0. See [licensing](../../LICENSES.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md).
 
 ## Geographic frame
 

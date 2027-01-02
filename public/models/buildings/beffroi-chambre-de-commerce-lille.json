@@ -1,0 +1,65 @@
+{
+  "id": "beffroi-chambre-de-commerce-lille",
+  "name": "Belfry of the Chamber of Commerce, Lille",
+  "kind": "building",
+  "origin": [
+    3.06428,
+    50.6378
+  ],
+  "height": 76,
+  "padM": 75,
+  "frontageBearing": 180,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Chamber of Commerce building on place du Théâtre: a wedge of brick and stone fronts with gabled slate roofs and turrets, a glass pyramid over its hall, and the tall neo-Flemish belfry with four clocks at its southern point. Façade ornament is suggested with simple masses; lettering, flags and shop signs are left out; the north returns against the neighbours are plain. Cityscape: checked in the app on 2026-12-31 from afar, near, at street level and from above, day and night, with and without lane details. Full 3D world: checked from afar, near and at street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/beffroi-chambre-de-commerce-lille-near.glb",
+      "bytes": 310084,
+      "triangles": 22142,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -23.417245864868164,
+          0,
+          -62.06614685058594
+        ],
+        "max": [
+          40.954864501953125,
+          76,
+          18.90491485595703
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/beffroi-chambre-de-commerce-lille-far.glb",
+      "bytes": 93620,
+      "triangles": 6162,
+      "drawCalls": 8,
+      "bounds": {
+        "min": [
+          -23.417245864868164,
+          0,
+          -62.06614685058594
+        ],
+        "max": [
+          40.954864501953125,
+          76,
+          18.90491485595703
+        ]
+      }
+    }
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/beffroi-chambre-de-commerce-lille/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright"
+}

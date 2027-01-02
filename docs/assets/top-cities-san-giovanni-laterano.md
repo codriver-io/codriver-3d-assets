@@ -15,7 +15,7 @@ Original procedural current exterior of the Lateran basilica: Galilei’s five-b
 - [File:San Giovanni in Laterano 2021.jpg — NikonZ7II; CC BY-SA 4.0; comparison only](https://commons.wikimedia.org/wiki/File:San_Giovanni_in_Laterano_2021.jpg)
 - [File:San Giovanni in Laterano (Rome) - Exterior 2013.jpg — Szilas; Public domain; comparison only](https://commons.wikimedia.org/wiki/File:San_Giovanni_in_Laterano_(Rome)_-_Exterior_2013.jpg)
 
-Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code/docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
+Photos checked against this exterior, comparison only; no source imagery or third-party geometry is committed. Original procedural model CC BY 4.0; code CC BY 4.0, docs MIT; OSM geographic data ODbL 1.0. No contributor terms were accepted.
 
 ## Dimensions and frame
 

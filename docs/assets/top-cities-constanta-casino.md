@@ -11,7 +11,7 @@ The restored Art Nouveau casino retains its enormous shell-shaped fan window, tw
 - [Restoration architects: completed May 2025; historical-state recovery and remodeled seaward facade](https://www.anuala.ro/en/projects/2025/084/)
 - [National Investment Company: basement, ground, first floor, partial attic and restoration scope](https://www.cni.ro/proiecte/lucrari-de-consolidare-si-reabilitare-cazino-constanta-id-826-cmsid-61)
 
-Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/constanta-casino/refs/`; no image or derived texture is distributed. Original source/docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
+Exterior photographs were inspected to confirm this exact structure and state. They are comparison-only under ignored `tmp/central-east/constanta-casino/refs/`; no image or derived texture is distributed. Original source CC BY 4.0, docs MIT; original model CC BY 4.0; mapped data ODbL. No licence/contributor acceptance is fabricated.
 
 ## Dimensions and approximation
 

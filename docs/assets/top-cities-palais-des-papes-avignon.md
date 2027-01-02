@@ -17,7 +17,7 @@ Pale Gothic papal fortress with52 m Trouillas tower,crenellated Campane,twin ent
 - [Reference photograph: File:Exterior of Palais des Papes - west part 14.jpg — John Samuel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Exterior_of_Palais_des_Papes_-_west_part_14.jpg)
 - [Reference photograph: File:Exterior of Palais des Papes - west part 15.jpg — John Samuel — CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Exterior_of_Palais_des_Papes_-_west_part_15.jpg)
 
-Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/palais-des-papes-avignon/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source/docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
+Reference images are comparison-only, checked against this structure, retained in ignored `tmp/france/palais-des-papes-avignon/refs/` with author and actual licence metadata. No photographs, logos, lettering, textures or third-party meshes ship. Original geometry commissioned for Codriver, models CC BY 4.0, source CC BY 4.0, docs MIT; mapped outlines © OpenStreetMap contributors, ODbL 1.0. No contributor declaration signed or inferred.
 
 ## Dimensions and frame
 

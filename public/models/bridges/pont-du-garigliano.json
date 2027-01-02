@@ -1,0 +1,74 @@
+{
+  "id": "pont-du-garigliano",
+  "name": "Pont du Garigliano",
+  "kind": "bridge",
+  "origin": [
+    2.2689,
+    48.8388
+  ],
+  "height": 11.2,
+  "padM": 30,
+  "nearM": 900,
+  "frontageBearing": 34.69999999999999,
+  "centre": [
+    -38,
+    -58
+  ],
+  "axisDeg": 34.7,
+  "footprintless": true,
+  "belowGradeM": 15.6,
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Local y=0 is the level of the streets at the two ends of the bridge, where the deck stands 0.10 m clear of them; metres, +X east, +Y up, +Z south. Arches, girders, piers and abutments hang below it. In Full 3D world each end takes the ground of its own street. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The highest road bridge of Paris (1966): a slim green steel deck in three spans on pairs of splayed white piers, with tall lamps bending over the road. The tram stop signs at the south end and the information panels are left out. Cityscape: the road lies on the deck from street to street; what is under the flat ground is not drawn. Full 3D world: the deck runs from one bank to the other and the arches, piers and abutments stand in the cut of the river.",
+  "assets": {
+    "near": {
+      "url": "/models/bridges/pont-du-garigliano-near.glb",
+      "bytes": 148596,
+      "triangles": 3996,
+      "drawCalls": 9,
+      "bounds": {
+        "min": [
+          -135.6087646484375,
+          -15.546667098999023,
+          -130.97976684570312
+        ],
+        "max": [
+          56.3201904296875,
+          11.214224815368652,
+          12.702644348144531
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/bridges/pont-du-garigliano-far.glb",
+      "bytes": 47124,
+      "triangles": 950,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -135.6087646484375,
+          -15.546667098999023,
+          -130.97976684570312
+        ],
+        "max": [
+          56.3201904296875,
+          11.284748077392578,
+          12.702644348144531
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/pont-du-garigliano/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

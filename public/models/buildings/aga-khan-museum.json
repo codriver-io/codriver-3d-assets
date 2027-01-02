@@ -1,0 +1,91 @@
+{
+  "id": "aga-khan-museum",
+  "name": "Aga Khan Museum",
+  "kind": "building",
+  "origin": [
+    -79.33222,
+    43.72528
+  ],
+  "height": 19.8,
+  "padM": 56,
+  "frontageBearing": 213,
+  "centre": [
+    17.7,
+    -1.7
+  ],
+  "turn": 33.2,
+  "half": [
+    29.25,
+    42.4
+  ],
+  "inset": [
+    1,
+    2.3,
+    0
+  ],
+  "fold": 6.6,
+  "roof": 12.5,
+  "edge": 13,
+  "auditorium": [
+    -12.95,
+    23.6
+  ],
+  "court": [
+    -3.4,
+    -6.5
+  ],
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the forecourt; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors",
+  "note": "Fumihiko Maki's museum of 2014 in Toronto: a white granite box whose walls fold in at mid height and flare out again, a wedge cut before the faceted hexagon of the auditorium, a deep entrance under a thin metal wing and a glazed courtyard in the middle. The north-east and north-west fronts were not found on photographs; their openings are plain. The depth of the entrance recess is estimated. Cityscape: verified, near, far and street level. Full 3D world: verified, near, far and street level.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/aga-khan-museum-near.glb",
+      "bytes": 39984,
+      "triangles": 1474,
+      "drawCalls": 11,
+      "bounds": {
+        "min": [
+          -29.992036819458008,
+          0,
+          -53.195030212402344
+        ],
+        "max": [
+          65.39203643798828,
+          19.920000076293945,
+          49.7950325012207
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/aga-khan-museum-far.glb",
+      "bytes": 17280,
+      "triangles": 488,
+      "drawCalls": 5,
+      "bounds": {
+        "min": [
+          -29.992036819458008,
+          0,
+          -53.195030212402344
+        ],
+        "max": [
+          65.39203643798828,
+          19.799999237060547,
+          49.7950325012207
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/aga-khan-museum/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}

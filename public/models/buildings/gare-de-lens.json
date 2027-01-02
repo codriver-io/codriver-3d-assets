@@ -1,0 +1,172 @@
+{
+  "id": "gare-de-lens",
+  "name": "Gare de Lens",
+  "kind": "building",
+  "origin": [
+    2.8283,
+    50.427
+  ],
+  "height": 22.6,
+  "padM": 55,
+  "frontageBearing": 37,
+  "terrainPad": {
+    "rings": [
+      [
+        [
+          2.8273248,
+          50.4271873
+        ],
+        [
+          2.8274088,
+          50.4272633
+        ],
+        [
+          2.827668,
+          50.4273321
+        ],
+        [
+          2.8279272,
+          50.4272633
+        ],
+        [
+          2.8283941,
+          50.4271275
+        ],
+        [
+          2.8286743,
+          50.4269955
+        ],
+        [
+          2.8287222,
+          50.4269729
+        ],
+        [
+          2.8289414,
+          50.426784
+        ],
+        [
+          2.8290488,
+          50.4266177
+        ],
+        [
+          2.8289414,
+          50.4264514
+        ],
+        [
+          2.8288292,
+          50.4263547
+        ],
+        [
+          2.82857,
+          50.4262859
+        ],
+        [
+          2.8283108,
+          50.4263547
+        ],
+        [
+          2.8282625,
+          50.4263774
+        ],
+        [
+          2.827739,
+          50.4266242
+        ],
+        [
+          2.8273328,
+          50.4268157
+        ],
+        [
+          2.8272154,
+          50.426993
+        ]
+      ]
+    ],
+    "refs": [
+      [
+        2.8278781,
+        50.4271799
+      ],
+      [
+        2.8280218,
+        50.4271104
+      ],
+      [
+        2.8281655,
+        50.427041
+      ],
+      [
+        2.8283092,
+        50.4269715
+      ],
+      [
+        2.828453,
+        50.426902
+      ],
+      [
+        2.8285967,
+        50.4268326
+      ],
+      [
+        2.8287404,
+        50.4267631
+      ]
+    ],
+    "datum": "median",
+    "featherM": 40
+  },
+  "units": "metres",
+  "axes": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "elevationDatum": "Rigid local ground plane y=0 at the footings; metres, +X east, +Y up, +Z south. Mapped rotation baked once. No sea level, DEM or Mercator scaling.",
+  "attribution": "Codriver; geographic placement © OpenStreetMap contributors; measurements © IGN",
+  "note": "The Art Deco concrete station of 1927, laid out like a steam locomotive lying beside the tracks: a high ribbed barrel vault over the hall, low vaulted ranges either side and an open clock tower as the funnel, in white with dark red joinery. The station name, operator signs, the mosaics inside, tracks and wires are left out. Cityscape: verified. Full 3D world: verified.",
+  "assets": {
+    "near": {
+      "url": "/models/buildings/gare-de-lens-near.glb",
+      "bytes": 68024,
+      "triangles": 4468,
+      "drawCalls": 7,
+      "bounds": {
+        "min": [
+          -51.850547790527344,
+          0,
+          -7.666508674621582
+        ],
+        "max": [
+          27.312583923339844,
+          22.600000381469727,
+          53.503074645996094
+        ]
+      }
+    },
+    "far": {
+      "url": "/models/buildings/gare-de-lens-far.glb",
+      "bytes": 33116,
+      "triangles": 1706,
+      "drawCalls": 6,
+      "bounds": {
+        "min": [
+          -51.850547790527344,
+          0,
+          -7.666508674621582
+        ],
+        "max": [
+          27.312583923339844,
+          22.600000381469727,
+          53.503074645996094
+        ]
+      }
+    }
+  },
+  "license": "LicenseRef-Codriver-View-Only",
+  "licenseUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/LICENSES.md#landmarks-shown-for-viewing-only",
+  "copyright": "© 2026 Codriver (original commissioned model)",
+  "sourceUrl": "https://github.com/codriver-io/codriver-3d-assets/blob/main/src/peregrine/landmarks/top-cities/gare-de-lens/geometry.js",
+  "geographicDataLicense": "ODbL-1.0",
+  "geographicDataUrl": "https://www.openstreetmap.org/copyright",
+  "notice": "Shown for viewing only, not offered for download. Codriver grants no licence to copy or reuse this model. Rights in the building may belong to its architect."
+}
